@@ -1,0 +1,4888 @@
+[
+  {
+    "id": "hr-rijeka",
+    "lang": "hr",
+    "word": "rijeka",
+    "clues": ["voda", "teče", "most", "riba", "Neretva"],
+    "kinds": ["priroda"]
+  },
+  {
+    "id": "hr-jezero",
+    "lang": "hr",
+    "word": "jezero",
+    "clues": ["voda", "kupanje", "čamac", "riba", "Plitvice"],
+    "kinds": ["priroda"]
+  },
+  {
+    "id": "hr-more",
+    "lang": "hr",
+    "word": "more",
+    "clues": ["voda", "sol", "plavo", "ljeto", "val"],
+    "kinds": ["priroda"]
+  },
+  {
+    "id": "hr-plaza",
+    "lang": "hr",
+    "word": "plaža",
+    "clues": ["pijesak", "sunce", "ručnik", "ljeto", "more"],
+    "kinds": ["priroda", "odmor"]
+  },
+  {
+    "id": "hr-otok",
+    "lang": "hr",
+    "word": "otok",
+    "clues": ["more", "trajekt", "ljeto", "Hvar", "pusto"],
+    "kinds": ["priroda", "odmor"]
+  },
+  {
+    "id": "hr-val",
+    "lang": "hr",
+    "word": "val",
+    "clues": ["more", "plaža", "surfanje", "pozdrav", "voda"],
+    "kinds": ["priroda", "odmor"]
+  },
+  {
+    "id": "hr-slap",
+    "lang": "hr",
+    "word": "slap",
+    "clues": ["voda", "rijeka", "Krka", "glasno", "pada"],
+    "kinds": ["priroda", "odmor"]
+  },
+  {
+    "id": "hr-planina",
+    "lang": "hr",
+    "word": "planina",
+    "clues": ["vrh", "snijeg", "penjanje", "visoko", "Velebit"],
+    "kinds": ["priroda"]
+  },
+  {
+    "id": "hr-brdo",
+    "lang": "hr",
+    "word": "brdo",
+    "clues": ["malo", "penjanje", "trava", "zeleno", "uspon"],
+    "kinds": ["priroda"]
+  },
+  {
+    "id": "hr-dolina",
+    "lang": "hr",
+    "word": "dolina",
+    "clues": ["rijeka", "planina", "nisko", "zeleno", "vjetar"],
+    "kinds": ["priroda"]
+  },
+  {
+    "id": "hr-spilja",
+    "lang": "hr",
+    "word": "špilja",
+    "clues": ["mrak", "šišmiš", "kamen", "medvjed", "hladno"],
+    "kinds": ["priroda"]
+  },
+  {
+    "id": "hr-pustinja",
+    "lang": "hr",
+    "word": "pustinja",
+    "clues": ["pijesak", "suho", "vruće", "deva", "sunce"],
+    "kinds": ["priroda"]
+  },
+  {
+    "id": "hr-suma",
+    "lang": "hr",
+    "word": "šuma",
+    "clues": ["drveće", "zeleno", "vuk", "gljive", "put"],
+    "kinds": ["priroda"]
+  },
+  {
+    "id": "hr-dzungla",
+    "lang": "hr",
+    "word": "džungla",
+    "clues": ["drveće", "tigar", "majmun", "vruće", "zeleno"],
+    "kinds": ["priroda"]
+  },
+  {
+    "id": "hr-vulkan",
+    "lang": "hr",
+    "word": "vulkan",
+    "clues": ["lava", "vatra", "vruće", "planina", "Etna"],
+    "kinds": ["priroda", "opasnost"]
+  },
+  {
+    "id": "hr-litica",
+    "lang": "hr",
+    "word": "litica",
+    "clues": ["visoko", "kamen", "rub", "pad", "opasno"],
+    "kinds": ["priroda", "opasnost"]
+  },
+  {
+    "id": "hr-mocvara",
+    "lang": "hr",
+    "word": "močvara",
+    "clues": ["blato", "žaba", "komarac", "roda", "mokro"],
+    "kinds": ["priroda"]
+  },
+  {
+    "id": "hr-ledenjak",
+    "lang": "hr",
+    "word": "ledenjak",
+    "clues": ["hladno", "Titanik", "plavo", "sporo", "more"],
+    "kinds": ["priroda"]
+  },
+  {
+    "id": "hr-kanjon",
+    "lang": "hr",
+    "word": "kanjon",
+    "clues": ["duboko", "rijeka", "kamen", "usko", "jeka"],
+    "kinds": ["priroda"]
+  },
+  {
+    "id": "hr-livada",
+    "lang": "hr",
+    "word": "livada",
+    "clues": ["trava", "cvijeće", "krava", "pčela", "zeleno"],
+    "kinds": ["priroda"]
+  },
+  {
+    "id": "hr-sunce",
+    "lang": "hr",
+    "word": "sunce",
+    "clues": ["vruće", "žuto", "nebo", "ljeto", "svjetlo"],
+    "kinds": ["vrijeme"]
+  },
+  {
+    "id": "hr-mjesec",
+    "lang": "hr",
+    "word": "mjesec",
+    "clues": ["noć", "nebo", "vuk", "plima", "bijelo"],
+    "kinds": ["svemir"]
+  },
+  {
+    "id": "hr-zvijezda",
+    "lang": "hr",
+    "word": "zvijezda",
+    "clues": ["noć", "nebo", "sjaj", "slava", "pet"],
+    "kinds": ["svemir"]
+  },
+  {
+    "id": "hr-planet",
+    "lang": "hr",
+    "word": "planet",
+    "clues": ["svemir", "okruglo", "Zemlja", "Mars", "nebo"],
+    "kinds": []
+  },
+  { "id": "hr-komet", "lang": "hr", "word": "komet", "clues": ["svemir", "rep", "nebo", "led", "brzo"], "kinds": [] },
+  {
+    "id": "hr-raketa",
+    "lang": "hr",
+    "word": "raketa",
+    "clues": ["svemir", "brzo", "vatra", "mjesec", "polijetanje"],
+    "kinds": []
+  },
+  {
+    "id": "hr-satelit",
+    "lang": "hr",
+    "word": "satelit",
+    "clues": ["svemir", "signal", "antena", "nebo", "orbita"],
+    "kinds": []
+  },
+  {
+    "id": "hr-astronaut",
+    "lang": "hr",
+    "word": "astronaut",
+    "clues": ["svemir", "mjesec", "skafandar", "lebdi", "raketa"],
+    "kinds": []
+  },
+  {
+    "id": "hr-teleskop",
+    "lang": "hr",
+    "word": "teleskop",
+    "clues": ["zvijezde", "daleko", "leća", "noć", "gledanje"],
+    "kinds": ["svemir"]
+  },
+  {
+    "id": "hr-kisa",
+    "lang": "hr",
+    "word": "kiša",
+    "clues": ["voda", "oblak", "mokro", "jesen", "kapi"],
+    "kinds": ["vrijeme"]
+  },
+  {
+    "id": "hr-snijeg",
+    "lang": "hr",
+    "word": "snijeg",
+    "clues": ["hladno", "bijelo", "zima", "gruda", "pahulja"],
+    "kinds": ["vrijeme"]
+  },
+  {
+    "id": "hr-oluja",
+    "lang": "hr",
+    "word": "oluja",
+    "clues": ["vjetar", "kiša", "munja", "glasno", "mrak"],
+    "kinds": ["vrijeme", "opasnost"]
+  },
+  {
+    "id": "hr-munja",
+    "lang": "hr",
+    "word": "munja",
+    "clues": ["oluja", "svjetlo", "struja", "brzo", "nebo"],
+    "kinds": ["vrijeme", "opasnost"]
+  },
+  {
+    "id": "hr-grom",
+    "lang": "hr",
+    "word": "grom",
+    "clues": ["oluja", "glasno", "nebo", "strah", "munja"],
+    "kinds": ["vrijeme", "opasnost"]
+  },
+  {
+    "id": "hr-duga",
+    "lang": "hr",
+    "word": "duga",
+    "clues": ["boje", "kiša", "nebo", "sunce", "most"],
+    "kinds": ["vrijeme"]
+  },
+  {
+    "id": "hr-oblak",
+    "lang": "hr",
+    "word": "oblak",
+    "clues": ["nebo", "bijelo", "kiša", "mekano", "sivo"],
+    "kinds": ["vrijeme"]
+  },
+  {
+    "id": "hr-vjetar",
+    "lang": "hr",
+    "word": "vjetar",
+    "clues": ["puše", "zmaj", "jedro", "bura", "zrak"],
+    "kinds": ["vrijeme"]
+  },
+  {
+    "id": "hr-bura",
+    "lang": "hr",
+    "word": "bura",
+    "clues": ["vjetar", "Senj", "hladno", "pršut", "more"],
+    "kinds": ["vrijeme"]
+  },
+  {
+    "id": "hr-magla",
+    "lang": "hr",
+    "word": "magla",
+    "clues": ["sivo", "jutro", "vožnja", "mliječno", "mokro"],
+    "kinds": ["vrijeme"]
+  },
+  {
+    "id": "hr-tornado",
+    "lang": "hr",
+    "word": "tornado",
+    "clues": ["vjetar", "vrti", "oluja", "brzo", "opasno"],
+    "kinds": ["vrijeme", "opasnost"]
+  },
+  {
+    "id": "hr-led",
+    "lang": "hr",
+    "word": "led",
+    "clues": ["hladno", "smrznuto", "voda", "klizanje", "kocka"],
+    "kinds": ["zima"]
+  },
+  {
+    "id": "hr-vatra",
+    "lang": "hr",
+    "word": "vatra",
+    "clues": ["vruće", "crveno", "dim", "peče", "logor"],
+    "kinds": ["opasnost"]
+  },
+  {
+    "id": "hr-dim",
+    "lang": "hr",
+    "word": "dim",
+    "clues": ["vatra", "sivo", "cigareta", "roštilj", "signal"],
+    "kinds": ["opasnost"]
+  },
+  {
+    "id": "hr-sjena",
+    "lang": "hr",
+    "word": "sjena",
+    "clues": ["mrak", "sunce", "prati", "crno", "drvo"],
+    "kinds": ["svjetlo"]
+  },
+  {
+    "id": "hr-potres",
+    "lang": "hr",
+    "word": "potres",
+    "clues": ["strah", "opasno", "zgrada", "pukotina", "drma"],
+    "kinds": ["opasnost", "priroda"]
+  },
+  {
+    "id": "hr-poplava",
+    "lang": "hr",
+    "word": "poplava",
+    "clues": ["voda", "kiša", "opasno", "kuća", "rijeka"],
+    "kinds": ["opasnost", "priroda"]
+  },
+  {
+    "id": "hr-drvo",
+    "lang": "hr",
+    "word": "drvo",
+    "clues": ["zeleno", "lišće", "šuma", "visoko", "stolica"],
+    "kinds": ["biljka", "priroda"]
+  },
+  {
+    "id": "hr-list",
+    "lang": "hr",
+    "word": "list",
+    "clues": ["drvo", "zeleno", "jesen", "papir", "salata"],
+    "kinds": ["biljka", "priroda"]
+  },
+  {
+    "id": "hr-korijen",
+    "lang": "hr",
+    "word": "korijen",
+    "clues": ["biljka", "zemlja", "drvo", "duboko", "zub"],
+    "kinds": ["priroda"]
+  },
+  {
+    "id": "hr-grana",
+    "lang": "hr",
+    "word": "grana",
+    "clues": ["drvo", "ptica", "gnijezdo", "šuma", "lomi"],
+    "kinds": ["biljka", "priroda"]
+  },
+  {
+    "id": "hr-cvijet",
+    "lang": "hr",
+    "word": "cvijet",
+    "clues": ["vrt", "miris", "latica", "pčela", "proljeće"],
+    "kinds": ["biljka"]
+  },
+  {
+    "id": "hr-ruza",
+    "lang": "hr",
+    "word": "ruža",
+    "clues": ["cvijet", "crveno", "trn", "ljubav", "miris"],
+    "kinds": ["biljka"]
+  },
+  {
+    "id": "hr-suncokret",
+    "lang": "hr",
+    "word": "suncokret",
+    "clues": ["žuto", "ulje", "visoko", "polje", "sjemenke"],
+    "kinds": ["biljka"]
+  },
+  {
+    "id": "hr-tulipan",
+    "lang": "hr",
+    "word": "tulipan",
+    "clues": ["cvijet", "proljeće", "lukovica", "Nizozemska", "crveno"],
+    "kinds": ["biljka"]
+  },
+  {
+    "id": "hr-kaktus",
+    "lang": "hr",
+    "word": "kaktus",
+    "clues": ["pustinja", "bodlje", "zeleno", "suho", "biljka"],
+    "kinds": []
+  },
+  {
+    "id": "hr-gljiva",
+    "lang": "hr",
+    "word": "gljiva",
+    "clues": ["šuma", "juha", "klobuk", "otrov", "jesen"],
+    "kinds": ["hrana", "priroda"]
+  },
+  {
+    "id": "hr-trava",
+    "lang": "hr",
+    "word": "trava",
+    "clues": ["zeleno", "vrt", "krava", "kosilica", "livada"],
+    "kinds": ["biljka"]
+  },
+  {
+    "id": "hr-sjeme",
+    "lang": "hr",
+    "word": "sjeme",
+    "clues": ["biljka", "malo", "vrt", "sadi", "zemlja"],
+    "kinds": []
+  },
+  {
+    "id": "hr-grm",
+    "lang": "hr",
+    "word": "grm",
+    "clues": ["zeleno", "vrt", "malo", "bobice", "skriva"],
+    "kinds": ["biljka"]
+  },
+  {
+    "id": "hr-bambus",
+    "lang": "hr",
+    "word": "bambus",
+    "clues": ["panda", "zeleno", "visoko", "štap", "Kina"],
+    "kinds": ["biljka", "vrt"]
+  },
+  {
+    "id": "hr-mahovina",
+    "lang": "hr",
+    "word": "mahovina",
+    "clues": ["zeleno", "mekano", "kamen", "vlaga", "šuma"],
+    "kinds": ["biljka", "vrt"]
+  },
+  {
+    "id": "hr-lavanda",
+    "lang": "hr",
+    "word": "lavanda",
+    "clues": ["ljubičasto", "miris", "Hvar", "ulje", "ormar"],
+    "kinds": ["biljka", "vrt"]
+  },
+  {
+    "id": "hr-pas",
+    "lang": "hr",
+    "word": "pas",
+    "clues": ["lavež", "kost", "šetnja", "vjeran", "ljubimac"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-macka",
+    "lang": "hr",
+    "word": "mačka",
+    "clues": ["miš", "mlijeko", "prede", "ljubimac", "brkovi"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-konj",
+    "lang": "hr",
+    "word": "konj",
+    "clues": ["jahanje", "brzo", "griva", "trka", "kopito"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-krava",
+    "lang": "hr",
+    "word": "krava",
+    "clues": ["mlijeko", "farma", "trava", "rogovi", "zvono"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-svinja",
+    "lang": "hr",
+    "word": "svinja",
+    "clues": ["farma", "blato", "ružičasto", "šunka", "rep"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-ovca",
+    "lang": "hr",
+    "word": "ovca",
+    "clues": ["vuna", "farma", "bijelo", "spavanje", "sir"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-koza",
+    "lang": "hr",
+    "word": "koza",
+    "clues": ["sir", "farma", "rogovi", "brada", "mlijeko"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-kokos",
+    "lang": "hr",
+    "word": "kokoš",
+    "clues": ["jaje", "farma", "perje", "juha", "dvorište"],
+    "kinds": ["ptica", "životinja"]
+  },
+  {
+    "id": "hr-pijetao",
+    "lang": "hr",
+    "word": "pijetao",
+    "clues": ["jutro", "budi", "farma", "perje", "kukuriče"],
+    "kinds": ["ptica", "životinja"]
+  },
+  {
+    "id": "hr-patka",
+    "lang": "hr",
+    "word": "patka",
+    "clues": ["ptica", "jezero", "žuto", "kada", "perje"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-guska",
+    "lang": "hr",
+    "word": "guska",
+    "clues": ["ptica", "farma", "bijelo", "perje", "Martinje"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-puran",
+    "lang": "hr",
+    "word": "puran",
+    "clues": ["ptica", "mlinci", "Božić", "farma", "perje"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-zec",
+    "lang": "hr",
+    "word": "zec",
+    "clues": ["uši", "skače", "mrkva", "Uskrs", "brzo"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-mis",
+    "lang": "hr",
+    "word": "miš",
+    "clues": ["malo", "sir", "mačka", "računalo", "rupa"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-stakor",
+    "lang": "hr",
+    "word": "štakor",
+    "clues": ["rep", "miš", "kanal", "sivo", "kuga"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-hrcak",
+    "lang": "hr",
+    "word": "hrčak",
+    "clues": ["ljubimac", "kolut", "malo", "kavez", "obrazi"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-vjeverica",
+    "lang": "hr",
+    "word": "vjeverica",
+    "clues": ["orah", "drvo", "rep", "crveno", "šuma"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-jez",
+    "lang": "hr",
+    "word": "jež",
+    "clues": ["bodlje", "noć", "vrt", "malo", "lišće"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-lisica",
+    "lang": "hr",
+    "word": "lisica",
+    "clues": ["crveno", "lukavo", "rep", "šuma", "kokoš"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-vuk",
+    "lang": "hr",
+    "word": "vuk",
+    "clues": ["šuma", "zavija", "čopor", "mjesec", "Crvenkapica"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-medvjed",
+    "lang": "hr",
+    "word": "medvjed",
+    "clues": ["šuma", "pčela", "smeđe", "spavanje", "veliko"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-jelen",
+    "lang": "hr",
+    "word": "jelen",
+    "clues": ["šuma", "rogovi", "brzo", "Božić", "Lika"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-lav",
+    "lang": "hr",
+    "word": "lav",
+    "clues": ["kralj", "griva", "rika", "Afrika", "mačka"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-tigar",
+    "lang": "hr",
+    "word": "tigar",
+    "clues": ["pruge", "džungla", "mačka", "narančasto", "Indija"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-leopard",
+    "lang": "hr",
+    "word": "leopard",
+    "clues": ["točke", "brzo", "mačka", "Afrika", "uzorak"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-slon",
+    "lang": "hr",
+    "word": "slon",
+    "clues": ["surla", "sivo", "veliko", "pamćenje", "Afrika"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-zirafa",
+    "lang": "hr",
+    "word": "žirafa",
+    "clues": ["vrat", "visoko", "Afrika", "točke", "žuto"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-zebra",
+    "lang": "hr",
+    "word": "zebra",
+    "clues": ["pruge", "crno", "bijelo", "Afrika", "cesta"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-majmun",
+    "lang": "hr",
+    "word": "majmun",
+    "clues": ["banana", "drvo", "džungla", "smiješno", "rep"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-gorila",
+    "lang": "hr",
+    "word": "gorila",
+    "clues": ["veliko", "džungla", "snažno", "crno", "majmun"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-klokan",
+    "lang": "hr",
+    "word": "klokan",
+    "clues": ["skače", "torba", "Australija", "rep", "boks"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-koala",
+    "lang": "hr",
+    "word": "koala",
+    "clues": ["Australija", "drvo", "spavanje", "sivo", "uši"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-panda",
+    "lang": "hr",
+    "word": "panda",
+    "clues": ["bambus", "crno", "bijelo", "Kina", "medvjed"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-deva",
+    "lang": "hr",
+    "word": "deva",
+    "clues": ["pustinja", "grba", "suho", "jahanje", "pijesak"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-nosorog",
+    "lang": "hr",
+    "word": "nosorog",
+    "clues": ["sivo", "veliko", "Afrika", "snažno", "opasno"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-krokodil",
+    "lang": "hr",
+    "word": "krokodil",
+    "clues": ["zubi", "rijeka", "zeleno", "opasno", "suze"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-zmija",
+    "lang": "hr",
+    "word": "zmija",
+    "clues": ["dugo", "otrov", "koža", "sikće", "kamen"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-guster",
+    "lang": "hr",
+    "word": "gušter",
+    "clues": ["rep", "zeleno", "sunce", "zid", "ljeto"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-kornjaca",
+    "lang": "hr",
+    "word": "kornjača",
+    "clues": ["sporo", "oklop", "zeleno", "stara", "more"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-zaba",
+    "lang": "hr",
+    "word": "žaba",
+    "clues": ["zeleno", "skače", "bara", "princ", "kreket"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-puz",
+    "lang": "hr",
+    "word": "puž",
+    "clues": ["sporo", "kućica", "vrt", "kiša", "sluz"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-glista",
+    "lang": "hr",
+    "word": "glista",
+    "clues": ["zemlja", "dugo", "mamac", "kiša", "ptica"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-pauk",
+    "lang": "hr",
+    "word": "pauk",
+    "clues": ["mreža", "noge", "osam", "strah", "kut"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-pcela",
+    "lang": "hr",
+    "word": "pčela",
+    "clues": ["med", "žuto", "žalac", "cvijet", "zuji"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-osa",
+    "lang": "hr",
+    "word": "osa",
+    "clues": ["žalac", "žuto", "pruge", "strah", "ljeto"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-leptir",
+    "lang": "hr",
+    "word": "leptir",
+    "clues": ["krila", "boje", "cvijet", "gusjenica", "trbuh"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-komarac",
+    "lang": "hr",
+    "word": "komarac",
+    "clues": ["ubod", "krv", "noć", "zuji", "ljeto"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-mrav",
+    "lang": "hr",
+    "word": "mrav",
+    "clues": ["malo", "rad", "kolonija", "kraljica", "snažno"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-muha",
+    "lang": "hr",
+    "word": "muha",
+    "clues": ["krila", "zuji", "juha", "dosadno", "kuhinja"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-bubamara",
+    "lang": "hr",
+    "word": "bubamara",
+    "clues": ["crveno", "točke", "sreća", "malo", "leti"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-cvrcak",
+    "lang": "hr",
+    "word": "cvrčak",
+    "clues": ["ljeto", "glasno", "bor", "Dalmacija", "pjesma"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-skorpion",
+    "lang": "hr",
+    "word": "škorpion",
+    "clues": ["žalac", "pustinja", "rep", "otrov", "horoskop"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-sismis",
+    "lang": "hr",
+    "word": "šišmiš",
+    "clues": ["noć", "špilja", "krila", "vampir", "naopako"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-sova",
+    "lang": "hr",
+    "word": "sova",
+    "clues": ["noć", "mudro", "ptica", "oči", "šuma"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-orao",
+    "lang": "hr",
+    "word": "orao",
+    "clues": ["ptica", "visoko", "oči", "planina", "krila"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-papiga",
+    "lang": "hr",
+    "word": "papiga",
+    "clues": ["ptica", "govori", "gusar", "boje", "ponavlja"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-pingvin",
+    "lang": "hr",
+    "word": "pingvin",
+    "clues": ["led", "ptica", "crno", "bijelo", "gega"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-labud",
+    "lang": "hr",
+    "word": "labud",
+    "clues": ["bijelo", "ptica", "jezero", "vrat", "balet"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-golub",
+    "lang": "hr",
+    "word": "golub",
+    "clues": ["ptica", "grad", "sivo", "pismo", "mrvice"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-vrana",
+    "lang": "hr",
+    "word": "vrana",
+    "clues": ["crno", "ptica", "glasno", "orah", "polje"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-paun",
+    "lang": "hr",
+    "word": "paun",
+    "clues": ["ptica", "rep", "ponos", "boje", "plavo"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-flamingo",
+    "lang": "hr",
+    "word": "flamingo",
+    "clues": ["ružičasto", "ptica", "noga", "voda", "visoko"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-noj",
+    "lang": "hr",
+    "word": "noj",
+    "clues": ["ptica", "brzo", "pijesak", "jaje", "Afrika"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-galeb",
+    "lang": "hr",
+    "word": "galeb",
+    "clues": ["ptica", "more", "bijelo", "glasno", "riba"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-roda",
+    "lang": "hr",
+    "word": "roda",
+    "clues": ["ptica", "beba", "dimnjak", "gnijezdo", "noga"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-vrabac",
+    "lang": "hr",
+    "word": "vrabac",
+    "clues": ["ptica", "malo", "smeđe", "mrvice", "grana"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-gnijezdo",
+    "lang": "hr",
+    "word": "gnijezdo",
+    "clues": ["ptica", "jaje", "drvo", "grana", "roda"],
+    "kinds": ["dom"]
+  },
+  {
+    "id": "hr-pero",
+    "lang": "hr",
+    "word": "pero",
+    "clues": ["ptica", "lagano", "jastuk", "pisanje", "mekano"],
+    "kinds": []
+  },
+  {
+    "id": "hr-jaje",
+    "lang": "hr",
+    "word": "jaje",
+    "clues": ["kokoš", "doručak", "Uskrs", "bijelo", "ljuska"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-riba",
+    "lang": "hr",
+    "word": "riba",
+    "clues": ["more", "voda", "pliva", "ljuske", "udica"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-sardina",
+    "lang": "hr",
+    "word": "sardina",
+    "clues": ["more", "limenka", "malo", "riba", "sol"],
+    "kinds": ["životinja", "voda"]
+  },
+  {
+    "id": "hr-kit",
+    "lang": "hr",
+    "word": "kit",
+    "clues": ["more", "veliko", "plavo", "pjesma", "sisavac"],
+    "kinds": ["životinja", "voda"]
+  },
+  {
+    "id": "hr-dupin",
+    "lang": "hr",
+    "word": "dupin",
+    "clues": ["more", "pametno", "skače", "prijatelj", "Jadran"],
+    "kinds": ["životinja", "voda"]
+  },
+  {
+    "id": "hr-hobotnica",
+    "lang": "hr",
+    "word": "hobotnica",
+    "clues": ["osam", "krakovi", "more", "salata", "tinta"],
+    "kinds": ["životinja", "voda"]
+  },
+  {
+    "id": "hr-lignja",
+    "lang": "hr",
+    "word": "lignja",
+    "clues": ["more", "tinta", "prženo", "krakovi", "limun"],
+    "kinds": ["životinja", "voda"]
+  },
+  {
+    "id": "hr-rak",
+    "lang": "hr",
+    "word": "rak",
+    "clues": ["more", "kliješta", "crveno", "plaža", "natraške"],
+    "kinds": ["životinja", "voda"]
+  },
+  {
+    "id": "hr-meduza",
+    "lang": "hr",
+    "word": "meduza",
+    "clues": ["more", "peče", "mekano", "prozirno", "ljeto"],
+    "kinds": ["životinja", "voda"]
+  },
+  {
+    "id": "hr-jezinac",
+    "lang": "hr",
+    "word": "ježinac",
+    "clues": ["more", "bodlje", "noga", "crno", "kamen"],
+    "kinds": ["životinja", "voda"]
+  },
+  {
+    "id": "hr-skoljka",
+    "lang": "hr",
+    "word": "školjka",
+    "clues": ["more", "plaža", "biser", "buzara", "kamen"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-kamenica",
+    "lang": "hr",
+    "word": "kamenica",
+    "clues": ["Ston", "limun", "more", "skupo", "sirovo"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-koralj",
+    "lang": "hr",
+    "word": "koralj",
+    "clues": ["more", "crveno", "nakit", "riba", "greben"],
+    "kinds": ["priroda"]
+  },
+  {
+    "id": "hr-kruh",
+    "lang": "hr",
+    "word": "kruh",
+    "clues": ["pekara", "maslac", "brašno", "kriška", "vruće"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-maslac",
+    "lang": "hr",
+    "word": "maslac",
+    "clues": ["kruh", "žuto", "mlijeko", "topi", "mekano"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-sir",
+    "lang": "hr",
+    "word": "sir",
+    "clues": ["mlijeko", "miš", "rupe", "Pag", "pizza"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-mlijeko",
+    "lang": "hr",
+    "word": "mlijeko",
+    "clues": ["krava", "bijelo", "doručak", "čaša", "beba"],
+    "kinds": ["piće"]
+  },
+  {
+    "id": "hr-jogurt",
+    "lang": "hr",
+    "word": "jogurt",
+    "clues": ["mlijeko", "doručak", "burek", "voće", "bijelo"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-burek",
+    "lang": "hr",
+    "word": "burek",
+    "clues": ["pekara", "sir", "meso", "jogurt", "masno"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-pizza",
+    "lang": "hr",
+    "word": "pizza",
+    "clues": ["sir", "Italija", "okruglo", "kriška", "peć"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-tjestenina",
+    "lang": "hr",
+    "word": "tjestenina",
+    "clues": ["Italija", "umak", "vilica", "voda", "sir"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-juha",
+    "lang": "hr",
+    "word": "juha",
+    "clues": ["vruće", "žlica", "tanjur", "nedjelja", "povrće"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-salata",
+    "lang": "hr",
+    "word": "salata",
+    "clues": ["zeleno", "zdravo", "rajčica", "zdjela", "ulje"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-sendvic",
+    "lang": "hr",
+    "word": "sendvič",
+    "clues": ["kruh", "šunka", "sir", "izlet", "salama"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-cevapi",
+    "lang": "hr",
+    "word": "ćevapi",
+    "clues": ["meso", "roštilj", "luk", "ajvar", "somun"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-ajvar",
+    "lang": "hr",
+    "word": "ajvar",
+    "clues": ["paprika", "crveno", "staklenka", "jesen", "roštilj"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-kobasica",
+    "lang": "hr",
+    "word": "kobasica",
+    "clues": ["meso", "roštilj", "senf", "dugo", "svinja"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-prsut",
+    "lang": "hr",
+    "word": "pršut",
+    "clues": ["meso", "Dalmacija", "bura", "dinja", "kriška"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-kulen",
+    "lang": "hr",
+    "word": "kulen",
+    "clues": ["meso", "Slavonija", "ljuto", "crveno", "kriška"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-sarma",
+    "lang": "hr",
+    "word": "sarma",
+    "clues": ["kupus", "meso", "zima", "svadba", "lonac"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-odrezak",
+    "lang": "hr",
+    "word": "odrezak",
+    "clues": ["meso", "prženo", "ručak", "krumpir", "Beč"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-gulas",
+    "lang": "hr",
+    "word": "gulaš",
+    "clues": ["meso", "lonac", "crveno", "Mađarska", "žlica"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-riza",
+    "lang": "hr",
+    "word": "riža",
+    "clues": ["bijelo", "Azija", "zdjela", "zrno", "lonac"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-krumpir",
+    "lang": "hr",
+    "word": "krumpir",
+    "clues": ["povrće", "zemlja", "prženo", "kuhano", "čips"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-rajcica",
+    "lang": "hr",
+    "word": "rajčica",
+    "clues": ["crveno", "umak", "salata", "povrće", "kečap"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-mrkva",
+    "lang": "hr",
+    "word": "mrkva",
+    "clues": ["narančasto", "zec", "povrće", "zemlja", "nos"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-luk",
+    "lang": "hr",
+    "word": "luk",
+    "clues": ["suze", "povrće", "miris", "slojevi", "ćevapi"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-cesnjak",
+    "lang": "hr",
+    "word": "češnjak",
+    "clues": ["vampir", "miris", "povrće", "bijelo", "ukosnica"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-paprika",
+    "lang": "hr",
+    "word": "paprika",
+    "clues": ["crveno", "ljuto", "povrće", "ajvar", "punjeno"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-krastavac",
+    "lang": "hr",
+    "word": "krastavac",
+    "clues": ["zeleno", "salata", "povrće", "oči", "kiselo"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-kukuruz",
+    "lang": "hr",
+    "word": "kukuruz",
+    "clues": ["žuto", "polje", "kokice", "povrće", "palenta"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-grasak",
+    "lang": "hr",
+    "word": "grašak",
+    "clues": ["zeleno", "malo", "okruglo", "povrće", "princeza"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-kupus",
+    "lang": "hr",
+    "word": "kupus",
+    "clues": ["sarma", "povrće", "zeleno", "kiselo", "glava"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-bundeva",
+    "lang": "hr",
+    "word": "bundeva",
+    "clues": ["narančasto", "jesen", "kočija", "buča", "juha"],
+    "kinds": ["povrće", "hrana"]
+  },
+  {
+    "id": "hr-grah",
+    "lang": "hr",
+    "word": "grah",
+    "clues": ["povrće", "varivo", "kobasica", "lonac", "zima"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-blitva",
+    "lang": "hr",
+    "word": "blitva",
+    "clues": ["zeleno", "riba", "povrće", "krumpir", "ulje"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-jabuka",
+    "lang": "hr",
+    "word": "jabuka",
+    "clues": ["crveno", "voće", "pita", "drvo", "doktor"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-banana",
+    "lang": "hr",
+    "word": "banana",
+    "clues": ["žuto", "voće", "majmun", "kora", "tropsko"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-naranca",
+    "lang": "hr",
+    "word": "naranča",
+    "clues": ["voće", "sok", "okruglo", "kora", "Neretva"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-mandarina",
+    "lang": "hr",
+    "word": "mandarina",
+    "clues": ["voće", "zima", "kora", "Neretva", "slatko"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-limun",
+    "lang": "hr",
+    "word": "limun",
+    "clues": ["žuto", "kiselo", "voće", "čaj", "riba"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-grozde",
+    "lang": "hr",
+    "word": "grožđe",
+    "clues": ["vino", "voće", "vinograd", "bobice", "jesen"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-jagoda",
+    "lang": "hr",
+    "word": "jagoda",
+    "clues": ["crveno", "voće", "šlag", "ljeto", "pekmez"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-tresnja",
+    "lang": "hr",
+    "word": "trešnja",
+    "clues": ["crveno", "voće", "par", "torta", "drvo"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-breskva",
+    "lang": "hr",
+    "word": "breskva",
+    "clues": ["voće", "ljeto", "sok", "mekano", "narančasto"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-kruska",
+    "lang": "hr",
+    "word": "kruška",
+    "clues": ["voće", "zeleno", "drvo", "sok", "oblik"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-sljiva",
+    "lang": "hr",
+    "word": "šljiva",
+    "clues": ["voće", "ljubičasto", "rakija", "pekmez", "knedla"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-ananas",
+    "lang": "hr",
+    "word": "ananas",
+    "clues": ["voće", "žuto", "bodlje", "pizza", "tropsko"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-dinja",
+    "lang": "hr",
+    "word": "dinja",
+    "clues": ["voće", "ljeto", "žuto", "pršut", "slatko"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-lubenica",
+    "lang": "hr",
+    "word": "lubenica",
+    "clues": ["crveno", "voće", "ljeto", "koštice", "zeleno"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-kivi",
+    "lang": "hr",
+    "word": "kivi",
+    "clues": ["voće", "zeleno", "dlake", "ptica", "kiselo"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-malina",
+    "lang": "hr",
+    "word": "malina",
+    "clues": ["voće", "crveno", "sok", "grm", "pekmez"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-smokva",
+    "lang": "hr",
+    "word": "smokva",
+    "clues": ["voće", "ljeto", "Dalmacija", "drvo", "slatko"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-maslina",
+    "lang": "hr",
+    "word": "maslina",
+    "clues": ["ulje", "zeleno", "drvo", "Dalmacija", "pizza"],
+    "kinds": ["voće", "hrana"]
+  },
+  {
+    "id": "hr-orah",
+    "lang": "hr",
+    "word": "orah",
+    "clues": ["vjeverica", "tvrdo", "ljuska", "kolač", "drvo"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-badem",
+    "lang": "hr",
+    "word": "badem",
+    "clues": ["orah", "torta", "mlijeko", "smeđe", "ljuska"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-kesten",
+    "lang": "hr",
+    "word": "kesten",
+    "clues": ["jesen", "vruće", "smeđe", "park", "pire"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-med",
+    "lang": "hr",
+    "word": "med",
+    "clues": ["pčela", "slatko", "žuto", "košnica", "čaj"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-pekmez",
+    "lang": "hr",
+    "word": "pekmez",
+    "clues": ["marelica", "slatko", "kruh", "staklenka", "palačinka"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-secer",
+    "lang": "hr",
+    "word": "šećer",
+    "clues": ["slatko", "bijelo", "kava", "kocka", "kolač"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-sol",
+    "lang": "hr",
+    "word": "sol",
+    "clues": ["bijelo", "more", "hrana", "slano", "Pag"],
+    "kinds": ["kuhinja"]
+  },
+  {
+    "id": "hr-cokolada",
+    "lang": "hr",
+    "word": "čokolada",
+    "clues": ["slatko", "smeđe", "mlijeko", "ljubav", "kakao"],
+    "kinds": ["desert", "hrana"]
+  },
+  {
+    "id": "hr-torta",
+    "lang": "hr",
+    "word": "torta",
+    "clues": ["rođendan", "slatko", "svijeća", "kriška", "svadba"],
+    "kinds": ["desert", "hrana"]
+  },
+  {
+    "id": "hr-kolac",
+    "lang": "hr",
+    "word": "kolač",
+    "clues": ["slatko", "nedjelja", "peć", "šećer", "baka"],
+    "kinds": ["desert", "hrana"]
+  },
+  {
+    "id": "hr-kremsnita",
+    "lang": "hr",
+    "word": "kremšnita",
+    "clues": ["Samobor", "slatko", "žuto", "kolač", "tanjur"],
+    "kinds": ["desert", "hrana"]
+  },
+  {
+    "id": "hr-palacinka",
+    "lang": "hr",
+    "word": "palačinka",
+    "clues": ["tanko", "pekmez", "tava", "slatko", "okruglo"],
+    "kinds": ["desert", "hrana"]
+  },
+  {
+    "id": "hr-krafna",
+    "lang": "hr",
+    "word": "krafna",
+    "clues": ["pekmez", "karneval", "slatko", "okruglo", "šećer"],
+    "kinds": ["desert", "hrana"]
+  },
+  {
+    "id": "hr-fritule",
+    "lang": "hr",
+    "word": "fritule",
+    "clues": ["Božić", "Split", "slatko", "malo", "rum"],
+    "kinds": ["desert", "hrana"]
+  },
+  {
+    "id": "hr-sladoled",
+    "lang": "hr",
+    "word": "sladoled",
+    "clues": ["ljeto", "hladno", "slatko", "kornet", "kuglica"],
+    "kinds": ["desert", "hrana"]
+  },
+  {
+    "id": "hr-bombon",
+    "lang": "hr",
+    "word": "bombon",
+    "clues": ["slatko", "šećer", "djeca", "Božić", "zubi"],
+    "kinds": ["desert", "hrana"]
+  },
+  {
+    "id": "hr-zvakaca",
+    "lang": "hr",
+    "word": "žvakaća",
+    "clues": ["ljepljivo", "menta", "balon", "usta", "cipela"],
+    "kinds": ["grickalica"]
+  },
+  {
+    "id": "hr-kokice",
+    "lang": "hr",
+    "word": "kokice",
+    "clues": ["kino", "kukuruz", "sol", "maslac", "film"],
+    "kinds": ["grickalica"]
+  },
+  {
+    "id": "hr-kava",
+    "lang": "hr",
+    "word": "kava",
+    "clues": ["jutro", "crno", "vruće", "šalica", "buđenje"],
+    "kinds": ["piće"]
+  },
+  {
+    "id": "hr-caj",
+    "lang": "hr",
+    "word": "čaj",
+    "clues": ["vruće", "šalica", "limun", "kamilica", "Engleska"],
+    "kinds": ["piće"]
+  },
+  { "id": "hr-sok", "lang": "hr", "word": "sok", "clues": ["naranča", "voće", "čaša", "piće", "doručak"], "kinds": [] },
+  {
+    "id": "hr-vino",
+    "lang": "hr",
+    "word": "vino",
+    "clues": ["crno", "grožđe", "čaša", "boca", "bijelo"],
+    "kinds": ["piće"]
+  },
+  {
+    "id": "hr-pivo",
+    "lang": "hr",
+    "word": "pivo",
+    "clues": ["čaša", "pjena", "hladno", "piće", "krigla"],
+    "kinds": []
+  },
+  {
+    "id": "hr-rakija",
+    "lang": "hr",
+    "word": "rakija",
+    "clues": ["šljiva", "jako", "čaša", "djed", "piće"],
+    "kinds": []
+  },
+  {
+    "id": "hr-brasno",
+    "lang": "hr",
+    "word": "brašno",
+    "clues": ["bijelo", "kruh", "mlin", "prah", "kolač"],
+    "kinds": ["kuhinja"]
+  },
+  {
+    "id": "hr-ulje",
+    "lang": "hr",
+    "word": "ulje",
+    "clues": ["maslina", "prženo", "auto", "suncokret", "masno"],
+    "kinds": ["kuhinja"]
+  },
+  {
+    "id": "hr-ocat",
+    "lang": "hr",
+    "word": "ocat",
+    "clues": ["kiselo", "salata", "čišćenje", "miris", "boca"],
+    "kinds": ["kuhinja"]
+  },
+  {
+    "id": "hr-senf",
+    "lang": "hr",
+    "word": "senf",
+    "clues": ["žuto", "kobasica", "hrenovka", "umak", "ljuto"],
+    "kinds": ["kuhinja"]
+  },
+  {
+    "id": "hr-rostilj",
+    "lang": "hr",
+    "word": "roštilj",
+    "clues": ["ćevapi", "meso", "vatra", "dim", "ljeto"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-piknik",
+    "lang": "hr",
+    "word": "piknik",
+    "clues": ["deka", "košara", "trava", "mravi", "sendvič"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-dorucak",
+    "lang": "hr",
+    "word": "doručak",
+    "clues": ["jutro", "jaje", "kava", "kruh", "pahuljice"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-rucak",
+    "lang": "hr",
+    "word": "ručak",
+    "clues": ["podne", "juha", "stol", "nedjelja", "obitelj"],
+    "kinds": ["hrana"]
+  },
+  {
+    "id": "hr-kuhinja",
+    "lang": "hr",
+    "word": "kuhinja",
+    "clues": ["hrana", "peć", "lonac", "nož", "stol"],
+    "kinds": ["prostorija", "dom"]
+  },
+  {
+    "id": "hr-pecnica",
+    "lang": "hr",
+    "word": "pećnica",
+    "clues": ["vruće", "kuhinja", "pizza", "kolač", "kruh"],
+    "kinds": []
+  },
+  {
+    "id": "hr-hladnjak",
+    "lang": "hr",
+    "word": "hladnjak",
+    "clues": ["led", "kuhinja", "hrana", "mlijeko", "magnet"],
+    "kinds": []
+  },
+  {
+    "id": "hr-toster",
+    "lang": "hr",
+    "word": "toster",
+    "clues": ["kruh", "kuhinja", "vruće", "skače", "doručak"],
+    "kinds": []
+  },
+  {
+    "id": "hr-tava",
+    "lang": "hr",
+    "word": "tava",
+    "clues": ["kuhinja", "prženo", "palačinka", "jaje", "ručka"],
+    "kinds": []
+  },
+  {
+    "id": "hr-lonac",
+    "lang": "hr",
+    "word": "lonac",
+    "clues": ["kuhinja", "juha", "poklopac", "sarma", "vruće"],
+    "kinds": []
+  },
+  {
+    "id": "hr-poklopac",
+    "lang": "hr",
+    "word": "poklopac",
+    "clues": ["lonac", "zatvara", "staklenka", "buka", "gornje"],
+    "kinds": ["kuhinja"]
+  },
+  {
+    "id": "hr-zlica",
+    "lang": "hr",
+    "word": "žlica",
+    "clues": ["juha", "metal", "kuhinja", "šećer", "miješa"],
+    "kinds": []
+  },
+  {
+    "id": "hr-vilica",
+    "lang": "hr",
+    "word": "vilica",
+    "clues": ["metal", "kuhinja", "jede", "tanjur", "nož"],
+    "kinds": []
+  },
+  {
+    "id": "hr-noz",
+    "lang": "hr",
+    "word": "nož",
+    "clues": ["oštro", "reže", "kuhinja", "metal", "vilica"],
+    "kinds": []
+  },
+  {
+    "id": "hr-tanjur",
+    "lang": "hr",
+    "word": "tanjur",
+    "clues": ["hrana", "okruglo", "pranje", "juha", "stol"],
+    "kinds": ["kuhinja"]
+  },
+  {
+    "id": "hr-zdjela",
+    "lang": "hr",
+    "word": "zdjela",
+    "clues": ["salata", "juha", "okruglo", "voće", "duboko"],
+    "kinds": ["kuhinja"]
+  },
+  {
+    "id": "hr-salica",
+    "lang": "hr",
+    "word": "šalica",
+    "clues": ["kava", "čaj", "ručka", "piće", "doručak"],
+    "kinds": ["kuhinja"]
+  },
+  {
+    "id": "hr-casa",
+    "lang": "hr",
+    "word": "čaša",
+    "clues": ["voda", "vino", "piće", "staklo", "sok"],
+    "kinds": ["kuhinja"]
+  },
+  {
+    "id": "hr-boca",
+    "lang": "hr",
+    "word": "boca",
+    "clues": ["voda", "vino", "čep", "pivo", "poruka"],
+    "kinds": ["kuhinja"]
+  },
+  {
+    "id": "hr-slamka",
+    "lang": "hr",
+    "word": "slamka",
+    "clues": ["piće", "sok", "tanko", "plastika", "spas"],
+    "kinds": ["kuhinja"]
+  },
+  {
+    "id": "hr-ubrus",
+    "lang": "hr",
+    "word": "ubrus",
+    "clues": ["stol", "papir", "usta", "ručak", "bijelo"],
+    "kinds": ["kuhinja"]
+  },
+  {
+    "id": "hr-pregaca",
+    "lang": "hr",
+    "word": "pregača",
+    "clues": ["kuhinja", "kuhar", "veže", "mesar", "čisto"],
+    "kinds": []
+  },
+  {
+    "id": "hr-bacva",
+    "lang": "hr",
+    "word": "bačva",
+    "clues": ["vino", "drvo", "okruglo", "podrum", "pivo"],
+    "kinds": ["posuda"]
+  },
+  {
+    "id": "hr-kosara",
+    "lang": "hr",
+    "word": "košara",
+    "clues": ["piknik", "lopta", "kruh", "voće", "ručka"],
+    "kinds": ["posuda"]
+  },
+  {
+    "id": "hr-kuca",
+    "lang": "hr",
+    "word": "kuća",
+    "clues": ["krov", "vrata", "obitelj", "stan", "dom"],
+    "kinds": ["zgrada"]
+  },
+  {
+    "id": "hr-dvorac",
+    "lang": "hr",
+    "word": "dvorac",
+    "clues": ["kralj", "kamen", "toranj", "vitez", "princeza"],
+    "kinds": ["zgrada"]
+  },
+  {
+    "id": "hr-palaca",
+    "lang": "hr",
+    "word": "palača",
+    "clues": ["kralj", "Dioklecijan", "bogato", "veliko", "Split"],
+    "kinds": ["zgrada"]
+  },
+  {
+    "id": "hr-toranj",
+    "lang": "hr",
+    "word": "toranj",
+    "clues": ["visoko", "dvorac", "sat", "zvono", "princeza"],
+    "kinds": ["zgrada"]
+  },
+  {
+    "id": "hr-most",
+    "lang": "hr",
+    "word": "most",
+    "clues": ["rijeka", "cesta", "Pelješac", "preko", "luk"],
+    "kinds": ["grad"]
+  },
+  {
+    "id": "hr-crkva",
+    "lang": "hr",
+    "word": "crkva",
+    "clues": ["zvono", "svadba", "toranj", "misa", "tiho"],
+    "kinds": ["zgrada"]
+  },
+  {
+    "id": "hr-piramida",
+    "lang": "hr",
+    "word": "piramida",
+    "clues": ["Egipat", "trokut", "pustinja", "mumija", "staro"],
+    "kinds": ["zgrada"]
+  },
+  {
+    "id": "hr-arena",
+    "lang": "hr",
+    "word": "arena",
+    "clues": ["Pula", "Rim", "kamen", "gladijator", "koncert"],
+    "kinds": ["zgrada"]
+  },
+  {
+    "id": "hr-svjetionik",
+    "lang": "hr",
+    "word": "svjetionik",
+    "clues": ["more", "svjetlo", "brod", "stijena", "visoko"],
+    "kinds": ["zgrada"]
+  },
+  {
+    "id": "hr-vjetrenjaca",
+    "lang": "hr",
+    "word": "vjetrenjača",
+    "clues": ["Nizozemska", "brašno", "vrti", "energija", "krila"],
+    "kinds": ["zgrada"]
+  },
+  {
+    "id": "hr-staja",
+    "lang": "hr",
+    "word": "staja",
+    "clues": ["krava", "sijeno", "konj", "farma", "životinje"],
+    "kinds": ["zgrada"]
+  },
+  {
+    "id": "hr-farma",
+    "lang": "hr",
+    "word": "farma",
+    "clues": ["životinje", "krava", "traktor", "polje", "staja"],
+    "kinds": ["zgrada"]
+  },
+  {
+    "id": "hr-hotel",
+    "lang": "hr",
+    "word": "hotel",
+    "clues": ["soba", "krevet", "ključ", "odmor", "recepcija"],
+    "kinds": ["zgrada"]
+  },
+  {
+    "id": "hr-bolnica",
+    "lang": "hr",
+    "word": "bolnica",
+    "clues": ["doktor", "bolesno", "sestra", "krevet", "bijelo"],
+    "kinds": ["zgrada", "zdravlje"]
+  },
+  {
+    "id": "hr-skola",
+    "lang": "hr",
+    "word": "škola",
+    "clues": ["učitelj", "djeca", "zvono", "učenje", "ocjena"],
+    "kinds": ["zgrada"]
+  },
+  {
+    "id": "hr-vrtic",
+    "lang": "hr",
+    "word": "vrtić",
+    "clues": ["djeca", "igra", "teta", "malo", "spavanje"],
+    "kinds": ["zgrada"]
+  },
+  {
+    "id": "hr-knjiznica",
+    "lang": "hr",
+    "word": "knjižnica",
+    "clues": ["knjiga", "tiho", "čitanje", "posudba", "polica"],
+    "kinds": ["zgrada", "grad"]
+  },
+  {
+    "id": "hr-muzej",
+    "lang": "hr",
+    "word": "muzej",
+    "clues": ["staro", "slika", "dinosaur", "tiho", "ulaznica"],
+    "kinds": ["zgrada", "grad"]
+  },
+  {
+    "id": "hr-kazaliste",
+    "lang": "hr",
+    "word": "kazalište",
+    "clues": ["glumac", "pozornica", "zastor", "predstava", "ulaznica"],
+    "kinds": ["zgrada", "grad"]
+  },
+  {
+    "id": "hr-kino",
+    "lang": "hr",
+    "word": "kino",
+    "clues": ["film", "kokice", "mrak", "ulaznica", "ekran"],
+    "kinds": ["zgrada", "grad"]
+  },
+  {
+    "id": "hr-restoran",
+    "lang": "hr",
+    "word": "restoran",
+    "clues": ["hrana", "konobar", "jelovnik", "večera", "račun"],
+    "kinds": ["grad"]
+  },
+  {
+    "id": "hr-pekara",
+    "lang": "hr",
+    "word": "pekara",
+    "clues": ["kruh", "burek", "jutro", "brašno", "miris"],
+    "kinds": ["trgovina"]
+  },
+  {
+    "id": "hr-ducan",
+    "lang": "hr",
+    "word": "dućan",
+    "clues": ["kupnja", "novac", "vrećica", "blagajna", "kruh"],
+    "kinds": ["grad"]
+  },
+  {
+    "id": "hr-trznica",
+    "lang": "hr",
+    "word": "tržnica",
+    "clues": ["voće", "kupnja", "štand", "riba", "subota"],
+    "kinds": ["grad"]
+  },
+  {
+    "id": "hr-banka",
+    "lang": "hr",
+    "word": "banka",
+    "clues": ["novac", "kredit", "kartica", "pljačka", "sef"],
+    "kinds": ["grad"]
+  },
+  {
+    "id": "hr-zatvor",
+    "lang": "hr",
+    "word": "zatvor",
+    "clues": ["rešetke", "lopov", "čuvar", "ćelija", "ključ"],
+    "kinds": ["zgrada"]
+  },
+  {
+    "id": "hr-stadion",
+    "lang": "hr",
+    "word": "stadion",
+    "clues": ["nogomet", "navijači", "glasno", "sjedalo", "utakmica"],
+    "kinds": ["sport", "zgrada"]
+  },
+  {
+    "id": "hr-teretana",
+    "lang": "hr",
+    "word": "teretana",
+    "clues": ["mišići", "utezi", "znoj", "trčanje", "snažno"],
+    "kinds": ["sport", "zgrada"]
+  },
+  {
+    "id": "hr-bazen",
+    "lang": "hr",
+    "word": "bazen",
+    "clues": ["voda", "plivanje", "klor", "ljeto", "plavo"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "hr-igraliste",
+    "lang": "hr",
+    "word": "igralište",
+    "clues": ["djeca", "tobogan", "ljuljačka", "pijesak", "lopta"],
+    "kinds": []
+  },
+  {
+    "id": "hr-park",
+    "lang": "hr",
+    "word": "park",
+    "clues": ["klupa", "zeleno", "pas", "drveće", "šetnja"],
+    "kinds": ["djeca"]
+  },
+  {
+    "id": "hr-vrt",
+    "lang": "hr",
+    "word": "vrt",
+    "clues": ["cvijet", "povrće", "zeleno", "kopanje", "ograda"],
+    "kinds": ["dom"]
+  },
+  {
+    "id": "hr-cirkus",
+    "lang": "hr",
+    "word": "cirkus",
+    "clues": ["klaun", "šator", "slon", "akrobat", "zabava"],
+    "kinds": ["predstava"]
+  },
+  {
+    "id": "hr-aerodrom",
+    "lang": "hr",
+    "word": "aerodrom",
+    "clues": ["avion", "kofer", "putovnica", "čekanje", "let"],
+    "kinds": ["putovanje"]
+  },
+  {
+    "id": "hr-kolodvor",
+    "lang": "hr",
+    "word": "kolodvor",
+    "clues": ["vlak", "čekanje", "peron", "karta", "autobus"],
+    "kinds": ["putovanje"]
+  },
+  {
+    "id": "hr-luka",
+    "lang": "hr",
+    "word": "luka",
+    "clues": ["brod", "more", "sidro", "trajekt", "Rijeka"],
+    "kinds": ["putovanje"]
+  },
+  {
+    "id": "hr-tvornica",
+    "lang": "hr",
+    "word": "tvornica",
+    "clues": ["stroj", "rad", "dimnjak", "radnik", "čokolada"],
+    "kinds": ["zgrada"]
+  },
+  {
+    "id": "hr-ured",
+    "lang": "hr",
+    "word": "ured",
+    "clues": ["posao", "računalo", "papir", "šef", "stol"],
+    "kinds": ["prostorija"]
+  },
+  {
+    "id": "hr-grad",
+    "lang": "hr",
+    "word": "grad",
+    "clues": ["veliko", "neboder", "promet", "ljudi", "buka"],
+    "kinds": ["mjesto"]
+  },
+  {
+    "id": "hr-selo",
+    "lang": "hr",
+    "word": "selo",
+    "clues": ["malo", "tiho", "kokoš", "polje", "baka"],
+    "kinds": ["mjesto"]
+  },
+  {
+    "id": "hr-ulica",
+    "lang": "hr",
+    "word": "ulica",
+    "clues": ["grad", "auto", "svjetiljka", "kuća", "hodanje"],
+    "kinds": ["mjesto"]
+  },
+  {
+    "id": "hr-tunel",
+    "lang": "hr",
+    "word": "tunel",
+    "clues": ["mrak", "planina", "autocesta", "Učka", "dugo"],
+    "kinds": ["promet"]
+  },
+  {
+    "id": "hr-fontana",
+    "lang": "hr",
+    "word": "fontana",
+    "clues": ["voda", "novčić", "park", "trg", "želja"],
+    "kinds": ["grad"]
+  },
+  {
+    "id": "hr-kip",
+    "lang": "hr",
+    "word": "kip",
+    "clues": ["kamen", "park", "golub", "trg", "miruje"],
+    "kinds": ["grad"]
+  },
+  {
+    "id": "hr-spomenik",
+    "lang": "hr",
+    "word": "spomenik",
+    "clues": ["trg", "kamen", "heroj", "povijest", "golub"],
+    "kinds": ["grad"]
+  },
+  {
+    "id": "hr-bunar",
+    "lang": "hr",
+    "word": "bunar",
+    "clues": ["voda", "kanta", "duboko", "želja", "kamen"],
+    "kinds": ["selo"]
+  },
+  {
+    "id": "hr-ograda",
+    "lang": "hr",
+    "word": "ograda",
+    "clues": ["vrt", "drvo", "susjed", "boja", "skače"],
+    "kinds": []
+  },
+  {
+    "id": "hr-zid",
+    "lang": "hr",
+    "word": "zid",
+    "clues": ["cigla", "slika", "boja", "soba", "penjanje"],
+    "kinds": ["dom"]
+  },
+  {
+    "id": "hr-vrata",
+    "lang": "hr",
+    "word": "vrata",
+    "clues": ["ključ", "kvaka", "kuća", "kucanje", "ulaz"],
+    "kinds": ["dom"]
+  },
+  {
+    "id": "hr-prozor",
+    "lang": "hr",
+    "word": "prozor",
+    "clues": ["staklo", "pogled", "kuća", "zastor", "zrak"],
+    "kinds": ["dom"]
+  },
+  {
+    "id": "hr-krov",
+    "lang": "hr",
+    "word": "krov",
+    "clues": ["kuća", "crijep", "dimnjak", "mačka", "gore"],
+    "kinds": ["dom"]
+  },
+  {
+    "id": "hr-dimnjak",
+    "lang": "hr",
+    "word": "dimnjak",
+    "clues": ["krov", "roda", "cigla", "sreća", "kuća"],
+    "kinds": ["dom"]
+  },
+  {
+    "id": "hr-stube",
+    "lang": "hr",
+    "word": "stube",
+    "clues": ["gore", "penjanje", "kuća", "umor", "pad"],
+    "kinds": ["dom"]
+  },
+  {
+    "id": "hr-dizalo",
+    "lang": "hr",
+    "word": "dizalo",
+    "clues": ["gore", "gumb", "zgrada", "zaglavljeno", "kat"],
+    "kinds": []
+  },
+  {
+    "id": "hr-pod",
+    "lang": "hr",
+    "word": "pod",
+    "clues": ["tepih", "parket", "čišćenje", "ples", "dolje"],
+    "kinds": ["dom"]
+  },
+  {
+    "id": "hr-strop",
+    "lang": "hr",
+    "word": "strop",
+    "clues": ["gore", "lampa", "soba", "bijelo", "pauk"],
+    "kinds": ["dom"]
+  },
+  {
+    "id": "hr-tavan",
+    "lang": "hr",
+    "word": "tavan",
+    "clues": ["prašina", "krov", "staro", "kutija", "miš"],
+    "kinds": ["prostorija", "dom"]
+  },
+  {
+    "id": "hr-podrum",
+    "lang": "hr",
+    "word": "podrum",
+    "clues": ["vino", "mrak", "hladno", "krumpir", "dolje"],
+    "kinds": ["prostorija", "dom"]
+  },
+  {
+    "id": "hr-balkon",
+    "lang": "hr",
+    "word": "balkon",
+    "clues": ["pogled", "cvijeće", "rublje", "Romeo", "zrak"],
+    "kinds": ["prostorija", "dom"]
+  },
+  {
+    "id": "hr-kupaonica",
+    "lang": "hr",
+    "word": "kupaonica",
+    "clues": ["tuš", "zahod", "ogledalo", "ručnik", "kada"],
+    "kinds": ["prostorija", "dom"]
+  },
+  {
+    "id": "hr-zahod",
+    "lang": "hr",
+    "word": "zahod",
+    "clues": ["papir", "voda", "sjedi", "vrata", "tiho"],
+    "kinds": ["kupaonica"]
+  },
+  {
+    "id": "hr-tus",
+    "lang": "hr",
+    "word": "tuš",
+    "clues": ["voda", "mokro", "pjevanje", "sapun", "kupaonica"],
+    "kinds": []
+  },
+  {
+    "id": "hr-kada",
+    "lang": "hr",
+    "word": "kada",
+    "clues": ["voda", "pjena", "toplo", "kupaonica", "patka"],
+    "kinds": []
+  },
+  {
+    "id": "hr-krevet",
+    "lang": "hr",
+    "word": "krevet",
+    "clues": ["spavanje", "jastuk", "noć", "mekano", "san"],
+    "kinds": ["namještaj"]
+  },
+  {
+    "id": "hr-jastuk",
+    "lang": "hr",
+    "word": "jastuk",
+    "clues": ["mekano", "spavanje", "glava", "perje", "krevet"],
+    "kinds": []
+  },
+  {
+    "id": "hr-deka",
+    "lang": "hr",
+    "word": "deka",
+    "clues": ["toplo", "krevet", "zima", "piknik", "mekano"],
+    "kinds": []
+  },
+  {
+    "id": "hr-kauc",
+    "lang": "hr",
+    "word": "kauč",
+    "clues": ["mekano", "televizija", "sjedi", "dnevni", "lijeno"],
+    "kinds": ["namještaj", "dom"]
+  },
+  {
+    "id": "hr-stolica",
+    "lang": "hr",
+    "word": "stolica",
+    "clues": ["sjedi", "noge", "drvo", "četiri", "naslon"],
+    "kinds": ["namještaj", "dom"]
+  },
+  {
+    "id": "hr-stol",
+    "lang": "hr",
+    "word": "stol",
+    "clues": ["ručak", "drvo", "noge", "četiri", "vilica"],
+    "kinds": ["namještaj", "dom"]
+  },
+  {
+    "id": "hr-polica",
+    "lang": "hr",
+    "word": "polica",
+    "clues": ["knjiga", "zid", "drvo", "prašina", "visoko"],
+    "kinds": ["namještaj", "dom"]
+  },
+  {
+    "id": "hr-ormar",
+    "lang": "hr",
+    "word": "ormar",
+    "clues": ["odjeća", "vrata", "vješalica", "drvo", "jakna"],
+    "kinds": ["namještaj", "dom"]
+  },
+  {
+    "id": "hr-ladica",
+    "lang": "hr",
+    "word": "ladica",
+    "clues": ["čarape", "stol", "kosturi", "vuče", "nered"],
+    "kinds": ["namještaj", "dom"]
+  },
+  {
+    "id": "hr-tepih",
+    "lang": "hr",
+    "word": "tepih",
+    "clues": ["pod", "mekano", "leti", "prašina", "Perzija"],
+    "kinds": ["dom"]
+  },
+  {
+    "id": "hr-zastor",
+    "lang": "hr",
+    "word": "zastor",
+    "clues": ["prozor", "kazalište", "tkanina", "sunce", "tuš"],
+    "kinds": ["dom"]
+  },
+  {
+    "id": "hr-ogledalo",
+    "lang": "hr",
+    "word": "ogledalo",
+    "clues": ["staklo", "lice", "odraz", "kupaonica", "šminka"],
+    "kinds": ["dom"]
+  },
+  {
+    "id": "hr-lampa",
+    "lang": "hr",
+    "word": "lampa",
+    "clues": ["svjetlo", "stol", "duh", "žarulja", "noć"],
+    "kinds": ["dom"]
+  },
+  {
+    "id": "hr-svijeca",
+    "lang": "hr",
+    "word": "svijeća",
+    "clues": ["vosak", "vatra", "rođendan", "svjetlo", "romantika"],
+    "kinds": ["dom"]
+  },
+  { "id": "hr-sat", "lang": "hr", "word": "sat", "clues": ["vrijeme", "zid", "kazaljka", "ruka", "kuca"], "kinds": [] },
+  {
+    "id": "hr-budilica",
+    "lang": "hr",
+    "word": "budilica",
+    "clues": ["jutro", "glasno", "sat", "buđenje", "zvoni"],
+    "kinds": ["vrijeme"]
+  },
+  {
+    "id": "hr-kljuc",
+    "lang": "hr",
+    "word": "ključ",
+    "clues": ["brava", "vrata", "otvara", "metal", "auto"],
+    "kinds": ["dom"]
+  },
+  {
+    "id": "hr-lokot",
+    "lang": "hr",
+    "word": "lokot",
+    "clues": ["ključ", "zatvara", "bicikl", "metal", "ljubav"],
+    "kinds": ["dom"]
+  },
+  {
+    "id": "hr-vaza",
+    "lang": "hr",
+    "word": "vaza",
+    "clues": ["cvijeće", "staklo", "stol", "razbija", "voda"],
+    "kinds": ["dom"]
+  },
+  {
+    "id": "hr-metla",
+    "lang": "hr",
+    "word": "metla",
+    "clues": ["čišćenje", "vještica", "pod", "štap", "prašina"],
+    "kinds": ["čistoća"]
+  },
+  {
+    "id": "hr-usisavac",
+    "lang": "hr",
+    "word": "usisavač",
+    "clues": ["prašina", "tepih", "glasno", "čišćenje", "struja"],
+    "kinds": ["čistoća"]
+  },
+  {
+    "id": "hr-kanta",
+    "lang": "hr",
+    "word": "kanta",
+    "clues": ["voda", "smeće", "pijesak", "ručka", "boja"],
+    "kinds": ["čistoća"]
+  },
+  {
+    "id": "hr-sapun",
+    "lang": "hr",
+    "word": "sapun",
+    "clues": ["pranje", "ruke", "mjehurići", "sklisko", "miris"],
+    "kinds": ["čistoća"]
+  },
+  {
+    "id": "hr-spuzva",
+    "lang": "hr",
+    "word": "spužva",
+    "clues": ["pranje", "mekano", "rupe", "žuto", "upija"],
+    "kinds": ["čistoća"]
+  },
+  {
+    "id": "hr-rucnik",
+    "lang": "hr",
+    "word": "ručnik",
+    "clues": ["plaža", "mokro", "kupaonica", "mekano", "briše"],
+    "kinds": []
+  },
+  {
+    "id": "hr-cetkica",
+    "lang": "hr",
+    "word": "četkica",
+    "clues": ["zubi", "jutro", "usta", "kupaonica", "boja"],
+    "kinds": []
+  },
+  {
+    "id": "hr-cesalj",
+    "lang": "hr",
+    "word": "češalj",
+    "clues": ["kosa", "zubi", "frizer", "ravno", "uši"],
+    "kinds": ["kupaonica"]
+  },
+  {
+    "id": "hr-britva",
+    "lang": "hr",
+    "word": "britva",
+    "clues": ["brada", "oštro", "brijanje", "oprez", "kupaonica"],
+    "kinds": []
+  },
+  {
+    "id": "hr-skare",
+    "lang": "hr",
+    "word": "škare",
+    "clues": ["reže", "papir", "oštro", "frizer", "krojač"],
+    "kinds": ["alat"]
+  },
+  {
+    "id": "hr-igla",
+    "lang": "hr",
+    "word": "igla",
+    "clues": ["konac", "oštro", "šivanje", "sijeno", "cijepljenje"],
+    "kinds": ["odjeća"]
+  },
+  {
+    "id": "hr-konac",
+    "lang": "hr",
+    "word": "konac",
+    "clues": ["igla", "šivanje", "tanko", "zubi", "dugo"],
+    "kinds": ["odjeća"]
+  },
+  {
+    "id": "hr-gumb",
+    "lang": "hr",
+    "word": "gumb",
+    "clues": ["košulja", "okruglo", "pritisak", "kaput", "dizalo"],
+    "kinds": ["odjeća"]
+  },
+  {
+    "id": "hr-cekic",
+    "lang": "hr",
+    "word": "čekić",
+    "clues": ["čavao", "udara", "alat", "teško", "sudac"],
+    "kinds": []
+  },
+  {
+    "id": "hr-cavao",
+    "lang": "hr",
+    "word": "čavao",
+    "clues": ["čekić", "zid", "metal", "slika", "oštro"],
+    "kinds": ["alat"]
+  },
+  {
+    "id": "hr-vijak",
+    "lang": "hr",
+    "word": "vijak",
+    "clues": ["odvijač", "metal", "alat", "vrti", "zaglavljeno"],
+    "kinds": []
+  },
+  { "id": "hr-pila", "lang": "hr", "word": "pila", "clues": ["drvo", "zubi", "alat", "reže", "oštro"], "kinds": [] },
+  {
+    "id": "hr-busilica",
+    "lang": "hr",
+    "word": "bušilica",
+    "clues": ["rupa", "glasno", "susjed", "zid", "alat"],
+    "kinds": []
+  },
+  {
+    "id": "hr-sjekira",
+    "lang": "hr",
+    "word": "sjekira",
+    "clues": ["drvo", "oštro", "med", "viking", "alat"],
+    "kinds": []
+  },
+  {
+    "id": "hr-ljestve",
+    "lang": "hr",
+    "word": "ljestve",
+    "clues": ["penjanje", "visoko", "nesreća", "vatrogasac", "krov"],
+    "kinds": ["alat"]
+  },
+  {
+    "id": "hr-lopata",
+    "lang": "hr",
+    "word": "lopata",
+    "clues": ["kopanje", "snijeg", "rupa", "zemlja", "vrt"],
+    "kinds": ["alat"]
+  },
+  {
+    "id": "hr-grablje",
+    "lang": "hr",
+    "word": "grablje",
+    "clues": ["lišće", "vrt", "jesen", "zubi", "sijeno"],
+    "kinds": ["alat"]
+  },
+  {
+    "id": "hr-uze",
+    "lang": "hr",
+    "word": "uže",
+    "clues": ["veže", "penjanje", "dugo", "čvor", "brod"],
+    "kinds": ["alat"]
+  },
+  {
+    "id": "hr-lanac",
+    "lang": "hr",
+    "word": "lanac",
+    "clues": ["metal", "bicikl", "karika", "veže", "snažno"],
+    "kinds": ["alat"]
+  },
+  {
+    "id": "hr-udica",
+    "lang": "hr",
+    "word": "udica",
+    "clues": ["riba", "kuka", "more", "mamac", "oštro"],
+    "kinds": ["alat"]
+  },
+  {
+    "id": "hr-kotac",
+    "lang": "hr",
+    "word": "kotač",
+    "clues": ["okruglo", "auto", "vrti", "bicikl", "guma"],
+    "kinds": ["vozilo"]
+  },
+  {
+    "id": "hr-cigla",
+    "lang": "hr",
+    "word": "cigla",
+    "clues": ["zid", "crveno", "kuća", "gradnja", "teško"],
+    "kinds": []
+  },
+  {
+    "id": "hr-ljepilo",
+    "lang": "hr",
+    "word": "ljepilo",
+    "clues": ["ljepljivo", "papir", "spaja", "prsti", "škola"],
+    "kinds": []
+  },
+  {
+    "id": "hr-kist",
+    "lang": "hr",
+    "word": "kist",
+    "clues": ["boja", "slika", "zid", "slikar", "dlake"],
+    "kinds": ["umjetnost"]
+  },
+  {
+    "id": "hr-baterija",
+    "lang": "hr",
+    "word": "baterija",
+    "clues": ["energija", "prazno", "mobitel", "svjetlo", "punjenje"],
+    "kinds": []
+  },
+  {
+    "id": "hr-magnet",
+    "lang": "hr",
+    "word": "magnet",
+    "clues": ["metal", "hladnjak", "privlači", "suvenir", "potkova"],
+    "kinds": ["energija"]
+  },
+  {
+    "id": "hr-kisobran",
+    "lang": "hr",
+    "word": "kišobran",
+    "clues": ["mokro", "otvara", "ručka", "gubi", "oluja"],
+    "kinds": ["vrijeme"]
+  },
+  {
+    "id": "hr-kofer",
+    "lang": "hr",
+    "word": "kofer",
+    "clues": ["putovanje", "odjeća", "kotačići", "aerodrom", "teško"],
+    "kinds": []
+  },
+  {
+    "id": "hr-ruksak",
+    "lang": "hr",
+    "word": "ruksak",
+    "clues": ["škola", "leđa", "planinarenje", "knjige", "teško"],
+    "kinds": ["putovanje"]
+  },
+  {
+    "id": "hr-novcanik",
+    "lang": "hr",
+    "word": "novčanik",
+    "clues": ["džep", "kožnato", "kartica", "lopov", "plaćanje"],
+    "kinds": ["kupnja"]
+  },
+  {
+    "id": "hr-torba",
+    "lang": "hr",
+    "word": "torba",
+    "clues": ["nosi", "ruka", "škola", "kupnja", "klokan"],
+    "kinds": []
+  },
+  {
+    "id": "hr-kutija",
+    "lang": "hr",
+    "word": "kutija",
+    "clues": ["karton", "poklon", "šibice", "kvadrat", "skriva"],
+    "kinds": ["posuda"]
+  },
+  {
+    "id": "hr-poklon",
+    "lang": "hr",
+    "word": "poklon",
+    "clues": ["rođendan", "kutija", "iznenađenje", "mašna", "Božić"],
+    "kinds": []
+  },
+  {
+    "id": "hr-masna",
+    "lang": "hr",
+    "word": "mašna",
+    "clues": ["poklon", "kosa", "kravata", "veže", "svila"],
+    "kinds": ["rođendan"]
+  },
+  {
+    "id": "hr-balon",
+    "lang": "hr",
+    "word": "balon",
+    "clues": ["zrak", "zabava", "puca", "rođendan", "vrući"],
+    "kinds": ["igračka"]
+  },
+  {
+    "id": "hr-lutka",
+    "lang": "hr",
+    "word": "lutka",
+    "clues": ["igračka", "kuća", "haljina", "konci", "izlog"],
+    "kinds": []
+  },
+  {
+    "id": "hr-robot",
+    "lang": "hr",
+    "word": "robot",
+    "clues": ["metal", "stroj", "budućnost", "igračka", "usisavač"],
+    "kinds": []
+  },
+  {
+    "id": "hr-igracka",
+    "lang": "hr",
+    "word": "igračka",
+    "clues": ["djeca", "zabava", "kutija", "medvjedić", "vrtić"],
+    "kinds": []
+  },
+  {
+    "id": "hr-slagalica",
+    "lang": "hr",
+    "word": "slagalica",
+    "clues": ["dijelovi", "slika", "strpljenje", "spaja", "mozak"],
+    "kinds": ["igra"]
+  },
+  {
+    "id": "hr-kocka",
+    "lang": "hr",
+    "word": "kocka",
+    "clues": ["šest", "bacanje", "igra", "sreća", "šećer"],
+    "kinds": []
+  },
+  {
+    "id": "hr-karte",
+    "lang": "hr",
+    "word": "karte",
+    "clues": ["igra", "briškula", "poker", "miješanje", "trešeta"],
+    "kinds": []
+  },
+  {
+    "id": "hr-sah",
+    "lang": "hr",
+    "word": "šah",
+    "clues": ["kralj", "ploča", "crno", "misli", "kraljica"],
+    "kinds": ["igra"]
+  },
+  {
+    "id": "hr-domino",
+    "lang": "hr",
+    "word": "domino",
+    "clues": ["pada", "crno", "točke", "lanac", "igra"],
+    "kinds": []
+  },
+  {
+    "id": "hr-pikula",
+    "lang": "hr",
+    "word": "pikula",
+    "clues": ["staklo", "okruglo", "rupa", "djeca", "igra"],
+    "kinds": ["igračka"]
+  },
+  {
+    "id": "hr-lopta",
+    "lang": "hr",
+    "word": "lopta",
+    "clues": ["okruglo", "igra", "nogomet", "bacanje", "gol"],
+    "kinds": ["igračka", "sport"]
+  },
+  {
+    "id": "hr-nogomet",
+    "lang": "hr",
+    "word": "nogomet",
+    "clues": ["gol", "lopta", "trava", "navijači", "sport"],
+    "kinds": ["igra"]
+  },
+  {
+    "id": "hr-kosarka",
+    "lang": "hr",
+    "word": "košarka",
+    "clues": ["obruč", "visoko", "lopta", "narančasto", "Zadar"],
+    "kinds": ["sport", "igra"]
+  },
+  {
+    "id": "hr-rukomet",
+    "lang": "hr",
+    "word": "rukomet",
+    "clues": ["lopta", "gol", "sport", "dvorana", "golman"],
+    "kinds": ["igra"]
+  },
+  {
+    "id": "hr-vaterpolo",
+    "lang": "hr",
+    "word": "vaterpolo",
+    "clues": ["voda", "lopta", "gol", "kapica", "sport"],
+    "kinds": ["igra"]
+  },
+  {
+    "id": "hr-tenis",
+    "lang": "hr",
+    "word": "tenis",
+    "clues": ["reket", "mreža", "žuto", "lopta", "sport"],
+    "kinds": ["igra"]
+  },
+  {
+    "id": "hr-odbojka",
+    "lang": "hr",
+    "word": "odbojka",
+    "clues": ["mreža", "lopta", "pijesak", "ruke", "sport"],
+    "kinds": ["igra"]
+  },
+  {
+    "id": "hr-golf",
+    "lang": "hr",
+    "word": "golf",
+    "clues": ["rupa", "trava", "palica", "malo", "auto"],
+    "kinds": ["sport", "igra"]
+  },
+  {
+    "id": "hr-kuglanje",
+    "lang": "hr",
+    "word": "kuglanje",
+    "clues": ["čunjevi", "lopta", "cipele", "teško", "sport"],
+    "kinds": ["igra"]
+  },
+  {
+    "id": "hr-picigin",
+    "lang": "hr",
+    "word": "picigin",
+    "clues": ["Split", "plićak", "loptica", "Bačvice", "skače"],
+    "kinds": ["sport", "plaža"]
+  },
+  {
+    "id": "hr-boks",
+    "lang": "hr",
+    "word": "boks",
+    "clues": ["rukavice", "ring", "udarac", "sport", "klokan"],
+    "kinds": []
+  },
+  {
+    "id": "hr-karate",
+    "lang": "hr",
+    "word": "karate",
+    "clues": ["pojas", "udarac", "Japan", "daska", "sport"],
+    "kinds": []
+  },
+  {
+    "id": "hr-judo",
+    "lang": "hr",
+    "word": "judo",
+    "clues": ["pojas", "bacanje", "Japan", "strunjača", "kimono"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "hr-joga",
+    "lang": "hr",
+    "word": "joga",
+    "clues": ["istezanje", "mir", "disanje", "strunjača", "lotos"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "hr-skije",
+    "lang": "hr",
+    "word": "skije",
+    "clues": ["snijeg", "zima", "planina", "brzo", "Janica"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "hr-sanjke",
+    "lang": "hr",
+    "word": "sanjke",
+    "clues": ["snijeg", "zima", "brdo", "Božić", "djeca"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "hr-klizaljke",
+    "lang": "hr",
+    "word": "klizaljke",
+    "clues": ["led", "zima", "oštro", "hokej", "čizme"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "hr-daska",
+    "lang": "hr",
+    "word": "daska",
+    "clues": ["drvo", "surfanje", "glačanje", "snijeg", "ravno"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "hr-plivanje",
+    "lang": "hr",
+    "word": "plivanje",
+    "clues": ["voda", "bazen", "mokro", "sport", "leptir"],
+    "kinds": []
+  },
+  {
+    "id": "hr-ronjenje",
+    "lang": "hr",
+    "word": "ronjenje",
+    "clues": ["more", "duboko", "maska", "boca", "riba"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "hr-ribolov",
+    "lang": "hr",
+    "word": "ribolov",
+    "clues": ["udica", "strpljenje", "čamac", "crv", "jezero"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "hr-planinarenje",
+    "lang": "hr",
+    "word": "planinarenje",
+    "clues": ["čizme", "ruksak", "vrh", "staza", "priroda"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "hr-kampiranje",
+    "lang": "hr",
+    "word": "kampiranje",
+    "clues": ["šator", "vatra", "šuma", "priroda", "spavanje"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "hr-utrka",
+    "lang": "hr",
+    "word": "utrka",
+    "clues": ["brzo", "cilj", "trčanje", "auto", "pobjeda"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "hr-medalja",
+    "lang": "hr",
+    "word": "medalja",
+    "clues": ["zlato", "vrat", "pobjeda", "bronca", "Olimpijada"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "hr-pehar",
+    "lang": "hr",
+    "word": "pehar",
+    "clues": ["pobjeda", "zlato", "prvak", "polica", "čaša"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "hr-gol",
+    "lang": "hr",
+    "word": "gol",
+    "clues": ["nogomet", "mreža", "lopta", "vratar", "slavlje"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "hr-sudac",
+    "lang": "hr",
+    "word": "sudac",
+    "clues": ["zviždaljka", "nogomet", "karton", "pravda", "sat"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "hr-zvizdaljka",
+    "lang": "hr",
+    "word": "zviždaljka",
+    "clues": ["sudac", "glasno", "nogomet", "vlak", "usta"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "hr-navijac",
+    "lang": "hr",
+    "word": "navijač",
+    "clues": ["stadion", "glasno", "šal", "zastava", "pjesma"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "hr-strijela",
+    "lang": "hr",
+    "word": "strijela",
+    "clues": ["luk", "meta", "oštro", "smjer", "Amor"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "hr-meta",
+    "lang": "hr",
+    "word": "meta",
+    "clues": ["strijela", "sredina", "krugovi", "pikado", "cilj"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "hr-mac",
+    "lang": "hr",
+    "word": "mač",
+    "clues": ["vitez", "oštro", "borba", "metal", "dvoboj"],
+    "kinds": ["oružje", "povijest"]
+  },
+  {
+    "id": "hr-stit",
+    "lang": "hr",
+    "word": "štit",
+    "clues": ["vitez", "obrana", "mač", "metal", "okruglo"],
+    "kinds": ["oružje", "povijest"]
+  },
+  {
+    "id": "hr-oklop",
+    "lang": "hr",
+    "word": "oklop",
+    "clues": ["vitez", "metal", "kornjača", "zaštita", "teško"],
+    "kinds": ["oružje", "povijest"]
+  },
+  {
+    "id": "hr-top",
+    "lang": "hr",
+    "word": "top",
+    "clues": ["gusar", "glasno", "rat", "Zagreb", "podne"],
+    "kinds": ["oružje", "povijest"]
+  },
+  {
+    "id": "hr-kaciga",
+    "lang": "hr",
+    "word": "kaciga",
+    "clues": ["glava", "zaštita", "motor", "vitez", "tvrdo"],
+    "kinds": ["odjeća"]
+  },
+  {
+    "id": "hr-kruna",
+    "lang": "hr",
+    "word": "kruna",
+    "clues": ["kralj", "zlato", "glava", "kraljica", "dragulj"],
+    "kinds": ["kraljevstvo"]
+  },
+  {
+    "id": "hr-prijestolje",
+    "lang": "hr",
+    "word": "prijestolje",
+    "clues": ["kralj", "sjedi", "dvorac", "zlato", "moć"],
+    "kinds": ["kraljevstvo"]
+  },
+  {
+    "id": "hr-zastava",
+    "lang": "hr",
+    "word": "zastava",
+    "clues": ["država", "jarbol", "vijori", "boje", "navijači"],
+    "kinds": []
+  },
+  {
+    "id": "hr-karta",
+    "lang": "hr",
+    "word": "karta",
+    "clues": ["put", "blago", "svijet", "papir", "avion"],
+    "kinds": ["putovanje"]
+  },
+  {
+    "id": "hr-kompas",
+    "lang": "hr",
+    "word": "kompas",
+    "clues": ["sjever", "smjer", "igla", "izlet", "brod"],
+    "kinds": ["putovanje"]
+  },
+  {
+    "id": "hr-blago",
+    "lang": "hr",
+    "word": "blago",
+    "clues": ["gusar", "zlato", "škrinja", "otok", "karta"],
+    "kinds": ["gusari"]
+  },
+  {
+    "id": "hr-novcic",
+    "lang": "hr",
+    "word": "novčić",
+    "clues": ["metal", "okruglo", "fontana", "euro", "sreća"],
+    "kinds": []
+  },
+  {
+    "id": "hr-zlato",
+    "lang": "hr",
+    "word": "zlato",
+    "clues": ["žuto", "skupo", "prsten", "medalja", "blago"],
+    "kinds": ["novac"]
+  },
+  {
+    "id": "hr-srebro",
+    "lang": "hr",
+    "word": "srebro",
+    "clues": ["metal", "drugo", "žlica", "sivo", "nakit"],
+    "kinds": ["novac"]
+  },
+  {
+    "id": "hr-dijamant",
+    "lang": "hr",
+    "word": "dijamant",
+    "clues": ["skupo", "prsten", "tvrdo", "sjaj", "karte"],
+    "kinds": ["nakit"]
+  },
+  {
+    "id": "hr-biser",
+    "lang": "hr",
+    "word": "biser",
+    "clues": ["školjka", "bijelo", "ogrlica", "more", "okruglo"],
+    "kinds": ["nakit"]
+  },
+  {
+    "id": "hr-prsten",
+    "lang": "hr",
+    "word": "prsten",
+    "clues": ["zlato", "ruka", "svadba", "dijamant", "okruglo"],
+    "kinds": ["nakit"]
+  },
+  {
+    "id": "hr-ogrlica",
+    "lang": "hr",
+    "word": "ogrlica",
+    "clues": ["vrat", "biser", "zlato", "nakit", "pas"],
+    "kinds": []
+  },
+  {
+    "id": "hr-nausnica",
+    "lang": "hr",
+    "word": "naušnica",
+    "clues": ["uho", "par", "nakit", "zlato", "gusar"],
+    "kinds": []
+  },
+  {
+    "id": "hr-naocale",
+    "lang": "hr",
+    "word": "naočale",
+    "clues": ["oči", "vid", "nos", "leća", "čitanje"],
+    "kinds": ["lice"]
+  },
+  {
+    "id": "hr-sesir",
+    "lang": "hr",
+    "word": "šešir",
+    "clues": ["glava", "sunce", "zec", "kauboj", "Šibenik"],
+    "kinds": ["odjeća"]
+  },
+  {
+    "id": "hr-kapa",
+    "lang": "hr",
+    "word": "kapa",
+    "clues": ["glava", "zima", "vuna", "Šibenik", "toplo"],
+    "kinds": ["odjeća"]
+  },
+  {
+    "id": "hr-sal",
+    "lang": "hr",
+    "word": "šal",
+    "clues": ["vrat", "zima", "vuna", "toplo", "navijač"],
+    "kinds": ["odjeća"]
+  },
+  {
+    "id": "hr-rukavica",
+    "lang": "hr",
+    "word": "rukavica",
+    "clues": ["zima", "toplo", "boks", "prsti", "par"],
+    "kinds": ["odjeća"]
+  },
+  {
+    "id": "hr-carapa",
+    "lang": "hr",
+    "word": "čarapa",
+    "clues": ["noga", "par", "vuna", "rupa", "Nikola"],
+    "kinds": ["odjeća"]
+  },
+  {
+    "id": "hr-cipela",
+    "lang": "hr",
+    "word": "cipela",
+    "clues": ["noga", "par", "vezica", "Pepeljuga", "koža"],
+    "kinds": ["odjeća"]
+  },
+  {
+    "id": "hr-cizma",
+    "lang": "hr",
+    "word": "čizma",
+    "clues": ["noga", "zima", "koža", "kiša", "Nikola"],
+    "kinds": ["odjeća"]
+  },
+  {
+    "id": "hr-papuca",
+    "lang": "hr",
+    "word": "papuča",
+    "clues": ["noga", "dom", "mekano", "baka", "toplo"],
+    "kinds": ["odjeća"]
+  },
+  {
+    "id": "hr-sandala",
+    "lang": "hr",
+    "word": "sandala",
+    "clues": ["noga", "ljeto", "Rim", "otvoreno", "remen"],
+    "kinds": ["odjeća"]
+  },
+  {
+    "id": "hr-peta",
+    "lang": "hr",
+    "word": "peta",
+    "clues": ["noga", "cipela", "Ahilej", "visoko", "žulj"],
+    "kinds": ["odjeća"]
+  },
+  {
+    "id": "hr-kosulja",
+    "lang": "hr",
+    "word": "košulja",
+    "clues": ["gumb", "bijelo", "ovratnik", "kravata", "glačanje"],
+    "kinds": ["odjeća"]
+  },
+  {
+    "id": "hr-hlace",
+    "lang": "hr",
+    "word": "hlače",
+    "clues": ["noge", "džep", "remen", "odjeća", "patent"],
+    "kinds": []
+  },
+  {
+    "id": "hr-traperice",
+    "lang": "hr",
+    "word": "traperice",
+    "clues": ["plavo", "hlače", "džep", "odjeća", "Amerika"],
+    "kinds": []
+  },
+  {
+    "id": "hr-suknja",
+    "lang": "hr",
+    "word": "suknja",
+    "clues": ["odjeća", "noge", "Škotska", "kratko", "dugo"],
+    "kinds": []
+  },
+  {
+    "id": "hr-haljina",
+    "lang": "hr",
+    "word": "haljina",
+    "clues": ["odjeća", "svadba", "svila", "dugo", "ples"],
+    "kinds": []
+  },
+  {
+    "id": "hr-odijelo",
+    "lang": "hr",
+    "word": "odijelo",
+    "clues": ["kravata", "svadba", "ured", "crno", "košulja"],
+    "kinds": ["odjeća"]
+  },
+  {
+    "id": "hr-kravata",
+    "lang": "hr",
+    "word": "kravata",
+    "clues": ["Hrvatska", "vrat", "ured", "košulja", "čvor"],
+    "kinds": ["odjeća"]
+  },
+  {
+    "id": "hr-jakna",
+    "lang": "hr",
+    "word": "jakna",
+    "clues": ["toplo", "odjeća", "jesen", "patent", "kapuljača"],
+    "kinds": []
+  },
+  {
+    "id": "hr-kaput",
+    "lang": "hr",
+    "word": "kaput",
+    "clues": ["zima", "toplo", "dugo", "gumb", "odjeća"],
+    "kinds": []
+  },
+  {
+    "id": "hr-dzemper",
+    "lang": "hr",
+    "word": "džemper",
+    "clues": ["vuna", "toplo", "zima", "baka", "pletenje"],
+    "kinds": ["odjeća"]
+  },
+  {
+    "id": "hr-pidzama",
+    "lang": "hr",
+    "word": "pidžama",
+    "clues": ["spavanje", "krevet", "odjeća", "noć", "pruge"],
+    "kinds": []
+  },
+  {
+    "id": "hr-remen",
+    "lang": "hr",
+    "word": "remen",
+    "clues": ["hlače", "koža", "struk", "rupa", "auto"],
+    "kinds": ["odjeća"]
+  },
+  {
+    "id": "hr-dzep",
+    "lang": "hr",
+    "word": "džep",
+    "clues": ["hlače", "ruke", "novac", "mobitel", "klokan"],
+    "kinds": ["odjeća"]
+  },
+  {
+    "id": "hr-vuna",
+    "lang": "hr",
+    "word": "vuna",
+    "clues": ["ovca", "toplo", "pletenje", "mekano", "džemper"],
+    "kinds": ["odjeća"]
+  },
+  {
+    "id": "hr-svila",
+    "lang": "hr",
+    "word": "svila",
+    "clues": ["mekano", "crv", "skupo", "Kina", "kravata"],
+    "kinds": ["odjeća"]
+  },
+  {
+    "id": "hr-glava",
+    "lang": "hr",
+    "word": "glava",
+    "clues": ["kosa", "šešir", "mozak", "vrat", "kupus"],
+    "kinds": ["tijelo"]
+  },
+  {
+    "id": "hr-kosa",
+    "lang": "hr",
+    "word": "kosa",
+    "clues": ["glava", "češalj", "dugo", "šampon", "frizer"],
+    "kinds": ["tijelo"]
+  },
+  {
+    "id": "hr-brada",
+    "lang": "hr",
+    "word": "brada",
+    "clues": ["lice", "kosa", "djed", "britva", "koza"],
+    "kinds": ["tijelo"]
+  },
+  {
+    "id": "hr-brkovi",
+    "lang": "hr",
+    "word": "brkovi",
+    "clues": ["lice", "kosa", "mačka", "nos", "djed"],
+    "kinds": ["tijelo"]
+  },
+  {
+    "id": "hr-lice",
+    "lang": "hr",
+    "word": "lice",
+    "clues": ["oči", "nos", "usta", "ogledalo", "šminka"],
+    "kinds": ["tijelo"]
+  },
+  {
+    "id": "hr-oko",
+    "lang": "hr",
+    "word": "oko",
+    "clues": ["vid", "plavo", "lice", "suza", "pogled"],
+    "kinds": ["tijelo"]
+  },
+  {
+    "id": "hr-uho",
+    "lang": "hr",
+    "word": "uho",
+    "clues": ["slušanje", "glazba", "zec", "glava", "naušnica"],
+    "kinds": ["tijelo"]
+  },
+  {
+    "id": "hr-nos",
+    "lang": "hr",
+    "word": "nos",
+    "clues": ["miris", "lice", "Pinokio", "prehlada", "klaun"],
+    "kinds": ["tijelo"]
+  },
+  {
+    "id": "hr-usta",
+    "lang": "hr",
+    "word": "usta",
+    "clues": ["zubi", "hrana", "govor", "lice", "poljubac"],
+    "kinds": ["tijelo"]
+  },
+  {
+    "id": "hr-zub",
+    "lang": "hr",
+    "word": "zub",
+    "clues": ["bijelo", "vila", "grize", "usta", "karijes"],
+    "kinds": ["tijelo"]
+  },
+  {
+    "id": "hr-jezik",
+    "lang": "hr",
+    "word": "jezik",
+    "clues": ["usta", "okus", "hrvatski", "ružičasto", "riječi"],
+    "kinds": ["tijelo"]
+  },
+  {
+    "id": "hr-usne",
+    "lang": "hr",
+    "word": "usne",
+    "clues": ["poljubac", "crveno", "usta", "ruž", "osmijeh"],
+    "kinds": ["tijelo"]
+  },
+  {
+    "id": "hr-vrat",
+    "lang": "hr",
+    "word": "vrat",
+    "clues": ["žirafa", "šal", "glava", "kravata", "vampir"],
+    "kinds": ["tijelo"]
+  },
+  {
+    "id": "hr-rame",
+    "lang": "hr",
+    "word": "rame",
+    "clues": ["ruka", "torba", "plakanje", "leđa", "papiga"],
+    "kinds": ["tijelo"]
+  },
+  {
+    "id": "hr-lakat",
+    "lang": "hr",
+    "word": "lakat",
+    "clues": ["ruka", "stol", "savija", "udarac", "smiješno"],
+    "kinds": ["tijelo"]
+  },
+  {
+    "id": "hr-ruka",
+    "lang": "hr",
+    "word": "ruka",
+    "clues": ["pet", "prsti", "pozdrav", "pljesak", "lakat"],
+    "kinds": ["tijelo"]
+  },
+  {
+    "id": "hr-prst",
+    "lang": "hr",
+    "word": "prst",
+    "clues": ["ruka", "pet", "nokat", "pokazuje", "čarapa"],
+    "kinds": ["tijelo"]
+  },
+  {
+    "id": "hr-palac",
+    "lang": "hr",
+    "word": "palac",
+    "clues": ["ruka", "prst", "gore", "autostop", "debelo"],
+    "kinds": ["tijelo"]
+  },
+  {
+    "id": "hr-nokat",
+    "lang": "hr",
+    "word": "nokat",
+    "clues": ["prst", "lak", "rezanje", "ruka", "tvrdo"],
+    "kinds": ["tijelo"]
+  },
+  {
+    "id": "hr-leda",
+    "lang": "hr",
+    "word": "leđa",
+    "clues": ["ruksak", "kičma", "bol", "masaža", "iza"],
+    "kinds": ["tijelo"]
+  },
+  {
+    "id": "hr-trbuh",
+    "lang": "hr",
+    "word": "trbuh",
+    "clues": ["hrana", "glad", "pupak", "smijeh", "leptiri"],
+    "kinds": ["tijelo"]
+  },
+  {
+    "id": "hr-koljeno",
+    "lang": "hr",
+    "word": "koljeno",
+    "clues": ["noga", "savija", "prosidba", "pad", "žulj"],
+    "kinds": ["tijelo"]
+  },
+  {
+    "id": "hr-noga",
+    "lang": "hr",
+    "word": "noga",
+    "clues": ["hodanje", "cipela", "stolica", "dugo", "koljeno"],
+    "kinds": ["tijelo"]
+  },
+  {
+    "id": "hr-stopalo",
+    "lang": "hr",
+    "word": "stopalo",
+    "clues": ["noga", "cipela", "čarapa", "pet", "pijesak"],
+    "kinds": ["tijelo"]
+  },
+  {
+    "id": "hr-kost",
+    "lang": "hr",
+    "word": "kost",
+    "clues": ["pas", "tvrdo", "bijelo", "lomi", "noga"],
+    "kinds": ["tijelo"]
+  },
+  {
+    "id": "hr-kostur",
+    "lang": "hr",
+    "word": "kostur",
+    "clues": ["bijelo", "strašno", "mrtvo", "ormar", "lubanja"],
+    "kinds": ["tijelo"]
+  },
+  {
+    "id": "hr-lubanja",
+    "lang": "hr",
+    "word": "lubanja",
+    "clues": ["glava", "gusar", "kost", "otrov", "Hamlet"],
+    "kinds": ["tijelo"]
+  },
+  {
+    "id": "hr-srce",
+    "lang": "hr",
+    "word": "srce",
+    "clues": ["ljubav", "kuca", "crveno", "krv", "licitar"],
+    "kinds": ["tijelo"]
+  },
+  {
+    "id": "hr-mozak",
+    "lang": "hr",
+    "word": "mozak",
+    "clues": ["misli", "glava", "pametno", "zombi", "sivo"],
+    "kinds": ["tijelo"]
+  },
+  {
+    "id": "hr-krv",
+    "lang": "hr",
+    "word": "krv",
+    "clues": ["crveno", "vampir", "srce", "komarac", "daruje"],
+    "kinds": ["tijelo"]
+  },
+  {
+    "id": "hr-misic",
+    "lang": "hr",
+    "word": "mišić",
+    "clues": ["snažno", "teretana", "ruka", "bol", "utezi"],
+    "kinds": ["tijelo"]
+  },
+  {
+    "id": "hr-tetovaza",
+    "lang": "hr",
+    "word": "tetovaža",
+    "clues": ["tinta", "koža", "igla", "mornar", "zauvijek"],
+    "kinds": ["umjetnost"]
+  },
+  { "id": "hr-suza", "lang": "hr", "word": "suza", "clues": ["plač", "oko", "tuga", "sol", "luk"], "kinds": [] },
+  {
+    "id": "hr-osmijeh",
+    "lang": "hr",
+    "word": "osmijeh",
+    "clues": ["sreća", "zubi", "lice", "usta", "fotografija"],
+    "kinds": []
+  },
+  {
+    "id": "hr-poljubac",
+    "lang": "hr",
+    "word": "poljubac",
+    "clues": ["usne", "ljubav", "žaba", "imela", "obraz"],
+    "kinds": ["sreća"]
+  },
+  {
+    "id": "hr-beba",
+    "lang": "hr",
+    "word": "beba",
+    "clues": ["malo", "plače", "mlijeko", "roda", "pelena"],
+    "kinds": ["obitelj"]
+  },
+  {
+    "id": "hr-dijete",
+    "lang": "hr",
+    "word": "dijete",
+    "clues": ["malo", "igra", "škola", "roditelj", "vrtić"],
+    "kinds": ["obitelj"]
+  },
+  {
+    "id": "hr-blizanac",
+    "lang": "hr",
+    "word": "blizanac",
+    "clues": ["dva", "isto", "brat", "horoskop", "ogledalo"],
+    "kinds": ["obitelj"]
+  },
+  {
+    "id": "hr-baka",
+    "lang": "hr",
+    "word": "baka",
+    "clues": ["kolač", "pletenje", "vuk", "obitelj", "papuče"],
+    "kinds": []
+  },
+  {
+    "id": "hr-djed",
+    "lang": "hr",
+    "word": "djed",
+    "clues": ["brada", "priča", "obitelj", "štap", "unuk"],
+    "kinds": []
+  },
+  {
+    "id": "hr-stric",
+    "lang": "hr",
+    "word": "stric",
+    "clues": ["obitelj", "otac", "brat", "tetka", "ujak"],
+    "kinds": []
+  },
+  {
+    "id": "hr-susjed",
+    "lang": "hr",
+    "word": "susjed",
+    "clues": ["ograda", "bušilica", "zgrada", "šećer", "buka"],
+    "kinds": ["ljudi"]
+  },
+  {
+    "id": "hr-mladenka",
+    "lang": "hr",
+    "word": "mladenka",
+    "clues": ["svadba", "bijelo", "haljina", "prsten", "buket"],
+    "kinds": ["ljubav"]
+  },
+  {
+    "id": "hr-svadba",
+    "lang": "hr",
+    "word": "svadba",
+    "clues": ["prsten", "torta", "mladenka", "crkva", "ples"],
+    "kinds": ["ljubav"]
+  },
+  {
+    "id": "hr-doktor",
+    "lang": "hr",
+    "word": "doktor",
+    "clues": ["bolnica", "bolesno", "bijelo", "lijek", "jabuka"],
+    "kinds": ["zanimanje"]
+  },
+  {
+    "id": "hr-zubar",
+    "lang": "hr",
+    "word": "zubar",
+    "clues": ["bušilica", "stolac", "bol", "strah", "doktor"],
+    "kinds": ["zanimanje"]
+  },
+  {
+    "id": "hr-ucitelj",
+    "lang": "hr",
+    "word": "učitelj",
+    "clues": ["škola", "ploča", "učenje", "ocjena", "strog"],
+    "kinds": ["zanimanje"]
+  },
+  {
+    "id": "hr-ucenik",
+    "lang": "hr",
+    "word": "učenik",
+    "clues": ["škola", "torba", "zadaća", "mlado", "ploča"],
+    "kinds": ["zanimanje"]
+  },
+  {
+    "id": "hr-student",
+    "lang": "hr",
+    "word": "student",
+    "clues": ["ispit", "menza", "fakultet", "mlado", "učenje"],
+    "kinds": ["zanimanje"]
+  },
+  {
+    "id": "hr-policajac",
+    "lang": "hr",
+    "word": "policajac",
+    "clues": ["lopov", "uniforma", "auto", "kazna", "zakon"],
+    "kinds": ["zanimanje"]
+  },
+  {
+    "id": "hr-vatrogasac",
+    "lang": "hr",
+    "word": "vatrogasac",
+    "clues": ["crijevo", "ljestve", "crveno", "hrabro", "sirena"],
+    "kinds": ["zanimanje"]
+  },
+  {
+    "id": "hr-vojnik",
+    "lang": "hr",
+    "word": "vojnik",
+    "clues": ["uniforma", "rat", "koračnica", "hrabro", "kaciga"],
+    "kinds": ["zanimanje"]
+  },
+  {
+    "id": "hr-kuhar",
+    "lang": "hr",
+    "word": "kuhar",
+    "clues": ["hrana", "kapa", "recept", "tava", "pregača"],
+    "kinds": ["zanimanje"]
+  },
+  {
+    "id": "hr-konobar",
+    "lang": "hr",
+    "word": "konobar",
+    "clues": ["restoran", "pladanj", "napojnica", "piće", "račun"],
+    "kinds": ["zanimanje"]
+  },
+  {
+    "id": "hr-frizer",
+    "lang": "hr",
+    "word": "frizer",
+    "clues": ["kosa", "škare", "češalj", "salon", "brada"],
+    "kinds": ["zanimanje"]
+  },
+  {
+    "id": "hr-mesar",
+    "lang": "hr",
+    "word": "mesar",
+    "clues": ["nož", "pregača", "kobasica", "crveno", "dućan"],
+    "kinds": ["zanimanje"]
+  },
+  {
+    "id": "hr-pekar",
+    "lang": "hr",
+    "word": "pekar",
+    "clues": ["kruh", "brašno", "rano", "kapa", "peć"],
+    "kinds": ["zanimanje"]
+  },
+  {
+    "id": "hr-vrtlar",
+    "lang": "hr",
+    "word": "vrtlar",
+    "clues": ["cvijeće", "zeleno", "kopanje", "ruža", "škare"],
+    "kinds": ["zanimanje"]
+  },
+  {
+    "id": "hr-ribar",
+    "lang": "hr",
+    "word": "ribar",
+    "clues": ["čamac", "mreža", "more", "strpljenje", "jutro"],
+    "kinds": ["zanimanje"]
+  },
+  {
+    "id": "hr-mornar",
+    "lang": "hr",
+    "word": "mornar",
+    "clues": ["brod", "čvor", "plavo", "tetovaža", "uniforma"],
+    "kinds": ["zanimanje"]
+  },
+  {
+    "id": "hr-kapetan",
+    "lang": "hr",
+    "word": "kapetan",
+    "clues": ["brod", "vođa", "momčad", "kormilo", "traka"],
+    "kinds": ["zanimanje"]
+  },
+  {
+    "id": "hr-pilot",
+    "lang": "hr",
+    "word": "pilot",
+    "clues": ["avion", "nebo", "uniforma", "leti", "kapa"],
+    "kinds": ["zanimanje"]
+  },
+  {
+    "id": "hr-vozac",
+    "lang": "hr",
+    "word": "vozač",
+    "clues": ["auto", "cesta", "volan", "autobus", "brzo"],
+    "kinds": ["zanimanje"]
+  },
+  {
+    "id": "hr-postar",
+    "lang": "hr",
+    "word": "poštar",
+    "clues": ["pismo", "pas", "bicikl", "torba", "vrata"],
+    "kinds": ["zanimanje"]
+  },
+  {
+    "id": "hr-odvjetnik",
+    "lang": "hr",
+    "word": "odvjetnik",
+    "clues": ["sud", "odijelo", "zakon", "skupo", "govor"],
+    "kinds": ["zanimanje"]
+  },
+  {
+    "id": "hr-lopov",
+    "lang": "hr",
+    "word": "lopov",
+    "clues": ["krađa", "noć", "maska", "policija", "novac"],
+    "kinds": ["zanimanje"]
+  },
+  {
+    "id": "hr-spijun",
+    "lang": "hr",
+    "word": "špijun",
+    "clues": ["tajna", "maska", "kod", "dvogled", "Bond"],
+    "kinds": ["zanimanje"]
+  },
+  {
+    "id": "hr-detektiv",
+    "lang": "hr",
+    "word": "detektiv",
+    "clues": ["trag", "zločin", "povećalo", "kaput", "pitanja"],
+    "kinds": ["zanimanje"]
+  },
+  {
+    "id": "hr-slikar",
+    "lang": "hr",
+    "word": "slikar",
+    "clues": ["kist", "boje", "platno", "beretka", "zid"],
+    "kinds": ["zanimanje"]
+  },
+  {
+    "id": "hr-glumac",
+    "lang": "hr",
+    "word": "glumac",
+    "clues": ["film", "pozornica", "slava", "maska", "uloga"],
+    "kinds": ["zanimanje"]
+  },
+  {
+    "id": "hr-pjevac",
+    "lang": "hr",
+    "word": "pjevač",
+    "clues": ["pjesma", "glas", "pozornica", "mikrofon", "slava"],
+    "kinds": ["zanimanje"]
+  },
+  {
+    "id": "hr-klaun",
+    "lang": "hr",
+    "word": "klaun",
+    "clues": ["cirkus", "nos", "crveno", "smiješno", "cipele"],
+    "kinds": ["zanimanje"]
+  },
+  {
+    "id": "hr-madionicar",
+    "lang": "hr",
+    "word": "mađioničar",
+    "clues": ["zec", "šešir", "trik", "karte", "štapić"],
+    "kinds": ["zanimanje"]
+  },
+  {
+    "id": "hr-akrobat",
+    "lang": "hr",
+    "word": "akrobat",
+    "clues": ["cirkus", "skače", "uže", "ravnoteža", "šator"],
+    "kinds": ["zanimanje"]
+  },
+  {
+    "id": "hr-kauboj",
+    "lang": "hr",
+    "word": "kauboj",
+    "clues": ["šešir", "konj", "čizme", "laso", "zapad"],
+    "kinds": ["zanimanje"]
+  },
+  {
+    "id": "hr-gusar",
+    "lang": "hr",
+    "word": "gusar",
+    "clues": ["brod", "blago", "papiga", "kuka", "more"],
+    "kinds": ["zanimanje"]
+  },
+  {
+    "id": "hr-vitez",
+    "lang": "hr",
+    "word": "vitez",
+    "clues": ["oklop", "konj", "dvorac", "mač", "hrabro"],
+    "kinds": ["povijest"]
+  },
+  {
+    "id": "hr-kralj",
+    "lang": "hr",
+    "word": "kralj",
+    "clues": ["kruna", "dvorac", "šah", "prijestolje", "lav"],
+    "kinds": []
+  },
+  {
+    "id": "hr-kraljica",
+    "lang": "hr",
+    "word": "kraljica",
+    "clues": ["kruna", "pčela", "šah", "dvorac", "Engleska"],
+    "kinds": []
+  },
+  {
+    "id": "hr-princ",
+    "lang": "hr",
+    "word": "princ",
+    "clues": ["žaba", "dvorac", "poljubac", "bijeli", "konj"],
+    "kinds": ["kraljevstvo"]
+  },
+  {
+    "id": "hr-princeza",
+    "lang": "hr",
+    "word": "princeza",
+    "clues": ["dvorac", "haljina", "grašak", "kruna", "žaba"],
+    "kinds": ["kraljevstvo"]
+  },
+  {
+    "id": "hr-vjestica",
+    "lang": "hr",
+    "word": "vještica",
+    "clues": ["metla", "crno", "mačka", "kotao", "nos"],
+    "kinds": ["bajka", "magija"]
+  },
+  {
+    "id": "hr-carobnjak",
+    "lang": "hr",
+    "word": "čarobnjak",
+    "clues": ["štapić", "magija", "šešir", "brada", "plašt"],
+    "kinds": ["bajka"]
+  },
+  {
+    "id": "hr-duh",
+    "lang": "hr",
+    "word": "duh",
+    "clues": ["bijelo", "strah", "lampa", "plahta", "nevidljivo"],
+    "kinds": ["strašno"]
+  },
+  {
+    "id": "hr-vampir",
+    "lang": "hr",
+    "word": "vampir",
+    "clues": ["krv", "noć", "zubi", "češnjak", "kolac"],
+    "kinds": ["strašno"]
+  },
+  {
+    "id": "hr-zombi",
+    "lang": "hr",
+    "word": "zombi",
+    "clues": ["mozak", "mrtvo", "sporo", "strah", "groblje"],
+    "kinds": ["strašno"]
+  },
+  {
+    "id": "hr-mumija",
+    "lang": "hr",
+    "word": "mumija",
+    "clues": ["Egipat", "piramida", "zavoji", "mrtvo", "stara"],
+    "kinds": ["strašno"]
+  },
+  {
+    "id": "hr-cudoviste",
+    "lang": "hr",
+    "word": "čudovište",
+    "clues": ["strah", "krevet", "veliko", "ružno", "ormar"],
+    "kinds": ["strašno"]
+  },
+  {
+    "id": "hr-zmaj",
+    "lang": "hr",
+    "word": "zmaj",
+    "clues": ["vatra", "krila", "vitez", "Ljubljana", "vjetar"],
+    "kinds": ["bajka"]
+  },
+  {
+    "id": "hr-jednorog",
+    "lang": "hr",
+    "word": "jednorog",
+    "clues": ["konj", "duga", "magija", "bijelo", "bajka"],
+    "kinds": []
+  },
+  {
+    "id": "hr-sirena",
+    "lang": "hr",
+    "word": "sirena",
+    "clues": ["more", "rep", "riba", "kosa", "glasno"],
+    "kinds": ["bajka"]
+  },
+  { "id": "hr-div", "lang": "hr", "word": "div", "clues": ["veliko", "visoko", "bajka", "jak", "noga"], "kinds": [] },
+  {
+    "id": "hr-patuljak",
+    "lang": "hr",
+    "word": "patuljak",
+    "clues": ["malo", "brada", "sedam", "vrt", "Snjeguljica"],
+    "kinds": ["bajka"]
+  },
+  {
+    "id": "hr-vila",
+    "lang": "hr",
+    "word": "vila",
+    "clues": ["krila", "magija", "zub", "čarobni", "bazen"],
+    "kinds": ["bajka"]
+  },
+  {
+    "id": "hr-andeo",
+    "lang": "hr",
+    "word": "anđeo",
+    "clues": ["krila", "bijelo", "nebo", "aureola", "čuvar"],
+    "kinds": ["bajka"]
+  },
+  {
+    "id": "hr-vrag",
+    "lang": "hr",
+    "word": "vrag",
+    "clues": ["crveno", "pakao", "rogovi", "vruće", "vile"],
+    "kinds": ["bajka"]
+  },
+  {
+    "id": "hr-viking",
+    "lang": "hr",
+    "word": "viking",
+    "clues": ["brod", "rogovi", "brada", "sjekira", "sjever"],
+    "kinds": ["povijest"]
+  },
+  {
+    "id": "hr-superheroj",
+    "lang": "hr",
+    "word": "superheroj",
+    "clues": ["plašt", "maska", "snažno", "leti", "strip"],
+    "kinds": ["film"]
+  },
+  {
+    "id": "hr-maska",
+    "lang": "hr",
+    "word": "maska",
+    "clues": ["lice", "karneval", "lopov", "skriva", "ronjenje"],
+    "kinds": ["kostim"]
+  },
+  {
+    "id": "hr-napitak",
+    "lang": "hr",
+    "word": "napitak",
+    "clues": ["magija", "vještica", "piće", "boca", "ljubav"],
+    "kinds": []
+  },
+  {
+    "id": "hr-knjiga",
+    "lang": "hr",
+    "word": "knjiga",
+    "clues": ["čitanje", "stranica", "priča", "polica", "papir"],
+    "kinds": []
+  },
+  {
+    "id": "hr-novine",
+    "lang": "hr",
+    "word": "novine",
+    "clues": ["čitanje", "vijesti", "jutro", "papir", "kiosk"],
+    "kinds": []
+  },
+  {
+    "id": "hr-stranica",
+    "lang": "hr",
+    "word": "stranica",
+    "clues": ["knjiga", "papir", "okreće", "broj", "bijelo"],
+    "kinds": ["čitanje"]
+  },
+  {
+    "id": "hr-pismo",
+    "lang": "hr",
+    "word": "pismo",
+    "clues": ["pošta", "slovo", "omotnica", "poštar", "marka"],
+    "kinds": []
+  },
+  {
+    "id": "hr-omotnica",
+    "lang": "hr",
+    "word": "omotnica",
+    "clues": ["pismo", "bijelo", "marka", "pošta", "liže"],
+    "kinds": []
+  },
+  { "id": "hr-marka", "lang": "hr", "word": "marka", "clues": ["pismo", "pošta", "liže", "malo", "auto"], "kinds": [] },
+  {
+    "id": "hr-razglednica",
+    "lang": "hr",
+    "word": "razglednica",
+    "clues": ["odmor", "slika", "marka", "pozdrav", "pošta"],
+    "kinds": []
+  },
+  {
+    "id": "hr-olovka",
+    "lang": "hr",
+    "word": "olovka",
+    "clues": ["pisanje", "škola", "drvo", "sivo", "šiljilo"],
+    "kinds": ["pribor"]
+  },
+  {
+    "id": "hr-gumica",
+    "lang": "hr",
+    "word": "gumica",
+    "clues": ["briše", "škola", "olovka", "kosa", "rasteže"],
+    "kinds": ["pribor"]
+  },
+  {
+    "id": "hr-papir",
+    "lang": "hr",
+    "word": "papir",
+    "clues": ["bijelo", "pisanje", "škare", "list", "pisač"],
+    "kinds": ["pribor"]
+  },
+  {
+    "id": "hr-biljeznica",
+    "lang": "hr",
+    "word": "bilježnica",
+    "clues": ["škola", "pisanje", "papir", "crte", "zadaća"],
+    "kinds": ["pribor"]
+  },
+  {
+    "id": "hr-kalendar",
+    "lang": "hr",
+    "word": "kalendar",
+    "clues": ["dani", "mjesec", "godina", "zid", "datum"],
+    "kinds": ["vrijeme"]
+  },
+  {
+    "id": "hr-rjecnik",
+    "lang": "hr",
+    "word": "rječnik",
+    "clues": ["riječi", "jezik", "knjiga", "značenje", "debelo"],
+    "kinds": []
+  },
+  {
+    "id": "hr-pjesma",
+    "lang": "hr",
+    "word": "pjesma",
+    "clues": ["glazba", "glas", "radio", "rima", "pjevanje"],
+    "kinds": ["umjetnost"]
+  },
+  {
+    "id": "hr-tajna",
+    "lang": "hr",
+    "word": "tajna",
+    "clues": ["šapat", "skriva", "dnevnik", "prijatelj", "špijun"],
+    "kinds": ["misterij"]
+  },
+  {
+    "id": "hr-dnevnik",
+    "lang": "hr",
+    "word": "dnevnik",
+    "clues": ["tajna", "pisanje", "vijesti", "ocjene", "dan"],
+    "kinds": ["misterij"]
+  },
+  {
+    "id": "hr-globus",
+    "lang": "hr",
+    "word": "globus",
+    "clues": ["okruglo", "svijet", "Zemlja", "vrti", "države"],
+    "kinds": ["škola"]
+  },
+  {
+    "id": "hr-ravnalo",
+    "lang": "hr",
+    "word": "ravnalo",
+    "clues": ["mjeri", "škola", "crta", "matematika", "kralj"],
+    "kinds": []
+  },
+  {
+    "id": "hr-ploca",
+    "lang": "hr",
+    "word": "ploča",
+    "clues": ["kreda", "škola", "zeleno", "gramofon", "šah"],
+    "kinds": []
+  },
+  {
+    "id": "hr-kreda",
+    "lang": "hr",
+    "word": "kreda",
+    "clues": ["ploča", "škola", "bijelo", "prah", "pločnik"],
+    "kinds": []
+  },
+  {
+    "id": "hr-ispit",
+    "lang": "hr",
+    "word": "ispit",
+    "clues": ["škola", "strah", "učenje", "ocjena", "student"],
+    "kinds": []
+  },
+  {
+    "id": "hr-zadaca",
+    "lang": "hr",
+    "word": "zadaća",
+    "clues": ["škola", "popodne", "dosadno", "pisanje", "pas"],
+    "kinds": []
+  },
+  {
+    "id": "hr-odmor",
+    "lang": "hr",
+    "word": "odmor",
+    "clues": ["plaža", "škola", "kratko", "užina", "ljeto"],
+    "kinds": ["putovanje"]
+  },
+  {
+    "id": "hr-glazba",
+    "lang": "hr",
+    "word": "glazba",
+    "clues": ["uho", "ples", "pjesma", "note", "radio"],
+    "kinds": ["umjetnost"]
+  },
+  {
+    "id": "hr-klavir",
+    "lang": "hr",
+    "word": "klavir",
+    "clues": ["tipke", "crno", "bijelo", "glazba", "teško"],
+    "kinds": ["instrument"]
+  },
+  {
+    "id": "hr-gitara",
+    "lang": "hr",
+    "word": "gitara",
+    "clues": ["žice", "glazba", "rock", "logor", "vatra"],
+    "kinds": ["instrument"]
+  },
+  {
+    "id": "hr-tambura",
+    "lang": "hr",
+    "word": "tambura",
+    "clues": ["žice", "Slavonija", "glazba", "svadba", "pjesma"],
+    "kinds": ["instrument"]
+  },
+  {
+    "id": "hr-violina",
+    "lang": "hr",
+    "word": "violina",
+    "clues": ["žice", "gudalo", "glazba", "klasika", "malo"],
+    "kinds": ["instrument"]
+  },
+  {
+    "id": "hr-harmonika",
+    "lang": "hr",
+    "word": "harmonika",
+    "clues": ["glazba", "tipke", "rasteže", "zagorje", "Istra"],
+    "kinds": ["instrument"]
+  },
+  {
+    "id": "hr-bubanj",
+    "lang": "hr",
+    "word": "bubanj",
+    "clues": ["glasno", "udara", "glazba", "palice", "ritam"],
+    "kinds": ["instrument"]
+  },
+  {
+    "id": "hr-truba",
+    "lang": "hr",
+    "word": "truba",
+    "clues": ["puše", "glasno", "glazba", "jazz", "zlato"],
+    "kinds": ["instrument"]
+  },
+  {
+    "id": "hr-flauta",
+    "lang": "hr",
+    "word": "flauta",
+    "clues": ["puše", "glazba", "tanko", "škola", "nježno"],
+    "kinds": ["instrument"]
+  },
+  {
+    "id": "hr-klapa",
+    "lang": "hr",
+    "word": "klapa",
+    "clues": ["pjesma", "Dalmacija", "prijatelji", "more", "glasovi"],
+    "kinds": ["glazba"]
+  },
+  {
+    "id": "hr-zvono",
+    "lang": "hr",
+    "word": "zvono",
+    "clues": ["crkva", "škola", "glasno", "vrat", "toranj"],
+    "kinds": ["instrument"]
+  },
+  {
+    "id": "hr-mikrofon",
+    "lang": "hr",
+    "word": "mikrofon",
+    "clues": ["pjevač", "glasno", "glas", "pozornica", "karaoke"],
+    "kinds": ["glazba"]
+  },
+  {
+    "id": "hr-radio",
+    "lang": "hr",
+    "word": "radio",
+    "clues": ["glazba", "slušanje", "valovi", "auto", "vijesti"],
+    "kinds": []
+  },
+  {
+    "id": "hr-slusalice",
+    "lang": "hr",
+    "word": "slušalice",
+    "clues": ["uši", "glazba", "glasno", "glava", "telefon"],
+    "kinds": []
+  },
+  {
+    "id": "hr-koncert",
+    "lang": "hr",
+    "word": "koncert",
+    "clues": ["glazba", "publika", "glasno", "pozornica", "ulaznica"],
+    "kinds": []
+  },
+  {
+    "id": "hr-orkestar",
+    "lang": "hr",
+    "word": "orkestar",
+    "clues": ["glazba", "dirigent", "violina", "klasika", "puno"],
+    "kinds": []
+  },
+  {
+    "id": "hr-ples",
+    "lang": "hr",
+    "word": "ples",
+    "clues": ["glazba", "koraci", "cipele", "svadba", "par"],
+    "kinds": ["umjetnost"]
+  },
+  {
+    "id": "hr-balet",
+    "lang": "hr",
+    "word": "balet",
+    "clues": ["ples", "labud", "prsti", "haljina", "lagano"],
+    "kinds": ["umjetnost"]
+  },
+  {
+    "id": "hr-opera",
+    "lang": "hr",
+    "word": "opera",
+    "clues": ["glasno", "pjevanje", "Verdi", "haljina", "drama"],
+    "kinds": ["umjetnost"]
+  },
+  {
+    "id": "hr-pozornica",
+    "lang": "hr",
+    "word": "pozornica",
+    "clues": ["kazalište", "glumac", "zastor", "svjetlo", "pjevač"],
+    "kinds": []
+  },
+  {
+    "id": "hr-film",
+    "lang": "hr",
+    "word": "film",
+    "clues": ["kino", "kokice", "glumac", "kamera", "ekran"],
+    "kinds": ["umjetnost"]
+  },
+  {
+    "id": "hr-kamera",
+    "lang": "hr",
+    "word": "kamera",
+    "clues": ["film", "slika", "leća", "snima", "televizija"],
+    "kinds": ["umjetnost"]
+  },
+  {
+    "id": "hr-fotografija",
+    "lang": "hr",
+    "word": "fotografija",
+    "clues": ["slika", "osmijeh", "album", "uspomena", "mobitel"],
+    "kinds": ["umjetnost"]
+  },
+  {
+    "id": "hr-crtic",
+    "lang": "hr",
+    "word": "crtić",
+    "clues": ["djeca", "smiješno", "televizija", "miš", "jutro"],
+    "kinds": ["umjetnost"]
+  },
+  {
+    "id": "hr-televizor",
+    "lang": "hr",
+    "word": "televizor",
+    "clues": ["gledanje", "ekran", "daljinski", "kauč", "vijesti"],
+    "kinds": ["tehnologija"]
+  },
+  {
+    "id": "hr-racunalo",
+    "lang": "hr",
+    "word": "računalo",
+    "clues": ["tipkovnica", "miš", "ekran", "rad", "internet"],
+    "kinds": ["tehnologija"]
+  },
+  {
+    "id": "hr-tipkovnica",
+    "lang": "hr",
+    "word": "tipkovnica",
+    "clues": ["slova", "računalo", "pisanje", "prsti", "miš"],
+    "kinds": ["tehnologija"]
+  },
+  {
+    "id": "hr-ekran",
+    "lang": "hr",
+    "word": "ekran",
+    "clues": ["računalo", "mobitel", "televizor", "gledanje", "dodir"],
+    "kinds": ["tehnologija"]
+  },
+  {
+    "id": "hr-pisac",
+    "lang": "hr",
+    "word": "pisač",
+    "clues": ["papir", "tinta", "ured", "računalo", "zaglavljeno"],
+    "kinds": ["tehnologija"]
+  },
+  {
+    "id": "hr-mobitel",
+    "lang": "hr",
+    "word": "mobitel",
+    "clues": ["zvoni", "razgovor", "ekran", "džep", "poruka"],
+    "kinds": ["tehnologija"]
+  },
+  {
+    "id": "hr-internet",
+    "lang": "hr",
+    "word": "internet",
+    "clues": ["računalo", "mreža", "brzo", "traženje", "mobitel"],
+    "kinds": ["tehnologija"]
+  },
+  {
+    "id": "hr-lozinka",
+    "lang": "hr",
+    "word": "lozinka",
+    "clues": ["tajna", "računalo", "zaborav", "brava", "broj"],
+    "kinds": ["tehnologija"]
+  },
+  {
+    "id": "hr-virus",
+    "lang": "hr",
+    "word": "virus",
+    "clues": ["bolesno", "računalo", "širi", "malo", "maska"],
+    "kinds": ["tehnologija"]
+  },
+  {
+    "id": "hr-auto",
+    "lang": "hr",
+    "word": "auto",
+    "clues": ["volan", "kotači", "cesta", "garaža", "brzo"],
+    "kinds": ["vozilo"]
+  },
+  {
+    "id": "hr-autobus",
+    "lang": "hr",
+    "word": "autobus",
+    "clues": ["vozač", "stanica", "veliko", "škola", "putnici"],
+    "kinds": ["vozilo"]
+  },
+  {
+    "id": "hr-taksi",
+    "lang": "hr",
+    "word": "taksi",
+    "clues": ["vozač", "grad", "novac", "žuto", "brzo"],
+    "kinds": ["vozilo"]
+  },
+  {
+    "id": "hr-kamion",
+    "lang": "hr",
+    "word": "kamion",
+    "clues": ["veliko", "cesta", "teret", "vozač", "teško"],
+    "kinds": ["vozilo"]
+  },
+  {
+    "id": "hr-traktor",
+    "lang": "hr",
+    "word": "traktor",
+    "clues": ["farma", "polje", "sporo", "veliko", "glasno"],
+    "kinds": ["vozilo"]
+  },
+  {
+    "id": "hr-motor",
+    "lang": "hr",
+    "word": "motor",
+    "clues": ["brzo", "glasno", "kaciga", "ulje", "dva"],
+    "kinds": ["vozilo"]
+  },
+  {
+    "id": "hr-bicikl",
+    "lang": "hr",
+    "word": "bicikl",
+    "clues": ["kotači", "dva", "pedala", "lanac", "kaciga"],
+    "kinds": ["vozilo"]
+  },
+  {
+    "id": "hr-romobil",
+    "lang": "hr",
+    "word": "romobil",
+    "clues": ["kotači", "grad", "dva", "struja", "pločnik"],
+    "kinds": ["vozilo"]
+  },
+  {
+    "id": "hr-vlak",
+    "lang": "hr",
+    "word": "vlak",
+    "clues": ["tračnice", "kolodvor", "dugo", "tunel", "karta"],
+    "kinds": ["vozilo"]
+  },
+  {
+    "id": "hr-tramvaj",
+    "lang": "hr",
+    "word": "tramvaj",
+    "clues": ["grad", "Zagreb", "struja", "plavo", "stanica"],
+    "kinds": ["vozilo"]
+  },
+  {
+    "id": "hr-avion",
+    "lang": "hr",
+    "word": "avion",
+    "clues": ["nebo", "krila", "leti", "pilot", "aerodrom"],
+    "kinds": ["vozilo"]
+  },
+  {
+    "id": "hr-helikopter",
+    "lang": "hr",
+    "word": "helikopter",
+    "clues": ["nebo", "glasno", "leti", "spašavanje", "vrti"],
+    "kinds": ["vozilo"]
+  },
+  {
+    "id": "hr-padobran",
+    "lang": "hr",
+    "word": "padobran",
+    "clues": ["nebo", "skok", "avion", "otvara", "vjetar"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "hr-brod",
+    "lang": "hr",
+    "word": "brod",
+    "clues": ["more", "kapetan", "sidro", "veliko", "luka"],
+    "kinds": ["vozilo"]
+  },
+  {
+    "id": "hr-camac",
+    "lang": "hr",
+    "word": "čamac",
+    "clues": ["more", "vesla", "malo", "ribar", "jezero"],
+    "kinds": ["vozilo"]
+  },
+  {
+    "id": "hr-podmornica",
+    "lang": "hr",
+    "word": "podmornica",
+    "clues": ["duboko", "žuto", "periskop", "metal", "voda"],
+    "kinds": ["vozilo"]
+  },
+  {
+    "id": "hr-kajak",
+    "lang": "hr",
+    "word": "kajak",
+    "clues": ["vesla", "rijeka", "usko", "voda", "Mrežnica"],
+    "kinds": ["vozilo"]
+  },
+  {
+    "id": "hr-trajekt",
+    "lang": "hr",
+    "word": "trajekt",
+    "clues": ["otok", "auto", "more", "čekanje", "luka"],
+    "kinds": ["vozilo"]
+  },
+  {
+    "id": "hr-sidro",
+    "lang": "hr",
+    "word": "sidro",
+    "clues": ["brod", "more", "teško", "lanac", "metal"],
+    "kinds": []
+  },
+  {
+    "id": "hr-jedro",
+    "lang": "hr",
+    "word": "jedro",
+    "clues": ["vjetar", "brod", "bijelo", "more", "platno"],
+    "kinds": []
+  },
+  {
+    "id": "hr-veslo",
+    "lang": "hr",
+    "word": "veslo",
+    "clues": ["čamac", "voda", "drvo", "snažno", "kajak"],
+    "kinds": []
+  },
+  {
+    "id": "hr-gorivo",
+    "lang": "hr",
+    "word": "gorivo",
+    "clues": ["auto", "skupo", "miris", "pumpa", "energija"],
+    "kinds": ["promet"]
+  },
+  {
+    "id": "hr-semafor",
+    "lang": "hr",
+    "word": "semafor",
+    "clues": ["crveno", "zeleno", "cesta", "čekanje", "žuto"],
+    "kinds": ["promet"]
+  },
+  {
+    "id": "hr-cesta",
+    "lang": "hr",
+    "word": "cesta",
+    "clues": ["auto", "asfalt", "dugo", "vožnja", "karta"],
+    "kinds": ["promet"]
+  },
+  {
+    "id": "hr-autocesta",
+    "lang": "hr",
+    "word": "autocesta",
+    "clues": ["brzo", "tunel", "naplata", "more", "dugo"],
+    "kinds": ["promet"]
+  },
+  {
+    "id": "hr-putovnica",
+    "lang": "hr",
+    "word": "putovnica",
+    "clues": ["granica", "slika", "putovanje", "država", "aerodrom"],
+    "kinds": []
+  },
+  {
+    "id": "hr-ulaznica",
+    "lang": "hr",
+    "word": "ulaznica",
+    "clues": ["koncert", "kino", "papir", "red", "vrata"],
+    "kinds": ["putovanje"]
+  },
+  {
+    "id": "hr-prtljaga",
+    "lang": "hr",
+    "word": "prtljaga",
+    "clues": ["kofer", "teško", "aerodrom", "putovanje", "odjeća"],
+    "kinds": []
+  },
+  {
+    "id": "hr-sator",
+    "lang": "hr",
+    "word": "šator",
+    "clues": ["kampiranje", "cirkus", "kiša", "spavanje", "kolci"],
+    "kinds": ["priroda"]
+  },
+  {
+    "id": "hr-svjetiljka",
+    "lang": "hr",
+    "word": "svjetiljka",
+    "clues": ["svjetlo", "ulica", "mrak", "baterija", "stol"],
+    "kinds": []
+  },
+  {
+    "id": "hr-rodendan",
+    "lang": "hr",
+    "word": "rođendan",
+    "clues": ["torta", "svijeća", "poklon", "zabava", "godine"],
+    "kinds": ["slavlje"]
+  },
+  {
+    "id": "hr-zabava",
+    "lang": "hr",
+    "word": "zabava",
+    "clues": ["glazba", "ples", "balon", "rođendan", "glasno"],
+    "kinds": ["slavlje"]
+  },
+  {
+    "id": "hr-karneval",
+    "lang": "hr",
+    "word": "karneval",
+    "clues": ["maska", "Rijeka", "kostim", "zima", "krafne"],
+    "kinds": ["slavlje"]
+  },
+  {
+    "id": "hr-vatromet",
+    "lang": "hr",
+    "word": "vatromet",
+    "clues": ["nebo", "glasno", "boje", "noć", "slavlje"],
+    "kinds": []
+  },
+  {
+    "id": "hr-ljeto",
+    "lang": "hr",
+    "word": "ljeto",
+    "clues": ["vruće", "more", "sunce", "odmor", "sladoled"],
+    "kinds": ["godina"]
+  },
+  {
+    "id": "hr-zima",
+    "lang": "hr",
+    "word": "zima",
+    "clues": ["hladno", "snijeg", "kaput", "bijelo", "skije"],
+    "kinds": ["godina"]
+  },
+  {
+    "id": "hr-proljece",
+    "lang": "hr",
+    "word": "proljeće",
+    "clues": ["cvijeće", "zeleno", "toplo", "alergija", "laste"],
+    "kinds": ["godina"]
+  },
+  {
+    "id": "hr-jesen",
+    "lang": "hr",
+    "word": "jesen",
+    "clues": ["lišće", "kiša", "gljive", "smeđe", "škola"],
+    "kinds": ["godina"]
+  },
+  {
+    "id": "hr-jutro",
+    "lang": "hr",
+    "word": "jutro",
+    "clues": ["kava", "rano", "sunce", "budilica", "pijetao"],
+    "kinds": ["vrijeme"]
+  },
+  {
+    "id": "hr-ponoc",
+    "lang": "hr",
+    "word": "ponoć",
+    "clues": ["dvanaest", "mrak", "Pepeljuga", "sat", "kasno"],
+    "kinds": ["vrijeme"]
+  },
+  {
+    "id": "hr-san",
+    "lang": "hr",
+    "word": "san",
+    "clues": ["spavanje", "noć", "krevet", "oblak", "mašta"],
+    "kinds": []
+  },
+  {
+    "id": "hr-hrkanje",
+    "lang": "hr",
+    "word": "hrkanje",
+    "clues": ["glasno", "spavanje", "noć", "nos", "živci"],
+    "kinds": []
+  },
+  {
+    "id": "hr-fjaka",
+    "lang": "hr",
+    "word": "fjaka",
+    "clues": ["Dalmacija", "lijeno", "vruće", "ljeto", "kauč"],
+    "kinds": ["odmor"]
+  },
+  {
+    "id": "hr-novac",
+    "lang": "hr",
+    "word": "novac",
+    "clues": ["banka", "kovanica", "bogato", "plaća", "euro"],
+    "kinds": ["kupnja"]
+  },
+  {
+    "id": "hr-racun",
+    "lang": "hr",
+    "word": "račun",
+    "clues": ["restoran", "plaća", "papir", "konobar", "banka"],
+    "kinds": ["kupnja"]
+  },
+  {
+    "id": "hr-lutrija",
+    "lang": "hr",
+    "word": "lutrija",
+    "clues": ["brojevi", "sreća", "novac", "listić", "dobitak"],
+    "kinds": ["kupnja"]
+  },
+  {
+    "id": "hr-posao",
+    "lang": "hr",
+    "word": "posao",
+    "clues": ["ured", "novac", "šef", "rad", "razgovor"],
+    "kinds": ["karijera"]
+  },
+  {
+    "id": "hr-sef",
+    "lang": "hr",
+    "word": "šef",
+    "clues": ["ured", "posao", "ljutito", "plaća", "kuhinja"],
+    "kinds": ["karijera"]
+  },
+  {
+    "id": "hr-strajk",
+    "lang": "hr",
+    "word": "štrajk",
+    "clues": ["posao", "transparent", "ljutito", "stoji", "sindikat"],
+    "kinds": ["karijera"]
+  },
+  {
+    "id": "hr-sastanak",
+    "lang": "hr",
+    "word": "sastanak",
+    "clues": ["ured", "dosadno", "razgovor", "ljudi", "stol"],
+    "kinds": ["karijera"]
+  },
+  {
+    "id": "hr-lijek",
+    "lang": "hr",
+    "word": "lijek",
+    "clues": ["bolesno", "doktor", "tableta", "gorko", "ljekarna"],
+    "kinds": ["zdravlje"]
+  },
+  {
+    "id": "hr-tableta",
+    "lang": "hr",
+    "word": "tableta",
+    "clues": ["lijek", "malo", "guta", "okruglo", "ekran"],
+    "kinds": ["zdravlje"]
+  },
+  {
+    "id": "hr-injekcija",
+    "lang": "hr",
+    "word": "injekcija",
+    "clues": ["igla", "doktor", "ruka", "bol", "sestra"],
+    "kinds": ["zdravlje"]
+  },
+  {
+    "id": "hr-zavoj",
+    "lang": "hr",
+    "word": "zavoj",
+    "clues": ["rana", "bijelo", "cesta", "mumija", "ovija"],
+    "kinds": ["zdravlje"]
+  },
+  {
+    "id": "hr-flaster",
+    "lang": "hr",
+    "word": "flaster",
+    "clues": ["rana", "ljepljivo", "prst", "malo", "koljeno"],
+    "kinds": ["zdravlje"]
+  },
+  {
+    "id": "hr-gips",
+    "lang": "hr",
+    "word": "gips",
+    "clues": ["noga", "bijelo", "lom", "potpis", "tvrdo"],
+    "kinds": ["zdravlje"]
+  },
+  {
+    "id": "hr-toplomjer",
+    "lang": "hr",
+    "word": "toplomjer",
+    "clues": ["temperatura", "vruće", "bolesno", "stupnjevi", "živa"],
+    "kinds": ["zdravlje"]
+  },
+  {
+    "id": "hr-kihanje",
+    "lang": "hr",
+    "word": "kihanje",
+    "clues": ["nos", "glasno", "prehlada", "nazdravlje", "prašina"],
+    "kinds": ["zdravlje"]
+  },
+  {
+    "id": "hr-prehlada",
+    "lang": "hr",
+    "word": "prehlada",
+    "clues": ["nos", "maramica", "zima", "čaj", "kašalj"],
+    "kinds": ["zdravlje"]
+  },
+  {
+    "id": "hr-alergija",
+    "lang": "hr",
+    "word": "alergija",
+    "clues": ["kihanje", "mačka", "pelud", "proljeće", "nos"],
+    "kinds": ["zdravlje"]
+  },
+  {
+    "id": "hr-vaga",
+    "lang": "hr",
+    "word": "vaga",
+    "clues": ["težina", "voće", "kuhinja", "horoskop", "broj"],
+    "kinds": ["zdravlje"]
+  },
+  {
+    "id": "hr-dijeta",
+    "lang": "hr",
+    "word": "dijeta",
+    "clues": ["hrana", "salata", "zdravo", "glad", "vaga"],
+    "kinds": ["zdravlje"]
+  },
+  {
+    "id": "hr-mjehuric",
+    "lang": "hr",
+    "word": "mjehurić",
+    "clues": ["sapun", "okruglo", "zrak", "puca", "pjena"],
+    "kinds": ["kupaonica"]
+  },
+  {
+    "id": "hr-pjena",
+    "lang": "hr",
+    "word": "pjena",
+    "clues": ["pivo", "kada", "bijelo", "more", "kava"],
+    "kinds": ["kupaonica"]
+  },
+  {
+    "id": "hr-prasina",
+    "lang": "hr",
+    "word": "prašina",
+    "clues": ["staro", "čišćenje", "kihanje", "polica", "sivo"],
+    "kinds": ["čistoća"]
+  },
+  {
+    "id": "hr-blato",
+    "lang": "hr",
+    "word": "blato",
+    "clues": ["prljavo", "mokro", "svinja", "smeđe", "čizme"],
+    "kinds": ["čistoća"]
+  },
+  {
+    "id": "hr-kamen",
+    "lang": "hr",
+    "word": "kamen",
+    "clues": ["tvrdo", "sivo", "teško", "bacanje", "Brač"],
+    "kinds": ["priroda"]
+  },
+  {
+    "id": "hr-pijesak",
+    "lang": "hr",
+    "word": "pijesak",
+    "clues": ["plaža", "pustinja", "dvorac", "žuto", "sat"],
+    "kinds": ["priroda"]
+  },
+  {
+    "id": "hr-bomba",
+    "lang": "hr",
+    "word": "bomba",
+    "clues": ["eksplozija", "glasno", "opasno", "rat", "otkucava"],
+    "kinds": ["opasnost"]
+  },
+  {
+    "id": "hr-zamka",
+    "lang": "hr",
+    "word": "zamka",
+    "clues": ["miš", "hvata", "sir", "opasno", "skrivena"],
+    "kinds": ["opasnost"]
+  },
+  {
+    "id": "hr-kavez",
+    "lang": "hr",
+    "word": "kavez",
+    "clues": ["ptica", "rešetke", "lav", "zatvor", "hrčak"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-mreza",
+    "lang": "hr",
+    "word": "mreža",
+    "clues": ["ribar", "tenis", "gol", "pauk", "internet"],
+    "kinds": ["životinja"]
+  },
+  {
+    "id": "hr-labirint",
+    "lang": "hr",
+    "word": "labirint",
+    "clues": ["put", "zidovi", "zagonetka", "izlaz", "zeleno"],
+    "kinds": ["igra"]
+  },
+  {
+    "id": "hr-izlaz",
+    "lang": "hr",
+    "word": "izlaz",
+    "clues": ["vrata", "van", "zeleno", "kraj", "autocesta"],
+    "kinds": ["zgrada"]
+  },
+  {
+    "id": "hr-znak",
+    "lang": "hr",
+    "word": "znak",
+    "clues": ["cesta", "stop", "strelica", "upozorenje", "horoskop"],
+    "kinds": ["promet"]
+  },
+  {
+    "id": "hr-jeka",
+    "lang": "hr",
+    "word": "jeka",
+    "clues": ["ponavlja", "planina", "zvuk", "špilja", "glas"],
+    "kinds": []
+  },
+  {
+    "id": "hr-tisina",
+    "lang": "hr",
+    "word": "tišina",
+    "clues": ["knjižnica", "zlato", "noć", "mir", "spavanje"],
+    "kinds": ["zvuk"]
+  },
+  {
+    "id": "hr-strasilo",
+    "lang": "hr",
+    "word": "strašilo",
+    "clues": ["polje", "slama", "ptice", "šešir", "vrane"],
+    "kinds": ["farma"]
+  },
+  {
+    "id": "hr-snjegovic",
+    "lang": "hr",
+    "word": "snjegović",
+    "clues": ["mrkva", "hladno", "zima", "bijelo", "topi"],
+    "kinds": []
+  },
+  {
+    "id": "hr-potkova",
+    "lang": "hr",
+    "word": "potkova",
+    "clues": ["sreća", "konj", "željezo", "kovač", "vrata"],
+    "kinds": []
+  },
+  {
+    "id": "hr-djetelina",
+    "lang": "hr",
+    "word": "djetelina",
+    "clues": ["četiri", "sreća", "zeleno", "polje", "zec"],
+    "kinds": ["biljka"]
+  },
+  {
+    "id": "hr-dinosaur",
+    "lang": "hr",
+    "word": "dinosaur",
+    "clues": ["izumrlo", "veliko", "kosti", "jaje", "staro"],
+    "kinds": ["povijest"]
+  },
+  {
+    "id": "hr-neboder",
+    "lang": "hr",
+    "word": "neboder",
+    "clues": ["visoko", "grad", "dizalo", "staklo", "oblaci"],
+    "kinds": ["zgrada"]
+  },
+  {
+    "id": "hr-kiosk",
+    "lang": "hr",
+    "word": "kiosk",
+    "clues": ["novine", "žvakaće", "ulica", "karta", "malo"],
+    "kinds": ["grad"]
+  },
+  {
+    "id": "hr-nakit",
+    "lang": "hr",
+    "word": "nakit",
+    "clues": ["zlato", "prsten", "ogrlica", "skupo", "kutija"],
+    "kinds": ["luksuz"]
+  },
+  {
+    "id": "hr-sminka",
+    "lang": "hr",
+    "word": "šminka",
+    "clues": ["lice", "ruž", "ogledalo", "pozornica", "oči"],
+    "kinds": []
+  },
+  {
+    "id": "hr-parfem",
+    "lang": "hr",
+    "word": "parfem",
+    "clues": ["miris", "boca", "Francuska", "skupo", "vrat"],
+    "kinds": ["kupaonica"]
+  },
+  {
+    "id": "hr-sampon",
+    "lang": "hr",
+    "word": "šampon",
+    "clues": ["kosa", "pjena", "tuš", "boca", "prhut"],
+    "kinds": ["kupaonica"]
+  },
+  {
+    "id": "hr-pec",
+    "lang": "hr",
+    "word": "peć",
+    "clues": ["vruće", "drva", "zima", "kruh", "toplo"],
+    "kinds": ["dom"]
+  },
+  {
+    "id": "hr-kamin",
+    "lang": "hr",
+    "word": "kamin",
+    "clues": ["vatra", "toplo", "zima", "drva", "dim"],
+    "kinds": ["dom"]
+  },
+  {
+    "id": "hr-klupa",
+    "lang": "hr",
+    "word": "klupa",
+    "clues": ["park", "sjedi", "drvo", "škola", "rezerva"],
+    "kinds": ["vrt"]
+  },
+  {
+    "id": "hr-tobogan",
+    "lang": "hr",
+    "word": "tobogan",
+    "clues": ["djeca", "voda", "dolje", "igralište", "brzo"],
+    "kinds": ["igra"]
+  },
+  {
+    "id": "hr-ljuljacka",
+    "lang": "hr",
+    "word": "ljuljačka",
+    "clues": ["igralište", "djeca", "gore", "lanac", "park"],
+    "kinds": ["igra"]
+  },
+  {
+    "id": "hr-vrtuljak",
+    "lang": "hr",
+    "word": "vrtuljak",
+    "clues": ["konji", "djeca", "glazba", "zabava", "krug"],
+    "kinds": ["igra"]
+  }
+]

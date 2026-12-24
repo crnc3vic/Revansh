@@ -1,0 +1,454 @@
+.nb-hud {
+  --paper: #fff3dc;
+  --ink: #0b2338;
+  --gold: #ffc857;
+  --coral: #e8483f;
+  position: absolute;
+  inset: 0;
+  color: var(--paper);
+}
+
+.nb-top {
+  position: absolute;
+  left: 96px;
+  top: 54px;
+  display: flex;
+  gap: 16px;
+  font-size: 32px;
+  font-weight: 800;
+  font-stretch: 112%;
+}
+
+.nb-top > * {
+  padding: 4px 18px 7px;
+  background: var(--ink);
+}
+
+.nb-top b {
+  background: var(--gold);
+  color: var(--ink);
+}
+
+.nb-board {
+  position: absolute;
+  left: 96px;
+  right: 96px;
+  top: 118px;
+  padding: 10px 40px 14px;
+  background: var(--paper);
+  color: var(--ink);
+  text-align: center;
+  font-size: 48px;
+  line-height: 1.1;
+  font-weight: 800;
+  text-wrap: balance;
+  box-shadow: 0 8px 0 #0b233855;
+}
+
+.nb-board.long {
+  font-size: 40px;
+}
+
+/* The question alone, large, while people think. */
+[data-phase="guess"] .nb-board,
+[data-phase="duel"] .nb-board {
+  left: 240px;
+  right: 240px;
+  top: 350px;
+  padding: 44px 60px 54px;
+  font-size: 84px;
+  animation: nb-float 0.5s cubic-bezier(0.2, 1.3, 0.4, 1);
+}
+
+[data-phase="guess"] .nb-board.long,
+[data-phase="duel"] .nb-board.long {
+  font-size: 70px;
+}
+
+[data-phase="intro"] .nb-board {
+  display: none;
+}
+
+.nb-answer {
+  margin-left: 24px;
+  padding: 0 16px 3px;
+  background: var(--coral);
+  color: var(--paper);
+  white-space: nowrap;
+}
+
+.nb-middle {
+  position: absolute;
+  left: 96px;
+  right: 96px;
+  top: 276px;
+  display: grid;
+  justify-items: center;
+}
+
+.nb-middle h2 {
+  margin-top: 130px;
+  font-size: 150px;
+  font-weight: 900;
+  font-stretch: 122%;
+  text-align: center;
+  text-shadow: 0 8px 0 #0b233899;
+  animation: nb-float 0.5s cubic-bezier(0.2, 1.3, 0.4, 1);
+}
+
+.nb-middle h2.small {
+  font-size: 84px;
+}
+
+.nb-row {
+  position: absolute;
+  left: 620px;
+  right: 96px;
+  display: grid;
+  grid-template-columns: auto 1fr auto 168px;
+  align-items: center;
+  gap: 18px;
+  padding: 0 0 0 26px;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+[data-phase="bet"] .nb-row {
+  animation: nb-deal 0.35s calc(var(--i) * 0.07s) backwards cubic-bezier(0.2, 1.2, 0.4, 1);
+}
+
+.nb-row strong {
+  font-size: 50px;
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.nb-row.none {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.nb-row.none strong {
+  font-size: 40px;
+}
+
+.nb-row > b {
+  align-self: stretch;
+  display: grid;
+  place-items: center;
+  background: #0b233822;
+  font-size: 38px;
+  font-weight: 850;
+}
+
+.nb-row.none > b {
+  background: #fff3dc22;
+}
+
+.nb-by {
+  display: flex;
+  gap: 4px;
+}
+
+.nb-by svg {
+  width: 40px;
+  height: 40px;
+}
+
+.nb-chips {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nb-chip {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 12px 3px 4px;
+  border-radius: 40px;
+  background: var(--ink);
+  color: var(--paper);
+  border: 4px dashed var(--c);
+  font-size: 30px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.nb-chip svg {
+  width: 38px;
+  height: 38px;
+}
+
+.nb-chip:has(svg:only-child) {
+  padding: 3px;
+}
+
+[data-phase="chips"] .nb-chip {
+  animation: nb-drop 0.45s calc(var(--i) * 0.12s) backwards cubic-bezier(0.3, 1.4, 0.5, 1);
+}
+
+.nb-total {
+  padding-left: 6px;
+  font-size: 36px;
+  font-weight: 900;
+}
+
+.stopped .nb-row.lost {
+  background: #6f8f98;
+}
+
+.stopped .nb-row.lost.none {
+  background: #2b4a5c;
+}
+
+.stopped .nb-row.lost > * {
+  opacity: 0.6;
+}
+
+.stopped .nb-row.won {
+  background: var(--gold);
+  color: var(--ink);
+  outline: 7px solid var(--paper);
+  animation: nb-win 0.5s cubic-bezier(0.2, 1.6, 0.4, 1);
+}
+
+.nb-counter {
+  position: absolute;
+  left: 306px;
+  top: -34px;
+  min-width: 120px;
+  padding: 4px 16px 8px;
+  background: var(--ink);
+  color: var(--gold);
+  text-align: center;
+  font-size: 46px;
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+  opacity: 0;
+}
+
+.nb-counter.show {
+  opacity: 1;
+}
+
+.stopped .nb-counter {
+  background: var(--coral);
+  color: var(--paper);
+  outline: 5px solid var(--paper);
+}
+
+.nb-clock {
+  position: absolute;
+  right: 96px;
+  top: 44px;
+  width: 140px;
+  background: var(--coral);
+  text-align: center;
+  font-size: 92px;
+  line-height: 1;
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+  opacity: 0;
+}
+
+[data-phase="bet"] .nb-clock {
+  top: 240px;
+  right: auto;
+  left: 306px;
+}
+
+.nb-clock.show {
+  opacity: 1;
+}
+
+.nb-bar {
+  position: absolute;
+  left: 96px;
+  right: 96px;
+  top: 908px;
+  height: 12px;
+  background: var(--gold);
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+}
+
+.nb-ranking {
+  display: grid;
+  gap: 8px;
+  width: 1440px;
+  padding: 18px 30px;
+  background: var(--ink);
+}
+
+.nb-place {
+  display: grid;
+  grid-template-columns: 56px 48px 300px 1fr;
+  align-items: center;
+  gap: 16px;
+  height: 58px;
+  font-size: 38px;
+  font-weight: 760;
+}
+
+.nb-place.near {
+  grid-template-columns: 48px 1fr auto;
+  height: 66px;
+  padding: 0 18px;
+  font-size: 44px;
+}
+
+.nb-place.won {
+  background: var(--gold);
+  color: var(--ink);
+}
+
+.nb-place span,
+.nb-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.nb-place svg {
+  width: 44px;
+}
+
+.nb-bank {
+  width: calc(170px + (100% - 170px) * var(--w));
+  padding: 2px 14px 4px;
+  background: var(--c);
+  color: var(--ink);
+  text-align: right;
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+}
+
+.nb-plates {
+  position: absolute;
+  left: 96px;
+  right: 96px;
+  bottom: 54px;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.nb-plate {
+  position: relative;
+  flex: 1;
+  max-width: 330px;
+  min-width: 0;
+  height: 84px;
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 10px;
+  padding: 0 14px 0 10px;
+  background: var(--ink);
+  border-top: 8px solid var(--c);
+  transition: transform 0.2s;
+}
+
+.nb-plate svg {
+  width: 44px;
+}
+
+.nb-name {
+  font-size: 34px;
+  font-weight: 760;
+}
+
+.nb-plate strong {
+  font-size: 42px;
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+}
+
+.many .nb-plate {
+  grid-template-columns: 34px minmax(0, 1fr);
+  gap: 0 8px;
+}
+
+.many .nb-plate svg {
+  grid-row: 1 / 3;
+  width: 34px;
+}
+
+.many .nb-name {
+  align-self: end;
+  font-size: 28px;
+  line-height: 1.1;
+}
+
+.many .nb-plate strong {
+  align-self: start;
+  font-size: 36px;
+  line-height: 1;
+}
+
+/* The answer is in. */
+.nb-plate.done {
+  transform: translateY(-10px);
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.nb-plate em {
+  position: absolute;
+  right: 0;
+  top: -66px;
+  padding: 0 12px 3px;
+  background: var(--gold);
+  color: var(--ink);
+  font-size: 42px;
+  font-weight: 900;
+  font-style: normal;
+  white-space: nowrap;
+  opacity: 0;
+}
+
+.nb-plate em.loss {
+  background: var(--coral);
+  color: var(--paper);
+}
+
+.nb-plate em.show {
+  opacity: 1;
+  animation: nb-win 0.35s cubic-bezier(0.2, 1.6, 0.4, 1);
+}
+
+@keyframes nb-float {
+  from {
+    transform: translateY(120px);
+    opacity: 0;
+  }
+}
+
+@keyframes nb-deal {
+  from {
+    transform: translateX(160px);
+    opacity: 0;
+  }
+}
+
+@keyframes nb-drop {
+  from {
+    transform: translateY(-120px);
+    opacity: 0;
+  }
+}
+
+@keyframes nb-win {
+  from {
+    transform: scale(0.94);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nb-hud * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

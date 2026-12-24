@@ -1,0 +1,64 @@
+/* A picture of a pad, on the phone and on the TV. */
+
+.phone {
+  display: flex;
+  aspect-ratio: 2.1;
+  border: 0.25em solid currentColor;
+  font-weight: 800;
+}
+
+.side {
+  flex: 1;
+  display: grid;
+  place-content: center;
+  place-items: center;
+  gap: 0.5em;
+}
+
+.side i {
+  width: 3.25em;
+  height: 3.25em;
+  border: 0.875em solid transparent;
+  border-radius: 50%;
+  outline: 0.19em solid currentColor;
+  background: currentColor padding-box;
+}
+
+.side.x i {
+  width: 4.75em;
+  border-width: 0.875em 1.625em;
+  border-radius: 1.625em;
+}
+
+.side.keys {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: flex-end;
+  align-self: center;
+  justify-content: space-evenly;
+}
+
+.side.feet {
+  flex-direction: row;
+}
+
+.key {
+  display: grid;
+  justify-items: center;
+  gap: 0.5em;
+  text-align: center;
+}
+
+.key b {
+  width: 3.5em;
+  height: 3.5em;
+  border-radius: 50%;
+  outline: 0.19em solid currentColor;
+  background: var(--ink);
+}
+
+.key.b b {
+  width: 2.8em;
+  height: 2.8em;
+  background: var(--paper);
+}

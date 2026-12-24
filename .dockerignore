@@ -1,0 +1,11 @@
+.*
+local
+**/*.local.*
+**/*.keystore
+**/*.jks
+**/*.pem
+**/node_modules
+**/dist
+playtest-output
+docs/*
+!docs/licenses.md

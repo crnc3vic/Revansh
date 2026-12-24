@@ -1,0 +1,206 @@
+.fu-hud {
+  position: absolute;
+  inset: 0;
+  color: #fff3da;
+}
+
+.fu-scores {
+  position: absolute;
+  left: 96px;
+  top: 54px;
+  display: flex;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.fu-scores li {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 64px;
+  padding: 0 20px 0 14px;
+  background: #2a2220;
+  border-bottom: 8px solid var(--c);
+}
+
+.fu-scores li.lead {
+  background: #fff3da;
+  color: #2a2220;
+}
+
+.fu-scores li.down svg {
+  opacity: 0.3;
+}
+
+.fu-scores svg {
+  width: 46px;
+  height: 46px;
+}
+
+.fu-name {
+  max-width: 170px;
+  overflow: hidden;
+  font-size: 30px;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.many .fu-name {
+  display: none;
+}
+
+.fu-scores strong {
+  min-width: 34px;
+  font-size: 52px;
+  font-weight: 880;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.fu-clock {
+  position: absolute;
+  right: 96px;
+  top: 54px;
+  padding: 0 26px;
+  background: #2a2220;
+  font-size: 52px;
+  font-weight: 880;
+  font-variant-numeric: tabular-nums;
+  line-height: 72px;
+}
+
+.fu-clock.last {
+  background: #ff7a2a;
+  color: #2a1508;
+  font-size: 64px;
+}
+
+.fu-clock.long {
+  font-size: 42px;
+}
+
+.fu-call {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 380px;
+  text-align: center;
+  font-size: 180px;
+  font-weight: 900;
+  font-stretch: 122%;
+  line-height: 1;
+  color: var(--c);
+  -webkit-text-stroke: 22px #2a2220;
+  paint-order: stroke fill;
+  opacity: 0;
+}
+
+.fu-call small {
+  display: block;
+  margin-top: 18px;
+  font-size: 64px;
+  -webkit-text-stroke-width: 14px;
+  color: #fff3da;
+}
+
+.fu-call.show {
+  opacity: 1;
+  animation: fu-call 0.35s cubic-bezier(0.2, 1.5, 0.4, 1);
+}
+
+@keyframes fu-call {
+  from {
+    transform: scale(0.4);
+  }
+}
+
+.fu-pop {
+  position: absolute;
+  margin: -90px 0 0 -100px;
+  width: 200px;
+  font-size: 54px;
+  font-weight: 900;
+  line-height: 70px;
+  text-align: center;
+  -webkit-text-stroke: 12px var(--ink);
+  paint-order: stroke fill;
+  opacity: 0;
+}
+
+.fu-pop.show {
+  animation: fu-pop 1.1s ease-out;
+}
+
+@keyframes fu-pop {
+  from {
+    opacity: 1;
+    transform: scale(0.3);
+  }
+  15% {
+    transform: scale(1.15);
+  }
+  70% {
+    opacity: 1;
+    transform: translateY(-40px);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-60px);
+  }
+}
+
+.fu-table {
+  position: absolute;
+  left: 50%;
+  top: 150px;
+  width: 800px;
+  margin-left: -400px;
+  padding: 34px 44px 30px;
+  background: #fff3da;
+  color: #2a2220;
+  opacity: 0;
+  transform: translateY(60px);
+  transition:
+    opacity 0.25s,
+    transform 0.35s cubic-bezier(0.2, 1.4, 0.4, 1);
+}
+
+[data-phase="table"] .fu-table {
+  opacity: 1;
+  transform: none;
+}
+
+.fu-table h2 {
+  font-size: 54px;
+}
+
+.fu-table ol {
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.fu-table li {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  height: 76px;
+  font-size: 44px;
+}
+
+.fu-table svg {
+  width: 52px;
+}
+
+.fu-table span {
+  flex: 1;
+}
+
+.fu-table strong {
+  font-weight: 880;
+  font-variant-numeric: tabular-nums;
+}

@@ -1,0 +1,160 @@
+.ot-hud {
+  position: absolute;
+  inset: 0;
+  color: #fff1d6;
+}
+
+.ot-board {
+  position: absolute;
+  left: 50%;
+  top: 54px;
+  display: flex;
+  align-items: stretch;
+  height: 118px;
+  transform: translateX(-50%);
+}
+
+.ot-team {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  width: 640px;
+  padding: 0 26px;
+  background: #223239;
+}
+
+.ot-team.t1 {
+  flex-direction: row-reverse;
+  background: #7e4a24;
+}
+
+.ot-crest {
+  width: 88px;
+  height: 88px;
+}
+
+.ot-label {
+  flex: 1;
+}
+
+.ot-team.t1 .ot-label {
+  text-align: right;
+}
+
+.ot-name {
+  font-size: 40px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.ot-players {
+  display: flex;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.ot-team.t1 .ot-players {
+  flex-direction: row-reverse;
+}
+
+.ot-players svg {
+  width: 48px;
+  height: 48px;
+}
+
+.ot-sets {
+  display: grid;
+  gap: 10px;
+}
+
+.ot-sets i {
+  width: 26px;
+  height: 26px;
+  border: 4px solid #d9a441;
+  border-radius: 50%;
+}
+
+.ot-sets i.won {
+  background: #d9a441;
+}
+
+.ot-goals {
+  min-width: 84px;
+  text-align: center;
+  font-size: 104px;
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.ot-goals.pop {
+  animation: ot-pop 0.5s cubic-bezier(0.2, 1.6, 0.4, 1);
+}
+
+.ot-clock {
+  display: grid;
+  place-items: center;
+  width: 232px;
+  background: #fff1d6;
+  color: #1a1413;
+  font-size: 78px;
+  font-weight: 880;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.ot-clock.late {
+  background: #e8472f;
+  color: #fff8ec;
+  font-size: 104px;
+}
+
+.ot-clock.over {
+  background: #d9a441;
+  font-size: 34px;
+  text-align: center;
+}
+
+.ot-call {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 400px;
+  text-align: center;
+  opacity: 0;
+}
+
+.ot-call.show {
+  opacity: 1;
+  animation: ot-pop 0.35s cubic-bezier(0.2, 1.5, 0.4, 1);
+}
+
+.ot-call b {
+  display: block;
+  font-size: 170px;
+  font-weight: 900;
+  font-stretch: 120%;
+  line-height: 1.05;
+  color: var(--c, #fff1d6);
+  -webkit-text-stroke: 24px #1a1413;
+  paint-order: stroke fill;
+}
+
+.ot-call span {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 10px 34px 12px;
+  background: #1a1413;
+  font-size: 50px;
+  font-weight: 700;
+}
+
+.ot-call span:empty {
+  display: none;
+}
+
+@keyframes ot-pop {
+  from {
+    transform: scale(0.4);
+  }
+}

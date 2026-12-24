@@ -1,0 +1,3202 @@
+[
+  {
+    "id": "en-pirate-with-a-cold",
+    "lang": "en",
+    "text": "pirate with a cold"
+  },
+  {
+    "id": "en-sleepy-lion",
+    "lang": "en",
+    "text": "sleepy lion"
+  },
+  {
+    "id": "en-angry-chef",
+    "lang": "en",
+    "text": "angry chef"
+  },
+  {
+    "id": "en-dancing-robot",
+    "lang": "en",
+    "text": "dancing robot"
+  },
+  {
+    "id": "en-lost-tourist",
+    "lang": "en",
+    "text": "lost tourist"
+  },
+  {
+    "id": "en-snake-charmer",
+    "lang": "en",
+    "text": "snake charmer"
+  },
+  {
+    "id": "en-tightrope-walker",
+    "lang": "en",
+    "text": "tightrope walker"
+  },
+  {
+    "id": "en-opera-singer",
+    "lang": "en",
+    "text": "opera singer"
+  },
+  {
+    "id": "en-goalkeeper",
+    "lang": "en",
+    "text": "goalkeeper"
+  },
+  {
+    "id": "en-dentist",
+    "lang": "en",
+    "text": "dentist"
+  },
+  {
+    "id": "en-magician",
+    "lang": "en",
+    "text": "magician"
+  },
+  {
+    "id": "en-grandmother-on-a-scooter",
+    "lang": "en",
+    "text": "grandmother on a scooter"
+  },
+  {
+    "id": "en-baby-with-hiccups",
+    "lang": "en",
+    "text": "baby with hiccups"
+  },
+  {
+    "id": "en-ghost-in-a-hurry",
+    "lang": "en",
+    "text": "ghost in a hurry"
+  },
+  {
+    "id": "en-knight-in-armour",
+    "lang": "en",
+    "text": "knight in armour"
+  },
+  {
+    "id": "en-mermaid",
+    "lang": "en",
+    "text": "mermaid"
+  },
+  {
+    "id": "en-vampire-at-breakfast",
+    "lang": "en",
+    "text": "vampire at breakfast"
+  },
+  {
+    "id": "en-cowboy",
+    "lang": "en",
+    "text": "cowboy"
+  },
+  {
+    "id": "en-astronaut",
+    "lang": "en",
+    "text": "astronaut"
+  },
+  {
+    "id": "en-lifeguard",
+    "lang": "en",
+    "text": "lifeguard"
+  },
+  {
+    "id": "en-hairdresser",
+    "lang": "en",
+    "text": "hairdresser"
+  },
+  {
+    "id": "en-postman-and-dog",
+    "lang": "en",
+    "text": "postman and dog"
+  },
+  {
+    "id": "en-bus-driver",
+    "lang": "en",
+    "text": "bus driver"
+  },
+  {
+    "id": "en-ballet-dancer",
+    "lang": "en",
+    "text": "ballet dancer"
+  },
+  {
+    "id": "en-weightlifter",
+    "lang": "en",
+    "text": "weightlifter"
+  },
+  {
+    "id": "en-sumo-wrestler",
+    "lang": "en",
+    "text": "sumo wrestler"
+  },
+  {
+    "id": "en-clown",
+    "lang": "en",
+    "text": "clown"
+  },
+  {
+    "id": "en-king-without-a-crown",
+    "lang": "en",
+    "text": "king without a crown"
+  },
+  {
+    "id": "en-queen",
+    "lang": "en",
+    "text": "queen"
+  },
+  {
+    "id": "en-detective",
+    "lang": "en",
+    "text": "detective"
+  },
+  {
+    "id": "en-burglar",
+    "lang": "en",
+    "text": "burglar"
+  },
+  {
+    "id": "en-fisherman",
+    "lang": "en",
+    "text": "fisherman"
+  },
+  {
+    "id": "en-beekeeper",
+    "lang": "en",
+    "text": "beekeeper"
+  },
+  {
+    "id": "en-drummer",
+    "lang": "en",
+    "text": "drummer"
+  },
+  {
+    "id": "en-conductor",
+    "lang": "en",
+    "text": "conductor"
+  },
+  {
+    "id": "en-painter-on-a-ladder",
+    "lang": "en",
+    "text": "painter on a ladder"
+  },
+  {
+    "id": "en-window-cleaner",
+    "lang": "en",
+    "text": "window cleaner"
+  },
+  {
+    "id": "en-waiter-with-ten-plates",
+    "lang": "en",
+    "text": "waiter with ten plates"
+  },
+  {
+    "id": "en-news-reader",
+    "lang": "en",
+    "text": "news reader"
+  },
+  {
+    "id": "en-referee",
+    "lang": "en",
+    "text": "referee"
+  },
+  {
+    "id": "en-boxer",
+    "lang": "en",
+    "text": "boxer"
+  },
+  {
+    "id": "en-golfer",
+    "lang": "en",
+    "text": "golfer"
+  },
+  {
+    "id": "en-surfer",
+    "lang": "en",
+    "text": "surfer"
+  },
+  {
+    "id": "en-skier",
+    "lang": "en",
+    "text": "skier"
+  },
+  {
+    "id": "en-ice-skater",
+    "lang": "en",
+    "text": "ice skater"
+  },
+  {
+    "id": "en-archer",
+    "lang": "en",
+    "text": "archer"
+  },
+  {
+    "id": "en-fencer",
+    "lang": "en",
+    "text": "fencer"
+  },
+  {
+    "id": "en-rower",
+    "lang": "en",
+    "text": "rower"
+  },
+  {
+    "id": "en-marathon-runner",
+    "lang": "en",
+    "text": "marathon runner"
+  },
+  {
+    "id": "en-tennis-player",
+    "lang": "en",
+    "text": "tennis player"
+  },
+  {
+    "id": "en-penguin",
+    "lang": "en",
+    "text": "penguin"
+  },
+  {
+    "id": "en-kangaroo",
+    "lang": "en",
+    "text": "kangaroo"
+  },
+  {
+    "id": "en-elephant",
+    "lang": "en",
+    "text": "elephant"
+  },
+  {
+    "id": "en-giraffe",
+    "lang": "en",
+    "text": "giraffe"
+  },
+  {
+    "id": "en-crocodile",
+    "lang": "en",
+    "text": "crocodile"
+  },
+  {
+    "id": "en-octopus",
+    "lang": "en",
+    "text": "octopus"
+  },
+  {
+    "id": "en-crab",
+    "lang": "en",
+    "text": "crab"
+  },
+  {
+    "id": "en-flamingo",
+    "lang": "en",
+    "text": "flamingo"
+  },
+  {
+    "id": "en-gorilla",
+    "lang": "en",
+    "text": "gorilla"
+  },
+  {
+    "id": "en-hedgehog",
+    "lang": "en",
+    "text": "hedgehog"
+  },
+  {
+    "id": "en-cat-on-a-hot-roof",
+    "lang": "en",
+    "text": "cat on a hot roof"
+  },
+  {
+    "id": "en-dog-chasing-its-tail",
+    "lang": "en",
+    "text": "dog chasing its tail"
+  },
+  {
+    "id": "en-frog",
+    "lang": "en",
+    "text": "frog"
+  },
+  {
+    "id": "en-rooster",
+    "lang": "en",
+    "text": "rooster"
+  },
+  {
+    "id": "en-horse",
+    "lang": "en",
+    "text": "horse"
+  },
+  {
+    "id": "en-cow-being-milked",
+    "lang": "en",
+    "text": "cow being milked"
+  },
+  {
+    "id": "en-bat",
+    "lang": "en",
+    "text": "bat"
+  },
+  {
+    "id": "en-owl",
+    "lang": "en",
+    "text": "owl"
+  },
+  {
+    "id": "en-swan",
+    "lang": "en",
+    "text": "swan"
+  },
+  {
+    "id": "en-woodpecker",
+    "lang": "en",
+    "text": "woodpecker"
+  },
+  {
+    "id": "en-snail",
+    "lang": "en",
+    "text": "snail"
+  },
+  {
+    "id": "en-spider-in-a-bathtub",
+    "lang": "en",
+    "text": "spider in a bathtub"
+  },
+  {
+    "id": "en-mosquito-at-night",
+    "lang": "en",
+    "text": "mosquito at night"
+  },
+  {
+    "id": "en-butterfly",
+    "lang": "en",
+    "text": "butterfly"
+  },
+  {
+    "id": "en-bee",
+    "lang": "en",
+    "text": "bee"
+  },
+  {
+    "id": "en-camel",
+    "lang": "en",
+    "text": "camel"
+  },
+  {
+    "id": "en-polar-bear",
+    "lang": "en",
+    "text": "polar bear"
+  },
+  {
+    "id": "en-parrot-that-swears",
+    "lang": "en",
+    "text": "parrot that swears"
+  },
+  {
+    "id": "en-goldfish",
+    "lang": "en",
+    "text": "goldfish"
+  },
+  {
+    "id": "en-squirrel",
+    "lang": "en",
+    "text": "squirrel"
+  },
+  {
+    "id": "en-dinosaur",
+    "lang": "en",
+    "text": "dinosaur"
+  },
+  {
+    "id": "en-dragon",
+    "lang": "en",
+    "text": "dragon"
+  },
+  {
+    "id": "en-unicorn",
+    "lang": "en",
+    "text": "unicorn"
+  },
+  {
+    "id": "en-bigfoot",
+    "lang": "en",
+    "text": "Bigfoot"
+  },
+  {
+    "id": "en-mummy",
+    "lang": "en",
+    "text": "mummy"
+  },
+  {
+    "id": "en-werewolf",
+    "lang": "en",
+    "text": "werewolf"
+  },
+  {
+    "id": "en-alien",
+    "lang": "en",
+    "text": "alien"
+  },
+  {
+    "id": "en-giant",
+    "lang": "en",
+    "text": "giant"
+  },
+  {
+    "id": "en-witch-on-a-broom",
+    "lang": "en",
+    "text": "witch on a broom"
+  },
+  {
+    "id": "en-genie-in-a-bottle",
+    "lang": "en",
+    "text": "genie in a bottle"
+  },
+  {
+    "id": "en-santa-claus",
+    "lang": "en",
+    "text": "Santa Claus"
+  },
+  {
+    "id": "en-easter-bunny",
+    "lang": "en",
+    "text": "Easter bunny"
+  },
+  {
+    "id": "en-tooth-fairy",
+    "lang": "en",
+    "text": "tooth fairy"
+  },
+  {
+    "id": "en-robin-hood",
+    "lang": "en",
+    "text": "Robin Hood"
+  },
+  {
+    "id": "en-cinderella",
+    "lang": "en",
+    "text": "Cinderella"
+  },
+  {
+    "id": "en-snow-white",
+    "lang": "en",
+    "text": "Snow White"
+  },
+  {
+    "id": "en-little-red-riding-hood",
+    "lang": "en",
+    "text": "Little Red Riding Hood"
+  },
+  {
+    "id": "en-pinocchio",
+    "lang": "en",
+    "text": "Pinocchio"
+  },
+  {
+    "id": "en-dracula",
+    "lang": "en",
+    "text": "Dracula"
+  },
+  {
+    "id": "en-sherlock-holmes",
+    "lang": "en",
+    "text": "Sherlock Holmes"
+  },
+  {
+    "id": "en-cleopatra",
+    "lang": "en",
+    "text": "Cleopatra"
+  },
+  {
+    "id": "en-napoleon",
+    "lang": "en",
+    "text": "Napoleon"
+  },
+  {
+    "id": "en-einstein",
+    "lang": "en",
+    "text": "Einstein"
+  },
+  {
+    "id": "en-mozart",
+    "lang": "en",
+    "text": "Mozart"
+  },
+  {
+    "id": "en-leonardo-da-vinci",
+    "lang": "en",
+    "text": "Leonardo da Vinci"
+  },
+  {
+    "id": "en-columbus",
+    "lang": "en",
+    "text": "Columbus"
+  },
+  {
+    "id": "en-julius-caesar",
+    "lang": "en",
+    "text": "Julius Caesar"
+  },
+  {
+    "id": "en-shakespeare",
+    "lang": "en",
+    "text": "Shakespeare"
+  },
+  {
+    "id": "en-hercules",
+    "lang": "en",
+    "text": "Hercules"
+  },
+  {
+    "id": "en-joan-of-arc",
+    "lang": "en",
+    "text": "Joan of Arc"
+  },
+  {
+    "id": "en-brushing-teeth",
+    "lang": "en",
+    "text": "brushing teeth"
+  },
+  {
+    "id": "en-ironing-a-shirt",
+    "lang": "en",
+    "text": "ironing a shirt"
+  },
+  {
+    "id": "en-threading-a-needle",
+    "lang": "en",
+    "text": "threading a needle"
+  },
+  {
+    "id": "en-washing-a-dog",
+    "lang": "en",
+    "text": "washing a dog"
+  },
+  {
+    "id": "en-changing-a-nappy",
+    "lang": "en",
+    "text": "changing a nappy"
+  },
+  {
+    "id": "en-hanging-up-washing",
+    "lang": "en",
+    "text": "hanging up washing"
+  },
+  {
+    "id": "en-mowing-the-lawn",
+    "lang": "en",
+    "text": "mowing the lawn"
+  },
+  {
+    "id": "en-peeling-onions",
+    "lang": "en",
+    "text": "peeling onions"
+  },
+  {
+    "id": "en-frying-an-egg",
+    "lang": "en",
+    "text": "frying an egg"
+  },
+  {
+    "id": "en-flipping-a-pancake",
+    "lang": "en",
+    "text": "flipping a pancake"
+  },
+  {
+    "id": "en-eating-spaghetti",
+    "lang": "en",
+    "text": "eating spaghetti"
+  },
+  {
+    "id": "en-opening-a-jar",
+    "lang": "en",
+    "text": "opening a jar"
+  },
+  {
+    "id": "en-blowing-up-a-balloon",
+    "lang": "en",
+    "text": "blowing up a balloon"
+  },
+  {
+    "id": "en-tying-shoelaces",
+    "lang": "en",
+    "text": "tying shoelaces"
+  },
+  {
+    "id": "en-putting-on-tights",
+    "lang": "en",
+    "text": "putting on tights"
+  },
+  {
+    "id": "en-looking-for-glasses",
+    "lang": "en",
+    "text": "looking for glasses"
+  },
+  {
+    "id": "en-losing-the-keys",
+    "lang": "en",
+    "text": "losing the keys"
+  },
+  {
+    "id": "en-missing-the-bus",
+    "lang": "en",
+    "text": "missing the bus"
+  },
+  {
+    "id": "en-parking-a-car",
+    "lang": "en",
+    "text": "parking a car"
+  },
+  {
+    "id": "en-driving-lesson",
+    "lang": "en",
+    "text": "driving lesson"
+  },
+  {
+    "id": "en-milking-a-goat",
+    "lang": "en",
+    "text": "milking a goat"
+  },
+  {
+    "id": "en-chopping-wood",
+    "lang": "en",
+    "text": "chopping wood"
+  },
+  {
+    "id": "en-building-a-tent",
+    "lang": "en",
+    "text": "building a tent"
+  },
+  {
+    "id": "en-paddling-a-canoe",
+    "lang": "en",
+    "text": "paddling a canoe"
+  },
+  {
+    "id": "en-riding-a-camel",
+    "lang": "en",
+    "text": "riding a camel"
+  },
+  {
+    "id": "en-climbing-a-tree",
+    "lang": "en",
+    "text": "climbing a tree"
+  },
+  {
+    "id": "en-picking-apples",
+    "lang": "en",
+    "text": "picking apples"
+  },
+  {
+    "id": "en-fishing-on-ice",
+    "lang": "en",
+    "text": "fishing on ice"
+  },
+  {
+    "id": "en-catching-a-butterfly",
+    "lang": "en",
+    "text": "catching a butterfly"
+  },
+  {
+    "id": "en-walking-on-eggs",
+    "lang": "en",
+    "text": "walking on eggs"
+  },
+  {
+    "id": "en-taking-a-selfie",
+    "lang": "en",
+    "text": "taking a selfie"
+  },
+  {
+    "id": "en-singing-in-the-shower",
+    "lang": "en",
+    "text": "singing in the shower"
+  },
+  {
+    "id": "en-snoring",
+    "lang": "en",
+    "text": "snoring"
+  },
+  {
+    "id": "en-sleepwalking",
+    "lang": "en",
+    "text": "sleepwalking"
+  },
+  {
+    "id": "en-sneezing",
+    "lang": "en",
+    "text": "sneezing"
+  },
+  {
+    "id": "en-hiccups",
+    "lang": "en",
+    "text": "hiccups"
+  },
+  {
+    "id": "en-stepping-on-a-toy-brick",
+    "lang": "en",
+    "text": "stepping on a toy brick"
+  },
+  {
+    "id": "en-slipping-on-a-banana",
+    "lang": "en",
+    "text": "slipping on a banana"
+  },
+  {
+    "id": "en-hitting-your-thumb",
+    "lang": "en",
+    "text": "hitting your thumb"
+  },
+  {
+    "id": "en-brain-freeze",
+    "lang": "en",
+    "text": "brain freeze"
+  },
+  {
+    "id": "en-first-kiss",
+    "lang": "en",
+    "text": "first kiss"
+  },
+  {
+    "id": "en-wedding-proposal",
+    "lang": "en",
+    "text": "wedding proposal"
+  },
+  {
+    "id": "en-birthday-party",
+    "lang": "en",
+    "text": "birthday party"
+  },
+  {
+    "id": "en-school-photo",
+    "lang": "en",
+    "text": "school photo"
+  },
+  {
+    "id": "en-job-interview",
+    "lang": "en",
+    "text": "job interview"
+  },
+  {
+    "id": "en-exam",
+    "lang": "en",
+    "text": "exam"
+  },
+  {
+    "id": "en-driving-test",
+    "lang": "en",
+    "text": "driving test"
+  },
+  {
+    "id": "en-blind-date",
+    "lang": "en",
+    "text": "blind date"
+  },
+  {
+    "id": "en-family-argument",
+    "lang": "en",
+    "text": "family argument"
+  },
+  {
+    "id": "en-surprise-party",
+    "lang": "en",
+    "text": "surprise party"
+  },
+  {
+    "id": "en-traffic-jam",
+    "lang": "en",
+    "text": "traffic jam"
+  },
+  {
+    "id": "en-earthquake",
+    "lang": "en",
+    "text": "earthquake"
+  },
+  {
+    "id": "en-thunderstorm",
+    "lang": "en",
+    "text": "thunderstorm"
+  },
+  {
+    "id": "en-flood",
+    "lang": "en",
+    "text": "flood"
+  },
+  {
+    "id": "en-eclipse",
+    "lang": "en",
+    "text": "eclipse"
+  },
+  {
+    "id": "en-avalanche",
+    "lang": "en",
+    "text": "avalanche"
+  },
+  {
+    "id": "en-tornado",
+    "lang": "en",
+    "text": "tornado"
+  },
+  {
+    "id": "en-fog",
+    "lang": "en",
+    "text": "fog"
+  },
+  {
+    "id": "en-heatwave",
+    "lang": "en",
+    "text": "heatwave"
+  },
+  {
+    "id": "en-first-snow",
+    "lang": "en",
+    "text": "first snow"
+  },
+  {
+    "id": "en-roller-coaster",
+    "lang": "en",
+    "text": "roller coaster"
+  },
+  {
+    "id": "en-merry-go-round",
+    "lang": "en",
+    "text": "merry-go-round"
+  },
+  {
+    "id": "en-bumper-cars",
+    "lang": "en",
+    "text": "bumper cars"
+  },
+  {
+    "id": "en-trampoline",
+    "lang": "en",
+    "text": "trampoline"
+  },
+  {
+    "id": "en-seesaw",
+    "lang": "en",
+    "text": "seesaw"
+  },
+  {
+    "id": "en-swing",
+    "lang": "en",
+    "text": "swing"
+  },
+  {
+    "id": "en-water-slide",
+    "lang": "en",
+    "text": "water slide"
+  },
+  {
+    "id": "en-haunted-house",
+    "lang": "en",
+    "text": "haunted house"
+  },
+  {
+    "id": "en-circus",
+    "lang": "en",
+    "text": "circus"
+  },
+  {
+    "id": "en-puppet-theatre",
+    "lang": "en",
+    "text": "puppet theatre"
+  },
+  {
+    "id": "en-washing-machine",
+    "lang": "en",
+    "text": "washing machine"
+  },
+  {
+    "id": "en-vacuum-cleaner",
+    "lang": "en",
+    "text": "vacuum cleaner"
+  },
+  {
+    "id": "en-alarm-clock",
+    "lang": "en",
+    "text": "alarm clock"
+  },
+  {
+    "id": "en-toaster",
+    "lang": "en",
+    "text": "toaster"
+  },
+  {
+    "id": "en-hairdryer",
+    "lang": "en",
+    "text": "hairdryer"
+  },
+  {
+    "id": "en-coffee-machine",
+    "lang": "en",
+    "text": "coffee machine"
+  },
+  {
+    "id": "en-lift",
+    "lang": "en",
+    "text": "lift"
+  },
+  {
+    "id": "en-escalator",
+    "lang": "en",
+    "text": "escalator"
+  },
+  {
+    "id": "en-revolving-door",
+    "lang": "en",
+    "text": "revolving door"
+  },
+  {
+    "id": "en-traffic-light",
+    "lang": "en",
+    "text": "traffic light"
+  },
+  {
+    "id": "en-helicopter",
+    "lang": "en",
+    "text": "helicopter"
+  },
+  {
+    "id": "en-submarine",
+    "lang": "en",
+    "text": "submarine"
+  },
+  {
+    "id": "en-rocket",
+    "lang": "en",
+    "text": "rocket"
+  },
+  {
+    "id": "en-fire-engine",
+    "lang": "en",
+    "text": "fire engine"
+  },
+  {
+    "id": "en-tractor",
+    "lang": "en",
+    "text": "tractor"
+  },
+  {
+    "id": "en-steam-train",
+    "lang": "en",
+    "text": "steam train"
+  },
+  {
+    "id": "en-hot-air-balloon",
+    "lang": "en",
+    "text": "hot-air balloon"
+  },
+  {
+    "id": "en-bicycle-for-two",
+    "lang": "en",
+    "text": "bicycle for two"
+  },
+  {
+    "id": "en-skateboard",
+    "lang": "en",
+    "text": "skateboard"
+  },
+  {
+    "id": "en-wheelbarrow",
+    "lang": "en",
+    "text": "wheelbarrow"
+  },
+  {
+    "id": "en-umbrella-in-the-wind",
+    "lang": "en",
+    "text": "umbrella in the wind"
+  },
+  {
+    "id": "en-broken-mirror",
+    "lang": "en",
+    "text": "broken mirror"
+  },
+  {
+    "id": "en-treasure-map",
+    "lang": "en",
+    "text": "treasure map"
+  },
+  {
+    "id": "en-message-in-a-bottle",
+    "lang": "en",
+    "text": "message in a bottle"
+  },
+  {
+    "id": "en-magic-wand",
+    "lang": "en",
+    "text": "magic wand"
+  },
+  {
+    "id": "en-crystal-ball",
+    "lang": "en",
+    "text": "crystal ball"
+  },
+  {
+    "id": "en-flying-carpet",
+    "lang": "en",
+    "text": "flying carpet"
+  },
+  {
+    "id": "en-time-machine",
+    "lang": "en",
+    "text": "time machine"
+  },
+  {
+    "id": "en-invisible-man",
+    "lang": "en",
+    "text": "invisible man"
+  },
+  {
+    "id": "en-secret-door",
+    "lang": "en",
+    "text": "secret door"
+  },
+  {
+    "id": "en-bagpipes",
+    "lang": "en",
+    "text": "bagpipes"
+  },
+  {
+    "id": "en-violin",
+    "lang": "en",
+    "text": "violin"
+  },
+  {
+    "id": "en-trumpet",
+    "lang": "en",
+    "text": "trumpet"
+  },
+  {
+    "id": "en-grand-piano",
+    "lang": "en",
+    "text": "grand piano"
+  },
+  {
+    "id": "en-harp",
+    "lang": "en",
+    "text": "harp"
+  },
+  {
+    "id": "en-accordion",
+    "lang": "en",
+    "text": "accordion"
+  },
+  {
+    "id": "en-triangle",
+    "lang": "en",
+    "text": "triangle"
+  },
+  {
+    "id": "en-electric-guitar",
+    "lang": "en",
+    "text": "electric guitar"
+  },
+  {
+    "id": "en-microphone",
+    "lang": "en",
+    "text": "microphone"
+  },
+  {
+    "id": "en-headphones",
+    "lang": "en",
+    "text": "headphones"
+  },
+  {
+    "id": "en-chewing-gum",
+    "lang": "en",
+    "text": "chewing gum"
+  },
+  {
+    "id": "en-candyfloss",
+    "lang": "en",
+    "text": "candyfloss"
+  },
+  {
+    "id": "en-ice-cream",
+    "lang": "en",
+    "text": "ice cream"
+  },
+  {
+    "id": "en-watermelon",
+    "lang": "en",
+    "text": "watermelon"
+  },
+  {
+    "id": "en-coconut",
+    "lang": "en",
+    "text": "coconut"
+  },
+  {
+    "id": "en-pineapple",
+    "lang": "en",
+    "text": "pineapple"
+  },
+  {
+    "id": "en-hot-chilli",
+    "lang": "en",
+    "text": "hot chilli"
+  },
+  {
+    "id": "en-fondue",
+    "lang": "en",
+    "text": "fondue"
+  },
+  {
+    "id": "en-sushi",
+    "lang": "en",
+    "text": "sushi"
+  },
+  {
+    "id": "en-birthday-cake",
+    "lang": "en",
+    "text": "birthday cake"
+  },
+  {
+    "id": "en-popcorn",
+    "lang": "en",
+    "text": "popcorn"
+  },
+  {
+    "id": "en-soup-with-a-hair",
+    "lang": "en",
+    "text": "soup with a hair"
+  },
+  {
+    "id": "en-cheese-with-holes",
+    "lang": "en",
+    "text": "cheese with holes"
+  },
+  {
+    "id": "en-lollipop",
+    "lang": "en",
+    "text": "lollipop"
+  },
+  {
+    "id": "en-pancake",
+    "lang": "en",
+    "text": "pancake"
+  },
+  {
+    "id": "en-pizza",
+    "lang": "en",
+    "text": "pizza"
+  },
+  {
+    "id": "en-hamburger",
+    "lang": "en",
+    "text": "hamburger"
+  },
+  {
+    "id": "en-boiled-egg",
+    "lang": "en",
+    "text": "boiled egg"
+  },
+  {
+    "id": "en-milkshake",
+    "lang": "en",
+    "text": "milkshake"
+  },
+  {
+    "id": "en-garlic",
+    "lang": "en",
+    "text": "garlic"
+  },
+  {
+    "id": "en-eiffel-tower",
+    "lang": "en",
+    "text": "Eiffel Tower"
+  },
+  {
+    "id": "en-statue-of-liberty",
+    "lang": "en",
+    "text": "Statue of Liberty"
+  },
+  {
+    "id": "en-pyramid",
+    "lang": "en",
+    "text": "pyramid"
+  },
+  {
+    "id": "en-great-wall",
+    "lang": "en",
+    "text": "Great Wall"
+  },
+  {
+    "id": "en-leaning-tower-of-pisa",
+    "lang": "en",
+    "text": "Leaning Tower of Pisa"
+  },
+  {
+    "id": "en-big-ben",
+    "lang": "en",
+    "text": "Big Ben"
+  },
+  {
+    "id": "en-volcano",
+    "lang": "en",
+    "text": "volcano"
+  },
+  {
+    "id": "en-desert-island",
+    "lang": "en",
+    "text": "desert island"
+  },
+  {
+    "id": "en-north-pole",
+    "lang": "en",
+    "text": "North Pole"
+  },
+  {
+    "id": "en-jungle",
+    "lang": "en",
+    "text": "jungle"
+  },
+  {
+    "id": "en-beach",
+    "lang": "en",
+    "text": "beach"
+  },
+  {
+    "id": "en-cave",
+    "lang": "en",
+    "text": "cave"
+  },
+  {
+    "id": "en-waterfall",
+    "lang": "en",
+    "text": "waterfall"
+  },
+  {
+    "id": "en-lighthouse",
+    "lang": "en",
+    "text": "lighthouse"
+  },
+  {
+    "id": "en-castle",
+    "lang": "en",
+    "text": "castle"
+  },
+  {
+    "id": "en-library",
+    "lang": "en",
+    "text": "library"
+  },
+  {
+    "id": "en-hospital",
+    "lang": "en",
+    "text": "hospital"
+  },
+  {
+    "id": "en-prison",
+    "lang": "en",
+    "text": "prison"
+  },
+  {
+    "id": "en-airport",
+    "lang": "en",
+    "text": "airport"
+  },
+  {
+    "id": "en-zoo",
+    "lang": "en",
+    "text": "zoo"
+  },
+  {
+    "id": "en-supermarket",
+    "lang": "en",
+    "text": "supermarket"
+  },
+  {
+    "id": "en-barber",
+    "lang": "en",
+    "text": "barber"
+  },
+  {
+    "id": "en-gym",
+    "lang": "en",
+    "text": "gym"
+  },
+  {
+    "id": "en-sauna",
+    "lang": "en",
+    "text": "sauna"
+  },
+  {
+    "id": "en-cinema",
+    "lang": "en",
+    "text": "cinema"
+  },
+  {
+    "id": "en-disco",
+    "lang": "en",
+    "text": "disco"
+  },
+  {
+    "id": "en-cemetery",
+    "lang": "en",
+    "text": "cemetery"
+  },
+  {
+    "id": "en-farm",
+    "lang": "en",
+    "text": "farm"
+  },
+  {
+    "id": "en-bank",
+    "lang": "en",
+    "text": "bank"
+  },
+  {
+    "id": "en-museum",
+    "lang": "en",
+    "text": "museum"
+  },
+  {
+    "id": "en-high-heels",
+    "lang": "en",
+    "text": "high heels"
+  },
+  {
+    "id": "en-wig",
+    "lang": "en",
+    "text": "wig"
+  },
+  {
+    "id": "en-false-teeth",
+    "lang": "en",
+    "text": "false teeth"
+  },
+  {
+    "id": "en-glasses",
+    "lang": "en",
+    "text": "glasses"
+  },
+  {
+    "id": "en-moustache",
+    "lang": "en",
+    "text": "moustache"
+  },
+  {
+    "id": "en-bow-tie",
+    "lang": "en",
+    "text": "bow tie"
+  },
+  {
+    "id": "en-kilt",
+    "lang": "en",
+    "text": "kilt"
+  },
+  {
+    "id": "en-swimming-trunks",
+    "lang": "en",
+    "text": "swimming trunks"
+  },
+  {
+    "id": "en-scarf",
+    "lang": "en",
+    "text": "scarf"
+  },
+  {
+    "id": "en-wet-socks",
+    "lang": "en",
+    "text": "wet socks"
+  },
+  {
+    "id": "en-snowman",
+    "lang": "en",
+    "text": "snowman"
+  },
+  {
+    "id": "en-scarecrow",
+    "lang": "en",
+    "text": "scarecrow"
+  },
+  {
+    "id": "en-garden-gnome",
+    "lang": "en",
+    "text": "garden gnome"
+  },
+  {
+    "id": "en-statue",
+    "lang": "en",
+    "text": "statue"
+  },
+  {
+    "id": "en-mannequin",
+    "lang": "en",
+    "text": "mannequin"
+  },
+  {
+    "id": "en-teddy-bear",
+    "lang": "en",
+    "text": "teddy bear"
+  },
+  {
+    "id": "en-yo-yo",
+    "lang": "en",
+    "text": "yo-yo"
+  },
+  {
+    "id": "en-kite",
+    "lang": "en",
+    "text": "kite"
+  },
+  {
+    "id": "en-jigsaw",
+    "lang": "en",
+    "text": "jigsaw"
+  },
+  {
+    "id": "en-chess",
+    "lang": "en",
+    "text": "chess"
+  },
+  {
+    "id": "en-hide-and-seek",
+    "lang": "en",
+    "text": "hide-and-seek"
+  },
+  {
+    "id": "en-tug-of-war",
+    "lang": "en",
+    "text": "tug of war"
+  },
+  {
+    "id": "en-pillow-fight",
+    "lang": "en",
+    "text": "pillow fight"
+  },
+  {
+    "id": "en-arm-wrestling",
+    "lang": "en",
+    "text": "arm wrestling"
+  },
+  {
+    "id": "en-musical-chairs",
+    "lang": "en",
+    "text": "musical chairs"
+  },
+  {
+    "id": "en-limbo-dance",
+    "lang": "en",
+    "text": "limbo dance"
+  },
+  {
+    "id": "en-juggling",
+    "lang": "en",
+    "text": "juggling"
+  },
+  {
+    "id": "en-hula-hoop",
+    "lang": "en",
+    "text": "hula hoop"
+  },
+  {
+    "id": "en-skipping-rope",
+    "lang": "en",
+    "text": "skipping rope"
+  },
+  {
+    "id": "en-leapfrog",
+    "lang": "en",
+    "text": "leapfrog"
+  },
+  {
+    "id": "en-tango",
+    "lang": "en",
+    "text": "tango"
+  },
+  {
+    "id": "en-waltz",
+    "lang": "en",
+    "text": "waltz"
+  },
+  {
+    "id": "en-breakdance",
+    "lang": "en",
+    "text": "breakdance"
+  },
+  {
+    "id": "en-yoga",
+    "lang": "en",
+    "text": "yoga"
+  },
+  {
+    "id": "en-karate",
+    "lang": "en",
+    "text": "karate"
+  },
+  {
+    "id": "en-bungee-jump",
+    "lang": "en",
+    "text": "bungee jump"
+  },
+  {
+    "id": "en-parachute",
+    "lang": "en",
+    "text": "parachute"
+  },
+  {
+    "id": "en-diving",
+    "lang": "en",
+    "text": "diving"
+  },
+  {
+    "id": "en-sprint",
+    "lang": "en",
+    "text": "sprint"
+  },
+  {
+    "id": "en-bull-riding",
+    "lang": "en",
+    "text": "bull riding"
+  },
+  {
+    "id": "en-toothache",
+    "lang": "en",
+    "text": "toothache"
+  },
+  {
+    "id": "en-sunburn",
+    "lang": "en",
+    "text": "sunburn"
+  },
+  {
+    "id": "en-mosquito-bite",
+    "lang": "en",
+    "text": "mosquito bite"
+  },
+  {
+    "id": "en-broken-leg",
+    "lang": "en",
+    "text": "broken leg"
+  },
+  {
+    "id": "en-fever",
+    "lang": "en",
+    "text": "fever"
+  },
+  {
+    "id": "en-itchy-back",
+    "lang": "en",
+    "text": "itchy back"
+  },
+  {
+    "id": "en-black-eye",
+    "lang": "en",
+    "text": "black eye"
+  },
+  {
+    "id": "en-fear-of-heights",
+    "lang": "en",
+    "text": "fear of heights"
+  },
+  {
+    "id": "en-jealousy",
+    "lang": "en",
+    "text": "jealousy"
+  },
+  {
+    "id": "en-bad-mood",
+    "lang": "en",
+    "text": "bad mood"
+  },
+  {
+    "id": "hr-prehladeni-gusar",
+    "lang": "hr",
+    "text": "prehlađeni gusar"
+  },
+  {
+    "id": "hr-pospani-lav",
+    "lang": "hr",
+    "text": "pospani lav"
+  },
+  {
+    "id": "hr-ljutiti-kuhar",
+    "lang": "hr",
+    "text": "ljutiti kuhar"
+  },
+  {
+    "id": "hr-robot-koji-plese",
+    "lang": "hr",
+    "text": "robot koji pleše"
+  },
+  {
+    "id": "hr-izgubljeni-turist",
+    "lang": "hr",
+    "text": "izgubljeni turist"
+  },
+  {
+    "id": "hr-krotitelj-zmija",
+    "lang": "hr",
+    "text": "krotitelj zmija"
+  },
+  {
+    "id": "hr-hodac-po-zici",
+    "lang": "hr",
+    "text": "hodač po žici"
+  },
+  {
+    "id": "hr-operna-pjevacica",
+    "lang": "hr",
+    "text": "operna pjevačica"
+  },
+  {
+    "id": "hr-vratar",
+    "lang": "hr",
+    "text": "vratar"
+  },
+  {
+    "id": "hr-zubar",
+    "lang": "hr",
+    "text": "zubar"
+  },
+  {
+    "id": "hr-madionicar",
+    "lang": "hr",
+    "text": "mađioničar"
+  },
+  {
+    "id": "hr-baka-na-romobilu",
+    "lang": "hr",
+    "text": "baka na romobilu"
+  },
+  {
+    "id": "hr-beba-koja-stuca",
+    "lang": "hr",
+    "text": "beba koja štuca"
+  },
+  {
+    "id": "hr-duh-u-zurbi",
+    "lang": "hr",
+    "text": "duh u žurbi"
+  },
+  {
+    "id": "hr-vitez-u-oklopu",
+    "lang": "hr",
+    "text": "vitez u oklopu"
+  },
+  {
+    "id": "hr-sirena",
+    "lang": "hr",
+    "text": "sirena"
+  },
+  {
+    "id": "hr-vampir-za-doruckom",
+    "lang": "hr",
+    "text": "vampir za doručkom"
+  },
+  {
+    "id": "hr-kauboj",
+    "lang": "hr",
+    "text": "kauboj"
+  },
+  {
+    "id": "hr-astronaut",
+    "lang": "hr",
+    "text": "astronaut"
+  },
+  {
+    "id": "hr-spasilac",
+    "lang": "hr",
+    "text": "spasilac"
+  },
+  {
+    "id": "hr-frizerka",
+    "lang": "hr",
+    "text": "frizerka"
+  },
+  {
+    "id": "hr-postar-i-pas",
+    "lang": "hr",
+    "text": "poštar i pas"
+  },
+  {
+    "id": "hr-vozac-tramvaja",
+    "lang": "hr",
+    "text": "vozač tramvaja"
+  },
+  {
+    "id": "hr-balerina",
+    "lang": "hr",
+    "text": "balerina"
+  },
+  {
+    "id": "hr-dizac-utega",
+    "lang": "hr",
+    "text": "dizač utega"
+  },
+  {
+    "id": "hr-sumo-hrvac",
+    "lang": "hr",
+    "text": "sumo hrvač"
+  },
+  {
+    "id": "hr-klaun",
+    "lang": "hr",
+    "text": "klaun"
+  },
+  {
+    "id": "hr-kralj-bez-krune",
+    "lang": "hr",
+    "text": "kralj bez krune"
+  },
+  {
+    "id": "hr-kraljica",
+    "lang": "hr",
+    "text": "kraljica"
+  },
+  {
+    "id": "hr-detektiv",
+    "lang": "hr",
+    "text": "detektiv"
+  },
+  {
+    "id": "hr-provalnik",
+    "lang": "hr",
+    "text": "provalnik"
+  },
+  {
+    "id": "hr-ribar",
+    "lang": "hr",
+    "text": "ribar"
+  },
+  {
+    "id": "hr-pcelar",
+    "lang": "hr",
+    "text": "pčelar"
+  },
+  {
+    "id": "hr-bubnjar",
+    "lang": "hr",
+    "text": "bubnjar"
+  },
+  {
+    "id": "hr-dirigent",
+    "lang": "hr",
+    "text": "dirigent"
+  },
+  {
+    "id": "hr-soboslikar-na-ljestvama",
+    "lang": "hr",
+    "text": "soboslikar na ljestvama"
+  },
+  {
+    "id": "hr-perac-prozora",
+    "lang": "hr",
+    "text": "perač prozora"
+  },
+  {
+    "id": "hr-konobar-s-deset-tanjura",
+    "lang": "hr",
+    "text": "konobar s deset tanjura"
+  },
+  {
+    "id": "hr-voditeljica-dnevnika",
+    "lang": "hr",
+    "text": "voditeljica Dnevnika"
+  },
+  {
+    "id": "hr-sudac",
+    "lang": "hr",
+    "text": "sudac"
+  },
+  {
+    "id": "hr-boksac",
+    "lang": "hr",
+    "text": "boksač"
+  },
+  {
+    "id": "hr-golfer",
+    "lang": "hr",
+    "text": "golfer"
+  },
+  {
+    "id": "hr-surfer",
+    "lang": "hr",
+    "text": "surfer"
+  },
+  {
+    "id": "hr-skijasica",
+    "lang": "hr",
+    "text": "skijašica"
+  },
+  {
+    "id": "hr-klizacica",
+    "lang": "hr",
+    "text": "klizačica"
+  },
+  {
+    "id": "hr-strijelac",
+    "lang": "hr",
+    "text": "strijelac"
+  },
+  {
+    "id": "hr-macevalac",
+    "lang": "hr",
+    "text": "mačevalac"
+  },
+  {
+    "id": "hr-veslac",
+    "lang": "hr",
+    "text": "veslač"
+  },
+  {
+    "id": "hr-maratonac",
+    "lang": "hr",
+    "text": "maratonac"
+  },
+  {
+    "id": "hr-tenisac",
+    "lang": "hr",
+    "text": "tenisač"
+  },
+  {
+    "id": "hr-pingvin",
+    "lang": "hr",
+    "text": "pingvin"
+  },
+  {
+    "id": "hr-klokan",
+    "lang": "hr",
+    "text": "klokan"
+  },
+  {
+    "id": "hr-slon",
+    "lang": "hr",
+    "text": "slon"
+  },
+  {
+    "id": "hr-zirafa",
+    "lang": "hr",
+    "text": "žirafa"
+  },
+  {
+    "id": "hr-krokodil",
+    "lang": "hr",
+    "text": "krokodil"
+  },
+  {
+    "id": "hr-hobotnica",
+    "lang": "hr",
+    "text": "hobotnica"
+  },
+  {
+    "id": "hr-rak",
+    "lang": "hr",
+    "text": "rak"
+  },
+  {
+    "id": "hr-plamenac",
+    "lang": "hr",
+    "text": "plamenac"
+  },
+  {
+    "id": "hr-gorila",
+    "lang": "hr",
+    "text": "gorila"
+  },
+  {
+    "id": "hr-jez",
+    "lang": "hr",
+    "text": "jež"
+  },
+  {
+    "id": "hr-macka-na-vrucem-krovu",
+    "lang": "hr",
+    "text": "mačka na vrućem krovu"
+  },
+  {
+    "id": "hr-pas-lovi-svoj-rep",
+    "lang": "hr",
+    "text": "pas lovi svoj rep"
+  },
+  {
+    "id": "hr-zaba",
+    "lang": "hr",
+    "text": "žaba"
+  },
+  {
+    "id": "hr-pijetao",
+    "lang": "hr",
+    "text": "pijetao"
+  },
+  {
+    "id": "hr-konj",
+    "lang": "hr",
+    "text": "konj"
+  },
+  {
+    "id": "hr-muznja-krave",
+    "lang": "hr",
+    "text": "mužnja krave"
+  },
+  {
+    "id": "hr-sismis",
+    "lang": "hr",
+    "text": "šišmiš"
+  },
+  {
+    "id": "hr-sova",
+    "lang": "hr",
+    "text": "sova"
+  },
+  {
+    "id": "hr-labud",
+    "lang": "hr",
+    "text": "labud"
+  },
+  {
+    "id": "hr-djetlic",
+    "lang": "hr",
+    "text": "djetlić"
+  },
+  {
+    "id": "hr-puz",
+    "lang": "hr",
+    "text": "puž"
+  },
+  {
+    "id": "hr-pauk-u-kadi",
+    "lang": "hr",
+    "text": "pauk u kadi"
+  },
+  {
+    "id": "hr-komarac-nocu",
+    "lang": "hr",
+    "text": "komarac noću"
+  },
+  {
+    "id": "hr-leptir",
+    "lang": "hr",
+    "text": "leptir"
+  },
+  {
+    "id": "hr-pcela",
+    "lang": "hr",
+    "text": "pčela"
+  },
+  {
+    "id": "hr-deva",
+    "lang": "hr",
+    "text": "deva"
+  },
+  {
+    "id": "hr-polarni-medvjed",
+    "lang": "hr",
+    "text": "polarni medvjed"
+  },
+  {
+    "id": "hr-papiga-koja-psuje",
+    "lang": "hr",
+    "text": "papiga koja psuje"
+  },
+  {
+    "id": "hr-zlatna-ribica",
+    "lang": "hr",
+    "text": "zlatna ribica"
+  },
+  {
+    "id": "hr-vjeverica",
+    "lang": "hr",
+    "text": "vjeverica"
+  },
+  {
+    "id": "hr-dinosaur",
+    "lang": "hr",
+    "text": "dinosaur"
+  },
+  {
+    "id": "hr-zmaj",
+    "lang": "hr",
+    "text": "zmaj"
+  },
+  {
+    "id": "hr-jednorog",
+    "lang": "hr",
+    "text": "jednorog"
+  },
+  {
+    "id": "hr-snjezni-covjek",
+    "lang": "hr",
+    "text": "snježni čovjek"
+  },
+  {
+    "id": "hr-mumija",
+    "lang": "hr",
+    "text": "mumija"
+  },
+  {
+    "id": "hr-vukodlak",
+    "lang": "hr",
+    "text": "vukodlak"
+  },
+  {
+    "id": "hr-izvanzemaljac",
+    "lang": "hr",
+    "text": "izvanzemaljac"
+  },
+  {
+    "id": "hr-div",
+    "lang": "hr",
+    "text": "div"
+  },
+  {
+    "id": "hr-vjestica-na-metli",
+    "lang": "hr",
+    "text": "vještica na metli"
+  },
+  {
+    "id": "hr-duh-iz-boce",
+    "lang": "hr",
+    "text": "duh iz boce"
+  },
+  {
+    "id": "hr-sveti-nikola",
+    "lang": "hr",
+    "text": "Sveti Nikola"
+  },
+  {
+    "id": "hr-uskrsnji-zec",
+    "lang": "hr",
+    "text": "uskršnji zec"
+  },
+  {
+    "id": "hr-zubic-vila",
+    "lang": "hr",
+    "text": "zubić vila"
+  },
+  {
+    "id": "hr-robin-hood",
+    "lang": "hr",
+    "text": "Robin Hood"
+  },
+  {
+    "id": "hr-pepeljuga",
+    "lang": "hr",
+    "text": "Pepeljuga"
+  },
+  {
+    "id": "hr-snjeguljica",
+    "lang": "hr",
+    "text": "Snjeguljica"
+  },
+  {
+    "id": "hr-crvenkapica",
+    "lang": "hr",
+    "text": "Crvenkapica"
+  },
+  {
+    "id": "hr-pinokio",
+    "lang": "hr",
+    "text": "Pinokio"
+  },
+  {
+    "id": "hr-drakula",
+    "lang": "hr",
+    "text": "Drakula"
+  },
+  {
+    "id": "hr-sherlock-holmes",
+    "lang": "hr",
+    "text": "Sherlock Holmes"
+  },
+  {
+    "id": "hr-kleopatra",
+    "lang": "hr",
+    "text": "Kleopatra"
+  },
+  {
+    "id": "hr-napoleon",
+    "lang": "hr",
+    "text": "Napoleon"
+  },
+  {
+    "id": "hr-nikola-tesla",
+    "lang": "hr",
+    "text": "Nikola Tesla"
+  },
+  {
+    "id": "hr-mozart",
+    "lang": "hr",
+    "text": "Mozart"
+  },
+  {
+    "id": "hr-leonardo-da-vinci",
+    "lang": "hr",
+    "text": "Leonardo da Vinci"
+  },
+  {
+    "id": "hr-kolumbo",
+    "lang": "hr",
+    "text": "Kolumbo"
+  },
+  {
+    "id": "hr-julije-cezar",
+    "lang": "hr",
+    "text": "Julije Cezar"
+  },
+  {
+    "id": "hr-shakespeare",
+    "lang": "hr",
+    "text": "Shakespeare"
+  },
+  {
+    "id": "hr-heraklo",
+    "lang": "hr",
+    "text": "Heraklo"
+  },
+  {
+    "id": "hr-ivana-orleanska",
+    "lang": "hr",
+    "text": "Ivana Orleanska"
+  },
+  {
+    "id": "hr-pranje-zuba",
+    "lang": "hr",
+    "text": "pranje zuba"
+  },
+  {
+    "id": "hr-glacanje-kosulje",
+    "lang": "hr",
+    "text": "glačanje košulje"
+  },
+  {
+    "id": "hr-udijevanje-konca",
+    "lang": "hr",
+    "text": "udijevanje konca"
+  },
+  {
+    "id": "hr-kupanje-psa",
+    "lang": "hr",
+    "text": "kupanje psa"
+  },
+  {
+    "id": "hr-mijenjanje-pelena",
+    "lang": "hr",
+    "text": "mijenjanje pelena"
+  },
+  {
+    "id": "hr-vjesanje-rublja",
+    "lang": "hr",
+    "text": "vješanje rublja"
+  },
+  {
+    "id": "hr-kosnja-trave",
+    "lang": "hr",
+    "text": "košnja trave"
+  },
+  {
+    "id": "hr-guljenje-luka",
+    "lang": "hr",
+    "text": "guljenje luka"
+  },
+  {
+    "id": "hr-pecenje-jaja",
+    "lang": "hr",
+    "text": "pečenje jaja"
+  },
+  {
+    "id": "hr-okretanje-palacinke",
+    "lang": "hr",
+    "text": "okretanje palačinke"
+  },
+  {
+    "id": "hr-jedenje-spageta",
+    "lang": "hr",
+    "text": "jedenje špageta"
+  },
+  {
+    "id": "hr-otvaranje-staklenke",
+    "lang": "hr",
+    "text": "otvaranje staklenke"
+  },
+  {
+    "id": "hr-napuhavanje-balona",
+    "lang": "hr",
+    "text": "napuhavanje balona"
+  },
+  {
+    "id": "hr-vezanje-vezica",
+    "lang": "hr",
+    "text": "vezanje vezica"
+  },
+  {
+    "id": "hr-navlacenje-hulahopki",
+    "lang": "hr",
+    "text": "navlačenje hulahopki"
+  },
+  {
+    "id": "hr-trazenje-naocala",
+    "lang": "hr",
+    "text": "traženje naočala"
+  },
+  {
+    "id": "hr-izgubljeni-kljucevi",
+    "lang": "hr",
+    "text": "izgubljeni ključevi"
+  },
+  {
+    "id": "hr-autobus-koji-je-pobjegao",
+    "lang": "hr",
+    "text": "autobus koji je pobjegao"
+  },
+  {
+    "id": "hr-bocno-parkiranje",
+    "lang": "hr",
+    "text": "bočno parkiranje"
+  },
+  {
+    "id": "hr-sat-voznje",
+    "lang": "hr",
+    "text": "sat vožnje"
+  },
+  {
+    "id": "hr-muznja-koze",
+    "lang": "hr",
+    "text": "mužnja koze"
+  },
+  {
+    "id": "hr-cijepanje-drva",
+    "lang": "hr",
+    "text": "cijepanje drva"
+  },
+  {
+    "id": "hr-postavljanje-satora",
+    "lang": "hr",
+    "text": "postavljanje šatora"
+  },
+  {
+    "id": "hr-veslanje-u-kanuu",
+    "lang": "hr",
+    "text": "veslanje u kanuu"
+  },
+  {
+    "id": "hr-jahanje-deve",
+    "lang": "hr",
+    "text": "jahanje deve"
+  },
+  {
+    "id": "hr-penjanje-na-stablo",
+    "lang": "hr",
+    "text": "penjanje na stablo"
+  },
+  {
+    "id": "hr-berba-maslina",
+    "lang": "hr",
+    "text": "berba maslina"
+  },
+  {
+    "id": "hr-pecanje-na-ledu",
+    "lang": "hr",
+    "text": "pecanje na ledu"
+  },
+  {
+    "id": "hr-lov-na-leptire",
+    "lang": "hr",
+    "text": "lov na leptire"
+  },
+  {
+    "id": "hr-hodanje-po-jajima",
+    "lang": "hr",
+    "text": "hodanje po jajima"
+  },
+  {
+    "id": "hr-selfi",
+    "lang": "hr",
+    "text": "selfi"
+  },
+  {
+    "id": "hr-pjevanje-pod-tusem",
+    "lang": "hr",
+    "text": "pjevanje pod tušem"
+  },
+  {
+    "id": "hr-hrkanje",
+    "lang": "hr",
+    "text": "hrkanje"
+  },
+  {
+    "id": "hr-mjesecarenje",
+    "lang": "hr",
+    "text": "mjesečarenje"
+  },
+  {
+    "id": "hr-kihanje",
+    "lang": "hr",
+    "text": "kihanje"
+  },
+  {
+    "id": "hr-stucanje",
+    "lang": "hr",
+    "text": "štucanje"
+  },
+  {
+    "id": "hr-kockica-pod-bosom-nogom",
+    "lang": "hr",
+    "text": "kockica pod bosom nogom"
+  },
+  {
+    "id": "hr-kora-od-banane",
+    "lang": "hr",
+    "text": "kora od banane"
+  },
+  {
+    "id": "hr-cekic-po-prstu",
+    "lang": "hr",
+    "text": "čekić po prstu"
+  },
+  {
+    "id": "hr-ledeni-mozak",
+    "lang": "hr",
+    "text": "ledeni mozak"
+  },
+  {
+    "id": "hr-prvi-poljubac",
+    "lang": "hr",
+    "text": "prvi poljubac"
+  },
+  {
+    "id": "hr-prosidba",
+    "lang": "hr",
+    "text": "prosidba"
+  },
+  {
+    "id": "hr-rodendanska-zabava",
+    "lang": "hr",
+    "text": "rođendanska zabava"
+  },
+  {
+    "id": "hr-skolska-fotografija",
+    "lang": "hr",
+    "text": "školska fotografija"
+  },
+  {
+    "id": "hr-razgovor-za-posao",
+    "lang": "hr",
+    "text": "razgovor za posao"
+  },
+  {
+    "id": "hr-matura",
+    "lang": "hr",
+    "text": "matura"
+  },
+  {
+    "id": "hr-vozacki-ispit",
+    "lang": "hr",
+    "text": "vozački ispit"
+  },
+  {
+    "id": "hr-spoj-na-slijepo",
+    "lang": "hr",
+    "text": "spoj na slijepo"
+  },
+  {
+    "id": "hr-obiteljska-svada",
+    "lang": "hr",
+    "text": "obiteljska svađa"
+  },
+  {
+    "id": "hr-zabava-iznenadenja",
+    "lang": "hr",
+    "text": "zabava iznenađenja"
+  },
+  {
+    "id": "hr-guzva-na-autocesti",
+    "lang": "hr",
+    "text": "gužva na autocesti"
+  },
+  {
+    "id": "hr-potres",
+    "lang": "hr",
+    "text": "potres"
+  },
+  {
+    "id": "hr-grmljavina",
+    "lang": "hr",
+    "text": "grmljavina"
+  },
+  {
+    "id": "hr-poplava",
+    "lang": "hr",
+    "text": "poplava"
+  },
+  {
+    "id": "hr-pomrcina-sunca",
+    "lang": "hr",
+    "text": "pomrčina Sunca"
+  },
+  {
+    "id": "hr-lavina",
+    "lang": "hr",
+    "text": "lavina"
+  },
+  {
+    "id": "hr-bura",
+    "lang": "hr",
+    "text": "bura"
+  },
+  {
+    "id": "hr-magla",
+    "lang": "hr",
+    "text": "magla"
+  },
+  {
+    "id": "hr-toplinski-val",
+    "lang": "hr",
+    "text": "toplinski val"
+  },
+  {
+    "id": "hr-prvi-snijeg",
+    "lang": "hr",
+    "text": "prvi snijeg"
+  },
+  {
+    "id": "hr-vlak-smrti",
+    "lang": "hr",
+    "text": "vlak smrti"
+  },
+  {
+    "id": "hr-vrtuljak",
+    "lang": "hr",
+    "text": "vrtuljak"
+  },
+  {
+    "id": "hr-autici-na-sudaranje",
+    "lang": "hr",
+    "text": "autići na sudaranje"
+  },
+  {
+    "id": "hr-trampolin",
+    "lang": "hr",
+    "text": "trampolin"
+  },
+  {
+    "id": "hr-klackalica",
+    "lang": "hr",
+    "text": "klackalica"
+  },
+  {
+    "id": "hr-ljuljacka",
+    "lang": "hr",
+    "text": "ljuljačka"
+  },
+  {
+    "id": "hr-tobogan",
+    "lang": "hr",
+    "text": "tobogan"
+  },
+  {
+    "id": "hr-kuca-strave",
+    "lang": "hr",
+    "text": "kuća strave"
+  },
+  {
+    "id": "hr-cirkus",
+    "lang": "hr",
+    "text": "cirkus"
+  },
+  {
+    "id": "hr-lutkarsko-kazaliste",
+    "lang": "hr",
+    "text": "lutkarsko kazalište"
+  },
+  {
+    "id": "hr-perilica-rublja",
+    "lang": "hr",
+    "text": "perilica rublja"
+  },
+  {
+    "id": "hr-usisavac",
+    "lang": "hr",
+    "text": "usisavač"
+  },
+  {
+    "id": "hr-budilica",
+    "lang": "hr",
+    "text": "budilica"
+  },
+  {
+    "id": "hr-toster",
+    "lang": "hr",
+    "text": "toster"
+  },
+  {
+    "id": "hr-susilo-za-kosu",
+    "lang": "hr",
+    "text": "sušilo za kosu"
+  },
+  {
+    "id": "hr-aparat-za-kavu",
+    "lang": "hr",
+    "text": "aparat za kavu"
+  },
+  {
+    "id": "hr-lift",
+    "lang": "hr",
+    "text": "lift"
+  },
+  {
+    "id": "hr-pokretne-stube",
+    "lang": "hr",
+    "text": "pokretne stube"
+  },
+  {
+    "id": "hr-okretna-vrata",
+    "lang": "hr",
+    "text": "okretna vrata"
+  },
+  {
+    "id": "hr-semafor",
+    "lang": "hr",
+    "text": "semafor"
+  },
+  {
+    "id": "hr-helikopter",
+    "lang": "hr",
+    "text": "helikopter"
+  },
+  {
+    "id": "hr-podmornica",
+    "lang": "hr",
+    "text": "podmornica"
+  },
+  {
+    "id": "hr-raketa",
+    "lang": "hr",
+    "text": "raketa"
+  },
+  {
+    "id": "hr-vatrogasno-vozilo",
+    "lang": "hr",
+    "text": "vatrogasno vozilo"
+  },
+  {
+    "id": "hr-traktor",
+    "lang": "hr",
+    "text": "traktor"
+  },
+  {
+    "id": "hr-parna-lokomotiva",
+    "lang": "hr",
+    "text": "parna lokomotiva"
+  },
+  {
+    "id": "hr-balon-na-topli-zrak",
+    "lang": "hr",
+    "text": "balon na topli zrak"
+  },
+  {
+    "id": "hr-bicikl-za-dvoje",
+    "lang": "hr",
+    "text": "bicikl za dvoje"
+  },
+  {
+    "id": "hr-skejt",
+    "lang": "hr",
+    "text": "skejt"
+  },
+  {
+    "id": "hr-tacke",
+    "lang": "hr",
+    "text": "tačke"
+  },
+  {
+    "id": "hr-kisobran-na-buri",
+    "lang": "hr",
+    "text": "kišobran na buri"
+  },
+  {
+    "id": "hr-razbijeno-ogledalo",
+    "lang": "hr",
+    "text": "razbijeno ogledalo"
+  },
+  {
+    "id": "hr-karta-s-blagom",
+    "lang": "hr",
+    "text": "karta s blagom"
+  },
+  {
+    "id": "hr-poruka-u-boci",
+    "lang": "hr",
+    "text": "poruka u boci"
+  },
+  {
+    "id": "hr-carobni-stapic",
+    "lang": "hr",
+    "text": "čarobni štapić"
+  },
+  {
+    "id": "hr-kristalna-kugla",
+    "lang": "hr",
+    "text": "kristalna kugla"
+  },
+  {
+    "id": "hr-leteci-tepih",
+    "lang": "hr",
+    "text": "leteći tepih"
+  },
+  {
+    "id": "hr-vremeplov",
+    "lang": "hr",
+    "text": "vremeplov"
+  },
+  {
+    "id": "hr-nevidljivi-covjek",
+    "lang": "hr",
+    "text": "nevidljivi čovjek"
+  },
+  {
+    "id": "hr-tajna-vrata",
+    "lang": "hr",
+    "text": "tajna vrata"
+  },
+  {
+    "id": "hr-gajde",
+    "lang": "hr",
+    "text": "gajde"
+  },
+  {
+    "id": "hr-violina",
+    "lang": "hr",
+    "text": "violina"
+  },
+  {
+    "id": "hr-truba",
+    "lang": "hr",
+    "text": "truba"
+  },
+  {
+    "id": "hr-glasovir",
+    "lang": "hr",
+    "text": "glasovir"
+  },
+  {
+    "id": "hr-harfa",
+    "lang": "hr",
+    "text": "harfa"
+  },
+  {
+    "id": "hr-harmonika",
+    "lang": "hr",
+    "text": "harmonika"
+  },
+  {
+    "id": "hr-tamburica",
+    "lang": "hr",
+    "text": "tamburica"
+  },
+  {
+    "id": "hr-elektricna-gitara",
+    "lang": "hr",
+    "text": "električna gitara"
+  },
+  {
+    "id": "hr-mikrofon",
+    "lang": "hr",
+    "text": "mikrofon"
+  },
+  {
+    "id": "hr-slusalice",
+    "lang": "hr",
+    "text": "slušalice"
+  },
+  {
+    "id": "hr-zvakaca-guma",
+    "lang": "hr",
+    "text": "žvakaća guma"
+  },
+  {
+    "id": "hr-secerna-vuna",
+    "lang": "hr",
+    "text": "šećerna vuna"
+  },
+  {
+    "id": "hr-sladoled",
+    "lang": "hr",
+    "text": "sladoled"
+  },
+  {
+    "id": "hr-lubenica",
+    "lang": "hr",
+    "text": "lubenica"
+  },
+  {
+    "id": "hr-kokos",
+    "lang": "hr",
+    "text": "kokos"
+  },
+  {
+    "id": "hr-ananas",
+    "lang": "hr",
+    "text": "ananas"
+  },
+  {
+    "id": "hr-ljuta-papricica",
+    "lang": "hr",
+    "text": "ljuta papričica"
+  },
+  {
+    "id": "hr-sarma",
+    "lang": "hr",
+    "text": "sarma"
+  },
+  {
+    "id": "hr-cevapi",
+    "lang": "hr",
+    "text": "ćevapi"
+  },
+  {
+    "id": "hr-rodendanska-torta",
+    "lang": "hr",
+    "text": "rođendanska torta"
+  },
+  {
+    "id": "hr-kokice",
+    "lang": "hr",
+    "text": "kokice"
+  },
+  {
+    "id": "hr-dlaka-u-juhi",
+    "lang": "hr",
+    "text": "dlaka u juhi"
+  },
+  {
+    "id": "hr-sir-s-rupama",
+    "lang": "hr",
+    "text": "sir s rupama"
+  },
+  {
+    "id": "hr-lizalica",
+    "lang": "hr",
+    "text": "lizalica"
+  },
+  {
+    "id": "hr-palacinka",
+    "lang": "hr",
+    "text": "palačinka"
+  },
+  {
+    "id": "hr-pizza",
+    "lang": "hr",
+    "text": "pizza"
+  },
+  {
+    "id": "hr-fritule",
+    "lang": "hr",
+    "text": "fritule"
+  },
+  {
+    "id": "hr-kuhano-jaje",
+    "lang": "hr",
+    "text": "kuhano jaje"
+  },
+  {
+    "id": "hr-burek",
+    "lang": "hr",
+    "text": "burek"
+  },
+  {
+    "id": "hr-cesnjak",
+    "lang": "hr",
+    "text": "češnjak"
+  },
+  {
+    "id": "hr-eiffelov-toranj",
+    "lang": "hr",
+    "text": "Eiffelov toranj"
+  },
+  {
+    "id": "hr-kip-slobode",
+    "lang": "hr",
+    "text": "Kip slobode"
+  },
+  {
+    "id": "hr-piramida",
+    "lang": "hr",
+    "text": "piramida"
+  },
+  {
+    "id": "hr-kineski-zid",
+    "lang": "hr",
+    "text": "Kineski zid"
+  },
+  {
+    "id": "hr-kosi-toranj-u-pisi",
+    "lang": "hr",
+    "text": "Kosi toranj u Pisi"
+  },
+  {
+    "id": "hr-pulska-arena",
+    "lang": "hr",
+    "text": "pulska Arena"
+  },
+  {
+    "id": "hr-vulkan",
+    "lang": "hr",
+    "text": "vulkan"
+  },
+  {
+    "id": "hr-pusti-otok",
+    "lang": "hr",
+    "text": "pusti otok"
+  },
+  {
+    "id": "hr-sjeverni-pol",
+    "lang": "hr",
+    "text": "Sjeverni pol"
+  },
+  {
+    "id": "hr-dzungla",
+    "lang": "hr",
+    "text": "džungla"
+  },
+  {
+    "id": "hr-plaza",
+    "lang": "hr",
+    "text": "plaža"
+  },
+  {
+    "id": "hr-spilja",
+    "lang": "hr",
+    "text": "špilja"
+  },
+  {
+    "id": "hr-plitvicka-jezera",
+    "lang": "hr",
+    "text": "Plitvička jezera"
+  },
+  {
+    "id": "hr-svjetionik",
+    "lang": "hr",
+    "text": "svjetionik"
+  },
+  {
+    "id": "hr-dvorac",
+    "lang": "hr",
+    "text": "dvorac"
+  },
+  {
+    "id": "hr-knjiznica",
+    "lang": "hr",
+    "text": "knjižnica"
+  },
+  {
+    "id": "hr-bolnica",
+    "lang": "hr",
+    "text": "bolnica"
+  },
+  {
+    "id": "hr-zatvor",
+    "lang": "hr",
+    "text": "zatvor"
+  },
+  {
+    "id": "hr-zracna-luka",
+    "lang": "hr",
+    "text": "zračna luka"
+  },
+  {
+    "id": "hr-zooloski-vrt",
+    "lang": "hr",
+    "text": "zoološki vrt"
+  },
+  {
+    "id": "hr-supermarket",
+    "lang": "hr",
+    "text": "supermarket"
+  },
+  {
+    "id": "hr-brijac",
+    "lang": "hr",
+    "text": "brijač"
+  },
+  {
+    "id": "hr-teretana",
+    "lang": "hr",
+    "text": "teretana"
+  },
+  {
+    "id": "hr-sauna",
+    "lang": "hr",
+    "text": "sauna"
+  },
+  {
+    "id": "hr-kino",
+    "lang": "hr",
+    "text": "kino"
+  },
+  {
+    "id": "hr-disko",
+    "lang": "hr",
+    "text": "disko"
+  },
+  {
+    "id": "hr-groblje",
+    "lang": "hr",
+    "text": "groblje"
+  },
+  {
+    "id": "hr-seosko-imanje",
+    "lang": "hr",
+    "text": "seosko imanje"
+  },
+  {
+    "id": "hr-banka",
+    "lang": "hr",
+    "text": "banka"
+  },
+  {
+    "id": "hr-muzej",
+    "lang": "hr",
+    "text": "muzej"
+  },
+  {
+    "id": "hr-visoke-pete",
+    "lang": "hr",
+    "text": "visoke pete"
+  },
+  {
+    "id": "hr-perika",
+    "lang": "hr",
+    "text": "perika"
+  },
+  {
+    "id": "hr-umjetno-zubalo",
+    "lang": "hr",
+    "text": "umjetno zubalo"
+  },
+  {
+    "id": "hr-naocale",
+    "lang": "hr",
+    "text": "naočale"
+  },
+  {
+    "id": "hr-brkovi",
+    "lang": "hr",
+    "text": "brkovi"
+  },
+  {
+    "id": "hr-leptir-masna",
+    "lang": "hr",
+    "text": "leptir-mašna"
+  },
+  {
+    "id": "hr-narodna-nosnja",
+    "lang": "hr",
+    "text": "narodna nošnja"
+  },
+  {
+    "id": "hr-kupace-gace",
+    "lang": "hr",
+    "text": "kupaće gaće"
+  },
+  {
+    "id": "hr-sal",
+    "lang": "hr",
+    "text": "šal"
+  },
+  {
+    "id": "hr-mokre-carape",
+    "lang": "hr",
+    "text": "mokre čarape"
+  },
+  {
+    "id": "hr-snjegovic",
+    "lang": "hr",
+    "text": "snjegović"
+  },
+  {
+    "id": "hr-strasilo",
+    "lang": "hr",
+    "text": "strašilo"
+  },
+  {
+    "id": "hr-vrtni-patuljak",
+    "lang": "hr",
+    "text": "vrtni patuljak"
+  },
+  {
+    "id": "hr-kip",
+    "lang": "hr",
+    "text": "kip"
+  },
+  {
+    "id": "hr-lutka-iz-izloga",
+    "lang": "hr",
+    "text": "lutka iz izloga"
+  },
+  {
+    "id": "hr-plisani-medo",
+    "lang": "hr",
+    "text": "plišani medo"
+  },
+  {
+    "id": "hr-jo-jo",
+    "lang": "hr",
+    "text": "jo-jo"
+  },
+  {
+    "id": "hr-papirnati-zmaj",
+    "lang": "hr",
+    "text": "papirnati zmaj"
+  },
+  {
+    "id": "hr-slagalica",
+    "lang": "hr",
+    "text": "slagalica"
+  },
+  {
+    "id": "hr-sah",
+    "lang": "hr",
+    "text": "šah"
+  },
+  {
+    "id": "hr-skrivaca",
+    "lang": "hr",
+    "text": "skrivača"
+  },
+  {
+    "id": "hr-natezanje-uzeta",
+    "lang": "hr",
+    "text": "natezanje užeta"
+  },
+  {
+    "id": "hr-tucnjava-jastucima",
+    "lang": "hr",
+    "text": "tučnjava jastucima"
+  },
+  {
+    "id": "hr-obaranje-ruke",
+    "lang": "hr",
+    "text": "obaranje ruke"
+  },
+  {
+    "id": "hr-glazbene-stolice",
+    "lang": "hr",
+    "text": "glazbene stolice"
+  },
+  {
+    "id": "hr-limbo",
+    "lang": "hr",
+    "text": "limbo"
+  },
+  {
+    "id": "hr-zongliranje",
+    "lang": "hr",
+    "text": "žongliranje"
+  },
+  {
+    "id": "hr-hula-hop",
+    "lang": "hr",
+    "text": "hula-hop"
+  },
+  {
+    "id": "hr-preskakanje-uzeta",
+    "lang": "hr",
+    "text": "preskakanje užeta"
+  },
+  {
+    "id": "hr-skolica",
+    "lang": "hr",
+    "text": "školica"
+  },
+  {
+    "id": "hr-tango",
+    "lang": "hr",
+    "text": "tango"
+  },
+  {
+    "id": "hr-valcer",
+    "lang": "hr",
+    "text": "valcer"
+  },
+  {
+    "id": "hr-breakdance",
+    "lang": "hr",
+    "text": "breakdance"
+  },
+  {
+    "id": "hr-joga",
+    "lang": "hr",
+    "text": "joga"
+  },
+  {
+    "id": "hr-karate",
+    "lang": "hr",
+    "text": "karate"
+  },
+  {
+    "id": "hr-bungee",
+    "lang": "hr",
+    "text": "bungee"
+  },
+  {
+    "id": "hr-padobran",
+    "lang": "hr",
+    "text": "padobran"
+  },
+  {
+    "id": "hr-ronjenje",
+    "lang": "hr",
+    "text": "ronjenje"
+  },
+  {
+    "id": "hr-sprint",
+    "lang": "hr",
+    "text": "sprint"
+  },
+  {
+    "id": "hr-kolo",
+    "lang": "hr",
+    "text": "kolo"
+  },
+  {
+    "id": "hr-zubobolja",
+    "lang": "hr",
+    "text": "zubobolja"
+  },
+  {
+    "id": "hr-opekline-od-sunca",
+    "lang": "hr",
+    "text": "opekline od sunca"
+  },
+  {
+    "id": "hr-ubod-komarca",
+    "lang": "hr",
+    "text": "ubod komarca"
+  },
+  {
+    "id": "hr-slomljena-noga",
+    "lang": "hr",
+    "text": "slomljena noga"
+  },
+  {
+    "id": "hr-vrucica",
+    "lang": "hr",
+    "text": "vrućica"
+  },
+  {
+    "id": "hr-svrbez-na-ledima",
+    "lang": "hr",
+    "text": "svrbež na leđima"
+  },
+  {
+    "id": "hr-sljiva-ispod-oka",
+    "lang": "hr",
+    "text": "šljiva ispod oka"
+  },
+  {
+    "id": "hr-strah-od-visine",
+    "lang": "hr",
+    "text": "strah od visine"
+  },
+  {
+    "id": "hr-ljubomora",
+    "lang": "hr",
+    "text": "ljubomora"
+  },
+  {
+    "id": "hr-lose-raspolozenje",
+    "lang": "hr",
+    "text": "loše raspoloženje"
+  }
+]

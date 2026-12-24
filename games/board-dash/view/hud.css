@@ -1,0 +1,256 @@
+.hh-hud {
+  --night: #10262b;
+  --cream: #fff3d6;
+  position: absolute;
+  inset: 0;
+  color: var(--cream);
+}
+
+.hh-chips {
+  position: absolute;
+  left: 96px;
+  top: 54px;
+  display: flex;
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hh-chips li {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 72px;
+  padding: 0 18px 0 14px;
+  background: var(--night);
+  border-radius: 36px 12px 12px 36px;
+  border: 5px solid transparent;
+}
+
+.hh-chips li.lead {
+  background: var(--cream);
+  color: var(--night);
+}
+
+.hh-chips li.ready {
+  border-color: var(--c);
+}
+
+.hh-chips svg {
+  width: 46px;
+  height: 46px;
+}
+
+.hh-name {
+  max-width: 150px;
+  overflow: hidden;
+  font-size: 30px;
+  font-weight: 650;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.many .hh-name {
+  display: none;
+}
+
+.hh-chips i {
+  display: flex;
+  gap: 4px;
+  width: 58px;
+}
+
+.hh-chips i b {
+  width: 16px;
+  height: 26px;
+  background: #e9b44c;
+  border: 2px solid #7a4f12;
+  border-radius: 3px;
+}
+
+.hh-chips strong {
+  min-width: 58px;
+  font-size: 50px;
+  font-weight: 880;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.hh-chips em {
+  position: absolute;
+  left: 20px;
+  right: 6px;
+  top: 68px;
+  padding: 0 0 3px;
+  background: #e9b44c;
+  color: #2b1a05;
+  border-radius: 0 0 10px 10px;
+  font-size: 28px;
+  font-style: normal;
+  font-weight: 850;
+  text-align: center;
+  white-space: nowrap;
+  opacity: 0;
+  transform: translateY(-30px);
+}
+
+.hh-chips em.show {
+  opacity: 1;
+  transform: none;
+  transition:
+    opacity 0.15s,
+    transform 0.25s cubic-bezier(0.2, 1.6, 0.4, 1);
+}
+
+.hh-clock {
+  position: absolute;
+  right: 96px;
+  top: 54px;
+  min-width: 96px;
+  padding: 0 16px;
+  background: var(--night);
+  border-radius: 12px;
+  font-size: 60px;
+  font-weight: 880;
+  font-variant-numeric: tabular-nums;
+  line-height: 80px;
+  text-align: center;
+}
+
+.hh-clock.last {
+  background: #ff9d4a;
+  color: #2b1205;
+  font-size: 84px;
+  line-height: 96px;
+}
+
+.off {
+  opacity: 0;
+}
+
+.hh-tip {
+  position: absolute;
+  left: 50%;
+  bottom: 54px;
+  padding: 4px 24px 8px;
+  background: var(--night);
+  border-radius: 12px;
+  font-size: 34px;
+  font-weight: 760;
+  white-space: nowrap;
+  transform: translateX(-50%);
+}
+
+.hh-tag {
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: flex;
+  gap: 8px;
+  padding: 0 14px 2px;
+  background: var(--night);
+  border-radius: 12px;
+  font-size: 40px;
+  font-weight: 880;
+  line-height: 48px;
+}
+
+.hh-tag.open {
+  display: grid;
+  grid-auto-flow: row;
+  gap: 2px 6px;
+  padding: 4px 8px;
+  background: var(--cream);
+  color: var(--night);
+}
+
+.hh-tag.pair {
+  grid-template-columns: 1fr 1fr;
+}
+
+.hh-tag span {
+  display: grid;
+  justify-items: center;
+}
+
+.hh-tag svg {
+  width: 44px;
+  height: 44px;
+}
+
+.hh-tag strong {
+  font-size: 44px;
+  line-height: 46px;
+}
+
+.hh-call {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 150px;
+  text-align: center;
+  font-size: 140px;
+  font-weight: 900;
+  font-stretch: 118%;
+  line-height: 1;
+  color: var(--c);
+  -webkit-text-stroke: 22px var(--night);
+  paint-order: stroke fill;
+  opacity: 0;
+}
+
+.hh-call small {
+  display: block;
+  margin-top: 14px;
+  color: var(--cream);
+  font-size: 58px;
+  -webkit-text-stroke-width: 14px;
+}
+
+.hh-call.show {
+  opacity: 1;
+  animation: hh-call 0.35s cubic-bezier(0.2, 1.5, 0.4, 1);
+}
+
+@keyframes hh-call {
+  from {
+    transform: scale(0.4);
+  }
+}
+
+.hh-pop {
+  position: absolute;
+  width: 260px;
+  margin: -100px 0 0 -130px;
+  font-size: 52px;
+  font-weight: 900;
+  line-height: 60px;
+  text-align: center;
+  -webkit-text-stroke: 12px var(--ink);
+  paint-order: stroke fill;
+  opacity: 0;
+}
+
+.hh-pop.show {
+  animation: hh-pop 1.2s ease-out;
+}
+
+@keyframes hh-pop {
+  from {
+    opacity: 1;
+    transform: scale(0.3);
+  }
+  15% {
+    transform: scale(1.15);
+  }
+  70% {
+    opacity: 1;
+    transform: translateY(-36px);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-56px);
+  }
+}

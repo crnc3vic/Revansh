@@ -1,0 +1,378 @@
+.to {
+  --paper: #fbf3e0;
+  --night: #0a2028;
+  --glow: #ffd36b;
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  color: var(--paper);
+}
+
+.to p {
+  margin: 0;
+}
+
+.to-page {
+  position: absolute;
+  left: 610px;
+  top: 58px;
+  width: 700px;
+  height: 700px;
+}
+
+.to-notice {
+  position: absolute;
+  left: 640px;
+  top: 58px;
+  width: 640px;
+  height: 700px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 48px;
+  text-align: center;
+  font-size: 76px;
+  line-height: 1.08;
+  font-weight: 860;
+}
+
+.to-notice .low {
+  font-size: 46px;
+  color: var(--glow);
+}
+
+.to-notice:empty {
+  display: none;
+}
+
+/* Left: round and category */
+
+.to-round {
+  position: absolute;
+  left: 72px;
+  top: 60px;
+  width: 372px;
+  box-sizing: border-box;
+  padding: 6px 20px 10px;
+  background: var(--night);
+  font-size: 36px;
+  font-weight: 760;
+}
+
+.to-topic {
+  position: absolute;
+  left: 72px;
+  top: 142px;
+  width: 372px;
+  box-sizing: border-box;
+  padding: 20px;
+  background: var(--paper);
+  color: #1b2327;
+  font-size: 60px;
+  line-height: 1.04;
+  font-weight: 880;
+  overflow-wrap: anywhere;
+}
+
+.to-topic.word {
+  background: var(--glow);
+}
+
+.to-topic small {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 32px;
+  font-weight: 680;
+  color: #4b565b;
+}
+
+.to-topic.word small {
+  color: #1b2327;
+}
+
+.to-topic .lap {
+  margin: 18px 0 0;
+}
+
+.to-topic .middle {
+  font-size: 50px;
+}
+
+.to-topic .small {
+  font-size: 38px;
+}
+
+/* Right: clock and what happens */
+
+.to-clock {
+  position: absolute;
+  right: 72px;
+  top: 60px;
+  width: 170px;
+  text-align: center;
+  background: var(--paper);
+  color: #1b2327;
+  font-size: 104px;
+  line-height: 1.1;
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+}
+
+.to-clock:empty {
+  display: none;
+}
+
+.to-clock.late {
+  background: #d13c2e;
+  color: var(--paper);
+}
+
+.to-side {
+  position: absolute;
+  left: 1476px;
+  top: 210px;
+  width: 372px;
+  box-sizing: border-box;
+  padding: 20px;
+  background: var(--night);
+  font-size: 42px;
+  line-height: 1.12;
+  font-weight: 720;
+}
+
+.to-side:empty {
+  display: none;
+}
+
+[data-phase="reveal"] .to-side,
+[data-phase="count"] .to-side {
+  top: 60px;
+}
+
+.to-side b {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 58px;
+  line-height: 1.2;
+  font-weight: 900;
+}
+
+.to-side .long {
+  font-size: 42px;
+}
+
+.to-side .large {
+  font-size: 54px;
+  font-weight: 860;
+}
+
+.to-side small {
+  display: block;
+  font-size: 34px;
+  color: #cfe0dc;
+}
+
+.to-side * + small,
+.to-side b + .large {
+  margin-top: 20px;
+}
+
+/* The flock */
+
+.to-member {
+  position: absolute;
+  bottom: 36px;
+  height: 330px;
+}
+
+.to-sheep {
+  position: absolute;
+  left: 50%;
+  bottom: 62px;
+  width: min(250px, 112%);
+  transform: translateX(-50%);
+  overflow: visible;
+}
+
+.to-body {
+  transform-origin: 50% 100%;
+  animation: to-breathe 3.3s var(--wait) ease-in-out infinite;
+}
+
+.to-pupils {
+  animation: to-look 5.7s var(--wait) steps(1) infinite;
+}
+
+[data-phase="draw"] .to-pupils {
+  animation: none;
+  transform: translate(0, -5px);
+}
+
+.to-false,
+.to-tail,
+.wolf .to-honest,
+.wolf .to-cap {
+  display: none;
+}
+
+.wolf .to-false,
+.wolf .to-tail {
+  display: inline;
+}
+
+.wolf .to-eyes circle:not(.to-pupils *) {
+  fill: #ffe14d;
+}
+
+.wolf .to-tail {
+  transform-origin: 48px 122px;
+  animation: to-wag 0.3s ease-in-out infinite alternate;
+}
+
+.active .to-sheep {
+  filter: drop-shadow(0 0 22px var(--glow));
+}
+
+.to-plate {
+  position: absolute;
+  left: 6px;
+  right: 6px;
+  bottom: 0;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 0 14px;
+  background: var(--night);
+  font-size: 30px;
+}
+
+.to-plate span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 720;
+}
+
+.to-plate strong {
+  font-size: 38px;
+  font-weight: 880;
+}
+
+.done .to-plate {
+  background: var(--paper);
+  color: #1b2327;
+}
+
+.active .to-plate {
+  background: var(--glow);
+  color: #1b2327;
+}
+
+.to-votes {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 252px;
+  display: flex;
+  flex-wrap: wrap-reverse;
+  justify-content: center;
+  gap: 6px;
+}
+
+/* Seven and more: the name above the points, and all of it above the room code in the corner. */
+.many .to-member {
+  bottom: 56px;
+}
+
+.many .to-plate {
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0;
+  height: 80px;
+  line-height: 1.1;
+}
+
+.many .to-plate strong {
+  font-size: 32px;
+}
+
+.many .to-sheep {
+  bottom: 74px;
+}
+
+.many .to-votes {
+  bottom: 248px;
+}
+
+.to-votes svg {
+  width: 52px;
+  height: 52px;
+  animation: to-drop 0.25s ease-in both;
+}
+
+.to-gained {
+  position: absolute;
+  right: 4px;
+  bottom: 74px;
+  padding: 0 14px;
+  background: var(--glow);
+  color: #1b2327;
+  font-size: 56px;
+  line-height: 1.2;
+  font-weight: 900;
+}
+
+.to-gained:empty {
+  display: none;
+}
+
+.to.calm * {
+  animation: none !important;
+}
+
+@keyframes to-breathe {
+  50% {
+    transform: scale(1.012, 0.975);
+  }
+}
+
+@keyframes to-look {
+  0% {
+    transform: translate(0, 0);
+  }
+
+  30% {
+    transform: translate(-5px, 1px);
+  }
+
+  52% {
+    transform: translate(4px, 1px);
+  }
+
+  78% {
+    transform: translate(0, -4px);
+  }
+}
+
+@keyframes to-wag {
+  from {
+    transform: rotate(-9deg);
+  }
+
+  to {
+    transform: rotate(12deg);
+  }
+}
+
+@keyframes to-drop {
+  from {
+    opacity: 0;
+    transform: translateY(-70px) scale(1.5);
+  }
+}

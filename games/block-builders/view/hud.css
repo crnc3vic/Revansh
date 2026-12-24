@@ -1,0 +1,299 @@
+.fc-hud {
+  position: absolute;
+  inset: 0;
+  color: #1d2a30;
+  --cream: #fbf1da;
+  --blue: #1f5f8f;
+  --clay: #c04f2a;
+}
+
+.fc-board {
+  position: absolute;
+  left: 96px;
+  right: 96px;
+  bottom: 54px;
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  height: 84px;
+}
+
+.fc-day,
+.fc-clock {
+  display: grid;
+  place-items: center;
+  min-width: 190px;
+  padding: 0 24px;
+  background: var(--blue);
+  color: var(--cream);
+  font-size: 40px;
+  font-weight: 800;
+  border-radius: 10px;
+}
+
+.fc-clock {
+  background: var(--cream);
+  color: #1d2a30;
+  font-size: 66px;
+  font-weight: 880;
+  font-variant-numeric: tabular-nums;
+}
+
+.fc-clock.late {
+  background: var(--clay);
+  color: #fff8ec;
+  font-size: 80px;
+}
+
+.fc-clock.off {
+  opacity: 0;
+}
+
+.fc-homes {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 0 26px;
+  background: var(--cream);
+  border-radius: 10px;
+}
+
+.fc-row {
+  display: flex;
+  gap: 3px;
+}
+
+.fc-row i {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  color: #cdbf9f;
+}
+
+.fc-row i.on {
+  color: var(--clay);
+}
+
+.fc-row i.pop {
+  animation: fc-pop 0.5s cubic-bezier(0.2, 1.7, 0.4, 1);
+}
+
+.fc-row svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.fc-row b {
+  position: absolute;
+  left: 10px;
+  top: 16px;
+  width: 24px;
+  height: 24px;
+  color: #6f6248;
+}
+
+.fc-row i.on b {
+  color: #ffd34d;
+}
+
+.fc-need {
+  font-size: 30px;
+  white-space: nowrap;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.fc-warn {
+  position: absolute;
+  right: 96px;
+  top: 54px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 8px 22px;
+  background: #ffc93c;
+  border-radius: 10px;
+  font-size: 40px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  visibility: hidden;
+}
+
+.fc-warn.on {
+  visibility: visible;
+}
+
+.fc-warn svg {
+  width: 46px;
+  height: 46px;
+}
+
+.fc-say {
+  position: absolute;
+  left: 50%;
+  top: 54px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 12px 34px;
+  background: #1d2a30;
+  color: var(--cream);
+  border-radius: 12px;
+  font-size: 48px;
+  font-weight: 800;
+  white-space: nowrap;
+  transform: translateX(-50%);
+  visibility: hidden;
+}
+
+.fc-say.on {
+  visibility: visible;
+  animation: fc-rise 0.3s cubic-bezier(0.2, 1.4, 0.4, 1);
+}
+
+.fc-say svg {
+  width: 54px;
+  height: 54px;
+}
+
+.fc-say svg path[fill="#1d2a30"] {
+  fill: var(--cream);
+}
+
+.fc-card {
+  position: absolute;
+  left: 50%;
+  top: 420px;
+  min-width: 760px;
+  padding: 26px 70px 34px;
+  background: var(--cream);
+  border-top: 16px solid var(--blue);
+  border-radius: 12px;
+  text-align: center;
+  transform: translateX(-50%);
+  visibility: hidden;
+}
+
+.fc-card.on {
+  visibility: visible;
+  animation: fc-rise 0.35s cubic-bezier(0.2, 1.3, 0.4, 1);
+}
+
+.fc-card p {
+  margin: 0;
+  font-size: 42px;
+  font-weight: 700;
+  color: var(--clay);
+}
+
+.fc-card p.low {
+  color: #1d2a30;
+}
+
+.fc-card h2 {
+  margin: 0;
+  font-size: 112px;
+  font-weight: 900;
+  font-stretch: 115%;
+  line-height: 1.08;
+  white-space: nowrap;
+}
+
+.fc-plate {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 58px;
+  padding: 0 12px 0 0;
+  background: var(--cream);
+  border-radius: 9px;
+  box-shadow: 0 4px 0 rgb(29 42 48 / 0.55);
+  transform: translate(-50%, -100%);
+}
+
+.fc-plate > b {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 58px;
+  background: var(--blue);
+  color: var(--cream);
+  border-radius: 9px 0 0 9px;
+  font-size: 40px;
+  font-weight: 900;
+}
+
+.fc-needs {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+
+.fc-needs.pop {
+  animation: fc-pop 0.35s cubic-bezier(0.2, 1.7, 0.4, 1);
+}
+
+.fc-needs svg {
+  width: 44px;
+  height: 44px;
+}
+
+.fc-needs svg.have {
+  opacity: 0.22;
+}
+
+.fc-needs em {
+  font-size: 46px;
+  font-weight: 900;
+  font-style: normal;
+  color: var(--clay);
+}
+
+.fc-bar {
+  width: 96px;
+  height: 20px;
+  background: #cdbf9f;
+  border-radius: 5px;
+  overflow: hidden;
+  display: none;
+}
+
+.fc-plate.work .fc-bar {
+  display: block;
+}
+
+.fc-bar i {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: #1fa35c;
+  transform-origin: left;
+}
+
+.fc-plate.fire {
+  background: #ffc93c;
+}
+
+.fc-plate.fire > b {
+  background: var(--clay);
+}
+
+.fc-plate.done,
+.fc-plate.gone {
+  visibility: hidden;
+}
+
+@keyframes fc-pop {
+  from {
+    scale: 0.4;
+  }
+}
+
+@keyframes fc-rise {
+  from {
+    translate: 0 50px;
+    opacity: 0;
+  }
+}

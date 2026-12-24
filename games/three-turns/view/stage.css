@@ -1,0 +1,259 @@
+.tt {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  /* Nothing in here may lie over the results. */
+  isolation: isolate;
+  color: #fff6df;
+}
+
+.tt p,
+.tt h2,
+.tt ol {
+  margin: 0;
+  padding: 0;
+}
+
+.tt-stage {
+  position: absolute;
+  inset: 0;
+}
+
+.tt .beam {
+  opacity: 0.35;
+  transition: opacity 0.5s;
+}
+
+.tt[data-phase="play"] .beam,
+.tt[data-phase="ready"] .beam {
+  opacity: 1;
+}
+
+.tt-say {
+  position: absolute;
+  left: 340px;
+  right: 340px;
+  top: 178px;
+  text-align: center;
+  text-shadow: 0 3px 14px #1a0f30;
+}
+
+.tt-lead {
+  min-height: 46px;
+  font-size: 36px;
+  font-weight: 720;
+  color: #ffe0a0;
+}
+
+.tt-main {
+  font-size: 74px;
+  line-height: 1.08;
+  font-weight: 860;
+}
+
+.tt-main.long {
+  font-size: 60px;
+}
+
+.tt-clock {
+  position: absolute;
+  left: 380px;
+  top: 480px;
+  width: 260px;
+  text-align: center;
+  font-size: 170px;
+  line-height: 1;
+  font-weight: 880;
+  font-variant-numeric: tabular-nums;
+  text-shadow: 0 4px 18px #1a0f30;
+}
+
+.tt-clock.hurry {
+  color: #ff9c86;
+}
+
+.tt-pool {
+  position: absolute;
+  left: 810px;
+  top: 560px;
+  width: 300px;
+  height: 260px;
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+
+.tt-pool.show {
+  opacity: 1;
+}
+
+.tt-hat {
+  position: absolute;
+  inset: 0 0 30px;
+}
+
+.tt-pool p {
+  position: absolute;
+  left: 320px;
+  top: 40px;
+  display: flex;
+  flex-direction: column;
+  white-space: nowrap;
+  font-size: 34px;
+  font-weight: 740;
+  text-shadow: 0 3px 12px #1a0f30;
+}
+
+.tt-pool b {
+  font-size: 130px;
+  line-height: 0.95;
+  font-weight: 880;
+}
+
+.tt-last {
+  position: absolute;
+  left: 50%;
+  top: 412px;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 14px 32px 18px;
+  background: #fff6df;
+  color: #2b1f47;
+  border-bottom: 10px solid var(--team);
+  font-size: 48px;
+  line-height: 1.1;
+  font-weight: 820;
+  white-space: nowrap;
+  opacity: 0;
+}
+
+.tt-last.show {
+  opacity: 1;
+}
+
+.tt-last small {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 32px;
+  color: #b3202f;
+}
+
+.tt-last svg {
+  width: 36px;
+  height: 36px;
+}
+
+.tt-list {
+  position: absolute;
+  left: 460px;
+  right: 460px;
+  top: 420px;
+  list-style: none;
+  opacity: 0;
+}
+
+.tt-list.show {
+  opacity: 1;
+}
+
+.tt-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 16px;
+  padding: 14px 30px 18px;
+  background: #fff6df;
+  color: #2b1f47;
+  font-size: 48px;
+  line-height: 1.1;
+  font-weight: 820;
+}
+
+.tt-box {
+  position: absolute;
+  bottom: 40px;
+  width: 760px;
+  height: 218px;
+  box-sizing: border-box;
+  padding: 18px 28px;
+  background: #23163f;
+  border: 8px solid #6b3a1c;
+  border-radius: 26px;
+}
+
+.tt-box.side0 {
+  left: 60px;
+}
+
+.tt-box.side1 {
+  right: 60px;
+}
+
+.tt-box.on {
+  border-color: var(--team);
+}
+
+.tt-box h2 {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  font-size: 44px;
+  line-height: 1;
+  font-weight: 860;
+  color: var(--team);
+}
+
+.tt-box h2 b {
+  margin-left: auto;
+  font-size: 84px;
+  line-height: 0.9;
+  font-weight: 880;
+  color: #fff6df;
+}
+
+.tt-mask {
+  width: 58px;
+  height: 62px;
+}
+
+.tt-people {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px 20px;
+  margin-top: 12px;
+}
+
+.tt-people p {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  padding: 0 10px;
+  font-size: 30px;
+  line-height: 1.25;
+  font-weight: 720;
+}
+
+.tt-people span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tt-people svg {
+  width: 32px;
+  height: 32px;
+  flex: none;
+}
+
+.tt-people .star {
+  background: var(--team);
+  color: #241506;
+}
+
+.tt.still *,
+.tt.still {
+  transition: none;
+}

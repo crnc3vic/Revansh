@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The same colours as apps/web/src/shared/base.css. -->
+<resources>
+    <color name="ground">#2a0f3a</color>
+    <color name="ground_3">#522a6b</color>
+    <color name="paper">#fff1de</color>
+    <color name="ink">#1d0a29</color>
+    <color name="signal">#ff6b3d</color>
+    <color name="quiet">#ccb3dc</color>
+</resources>

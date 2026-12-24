@@ -1,0 +1,42 @@
+import { describe, expect, it } from "vitest";
+import { colorName, decimal, LANGS, plural, translations } from "./language.ts";
+
+describe("languages", () => {
+  it("counts in Croatian", () => {
+    const points = (n: number) => `${n} ${plural("hr", n, { one: "bod", few: "boda", other: "bodova" })}`;
+    expect([0, 1, 2, 4, 5, 11, 12, 21, 22, 25, 101, -1].map(points)).toEqual([
+      "0 bodova",
+      "1 bod",
+      "2 boda",
+      "4 boda",
+      "5 bodova",
+      "11 bodova",
+      "12 bodova",
+      "21 bod",
+      "22 boda",
+      "25 bodova",
+      "101 bod",
+      "-1 bod",
+    ]);
+  });
+
+  it("uses `other` where a language has no form of its own", () => {
+    expect(plural("en", 2, { one: "point", other: "points" })).toBe("points");
+    expect(plural("hr", 2, { one: "point", other: "points" })).toBe("points");
+  });
+
+  it("writes decimals the way the language does", () => {
+    expect([decimal("en", 1.25), decimal("hr", 1.25, 2)]).toEqual(["1.3", "1,25"]);
+  });
+
+  it("falls back to English", () => {
+    const texts = translations({ en: { hello: "Hello" } });
+    expect(texts.languages).toEqual(["en"]);
+    expect(texts.in("hr").hello).toBe("Hello");
+  });
+
+  it("names eight different colours in every language", () => {
+    for (const lang of LANGS)
+      expect(new Set(Array.from({ length: 8 }, (_, seat) => colorName(seat, lang))).size).toBe(8);
+  });
+});

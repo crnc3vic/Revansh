@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Revansh</string>
+    <string name="start_title">Connect this TV</string>
+    <string name="start_help">Start Revansh on a computer that uses the same network. It shows up here by itself.</string>
+    <string name="searching">Looking for Revansh on your network…</string>
+    <string name="opening">Opening %1$s…</string>
+    <string name="no_answer">No answer from %1$s</string>
+    <string name="no_game">No game page at %1$s</string>
+    <string name="bad_certificate">No valid certificate at %1$s</string>
+    <string name="stopped">The game stopped. Connect again to go on.</string>
+    <string name="too_old">This TV has web engine %1$s and Revansh needs 94. Update Android System WebView in the Play Store.</string>
+    <string name="not_an_address">That is not an address. Try one like 192.168.1.20</string>
+    <string name="connected">Connected to %1$s</string>
+    <string name="public_server">the public server %1$s</string>
+    <string name="play_on">Play on %1$s</string>
+    <string name="address_label">Or type its address, such as 192.168.1.20</string>
+    <string name="connect">Connect</string>
+    <string name="leave_title">Leave Revansh?</string>
+    <string name="leave_no">Keep playing</string>
+    <string name="leave_change">Change server</string>
+    <string name="leave_yes">Leave</string>
+</resources>

@@ -1,0 +1,659 @@
+.qd-hud {
+  --paper: #fff4dc;
+  --night: #131a33;
+  --chip: #ffb93a;
+  --red: #c93a32;
+  position: absolute;
+  inset: 0;
+  color: var(--paper);
+}
+
+.qd-top {
+  position: absolute;
+  left: 96px;
+  top: 54px;
+  display: flex;
+  gap: 18px;
+  font-size: 34px;
+  font-weight: 800;
+  font-stretch: 112%;
+}
+
+.qd-top span,
+.qd-top b {
+  padding: 6px 20px 8px;
+  background: var(--night);
+}
+
+.qd-top b {
+  background: var(--chip);
+  color: var(--night);
+}
+
+[data-phase="intro"] .qd-top,
+[data-phase="read"] .qd-top,
+[data-phase="vote"] .qd-top,
+[data-phase="result"] .qd-top {
+  display: none;
+}
+
+.qd-clock {
+  position: absolute;
+  right: 96px;
+  top: 54px;
+  width: 140px;
+  text-align: center;
+  background: var(--red);
+  font-size: 96px;
+  line-height: 1.05;
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+  opacity: 0;
+}
+
+.qd-clock.show {
+  opacity: 1;
+}
+
+.qd-bar {
+  position: absolute;
+  left: 96px;
+  right: 96px;
+  top: 912px;
+  height: 14px;
+  background: var(--chip);
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+}
+
+.qd-crowd {
+  position: absolute;
+  right: 96px;
+  top: 54px;
+  padding: 6px 20px 8px;
+  background: #522a6b;
+  font-size: 34px;
+  font-weight: 760;
+}
+
+.qd-crowd:empty,
+[data-phase="read"] .qd-crowd,
+[data-phase="vote"] .qd-crowd,
+[data-phase="result"] .qd-crowd,
+.qd-hud:has(.qd-clock.show) .qd-crowd {
+  display: none;
+}
+
+.qd-board {
+  position: absolute;
+  left: 270px;
+  width: 1380px;
+  top: 54px;
+  height: 148px;
+  display: none;
+  place-items: center;
+  padding: 0 40px 6px;
+  background: var(--night);
+  border-bottom: 8px solid var(--chip);
+  text-align: center;
+  font-size: 58px;
+  line-height: 1.08;
+  font-weight: 800;
+  text-wrap: balance;
+}
+
+.qd-board.long {
+  font-size: 50px;
+}
+
+[data-phase="read"] .qd-board,
+[data-phase="vote"] .qd-board,
+[data-phase="result"] .qd-board {
+  display: grid;
+}
+
+/* The prompt comes alone and large, then makes room for the answers. */
+[data-phase="read"] .qd-board {
+  animation: qd-prompt 1.8s cubic-bezier(0.5, 0, 0.2, 1);
+}
+
+.qd-call {
+  position: absolute;
+  left: 96px;
+  right: 96px;
+  top: 220px;
+  text-align: center;
+  font-size: 150px;
+  line-height: 1;
+  font-weight: 900;
+  font-stretch: 122%;
+  text-shadow: 0 8px 0 #0007;
+  animation: qd-drop 0.5s cubic-bezier(0.2, 1.3, 0.4, 1);
+}
+
+.qd-call.small {
+  font-size: 116px;
+}
+
+.qd-pays {
+  position: absolute;
+  left: 50%;
+  top: 400px;
+  translate: -50% 0;
+  padding: 10px 34px 14px;
+  background: var(--chip);
+  color: var(--night);
+  white-space: nowrap;
+  font-size: 56px;
+  font-weight: 850;
+}
+
+.qd-paper {
+  position: absolute;
+  left: calc(var(--x) - var(--w) / 2);
+  top: 286px;
+  width: var(--w);
+  height: 192px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 8px 26px 12px;
+  background: var(--paper);
+  color: var(--night);
+  text-align: center;
+  font-size: 62px;
+  line-height: 1.04;
+  font-weight: 840;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+  box-shadow: 0 10px 0 #0006;
+  opacity: 0;
+}
+
+.qd-paper.three.tiny {
+  padding: 8px 14px 12px;
+  font-stretch: 86%;
+}
+
+.qd-paper.small {
+  font-size: 48px;
+}
+
+.qd-paper.tiny,
+.qd-paper.many {
+  font-size: 38px;
+}
+
+.qd-paper.in {
+  opacity: 1;
+}
+
+[data-phase="read"] .qd-paper.in {
+  animation: qd-deal 0.35s cubic-bezier(0.2, 1.2, 0.4, 1);
+}
+
+.qd-paper .none {
+  color: #7b6a58;
+  font-style: italic;
+}
+
+.qd-paper i {
+  position: absolute;
+  right: 0;
+  bottom: -14px;
+  padding: 2px 14px 4px;
+  background: #6b4a3a;
+  color: var(--paper);
+  font-size: 28px;
+  font-style: normal;
+  font-weight: 700;
+  opacity: 0;
+}
+
+.named .qd-paper i {
+  opacity: 1;
+}
+
+/* Many sets of three lines: small cards in rows, each with a strip for the result below it. */
+.qd-paper.grid {
+  top: var(--y);
+  height: 148px;
+  padding: 12px 12px 4px;
+  font-size: var(--size);
+  font-stretch: 68%;
+  line-height: 1.12;
+  white-space: nowrap;
+}
+
+.qd-paper.grid i {
+  right: auto;
+  left: 0;
+  bottom: auto;
+  top: -18px;
+  font-size: 24px;
+  font-stretch: 84%;
+}
+
+.qd-vote {
+  position: absolute;
+  left: 50%;
+  top: 530px;
+  translate: -50% 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 14px 44px 20px;
+  background: var(--night);
+  white-space: nowrap;
+  font-size: 40px;
+}
+
+.qd-vote strong {
+  font-size: 60px;
+  font-weight: 880;
+  color: var(--chip);
+}
+
+.qd-info {
+  position: absolute;
+  left: calc(var(--x) - 120px);
+  top: 502px;
+  width: 545px;
+  height: 212px;
+  padding: 4px 20px 0;
+  background: var(--night);
+  opacity: 0;
+}
+
+.qd-info.three {
+  left: calc(var(--x) - 56px);
+  width: 341px;
+  padding: 4px 14px 0;
+}
+
+.qd-info.many {
+  left: calc(var(--x) - var(--w) / 2);
+  width: var(--w);
+  padding: 4px 10px 0;
+}
+
+.qd-info.grid {
+  left: calc(var(--x) - var(--w) / 2);
+  top: calc(var(--y) + 148px);
+  width: var(--w);
+  height: 50px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 12px;
+}
+
+.sets .qd-vote {
+  top: 212px;
+  flex-direction: row;
+  gap: 28px;
+  padding: 4px 30px 8px;
+  font-size: 34px;
+}
+
+.sets .qd-vote strong {
+  font-size: 40px;
+}
+
+.counted .qd-info {
+  opacity: 1;
+}
+
+.qd-sum {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  height: 88px;
+}
+
+.qd-sum strong {
+  font-size: 80px;
+  line-height: 1.05;
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+}
+
+.won .qd-sum strong {
+  color: var(--chip);
+}
+
+.qd-sum em {
+  padding: 0 14px 3px;
+  background: var(--chip);
+  color: var(--night);
+  font-size: 50px;
+  font-weight: 900;
+  font-style: normal;
+  opacity: 0;
+}
+
+.three .qd-sum strong {
+  font-size: 66px;
+}
+
+.three .qd-sum em {
+  padding: 0 8px 2px;
+  font-size: 40px;
+}
+
+.qd-info.grid :is(.qd-sum, .qd-writer) {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: auto;
+}
+
+.qd-info.grid .qd-sum {
+  order: 2;
+  margin-left: auto;
+}
+
+.qd-info.grid .qd-sum strong {
+  font-size: 34px;
+}
+
+.qd-info.grid .qd-sum em {
+  padding: 2px 8px 5px;
+  font-size: 34px;
+}
+
+.qd-info.grid .qd-writer {
+  min-width: 0;
+  font-size: 30px;
+  font-stretch: 80%;
+}
+
+.qd-info.grid .qd-writer svg {
+  width: 34px;
+}
+
+.qd-info.grid .qd-voters {
+  display: none;
+}
+
+.many .qd-sum {
+  display: block;
+}
+
+.many .qd-sum strong {
+  font-size: 48px;
+}
+
+.many .qd-sum em {
+  display: none;
+}
+
+.paid .qd-sum em {
+  opacity: 1;
+  animation: qd-pop 0.35s cubic-bezier(0.2, 1.6, 0.4, 1);
+}
+
+.qd-writer {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  height: 62px;
+  font-size: 50px;
+  font-weight: 880;
+  opacity: 0;
+}
+
+.qd-writer span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.qd-writer svg {
+  flex: none;
+  width: 50px;
+}
+
+.three .qd-writer {
+  font-size: 40px;
+  font-stretch: 82%;
+}
+
+.many .qd-writer {
+  gap: 6px;
+  font-size: 30px;
+}
+
+.many .qd-writer svg {
+  width: 32px;
+}
+
+.named .qd-writer {
+  opacity: 1;
+  animation: qd-pop 0.35s cubic-bezier(0.2, 1.6, 0.4, 1);
+}
+
+.qd-voters {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  height: 50px;
+  opacity: 0;
+}
+
+/* Together with the writers. Before that, whoever did not vote would give the writers away. */
+.named .qd-voters {
+  opacity: 1;
+}
+
+.qd-voters svg {
+  flex: none;
+  width: 42px;
+}
+
+.three .qd-voters svg {
+  width: 32px;
+}
+
+.qd-voters span {
+  padding: 0 12px 3px;
+  background: #522a6b;
+  white-space: nowrap;
+  font-size: 30px;
+  font-weight: 760;
+}
+
+.qd-ending {
+  position: absolute;
+  left: 50%;
+  top: 214px;
+  translate: -50% 0;
+  padding: 2px 34px 8px;
+  background: var(--red);
+  white-space: nowrap;
+  font-size: 54px;
+  line-height: 1.1;
+  font-weight: 900;
+  font-stretch: 112%;
+  opacity: 0;
+}
+
+.sets .qd-ending {
+  top: 210px;
+  font-size: 42px;
+}
+
+.qd-ending.sweep,
+.qd-ending.alone {
+  background: var(--chip);
+  color: var(--night);
+}
+
+.named .qd-ending {
+  opacity: 1;
+  animation: qd-pop 0.35s cubic-bezier(0.2, 1.6, 0.4, 1);
+}
+
+.qd-heading {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 130px;
+  text-align: center;
+  font-size: 84px;
+  font-weight: 900;
+  font-stretch: 116%;
+  text-shadow: 0 6px 0 #0007;
+}
+
+.qd-table {
+  position: absolute;
+  left: 210px;
+  width: 1500px;
+  top: 264px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-auto-flow: row;
+  gap: 14px 28px;
+}
+
+.qd-table > div {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  height: 88px;
+  padding: 0 26px 0 20px;
+  background: var(--night);
+  font-size: 48px;
+  font-weight: 800;
+}
+
+.qd-table > .first {
+  background: var(--chip);
+  color: var(--night);
+}
+
+.qd-table b {
+  width: 54px;
+}
+
+.qd-table svg {
+  flex: none;
+  width: 52px;
+}
+
+.qd-table span {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.qd-table strong {
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+}
+
+.qd-plate {
+  position: absolute;
+  left: calc(var(--plate) / -2);
+  bottom: 54px;
+  width: var(--plate);
+  height: 92px;
+  display: grid;
+  grid-template: 42px 1fr / 48px 1fr;
+  align-items: center;
+  column-gap: 10px;
+  padding: 0 12px 4px;
+  background: var(--night);
+  border-top: 8px solid var(--c);
+}
+
+.qd-plate svg {
+  grid-row: 1 / 3;
+  width: 48px;
+}
+
+.qd-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 30px;
+  font-weight: 760;
+}
+
+/* With many players the name needs the whole width, and the shape moves down beside the points. */
+.crowded .qd-plate svg {
+  grid-area: 2 / 1;
+  width: 38px;
+}
+
+.crowded .qd-name {
+  grid-area: 1 / 1 / 2 / 3;
+  font-size: 28px;
+  font-stretch: 82%;
+}
+
+.qd-plate strong {
+  font-size: 40px;
+  line-height: 1;
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+}
+
+.qd-plate em {
+  position: absolute;
+  right: -4px;
+  top: -52px;
+  padding: 0 10px 2px;
+  background: var(--chip);
+  color: var(--night);
+  font-size: 34px;
+  font-weight: 900;
+  font-style: normal;
+  opacity: 0;
+}
+
+.qd-plate em.show {
+  opacity: 1;
+  animation: qd-pop 0.35s cubic-bezier(0.2, 1.6, 0.4, 1);
+}
+
+@keyframes qd-prompt {
+  0% {
+    transform: translateY(260px) scale(0.7);
+    opacity: 0;
+  }
+  18%,
+  70% {
+    transform: translateY(260px) scale(1.2);
+    opacity: 1;
+  }
+}
+
+@keyframes qd-drop {
+  from {
+    transform: translateY(-120px);
+    opacity: 0;
+  }
+}
+
+@keyframes qd-deal {
+  from {
+    transform: translateY(90px) rotate(3deg);
+    opacity: 0;
+  }
+}
+
+@keyframes qd-pop {
+  from {
+    transform: scale(0.3);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .qd-hud * {
+    animation: none !important;
+  }
+}

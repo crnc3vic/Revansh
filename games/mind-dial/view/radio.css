@@ -1,0 +1,312 @@
+.md {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  /* Nothing in here may lie over the results. */
+  isolation: isolate;
+  color: #2b1a14;
+}
+
+.md p,
+.md h2 {
+  margin: 0;
+}
+
+.md-radio {
+  position: absolute;
+  inset: 0;
+}
+
+.md-say {
+  position: absolute;
+  left: 246px;
+  width: 1428px;
+  top: 146px;
+  height: 152px;
+  padding: 0 40px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  color: #ffc56b;
+  text-shadow: 0 0 22px #ff9a2e88;
+}
+
+.md-lead {
+  font-size: 32px;
+  font-weight: 700;
+  color: #ffe2b0;
+}
+
+.md-main {
+  font-size: 72px;
+  line-height: 1.1;
+  font-weight: 860;
+  white-space: nowrap;
+}
+
+.md-main.long {
+  font-size: 50px;
+}
+
+.md-end {
+  position: absolute;
+  top: 528px;
+  width: 650px;
+  font-size: 44px;
+  line-height: 1;
+  font-weight: 860;
+  z-index: 2;
+  text-shadow:
+    0 0 10px #ffe9b0,
+    0 0 10px #ffe9b0,
+    0 0 10px #ffe9b0;
+}
+
+.md-end.low {
+  left: 280px;
+}
+
+.md-end.high {
+  right: 280px;
+  text-align: right;
+}
+
+.md-needle {
+  position: absolute;
+  left: -7px;
+  top: 306px;
+  width: 14px;
+  height: 330px;
+  border-radius: 7px;
+  background: #d3291c;
+  box-shadow: 6px 6px 0 #2b1a1433;
+  z-index: 3;
+  transition: opacity 0.3s;
+}
+
+[data-phase="intro"] .md-needle,
+[data-phase="clue"] .md-needle {
+  opacity: 0.25;
+}
+
+.md-zones {
+  position: absolute;
+  left: 258px;
+  top: 330px;
+  width: 1404px;
+  height: 280px;
+  overflow: hidden;
+  border-radius: 14px;
+}
+
+.md-zone {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  padding: 56px 14px 0;
+  font-size: 56px;
+  line-height: 1;
+  color: #fff;
+  background: #3d9a8b;
+  animation: md-open 0.5s cubic-bezier(0.3, 1.4, 0.5, 1);
+}
+
+.md-zone.p3 {
+  background: #1f7466;
+}
+
+.md-zone.p4 {
+  background: #0d4a44;
+  justify-content: center;
+}
+
+.md-zone.p4 b + b {
+  display: none;
+}
+
+@keyframes md-open {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+.md-bet {
+  position: absolute;
+  top: 626px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  color: var(--other);
+  opacity: 0;
+  z-index: 4;
+}
+
+.md-bet.left {
+  right: calc(1920px - var(--x) + 18px);
+}
+
+.md-bet.right {
+  left: calc(var(--x) + 18px);
+}
+
+.md-bet.show {
+  opacity: 1;
+}
+
+.md-bet svg {
+  width: 48px;
+  height: 48px;
+}
+
+.md-bet.won svg {
+  animation: md-hop 0.5s 3;
+}
+
+@keyframes md-hop {
+  50% {
+    transform: translateY(-14px);
+  }
+}
+
+.md-middle {
+  position: absolute;
+  left: 756px;
+  top: 682px;
+  width: 408px;
+  height: 206px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+}
+
+.md-knob {
+  width: 186px;
+  height: 186px;
+}
+
+.md-clock {
+  min-width: 150px;
+  text-align: center;
+  font-size: 110px;
+  line-height: 1;
+  font-weight: 880;
+  font-variant-numeric: tabular-nums;
+}
+
+.md-clock:empty {
+  display: none;
+}
+
+.md-clock.hurry {
+  color: #c4261a;
+}
+
+.md-team {
+  position: absolute;
+  top: 682px;
+  width: 490px;
+  height: 206px;
+  padding: 16px 22px;
+  box-sizing: border-box;
+  border-radius: 24px;
+  border: 8px solid transparent;
+}
+
+.md-team.side0 {
+  left: 246px;
+}
+
+.md-team.side1 {
+  left: 1184px;
+}
+
+.md-team.on {
+  border-color: var(--team);
+}
+
+.md-team h2 {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 38px;
+  line-height: 1;
+  font-weight: 860;
+}
+
+.md-wave {
+  width: 70px;
+  height: 36px;
+  color: var(--team);
+}
+
+.md-lamps {
+  display: flex;
+  gap: 9px;
+  margin: 12px 0;
+}
+
+.md-lamps i {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  box-sizing: border-box;
+  border: 5px solid #6d3a20;
+  background: #7d4a24;
+}
+
+.md-lamps i.lit {
+  background: #fff3a8;
+  border-color: var(--team);
+  box-shadow: 0 0 18px #fff3a8;
+}
+
+.md-people {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px 14px;
+}
+
+.md-people p {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  font-size: 28px;
+  line-height: 1.1;
+  font-weight: 720;
+}
+
+.md-people span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.md-people svg {
+  width: 30px;
+  height: 30px;
+  flex: none;
+}
+
+.md-team.on .giver {
+  text-decoration: underline;
+  text-decoration-thickness: 4px;
+  text-underline-offset: 5px;
+}
+
+.md-people .locked {
+  background: #fff3d8;
+  border-radius: 8px;
+}
+
+.md.still *,
+.md.still {
+  animation-duration: 0.01s;
+  animation-iteration-count: 1;
+}

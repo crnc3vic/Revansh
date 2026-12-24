@@ -1,0 +1,37 @@
+ul {
+  display: grid;
+  gap: 14px;
+  padding-left: 1.3em;
+}
+
+li a {
+  color: var(--paper);
+}
+
+aside {
+  display: none;
+}
+
+@media (min-width: 900px) {
+  aside {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+  }
+
+  aside strong {
+    display: block;
+    overflow-wrap: anywhere;
+  }
+
+  .qr {
+    flex: none;
+    width: 200px;
+    background: var(--paper);
+  }
+
+  .qr svg {
+    display: block;
+    fill: var(--ink);
+  }
+}

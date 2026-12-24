@@ -1,0 +1,86 @@
+name: Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  # Free for public repositories. In a private copy they are skipped: run `pnpm check` there.
+  check:
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      # The job "image" does the container.
+      - run: pnpm types && pnpm lint && pnpm test && pnpm build
+
+  image:
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node tools/image.mjs
+
+  playtest:
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm exec playwright install --with-deps chromium
+      - name: Play one match of every game
+        run: |
+          pnpm dev &
+          timeout 60 sh -c 'until curl -sf http://localhost:5173/health; do sleep 1; done'
+          pnpm playtest:all --players 4 --matches 5
+          pnpm playtest --game micro-racers --players 4 --network bad --out playtest-output/bad-network
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: playtest
+          path: playtest-output
+
+  # Off until the variable PUBLISH_IMAGE is `true` in the settings of the repository.
+  publish:
+    if: ${{ !github.event.repository.private && vars.PUBLISH_IMAGE == 'true' && github.ref == 'refs/heads/main' }}
+    needs: [check, image, playtest]
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "${{ github.token }}" | docker login ghcr.io -u "${{ github.actor }}" --password-stdin
+      - run: |
+          image="ghcr.io/${GITHUB_REPOSITORY_OWNER,,}/revansh"
+          docker buildx create --use
+          docker buildx build --push --platform linux/amd64,linux/arm64 \
+            --build-arg "PUBLIC_SERVER=${{ vars.PUBLIC_SERVER }}" \
+            --label "org.opencontainers.image.source=$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" \
+            -t "$image:latest" -t "$image:$GITHUB_SHA" .

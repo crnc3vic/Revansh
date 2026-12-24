@@ -1,0 +1,24 @@
+hr.json is made from the Croatian spelling dictionary hr_HR of LibreOffice
+(https://github.com/LibreOffice/dictionaries, folder hr_HR), which its authors offer under
+GPL 2.0, LGPL 2.1 or MPL 1.1. Gamerr uses it under the Mozilla Public License 1.1.
+
+The contents of hr.json are subject to the Mozilla Public License Version 1.1 (the "License"); you may not
+use the file except in compliance with the License. You may obtain a copy of the License at
+https://www.mozilla.org/MPL/1.1/
+
+Software distributed under the License is distributed on an "AS IS" basis, WITHOUT WARRANTY OF ANY KIND,
+either express or implied. See the License for the specific language governing rights and limitations under
+the License.
+
+The Original Code is the Hunspell dictionary for the Croatian language,
+https://www.github.com/krunose/hr-hunspell
+
+Authors and contributors, as its README names them:
+  Boris Juric, 2017 - 2018
+  Mirko Kos, 2016 - 2017
+  Krunoslav Šebetić, 2014 - 2018
+  Denis Lackovic (http://cvs.linux.hr/spell/), 2003
+
+Changes by the Gamerr contributors, 2026-12-24: tools/words.ts writes out every form of every word, leaves out
+names, vulgar words and words of fewer than 3 or more than 15 letters, adds the words of the categories of
+Loophole, and packs the list. hr.json stays under the License. The rest of Gamerr has its own licence.

@@ -1,0 +1,3674 @@
+[
+  {
+    "id": "en-cold-food-hot-food",
+    "lang": "en",
+    "ends": ["Cold food", "Hot food"],
+    "at": ["ice cream", "yoghurt", "cheese sandwich", "pancakes", "fresh soup"]
+  },
+  {
+    "id": "en-quiet-loud",
+    "lang": "en",
+    "ends": ["Quiet", "Loud"],
+    "at": ["falling snow", "a library", "a café", "a vacuum cleaner", "a rocket launch"]
+  },
+  {
+    "id": "en-soft-hard",
+    "lang": "en",
+    "ends": ["Soft", "Hard"],
+    "at": ["a cloud", "butter", "an eraser", "a wooden spoon", "a diamond"]
+  },
+  {
+    "id": "en-light-heavy",
+    "lang": "en",
+    "ends": ["Light", "Heavy"],
+    "at": ["a feather", "an apple", "a suitcase", "a sofa", "a whale"]
+  },
+  {
+    "id": "en-small-large",
+    "lang": "en",
+    "ends": ["Small", "Large"],
+    "at": ["an ant", "a mouse", "a dog", "a horse", "a mountain"]
+  },
+  {
+    "id": "en-slow-fast",
+    "lang": "en",
+    "ends": ["Slow", "Fast"],
+    "at": ["a snail", "a turtle", "a bicycle", "a car", "a rocket"]
+  },
+  {
+    "id": "en-cheap-expensive",
+    "lang": "en",
+    "ends": ["Cheap", "Expensive"],
+    "at": ["chewing gum", "a sandwich", "new shoes", "a laptop", "a castle"]
+  },
+  {
+    "id": "en-old-new",
+    "lang": "en",
+    "ends": ["Old", "New"],
+    "at": ["the pyramids", "a steam train", "cassette tapes", "the smartphone", "today's news"]
+  },
+  {
+    "id": "en-boring-exciting",
+    "lang": "en",
+    "ends": ["Boring", "Exciting"],
+    "at": ["watching paint dry", "ironing", "a train ride", "a football final", "skydiving"]
+  },
+  {
+    "id": "en-ugly-beautiful",
+    "lang": "en",
+    "ends": ["Ugly", "Beautiful"],
+    "at": ["a blocked drain", "a car park", "a plain mug", "a flower", "a sunset over the sea"]
+  },
+  {
+    "id": "en-easy-to-spell-hard-to-spell",
+    "lang": "en",
+    "ends": ["Easy to spell", "Hard to spell"],
+    "at": ["cat", "table", "kitchen", "necessary", "rhythm"]
+  },
+  {
+    "id": "en-useless-useful",
+    "lang": "en",
+    "ends": ["Useless", "Useful"],
+    "at": ["a chocolate teapot", "a pet rock", "an umbrella stand", "scissors", "clean water"]
+  },
+  {
+    "id": "en-safe-dangerous",
+    "lang": "en",
+    "ends": ["Safe", "Dangerous"],
+    "at": ["a pillow", "a bicycle", "a ladder", "a chainsaw", "a hungry lion"]
+  },
+  {
+    "id": "en-dry-wet",
+    "lang": "en",
+    "ends": ["Dry", "Wet"],
+    "at": ["a desert", "toast", "grass in the morning", "a used towel", "the ocean"]
+  },
+  {
+    "id": "en-sweet-sour",
+    "lang": "en",
+    "ends": ["Sweet", "Sour"],
+    "at": ["honey", "a ripe banana", "an orange", "yoghurt", "a lemon"]
+  },
+  {
+    "id": "en-round-pointed",
+    "lang": "en",
+    "ends": ["Round", "Pointed"],
+    "at": ["a ball", "an egg", "a spoon", "a pencil", "a needle"]
+  },
+  {
+    "id": "en-smells-bad-smells-good",
+    "lang": "en",
+    "ends": ["Smells bad", "Smells good"],
+    "at": ["rotten eggs", "old socks", "petrol", "soap", "fresh bread"]
+  },
+  {
+    "id": "en-weak-strong",
+    "lang": "en",
+    "ends": ["Weak", "Strong"],
+    "at": ["a butterfly", "a kitten", "a teenager", "a horse", "a gorilla"]
+  },
+  {
+    "id": "en-rare-common",
+    "lang": "en",
+    "ends": ["Rare", "Common"],
+    "at": ["a unicorn", "a solar eclipse", "a rainbow", "a red car", "a stone"]
+  },
+  {
+    "id": "en-short-event-long-event",
+    "lang": "en",
+    "ends": ["Short event", "Long event"],
+    "at": ["a sneeze", "a song", "a film", "a school year", "an ice age"]
+  },
+  {
+    "id": "en-low-high",
+    "lang": "en",
+    "ends": ["Low", "High"],
+    "at": ["a cellar", "a doorstep", "a table", "a tree", "the moon"]
+  },
+  {
+    "id": "en-dark-bright",
+    "lang": "en",
+    "ends": ["Dark", "Bright"],
+    "at": ["a cave", "a candle", "a cloudy day", "a stage light", "the sun"]
+  },
+  {
+    "id": "en-empty-full",
+    "lang": "en",
+    "ends": ["Empty", "Full"],
+    "at": ["outer space", "a school in August", "half a glass", "a cinema on Saturday", "a tin of sardines"]
+  },
+  {
+    "id": "en-rough-smooth",
+    "lang": "en",
+    "ends": ["Rough", "Smooth"],
+    "at": ["sandpaper", "tree bark", "paper", "a plate", "a mirror"]
+  },
+  {
+    "id": "en-thin-thick",
+    "lang": "en",
+    "ends": ["Thin", "Thick"],
+    "at": ["a hair", "paper", "a slice of bread", "a dictionary", "a castle wall"]
+  },
+  {
+    "id": "en-narrow-wide",
+    "lang": "en",
+    "ends": ["Narrow", "Wide"],
+    "at": ["a needle's eye", "a corridor", "a street", "a motorway", "the ocean"]
+  },
+  {
+    "id": "en-young-old",
+    "lang": "en",
+    "ends": ["Young", "Old"],
+    "at": ["a newborn baby", "a pupil", "a parent", "a grandfather", "a mummy"]
+  },
+  {
+    "id": "en-simple-complicated",
+    "lang": "en",
+    "ends": ["Simple", "Complicated"],
+    "at": ["a spoon", "a bicycle", "a washing machine", "a computer", "the human brain"]
+  },
+  {
+    "id": "en-calm-wild",
+    "lang": "en",
+    "ends": ["Calm", "Wild"],
+    "at": ["a sleeping cat", "a slow walk", "a school break", "a rock concert", "a hurricane"]
+  },
+  {
+    "id": "en-sad-happy",
+    "lang": "en",
+    "ends": ["Sad", "Happy"],
+    "at": ["a funeral", "a rainy Monday", "an ordinary Tuesday", "a birthday", "winning the lottery"]
+  },
+  {
+    "id": "en-bad-for-you-good-for-you",
+    "lang": "en",
+    "ends": ["Bad for you", "Good for you"],
+    "at": ["cigarettes", "crisps", "pasta", "a walk", "vegetables"]
+  },
+  {
+    "id": "en-needs-no-skill-needs-much-skill",
+    "lang": "en",
+    "ends": ["Needs no skill", "Needs much skill"],
+    "at": ["breathing", "sweeping", "cooking dinner", "playing the piano", "brain surgery"]
+  },
+  {
+    "id": "en-bad-present-great-present",
+    "lang": "en",
+    "ends": ["Bad present", "Great present"],
+    "at": ["a used napkin", "one sock", "a candle", "a good book", "a trip to the sea"]
+  },
+  {
+    "id": "en-bad-pet-good-pet",
+    "lang": "en",
+    "ends": ["Bad pet", "Good pet"],
+    "at": ["a crocodile", "a wasp", "a snake", "a hamster", "a dog"]
+  },
+  {
+    "id": "en-bad-superpower-great-superpower",
+    "lang": "en",
+    "ends": ["Bad superpower", "Great superpower"],
+    "at": ["smelling of onions", "always knowing the time", "talking to pigeons", "walking through walls", "flying"]
+  },
+  {
+    "id": "en-bad-breakfast-great-breakfast",
+    "lang": "en",
+    "ends": ["Bad breakfast", "Great breakfast"],
+    "at": ["raw onions", "cold pizza", "toast", "eggs", "pancakes with strawberries"]
+  },
+  {
+    "id": "en-not-scary-very-scary",
+    "lang": "en",
+    "ends": ["Not scary", "Very scary"],
+    "at": ["a teddy bear", "a clown", "a dark cellar", "a big spider", "a shark next to you"]
+  },
+  {
+    "id": "en-wild-animal-tame-animal",
+    "lang": "en",
+    "ends": ["Wild animal", "Tame animal"],
+    "at": ["a tiger", "a fox", "a pigeon", "a horse", "a guinea pig"]
+  },
+  {
+    "id": "en-for-children-for-adults",
+    "lang": "en",
+    "ends": ["For children", "For adults"],
+    "at": ["a rattle", "a balloon", "a board game", "coffee", "a tax form"]
+  },
+  {
+    "id": "en-serious-silly",
+    "lang": "en",
+    "ends": ["Serious", "Silly"],
+    "at": ["a court", "a meeting", "a school play", "a cartoon", "a banana as a phone"]
+  },
+  {
+    "id": "en-unknown-famous",
+    "lang": "en",
+    "ends": ["Unknown", "Famous"],
+    "at": ["my neighbour's cousin", "a village singer", "a TV cook", "a footballer", "Einstein"]
+  },
+  {
+    "id": "en-indoors-outdoors",
+    "lang": "en",
+    "ends": ["Indoors", "Outdoors"],
+    "at": ["a bathtub", "a sofa", "a market", "a picnic", "mountain climbing"]
+  },
+  {
+    "id": "en-summer-thing-winter-thing",
+    "lang": "en",
+    "ends": ["Summer thing", "Winter thing"],
+    "at": ["a swimming pool", "sunglasses", "an umbrella", "a scarf", "a snowman"]
+  },
+  {
+    "id": "en-morning-thing-evening-thing",
+    "lang": "en",
+    "ends": ["Morning thing", "Evening thing"],
+    "at": ["an alarm clock", "toast", "lunch", "the news", "pyjamas"]
+  },
+  {
+    "id": "en-breaks-easily-never-breaks",
+    "lang": "en",
+    "ends": ["Breaks easily", "Never breaks"],
+    "at": ["a soap bubble", "an egg", "a phone", "a chair", "an anvil"]
+  },
+  {
+    "id": "en-easy-to-lose-hard-to-lose",
+    "lang": "en",
+    "ends": ["Easy to lose", "Hard to lose"],
+    "at": ["a sock", "keys", "an umbrella", "a suitcase", "a house"]
+  },
+  {
+    "id": "en-not-sticky-sticky",
+    "lang": "en",
+    "ends": ["Not sticky", "Sticky"],
+    "at": ["a marble", "a sheet of paper", "a sweaty hand", "jam", "super glue"]
+  },
+  {
+    "id": "en-bad-for-a-first-date-great-for-a-first-date",
+    "lang": "en",
+    "ends": ["Bad for a first date", "Great for a first date"],
+    "at": ["cleaning toilets", "a dentist visit", "a supermarket", "a cinema", "dinner by the sea"]
+  },
+  {
+    "id": "en-low-tech-high-tech",
+    "lang": "en",
+    "ends": ["Low tech", "High tech"],
+    "at": ["a stone", "a wooden chair", "a bicycle", "a TV", "a space station"]
+  },
+  {
+    "id": "en-unhealthy-food-healthy-food",
+    "lang": "en",
+    "ends": ["Unhealthy food", "Healthy food"],
+    "at": ["deep-fried butter", "chips", "a cheese pizza", "rice", "broccoli"]
+  },
+  {
+    "id": "en-plain-colourful",
+    "lang": "en",
+    "ends": ["Plain", "Colourful"],
+    "at": ["a white wall", "grey trousers", "a brick house", "a fruit stall", "a rainbow"]
+  },
+  {
+    "id": "en-bad-smell-to-have-nice-smell-to-have",
+    "lang": "en",
+    "ends": ["Bad smell to have", "Nice smell to have"],
+    "at": ["sweat", "garlic", "smoke", "mint", "roses"]
+  },
+  {
+    "id": "en-not-a-sport-very-much-a-sport",
+    "lang": "en",
+    "ends": ["Not a sport", "Very much a sport"],
+    "at": ["sleeping", "cards", "chess", "bowling", "football"]
+  },
+  {
+    "id": "en-quiet-animal-loud-animal",
+    "lang": "en",
+    "ends": ["Quiet animal", "Loud animal"],
+    "at": ["a fish", "a rabbit", "a cat", "a rooster", "a lion"]
+  },
+  {
+    "id": "en-short-tall",
+    "lang": "en",
+    "ends": ["Short", "Tall"],
+    "at": ["a mushroom", "a child", "a door", "a giraffe", "a skyscraper"]
+  },
+  {
+    "id": "en-nobody-s-hobby-everybody-s-hobby",
+    "lang": "en",
+    "ends": ["Nobody's hobby", "Everybody's hobby"],
+    "at": ["counting grass", "collecting spoons", "fishing", "gardening", "watching films"]
+  },
+  {
+    "id": "en-bad-idea-great-idea",
+    "lang": "en",
+    "ends": ["Bad idea", "Great idea"],
+    "at": [
+      "juggling knives",
+      "swimming after a big meal",
+      "cutting your own hair",
+      "saving money",
+      "drinking enough water"
+    ]
+  },
+  {
+    "id": "en-hard-to-find-easy-to-find",
+    "lang": "en",
+    "ends": ["Hard to find", "Easy to find"],
+    "at": ["buried treasure", "a four-leaf clover", "a parking space", "a bakery", "the sky"]
+  },
+  {
+    "id": "en-bad-song-to-dance-to-great-song-to-dance-to",
+    "lang": "en",
+    "ends": ["Bad song to dance to", "Great song to dance to"],
+    "at": ["a lullaby", "a national anthem", "a waltz", "a pop song", "disco hits"]
+  },
+  {
+    "id": "en-bitter-sweet",
+    "lang": "en",
+    "ends": ["Bitter", "Sweet"],
+    "at": ["black coffee", "beer", "a carrot", "an apple", "candyfloss"]
+  },
+  {
+    "id": "en-not-spicy-very-spicy",
+    "lang": "en",
+    "ends": ["Not spicy", "Very spicy"],
+    "at": ["milk", "bread", "an onion", "pepper", "a hot chilli"]
+  },
+  {
+    "id": "en-dull-sharp",
+    "lang": "en",
+    "ends": ["Dull", "Sharp"],
+    "at": ["a ball of wool", "a butter knife", "a pencil", "a thorn", "a razor blade"]
+  },
+  {
+    "id": "en-lazy-hard-working",
+    "lang": "en",
+    "ends": ["Lazy", "Hard-working"],
+    "at": ["a sloth", "a cat", "a tourist", "a waiter", "an ant"]
+  },
+  {
+    "id": "en-shy-bold",
+    "lang": "en",
+    "ends": ["Shy", "Bold"],
+    "at": ["a mole", "a deer", "a new pupil", "a comedian", "a lion tamer"]
+  },
+  {
+    "id": "en-poor-rich",
+    "lang": "en",
+    "ends": ["Poor", "Rich"],
+    "at": ["an empty pocket", "a student", "a teacher", "a dentist", "a king"]
+  },
+  {
+    "id": "en-honest-dishonest",
+    "lang": "en",
+    "ends": ["Honest", "Dishonest"],
+    "at": ["a mirror", "a small child", "a fisherman's story", "an advert", "a con artist"]
+  },
+  {
+    "id": "en-follower-leader",
+    "lang": "en",
+    "ends": ["Follower", "Leader"],
+    "at": ["a sheep", "a passenger", "a waiter", "a coach", "a president"]
+  },
+  {
+    "id": "en-rude-polite",
+    "lang": "en",
+    "ends": ["Rude", "Polite"],
+    "at": ["spitting", "talking with a full mouth", "a loud yawn", "saying please", "bowing"]
+  },
+  {
+    "id": "en-bad-manners-at-table-good-manners-at-table",
+    "lang": "en",
+    "ends": ["Bad manners at table", "Good manners at table"],
+    "at": ["throwing food", "burping", "elbows on the table", "saying enjoy your meal", "waiting for everybody"]
+  },
+  {
+    "id": "en-bad-movie-great-movie",
+    "lang": "en",
+    "ends": ["Bad movie", "Great movie"],
+    "at": ["a shaky home video", "a bad sequel", "a TV film", "a clever comedy", "the film you know by heart"]
+  },
+  {
+    "id": "en-hated-smell-in-a-car-loved-smell-in-a-car",
+    "lang": "en",
+    "ends": ["Hated smell in a car", "Loved smell in a car"],
+    "at": ["sour milk", "wet dog", "chips", "coffee", "a new car"]
+  },
+  {
+    "id": "en-common-fear-rare-fear",
+    "lang": "en",
+    "ends": ["Common fear", "Rare fear"],
+    "at": ["spiders", "the dark", "dentists", "birds", "buttons"]
+  },
+  {
+    "id": "en-easy-to-draw-hard-to-draw",
+    "lang": "en",
+    "ends": ["Easy to draw", "Hard to draw"],
+    "at": ["a circle", "a house", "a tree", "a horse", "a pair of hands"]
+  },
+  {
+    "id": "en-easy-to-clean-hard-to-clean",
+    "lang": "en",
+    "ends": ["Easy to clean", "Hard to clean"],
+    "at": ["a window", "a plate", "a carpet", "an oven", "a chimney"]
+  },
+  {
+    "id": "en-fits-in-a-pocket-does-not-fit",
+    "lang": "en",
+    "ends": ["Fits in a pocket", "Does not fit"],
+    "at": ["a coin", "a phone", "a book", "a bicycle", "an elephant"]
+  },
+  {
+    "id": "en-grows-slowly-grows-fast",
+    "lang": "en",
+    "ends": ["Grows slowly", "Grows fast"],
+    "at": ["an oak", "a child", "a cat", "grass", "a balloon at a pump"]
+  },
+  {
+    "id": "en-bad-to-step-on-fine-to-step-on",
+    "lang": "en",
+    "ends": ["Bad to step on", "Fine to step on"],
+    "at": ["a toy brick", "a snail", "a puddle", "gravel", "a carpet"]
+  },
+  {
+    "id": "en-needs-one-person-needs-many-people",
+    "lang": "en",
+    "ends": ["Needs one person", "Needs many people"],
+    "at": ["reading", "tennis", "a band", "football", "a carnival"]
+  },
+  {
+    "id": "en-not-romantic-romantic",
+    "lang": "en",
+    "ends": ["Not romantic", "Romantic"],
+    "at": ["a tax office", "a bus stop", "a walk", "candles", "a proposal under the stars"]
+  },
+  {
+    "id": "en-not-funny-funny",
+    "lang": "en",
+    "ends": ["Not funny", "Funny"],
+    "at": ["a traffic jam", "a weather report", "a wordplay", "a cat video", "slipping on a banana"]
+  },
+  {
+    "id": "en-bad-for-a-rainy-day-good-for-a-rainy-day",
+    "lang": "en",
+    "ends": ["Bad for a rainy day", "Good for a rainy day"],
+    "at": ["a beach towel", "a picnic", "jogging", "a museum", "a good film"]
+  },
+  {
+    "id": "en-bad-for-a-hot-day-good-for-a-hot-day",
+    "lang": "en",
+    "ends": ["Bad for a hot day", "Good for a hot day"],
+    "at": ["a sauna", "hot soup", "a long walk", "cold lemonade", "a swim in the sea"]
+  },
+  {
+    "id": "en-underrated-overrated",
+    "lang": "en",
+    "ends": ["Underrated", "Overrated"],
+    "at": ["sleep", "radio", "breakfast", "New Year's Eve", "gold taps"]
+  },
+  {
+    "id": "en-bad-excuse-good-excuse",
+    "lang": "en",
+    "ends": ["Bad excuse", "Good excuse"],
+    "at": ["a dragon ate it", "the dog ate it", "I forgot", "the bus was late", "I was in hospital"]
+  },
+  {
+    "id": "en-bad-job-dream-job",
+    "lang": "en",
+    "ends": ["Bad job", "Dream job"],
+    "at": ["cleaning sewers", "selling by phone", "office work", "a baker", "testing chocolate"]
+  },
+  {
+    "id": "en-bad-place-to-sleep-great-place-to-sleep",
+    "lang": "en",
+    "ends": ["Bad place to sleep", "Great place to sleep"],
+    "at": ["a cactus", "an airport floor", "a train seat", "a sofa", "a hotel bed"]
+  },
+  {
+    "id": "en-bad-place-to-hide-great-place-to-hide",
+    "lang": "en",
+    "ends": ["Bad place to hide", "Great place to hide"],
+    "at": ["an empty field", "behind a lamp post", "under the bed", "a wardrobe", "a secret room"]
+  },
+  {
+    "id": "en-bad-holiday-dream-holiday",
+    "lang": "en",
+    "ends": ["Bad holiday", "Dream holiday"],
+    "at": [
+      "a week in a lift",
+      "camping in the rain",
+      "visiting an aunt",
+      "a week in the mountains",
+      "an island with palm trees"
+    ]
+  },
+  {
+    "id": "en-bad-pizza-topping-great-pizza-topping",
+    "lang": "en",
+    "ends": ["Bad pizza topping", "Great pizza topping"],
+    "at": ["toothpaste", "bananas", "pineapple", "ham", "extra cheese"]
+  },
+  {
+    "id": "en-bad-ice-cream-flavour-great-ice-cream-flavour",
+    "lang": "en",
+    "ends": ["Bad ice cream flavour", "Great ice cream flavour"],
+    "at": ["fish", "garlic", "liquorice", "lemon", "chocolate"]
+  },
+  {
+    "id": "en-bad-thing-to-forget-fine-to-forget",
+    "lang": "en",
+    "ends": ["Bad thing to forget", "Fine to forget"],
+    "at": ["your child", "your passport", "your lunch", "a joke", "an old password"]
+  },
+  {
+    "id": "en-easy-to-carry-hard-to-carry",
+    "lang": "en",
+    "ends": ["Easy to carry", "Hard to carry"],
+    "at": ["a letter", "a book", "a full bucket", "a mattress", "a piano"]
+  },
+  {
+    "id": "en-bad-on-toast-great-on-toast",
+    "lang": "en",
+    "ends": ["Bad on toast", "Great on toast"],
+    "at": ["sand", "cucumber skin", "mustard", "cheese", "butter and jam"]
+  },
+  {
+    "id": "en-bad-to-touch-nice-to-touch",
+    "lang": "en",
+    "ends": ["Bad to touch", "Nice to touch"],
+    "at": ["a jellyfish", "slime", "wet wood", "silk", "a kitten"]
+  },
+  {
+    "id": "en-badly-dressed-well-dressed",
+    "lang": "en",
+    "ends": ["Badly dressed", "Well dressed"],
+    "at": ["a potato sack", "a bathrobe", "jeans", "a suit", "a ball gown"]
+  },
+  {
+    "id": "en-lives-short-lives-long",
+    "lang": "en",
+    "ends": ["Lives short", "Lives long"],
+    "at": ["a mayfly", "a mouse", "a dog", "a human", "a giant tortoise"]
+  },
+  {
+    "id": "en-dirty-clean",
+    "lang": "en",
+    "ends": ["Dirty", "Clean"],
+    "at": ["a pigsty", "a used shoe", "a public bench", "a fresh shirt", "an operating room"]
+  },
+  {
+    "id": "en-tiny-problem-huge-problem",
+    "lang": "en",
+    "ends": ["Tiny problem", "Huge problem"],
+    "at": ["a loose thread", "a cold coffee", "a flat tyre", "a broken leg", "an asteroid"]
+  },
+  {
+    "id": "en-free-costs-a-fortune",
+    "lang": "en",
+    "ends": ["Free", "Costs a fortune"],
+    "at": ["air", "tap water", "a cinema ticket", "a holiday", "a private jet"]
+  },
+  {
+    "id": "en-nobody-eats-it-everybody-eats-it",
+    "lang": "en",
+    "ends": ["Nobody eats it", "Everybody eats it"],
+    "at": ["cardboard", "snails", "olives", "rice", "bread"]
+  },
+  {
+    "id": "en-bad-to-share-good-to-share",
+    "lang": "en",
+    "ends": ["Bad to share", "Good to share"],
+    "at": ["a toothbrush", "a towel", "a drink", "an umbrella", "a pizza"]
+  },
+  {
+    "id": "en-bad-name-for-a-dog-great-name-for-a-dog",
+    "lang": "en",
+    "ends": ["Bad name for a dog", "Great name for a dog"],
+    "at": ["Meow", "Tax", "Kevin", "Rocky", "Buddy"]
+  },
+  {
+    "id": "en-bad-name-for-a-ship-great-name-for-a-ship",
+    "lang": "en",
+    "ends": ["Bad name for a ship", "Great name for a ship"],
+    "at": ["Titanic Two", "Leaky", "Potato", "Blue Star", "Sea Queen"]
+  },
+  {
+    "id": "en-bad-company-in-a-lift-good-company-in-a-lift",
+    "lang": "en",
+    "ends": ["Bad company in a lift", "Good company in a lift"],
+    "at": ["a wasp", "a crying baby", "your boss", "a neighbour", "a repairman"]
+  },
+  {
+    "id": "en-bad-luck-good-luck",
+    "lang": "en",
+    "ends": ["Bad luck", "Good luck"],
+    "at": ["a broken mirror", "missing the bus", "a green light", "finding a coin", "a four-leaf clover"]
+  },
+  {
+    "id": "en-natural-artificial",
+    "lang": "en",
+    "ends": ["Natural", "Artificial"],
+    "at": ["a waterfall", "wool", "bread", "a plastic flower", "a robot"]
+  },
+  {
+    "id": "en-straight-curved",
+    "lang": "en",
+    "ends": ["Straight", "Curved"],
+    "at": ["a ruler", "a road in the desert", "a river", "a banana", "a spiral"]
+  },
+  {
+    "id": "en-flat-bumpy",
+    "lang": "en",
+    "ends": ["Flat", "Bumpy"],
+    "at": ["a frozen lake", "a table", "a beach", "a gravel road", "a mountain range"]
+  },
+  {
+    "id": "en-opens-easily-hard-to-open",
+    "lang": "en",
+    "ends": ["Opens easily", "Hard to open"],
+    "at": ["an envelope", "a door", "a jar of jam", "a coconut", "a bank vault"]
+  },
+  {
+    "id": "en-good-memory-bad-memory",
+    "lang": "en",
+    "ends": ["Good memory", "Bad memory"],
+    "at": ["an elephant", "a chess master", "a student", "a goldfish", "someone who has lost the keys again"]
+  },
+  {
+    "id": "en-needs-no-batteries-needs-power",
+    "lang": "en",
+    "ends": ["Needs no batteries", "Needs power"],
+    "at": ["a book", "a candle", "a clock", "a torch", "a fridge"]
+  },
+  {
+    "id": "en-boring-gift-for-a-child-great-gift-for-a-child",
+    "lang": "en",
+    "ends": ["Boring gift for a child", "Great gift for a child"],
+    "at": ["a stapler", "socks", "a book", "a football", "a puppy"]
+  },
+  {
+    "id": "en-bad-thing-to-hear-from-a-pilot-good-thing-to-hear-from-a",
+    "lang": "en",
+    "ends": ["Bad thing to hear from a pilot", "Good thing to hear from a pilot"],
+    "at": ["oops", "is anybody a pilot", "some turbulence", "we land on time", "free drinks for everybody"]
+  },
+  {
+    "id": "en-bad-thing-to-hear-from-a-dentist-good-thing-to-hear-from",
+    "lang": "en",
+    "ends": ["Bad thing to hear from a dentist", "Good thing to hear from a dentist"],
+    "at": ["where is my drill", "this will hurt", "open wide", "only a check", "perfect teeth"]
+  },
+  {
+    "id": "en-bad-thing-to-hear-from-a-cook-good-thing-to-hear-from-a-c",
+    "lang": "en",
+    "ends": ["Bad thing to hear from a cook", "Good thing to hear from a cook"],
+    "at": ["call a doctor", "it fell on the floor", "it needs salt", "it is ready", "have as much as you like"]
+  },
+  {
+    "id": "en-bad-for-hair-good-for-hair",
+    "lang": "en",
+    "ends": ["Bad for hair", "Good for hair"],
+    "at": ["chewing gum", "fire", "wind", "a brush", "a good shampoo"]
+  },
+  {
+    "id": "en-bad-for-the-planet-good-for-the-planet",
+    "lang": "en",
+    "ends": ["Bad for the planet", "Good for the planet"],
+    "at": ["an oil spill", "a plane", "a petrol car", "a bicycle", "planting trees"]
+  },
+  {
+    "id": "en-hated-by-cats-loved-by-cats",
+    "lang": "en",
+    "ends": ["Hated by cats", "Loved by cats"],
+    "at": ["a bath", "a vacuum cleaner", "a closed door", "a sunny window", "a cardboard box"]
+  },
+  {
+    "id": "en-hated-by-dogs-loved-by-dogs",
+    "lang": "en",
+    "ends": ["Hated by dogs", "Loved by dogs"],
+    "at": ["fireworks", "a bath", "rain", "a stick", "a walk in the woods"]
+  },
+  {
+    "id": "en-hated-by-children-loved-by-children",
+    "lang": "en",
+    "ends": ["Hated by children", "Loved by children"],
+    "at": ["vaccinations", "homework", "vegetables", "a playground", "sweets"]
+  },
+  {
+    "id": "en-needs-quiet-needs-noise",
+    "lang": "en",
+    "ends": ["Needs quiet", "Needs noise"],
+    "at": ["an exam", "reading", "dinner", "a party", "a football crowd"]
+  },
+  {
+    "id": "en-easy-language-hard-language",
+    "lang": "en",
+    "ends": ["Easy language", "Hard language"],
+    "at": ["baby talk", "your own", "Italian", "German", "Mandarin"]
+  },
+  {
+    "id": "en-easy-to-learn-hard-to-learn",
+    "lang": "en",
+    "ends": ["Easy to learn", "Hard to learn"],
+    "at": ["clapping", "riding a bicycle", "cooking", "the violin", "being a pilot"]
+  },
+  {
+    "id": "en-quick-to-eat-slow-to-eat",
+    "lang": "en",
+    "ends": ["Quick to eat", "Slow to eat"],
+    "at": ["a grape", "a biscuit", "a sandwich", "a crab", "a wedding menu"]
+  },
+  {
+    "id": "en-quick-to-cook-slow-to-cook",
+    "lang": "en",
+    "ends": ["Quick to cook", "Slow to cook"],
+    "at": ["toast", "an egg", "pasta", "a roast chicken", "a stew for a hundred"]
+  },
+  {
+    "id": "en-bad-for-a-white-shirt-harmless-for-a-white-shirt",
+    "lang": "en",
+    "ends": ["Bad for a white shirt", "Harmless for a white shirt"],
+    "at": ["red wine", "tomato sauce", "grass", "water", "air"]
+  },
+  {
+    "id": "en-worth-nothing-worth-a-lot",
+    "lang": "en",
+    "ends": ["Worth nothing", "Worth a lot"],
+    "at": ["a used ticket", "a button", "a bicycle", "a gold ring", "a famous painting"]
+  },
+  {
+    "id": "en-bad-seat-good-seat",
+    "lang": "en",
+    "ends": ["Bad seat", "Good seat"],
+    "at": ["a hot stove", "a sharp rock", "a school chair", "an armchair", "a throne"]
+  },
+  {
+    "id": "en-useful-on-a-desert-island-useless-on-a-desert-island",
+    "lang": "en",
+    "ends": ["Useful on a desert island", "Useless on a desert island"],
+    "at": ["a knife", "a rope", "a mirror", "a novel", "a parking ticket"]
+  },
+  {
+    "id": "en-useful-in-space-useless-in-space",
+    "lang": "en",
+    "ends": ["Useful in space", "Useless in space"],
+    "at": ["oxygen", "a torch", "a pen", "a hat", "an umbrella"]
+  },
+  {
+    "id": "en-useful-in-a-kitchen-useless-in-a-kitchen",
+    "lang": "en",
+    "ends": ["Useful in a kitchen", "Useless in a kitchen"],
+    "at": ["a knife", "a towel", "a radio", "a ladder", "a surfboard"]
+  },
+  {
+    "id": "en-useful-at-school-useless-at-school",
+    "lang": "en",
+    "ends": ["Useful at school", "Useless at school"],
+    "at": ["a pencil", "a calculator", "a snack", "a frisbee", "a fishing rod"]
+  },
+  {
+    "id": "en-cute-not-cute",
+    "lang": "en",
+    "ends": ["Cute", "Not cute"],
+    "at": ["a kitten", "a penguin", "a goat", "a toad", "a tapeworm"]
+  },
+  {
+    "id": "en-clever-animal-not-so-clever-animal",
+    "lang": "en",
+    "ends": ["Clever animal", "Not so clever animal"],
+    "at": ["a dolphin", "a crow", "a pig", "a chicken", "a jellyfish"]
+  },
+  {
+    "id": "en-friendly-unfriendly",
+    "lang": "en",
+    "ends": ["Friendly", "Unfriendly"],
+    "at": ["a golden retriever", "a baker", "a cat", "a guard", "an angry swan"]
+  },
+  {
+    "id": "en-lives-in-water-lives-on-land",
+    "lang": "en",
+    "ends": ["Lives in water", "Lives on land"],
+    "at": ["a shark", "a frog", "a duck", "a hedgehog", "a camel"]
+  },
+  {
+    "id": "en-night-animal-day-animal",
+    "lang": "en",
+    "ends": ["Night animal", "Day animal"],
+    "at": ["an owl", "a hedgehog", "a cat", "a cow", "a butterfly"]
+  },
+  {
+    "id": "en-eats-plants-eats-meat",
+    "lang": "en",
+    "ends": ["Eats plants", "Eats meat"],
+    "at": ["a cow", "a rabbit", "a bear", "a dog", "a crocodile"]
+  },
+  {
+    "id": "en-few-legs-many-legs",
+    "lang": "en",
+    "ends": ["Few legs", "Many legs"],
+    "at": ["a snake", "a bird", "a dog", "a spider", "a centipede"]
+  },
+  {
+    "id": "en-slippery-not-slippery",
+    "lang": "en",
+    "ends": ["Slippery", "Not slippery"],
+    "at": ["a bar of soap", "ice", "a wet floor", "a wooden stair", "sandpaper"]
+  },
+  {
+    "id": "en-bouncy-not-bouncy",
+    "lang": "en",
+    "ends": ["Bouncy", "Not bouncy"],
+    "at": ["a trampoline", "a rubber ball", "a mattress", "a wooden block", "a brick"]
+  },
+  {
+    "id": "en-floats-sinks",
+    "lang": "en",
+    "ends": ["Floats", "Sinks"],
+    "at": ["a cork", "a boat", "an apple", "a wet sponge", "an anchor"]
+  },
+  {
+    "id": "en-bends-never-bends",
+    "lang": "en",
+    "ends": ["Bends", "Never bends"],
+    "at": ["a rope", "a branch", "a ruler", "a brick", "a steel beam"]
+  },
+  {
+    "id": "en-burns-well-never-burns",
+    "lang": "en",
+    "ends": ["Burns well", "Never burns"],
+    "at": ["dry straw", "paper", "a wet log", "a shoe", "a stone"]
+  },
+  {
+    "id": "en-melts-fast-never-melts",
+    "lang": "en",
+    "ends": ["Melts fast", "Never melts"],
+    "at": ["ice in the sun", "butter", "chocolate", "candle wax", "a brick"]
+  },
+  {
+    "id": "en-magnetic-not-magnetic",
+    "lang": "en",
+    "ends": ["Magnetic", "Not magnetic"],
+    "at": ["a fridge magnet", "a nail", "a coin", "a spoon of wood", "a cotton sock"]
+  },
+  {
+    "id": "en-old-fashioned-modern",
+    "lang": "en",
+    "ends": ["Old-fashioned", "Modern"],
+    "at": ["a wig with powder", "a typewriter", "a tie", "trainers", "a smartwatch"]
+  },
+  {
+    "id": "en-out-of-fashion-in-fashion",
+    "lang": "en",
+    "ends": ["Out of fashion", "In fashion"],
+    "at": ["a suit of armour", "bell-bottoms", "a straw hat", "jeans", "this year's trainers"]
+  },
+  {
+    "id": "en-formal-casual",
+    "lang": "en",
+    "ends": ["Formal", "Casual"],
+    "at": ["a royal wedding", "a job interview", "an office", "a barbecue", "pyjamas at home"]
+  },
+  {
+    "id": "en-private-public",
+    "lang": "en",
+    "ends": ["Private", "Public"],
+    "at": ["a diary", "a bathroom", "a home", "a café", "a town square"]
+  },
+  {
+    "id": "en-legal-illegal",
+    "lang": "en",
+    "ends": ["Legal", "Illegal"],
+    "at": ["walking", "shouting", "crossing on red", "speeding", "robbing a bank"]
+  },
+  {
+    "id": "en-small-crime-big-crime",
+    "lang": "en",
+    "ends": ["Small crime", "Big crime"],
+    "at": ["picking a flower", "crossing on red", "stealing sweets", "stealing a car", "a bank robbery"]
+  },
+  {
+    "id": "en-small-lie-big-lie",
+    "lang": "en",
+    "ends": ["Small lie", "Big lie"],
+    "at": [
+      "I like your hat",
+      "I am on my way",
+      "I have read the rules",
+      "I never got your message",
+      "I am the king of Spain"
+    ]
+  },
+  {
+    "id": "en-bad-pick-up-line-good-pick-up-line",
+    "lang": "en",
+    "ends": ["Bad pick-up line", "Good pick-up line"],
+    "at": [
+      "you smell like soup",
+      "do you like taxes",
+      "do you come here often",
+      "I like your laugh",
+      "may I buy you a coffee"
+    ]
+  },
+  {
+    "id": "en-minor-injury-major-injury",
+    "lang": "en",
+    "ends": ["Minor injury", "Major injury"],
+    "at": ["a paper cut", "a bruise", "a bee sting", "a broken arm", "losing a leg"]
+  },
+  {
+    "id": "en-doesn-t-hurt-really-hurts",
+    "lang": "en",
+    "ends": ["Doesn't hurt", "Really hurts"],
+    "at": ["a hug", "a tickle", "a pinch", "a wasp sting", "stepping on a toy brick at night"]
+  },
+  {
+    "id": "en-little-effort-much-effort",
+    "lang": "en",
+    "ends": ["Little effort", "Much effort"],
+    "at": ["blinking", "making tea", "cleaning a room", "moving house", "climbing Everest"]
+  },
+  {
+    "id": "en-lasts-a-day-lasts-for-ever",
+    "lang": "en",
+    "ends": ["Lasts a day", "Lasts for ever"],
+    "at": ["a newspaper", "cut flowers", "a phone", "a house", "a fossil"]
+  },
+  {
+    "id": "en-relaxing-stressful",
+    "lang": "en",
+    "ends": ["Relaxing", "Stressful"],
+    "at": ["a hammock", "fishing", "cooking for guests", "an exam", "defusing a bomb"]
+  },
+  {
+    "id": "en-happens-never-happens-daily",
+    "lang": "en",
+    "ends": ["Happens never", "Happens daily"],
+    "at": ["pigs flying", "winning the lottery", "a haircut", "washing-up", "brushing teeth"]
+  },
+  {
+    "id": "en-unlikely-likely",
+    "lang": "en",
+    "ends": ["Unlikely", "Likely"],
+    "at": ["aliens for dinner", "snow in July", "rain at a barbecue", "a delay", "the sun rising"]
+  },
+  {
+    "id": "en-myth-fact",
+    "lang": "en",
+    "ends": ["Myth", "Fact"],
+    "at": ["dragons", "ghosts", "lucky numbers", "the Vikings", "gravity"]
+  },
+  {
+    "id": "en-fantasy-science",
+    "lang": "en",
+    "ends": ["Fantasy", "Science"],
+    "at": ["a magic wand", "a unicorn", "time travel", "a robot cook", "a microscope"]
+  },
+  {
+    "id": "en-small-hands-needed-big-hands-needed",
+    "lang": "en",
+    "ends": ["Small hands needed", "Big hands needed"],
+    "at": ["threading a needle", "knitting", "typing", "basketball", "carrying logs"]
+  },
+  {
+    "id": "en-left-to-the-last-minute-done-early",
+    "lang": "en",
+    "ends": ["Left to the last minute", "Done early"],
+    "at": ["tax papers", "homework", "packing", "buying tickets", "a Christmas list in July"]
+  },
+  {
+    "id": "en-sleepy-awake",
+    "lang": "en",
+    "ends": ["Sleepy", "Awake"],
+    "at": ["a hibernating bear", "a baby after milk", "a night porter", "a teacher", "a squirrel after coffee"]
+  },
+  {
+    "id": "en-early-inventions-late-inventions",
+    "lang": "en",
+    "ends": ["Early inventions", "Late inventions"],
+    "at": ["the wheel", "paper", "the telescope", "the telephone", "the drone"]
+  },
+  {
+    "id": "en-never-on-tv-always-on-tv",
+    "lang": "en",
+    "ends": ["Never on TV", "Always on TV"],
+    "at": ["my sock drawer", "a chess club", "cooking", "the weather", "adverts"]
+  },
+  {
+    "id": "en-bad-for-a-wedding-good-for-a-wedding",
+    "lang": "en",
+    "ends": ["Bad for a wedding", "Good for a wedding"],
+    "at": ["a mud fight", "a burnt cake", "a long speech", "a band", "happy tears"]
+  },
+  {
+    "id": "en-bad-to-say-to-a-teacher-good-to-say-to-a-teacher",
+    "lang": "en",
+    "ends": ["Bad to say to a teacher", "Good to say to a teacher"],
+    "at": ["you are boring", "I did nothing", "can I go out", "good morning", "I loved this lesson"]
+  },
+  {
+    "id": "en-bad-to-say-to-your-boss-good-to-say-to-your-boss",
+    "lang": "en",
+    "ends": ["Bad to say to your boss", "Good to say to your boss"],
+    "at": ["I slept all day", "that is your job", "I am busy", "it is done", "I had a great idea"]
+  },
+  {
+    "id": "en-bad-to-put-in-a-tent-good-to-put-in-a-tent",
+    "lang": "en",
+    "ends": ["Bad to put in a tent", "Good to put in a tent"],
+    "at": ["a campfire", "a skunk", "a piano", "a torch", "a sleeping bag"]
+  },
+  {
+    "id": "en-bad-to-put-in-soup-good-to-put-in-soup",
+    "lang": "en",
+    "ends": ["Bad to put in soup", "Good to put in soup"],
+    "at": ["a shoe", "chocolate", "raisins", "noodles", "carrots"]
+  },
+  {
+    "id": "en-bad-to-put-in-tea-good-to-put-in-tea",
+    "lang": "en",
+    "ends": ["Bad to put in tea", "Good to put in tea"],
+    "at": ["fish", "mustard", "butter", "milk", "honey and lemon"]
+  },
+  {
+    "id": "en-bad-to-put-in-a-washing-machine-good-to-put-in-a-washing",
+    "lang": "en",
+    "ends": ["Bad to put in a washing machine", "Good to put in a washing machine"],
+    "at": ["a hamster", "shoes with mud", "a wool jumper", "jeans", "towels"]
+  },
+  {
+    "id": "en-bad-to-put-in-a-rucksack-good-to-put-in-a-rucksack",
+    "lang": "en",
+    "ends": ["Bad to put in a rucksack", "Good to put in a rucksack"],
+    "at": ["soup", "a brick", "a pillow", "a book", "a bottle of water"]
+  },
+  {
+    "id": "en-bad-to-bring-to-a-party-good-to-bring-to-a-party",
+    "lang": "en",
+    "ends": ["Bad to bring to a party", "Good to bring to a party"],
+    "at": ["a cold", "homework", "a salad", "a cake", "good music"]
+  },
+  {
+    "id": "en-bad-to-do-in-a-library-good-to-do-in-a-library",
+    "lang": "en",
+    "ends": ["Bad to do in a library", "Good to do in a library"],
+    "at": ["play drums", "eat crisps", "whisper", "write", "read"]
+  },
+  {
+    "id": "en-bad-to-do-in-a-car-good-to-do-in-a-car",
+    "lang": "en",
+    "ends": ["Bad to do in a car", "Good to do in a car"],
+    "at": ["sleep at the wheel", "eat noodles", "sing", "look at the road", "wear a seat belt"]
+  },
+  {
+    "id": "en-bad-to-do-on-a-plane-good-to-do-on-a-plane",
+    "lang": "en",
+    "ends": ["Bad to do on a plane", "Good to do on a plane"],
+    "at": ["open the door", "clip toenails", "sing", "read", "sleep"]
+  },
+  {
+    "id": "en-bad-to-do-in-the-rain-good-to-do-in-the-rain",
+    "lang": "en",
+    "ends": ["Bad to do in the rain", "Good to do in the rain"],
+    "at": ["paint a fence", "read a newspaper", "jog", "dance", "open an umbrella"]
+  },
+  {
+    "id": "en-bad-to-do-at-night-good-to-do-at-night",
+    "lang": "en",
+    "ends": ["Bad to do at night", "Good to do at night"],
+    "at": ["mow the lawn", "hoover", "cook", "watch stars", "sleep"]
+  },
+  {
+    "id": "en-bad-to-do-alone-good-to-do-alone",
+    "lang": "en",
+    "ends": ["Bad to do alone", "Good to do alone"],
+    "at": ["move a piano", "play tennis", "eat out", "walk", "read"]
+  },
+  {
+    "id": "en-bad-to-do-blindfolded-fine-to-do-blindfolded",
+    "lang": "en",
+    "ends": ["Bad to do blindfolded", "Fine to do blindfolded"],
+    "at": ["drive", "cut bread", "dress", "play the piano", "sleep"]
+  },
+  {
+    "id": "en-bad-weapon-in-a-duel-great-weapon-in-a-duel",
+    "lang": "en",
+    "ends": ["Bad weapon in a duel", "Great weapon in a duel"],
+    "at": ["a noodle", "a pillow", "an umbrella", "a stick", "a sword"]
+  },
+  {
+    "id": "en-bad-tool-for-a-burglar-great-tool-for-a-burglar",
+    "lang": "en",
+    "ends": ["Bad tool for a burglar", "Great tool for a burglar"],
+    "at": ["a trumpet", "roller skates", "a torch", "gloves", "a master key"]
+  },
+  {
+    "id": "en-bad-name-for-a-band-great-name-for-a-band",
+    "lang": "en",
+    "ends": ["Bad name for a band", "Great name for a band"],
+    "at": ["The Tax Forms", "Wet Socks", "Blue Door", "The Night Owls", "Thunder Queens"]
+  },
+  {
+    "id": "en-bad-pirate-great-pirate",
+    "lang": "en",
+    "ends": ["Bad pirate", "Great pirate"],
+    "at": ["afraid of water", "seasick", "has a parrot", "knows the stars", "the terror of the seas"]
+  },
+  {
+    "id": "en-bad-wizard-great-wizard",
+    "lang": "en",
+    "ends": ["Bad wizard", "Great wizard"],
+    "at": ["loses the wand", "a card trick", "a rabbit in a hat", "a flying broom", "turns lead into gold"]
+  },
+  {
+    "id": "en-bad-spy-great-spy",
+    "lang": "en",
+    "ends": ["Bad spy", "Great spy"],
+    "at": ["wears a name tag", "sneezes a lot", "has a moustache", "speaks six languages", "nobody has ever seen them"]
+  },
+  {
+    "id": "en-bad-king-great-king",
+    "lang": "en",
+    "ends": ["Bad king", "Great king"],
+    "at": ["sells the castle", "sleeps all day", "likes hunting", "builds roads", "loved by everybody"]
+  },
+  {
+    "id": "en-bad-robot-great-robot",
+    "lang": "en",
+    "ends": ["Bad robot", "Great robot"],
+    "at": ["burns the toast", "says only beep", "sweeps the floor", "cooks", "saves the world"]
+  },
+  {
+    "id": "en-bad-neighbour-great-neighbour",
+    "lang": "en",
+    "ends": ["Bad neighbour", "Great neighbour"],
+    "at": ["plays drums at three", "never says hello", "has a dog", "waters your plants", "bakes you a cake"]
+  },
+  {
+    "id": "en-bad-roommate-great-roommate",
+    "lang": "en",
+    "ends": ["Bad roommate", "Great roommate"],
+    "at": ["eats your food", "never washes up", "snores", "pays on time", "cooks for two"]
+  },
+  {
+    "id": "en-bad-babysitter-great-babysitter",
+    "lang": "en",
+    "ends": ["Bad babysitter", "Great babysitter"],
+    "at": ["falls asleep", "forgets the child", "watches TV", "reads stories", "knows every game"]
+  },
+  {
+    "id": "en-bad-driver-great-driver",
+    "lang": "en",
+    "ends": ["Bad driver", "Great driver"],
+    "at": ["eyes shut", "on the phone", "a learner", "a taxi driver", "a racing champion"]
+  },
+  {
+    "id": "en-bad-singer-great-singer",
+    "lang": "en",
+    "ends": ["Bad singer", "Great singer"],
+    "at": ["a donkey", "me in the shower", "a choir member", "a wedding singer", "an opera star"]
+  },
+  {
+    "id": "en-bad-dancer-great-dancer",
+    "lang": "en",
+    "ends": ["Bad dancer", "Great dancer"],
+    "at": ["a fridge", "a tired uncle", "a wedding guest", "a cheerleader", "a ballerina"]
+  },
+  {
+    "id": "en-bad-swimmer-great-swimmer",
+    "lang": "en",
+    "ends": ["Bad swimmer", "Great swimmer"],
+    "at": ["a stone", "a cat", "a child with armbands", "a lifeguard", "a dolphin"]
+  },
+  {
+    "id": "en-bad-jumper-great-jumper",
+    "lang": "en",
+    "ends": ["Bad jumper", "Great jumper"],
+    "at": ["an elephant", "a pig", "a dog", "a horse", "a kangaroo"]
+  },
+  {
+    "id": "en-bad-climber-great-climber",
+    "lang": "en",
+    "ends": ["Bad climber", "Great climber"],
+    "at": ["a cow", "a dog", "a child", "a cat", "a mountain goat"]
+  },
+  {
+    "id": "en-bad-runner-great-runner",
+    "lang": "en",
+    "ends": ["Bad runner", "Great runner"],
+    "at": ["a snail", "a penguin", "a pig", "a dog", "a cheetah"]
+  },
+  {
+    "id": "en-bad-flyer-great-flyer",
+    "lang": "en",
+    "ends": ["Bad flyer", "Great flyer"],
+    "at": ["a brick", "a chicken", "a paper plane", "a pigeon", "an eagle"]
+  },
+  {
+    "id": "en-soft-drink-hard-candy",
+    "lang": "en",
+    "ends": ["Soft drink", "Hard candy"],
+    "at": ["water", "juice", "jelly", "toffee", "a lollipop"]
+  },
+  {
+    "id": "en-bread-cake",
+    "lang": "en",
+    "ends": ["Bread", "Cake"],
+    "at": ["a baguette", "a roll", "a croissant", "banana bread", "a birthday cake"]
+  },
+  {
+    "id": "en-fruit-vegetable",
+    "lang": "en",
+    "ends": ["Fruit", "Vegetable"],
+    "at": ["a strawberry", "an apple", "a tomato", "a cucumber", "a potato"]
+  },
+  {
+    "id": "en-snack-meal",
+    "lang": "en",
+    "ends": ["Snack", "Meal"],
+    "at": ["a peanut", "a biscuit", "a slice of pizza", "a burger with chips", "a roast"]
+  },
+  {
+    "id": "en-dessert-main-course",
+    "lang": "en",
+    "ends": ["Dessert", "Main course"],
+    "at": ["ice cream", "pancakes", "a cheese plate", "soup", "a steak"]
+  },
+  {
+    "id": "en-drink-food",
+    "lang": "en",
+    "ends": ["Drink", "Food"],
+    "at": ["water", "a smoothie", "soup", "yoghurt", "bread"]
+  },
+  {
+    "id": "en-toy-tool",
+    "lang": "en",
+    "ends": ["Toy", "Tool"],
+    "at": ["a teddy bear", "a kite", "a drone", "a pocket knife", "a hammer"]
+  },
+  {
+    "id": "en-hat-helmet",
+    "lang": "en",
+    "ends": ["Hat", "Helmet"],
+    "at": ["a straw hat", "a baseball cap", "a cook's hat", "a hard hat", "a knight's helmet"]
+  },
+  {
+    "id": "en-shoe-boot",
+    "lang": "en",
+    "ends": ["Shoe", "Boot"],
+    "at": ["a flip-flop", "a ballet shoe", "a trainer", "a hiking shoe", "a rubber boot"]
+  },
+  {
+    "id": "en-chair-bed",
+    "lang": "en",
+    "ends": ["Chair", "Bed"],
+    "at": ["a bar stool", "an armchair", "a deckchair", "a sofa", "a mattress"]
+  },
+  {
+    "id": "en-house-castle",
+    "lang": "en",
+    "ends": ["House", "Castle"],
+    "at": ["a tent", "a hut", "a villa", "a tower", "a fortress with a moat"]
+  },
+  {
+    "id": "en-village-city",
+    "lang": "en",
+    "ends": ["Village", "City"],
+    "at": ["three houses", "a small harbour", "a market town", "Zagreb", "Tokyo"]
+  },
+  {
+    "id": "en-hill-mountain",
+    "lang": "en",
+    "ends": ["Hill", "Mountain"],
+    "at": ["a molehill", "a sand dune", "a ski slope", "a volcano", "Everest"]
+  },
+  {
+    "id": "en-pond-ocean",
+    "lang": "en",
+    "ends": ["Pond", "Ocean"],
+    "at": ["a puddle", "a duck pond", "a lake", "the Adriatic", "the Pacific"]
+  },
+  {
+    "id": "en-boat-ship",
+    "lang": "en",
+    "ends": ["Boat", "Ship"],
+    "at": ["a paper boat", "a canoe", "a fishing boat", "a ferry", "a cruise liner"]
+  },
+  {
+    "id": "en-job-hobby",
+    "lang": "en",
+    "ends": ["Job", "Hobby"],
+    "at": ["a tax officer", "a taxi driver", "a photographer", "gardening", "collecting stamps"]
+  },
+  {
+    "id": "en-art-sport",
+    "lang": "en",
+    "ends": ["Art", "Sport"],
+    "at": ["a painting", "ballet", "figure skating", "surfing", "boxing"]
+  },
+  {
+    "id": "en-game-of-luck-game-of-skill",
+    "lang": "en",
+    "ends": ["Game of luck", "Game of skill"],
+    "at": ["a lottery", "dice", "cards", "darts", "chess"]
+  },
+  {
+    "id": "en-word-game-ball-game",
+    "lang": "en",
+    "ends": ["Word game", "Ball game"],
+    "at": ["a crossword", "charades", "bingo", "table football", "basketball"]
+  },
+  {
+    "id": "en-music-for-sleeping-music-for-running",
+    "lang": "en",
+    "ends": ["Music for sleeping", "Music for running"],
+    "at": ["a lullaby", "a harp", "jazz", "rock", "techno"]
+  },
+  {
+    "id": "en-quiet-instrument-loud-instrument",
+    "lang": "en",
+    "ends": ["Quiet instrument", "Loud instrument"],
+    "at": ["a triangle", "a harp", "a guitar", "a trumpet", "a drum kit"]
+  },
+  {
+    "id": "en-small-country-big-country",
+    "lang": "en",
+    "ends": ["Small country", "Big country"],
+    "at": ["the Vatican", "Malta", "Croatia", "France", "Russia"]
+  },
+  {
+    "id": "en-cold-place-hot-place",
+    "lang": "en",
+    "ends": ["Cold place", "Hot place"],
+    "at": ["the South Pole", "Norway", "Paris", "Egypt", "the middle of a volcano"]
+  },
+  {
+    "id": "en-near-far",
+    "lang": "en",
+    "ends": ["Near", "Far"],
+    "at": ["my nose", "the kitchen", "the next town", "Australia", "another galaxy"]
+  },
+  {
+    "id": "en-wet-weather-dry-weather",
+    "lang": "en",
+    "ends": ["Wet weather", "Dry weather"],
+    "at": ["a flood", "a shower", "fog", "a sunny day", "a drought"]
+  },
+  {
+    "id": "en-happy-colour-sad-colour",
+    "lang": "en",
+    "ends": ["Happy colour", "Sad colour"],
+    "at": ["yellow", "orange", "green", "dark blue", "grey"]
+  },
+  {
+    "id": "en-warm-colour-cold-colour",
+    "lang": "en",
+    "ends": ["Warm colour", "Cold colour"],
+    "at": ["red", "orange", "green", "violet", "ice blue"]
+  },
+  {
+    "id": "en-boring-colour-exciting-colour",
+    "lang": "en",
+    "ends": ["Boring colour", "Exciting colour"],
+    "at": ["beige", "grey", "brown", "purple", "neon pink"]
+  },
+  {
+    "id": "en-short-word-long-word",
+    "lang": "en",
+    "ends": ["Short word", "Long word"],
+    "at": ["a", "dog", "window", "elephant", "refrigerator"]
+  },
+  {
+    "id": "en-funny-word-serious-word",
+    "lang": "en",
+    "ends": ["Funny word", "Serious word"],
+    "at": ["wobble", "pickle", "spoon", "table", "contract"]
+  },
+  {
+    "id": "en-few-calories-many-calories",
+    "lang": "en",
+    "ends": ["Few calories", "Many calories"],
+    "at": ["water", "a cucumber", "an egg", "a burger", "a whole cream cake"]
+  },
+  {
+    "id": "en-gets-better-with-time-gets-worse-with-time",
+    "lang": "en",
+    "ends": ["Gets better with time", "Gets worse with time"],
+    "at": ["cheese", "a friendship", "a leather jacket", "bread", "milk"]
+  },
+  {
+    "id": "en-bought-once-bought-daily",
+    "lang": "en",
+    "ends": ["Bought once", "Bought daily"],
+    "at": ["a wedding dress", "a fridge", "shoes", "milk", "fresh bread"]
+  },
+  {
+    "id": "en-bad-to-find-in-your-bed-good-to-find-in-your-bed",
+    "lang": "en",
+    "ends": ["Bad to find in your bed", "Good to find in your bed"],
+    "at": ["a scorpion", "crumbs", "a sock", "a cat", "a fresh pillow"]
+  },
+  {
+    "id": "en-bad-to-find-in-your-shoe-good-to-find-in-your-shoe",
+    "lang": "en",
+    "ends": ["Bad to find in your shoe", "Good to find in your shoe"],
+    "at": ["a spider", "a stone", "sand", "a coin", "a chocolate from Saint Nicholas"]
+  },
+  {
+    "id": "en-bad-to-find-in-your-soup-good-to-find-in-your-soup",
+    "lang": "en",
+    "ends": ["Bad to find in your soup", "Good to find in your soup"],
+    "at": ["a fly", "a hair", "a bay leaf", "a noodle", "a big dumpling"]
+  },
+  {
+    "id": "en-bad-to-find-on-the-beach-good-to-find-on-the-beach",
+    "lang": "en",
+    "ends": ["Bad to find on the beach", "Good to find on the beach"],
+    "at": ["broken glass", "a jellyfish", "a shoe", "a shell", "a treasure chest"]
+  },
+  {
+    "id": "en-bad-to-drop-fine-to-drop",
+    "lang": "en",
+    "ends": ["Bad to drop", "Fine to drop"],
+    "at": ["a baby", "a phone", "an egg", "a spoon", "a feather"]
+  },
+  {
+    "id": "en-bad-to-smell-on-a-train-nice-to-smell-on-a-train",
+    "lang": "en",
+    "ends": ["Bad to smell on a train", "Nice to smell on a train"],
+    "at": ["fish", "feet", "perfume", "coffee", "fresh rolls"]
+  },
+  {
+    "id": "en-bad-reason-to-cry-good-reason-to-cry",
+    "lang": "en",
+    "ends": ["Bad reason to cry", "Good reason to cry"],
+    "at": ["no more biscuits", "a lost sock", "an onion", "a sad film", "a goodbye for ever"]
+  },
+  {
+    "id": "en-bad-reason-to-laugh-good-reason-to-laugh",
+    "lang": "en",
+    "ends": ["Bad reason to laugh", "Good reason to laugh"],
+    "at": ["somebody's pain", "a funeral", "an old joke", "a funny hat", "a tickle attack"]
+  },
+  {
+    "id": "en-bad-reason-to-call-the-police-good-reason-to-call-the-pol",
+    "lang": "en",
+    "ends": ["Bad reason to call the police", "Good reason to call the police"],
+    "at": ["the soup is cold", "a barking dog", "loud music", "a stolen bike", "a burglar in the house"]
+  },
+  {
+    "id": "en-bad-reason-to-be-late-good-reason-to-be-late",
+    "lang": "en",
+    "ends": ["Bad reason to be late", "Good reason to be late"],
+    "at": [
+      "I was combing the dog",
+      "I had to finish a level",
+      "I overslept",
+      "a traffic jam",
+      "I saved somebody's life"
+    ]
+  },
+  {
+    "id": "en-bad-thing-to-collect-good-thing-to-collect",
+    "lang": "en",
+    "ends": ["Bad thing to collect", "Good thing to collect"],
+    "at": ["used tissues", "parking tickets", "spoons", "stamps", "gold coins"]
+  },
+  {
+    "id": "en-bad-thing-to-juggle-good-thing-to-juggle",
+    "lang": "en",
+    "ends": ["Bad thing to juggle", "Good thing to juggle"],
+    "at": ["chainsaws", "eggs", "shoes", "apples", "juggling balls"]
+  },
+  {
+    "id": "en-bad-thing-to-wear-to-bed-good-thing-to-wear-to-bed",
+    "lang": "en",
+    "ends": ["Bad thing to wear to bed", "Good thing to wear to bed"],
+    "at": ["ski boots", "a tie", "jeans", "a T-shirt", "pyjamas"]
+  },
+  {
+    "id": "en-bad-thing-to-wear-to-the-beach-good-thing-to-wear-to-the",
+    "lang": "en",
+    "ends": ["Bad thing to wear to the beach", "Good thing to wear to the beach"],
+    "at": ["a fur coat", "rubber boots", "long trousers", "a hat", "a swimsuit"]
+  },
+  {
+    "id": "en-bad-thing-to-wear-to-school-good-thing-to-wear-to-school",
+    "lang": "en",
+    "ends": ["Bad thing to wear to school", "Good thing to wear to school"],
+    "at": ["a wedding dress", "pyjamas", "a football shirt", "a jumper", "jeans and a T-shirt"]
+  },
+  {
+    "id": "en-bad-thing-to-shout-in-a-cinema-fine-to-shout-in-a-cinema",
+    "lang": "en",
+    "ends": ["Bad thing to shout in a cinema", "Fine to shout in a cinema"],
+    "at": ["fire", "I know the end", "boo", "hooray", "I said nothing, I only whispered"]
+  },
+  {
+    "id": "en-bad-thing-to-build-a-house-from-good-thing-to-build-a-hou",
+    "lang": "en",
+    "ends": ["Bad thing to build a house from", "Good thing to build a house from"],
+    "at": ["jelly", "straw", "snow", "wood", "bricks"]
+  },
+  {
+    "id": "en-bad-thing-to-give-a-baby-good-thing-to-give-a-baby",
+    "lang": "en",
+    "ends": ["Bad thing to give a baby", "Good thing to give a baby"],
+    "at": ["a chilli", "a drum", "a biscuit", "a teddy bear", "milk"]
+  },
+  {
+    "id": "en-bad-thing-to-throw-good-thing-to-throw",
+    "lang": "en",
+    "ends": ["Bad thing to throw", "Good thing to throw"],
+    "at": ["a cat", "a plate", "a shoe", "a snowball", "a frisbee"]
+  },
+  {
+    "id": "en-bad-thing-to-sit-on-good-thing-to-sit-on",
+    "lang": "en",
+    "ends": ["Bad thing to sit on", "Good thing to sit on"],
+    "at": ["a hedgehog", "a radiator", "a stone", "a bench", "a soft cushion"]
+  },
+  {
+    "id": "en-bad-present-for-a-grandmother-great-present-for-a-grandmo",
+    "lang": "en",
+    "ends": ["Bad present for a grandmother", "Great present for a grandmother"],
+    "at": ["a skateboard", "a drum kit", "a scarf", "flowers", "a visit"]
+  },
+  {
+    "id": "en-bad-present-for-a-boss-great-present-for-a-boss",
+    "lang": "en",
+    "ends": ["Bad present for a boss", "Great present for a boss"],
+    "at": ["a dead fish", "a diet book", "a mug", "a good pen", "a day without questions"]
+  },
+  {
+    "id": "en-bad-theme-for-a-party-great-theme-for-a-party",
+    "lang": "en",
+    "ends": ["Bad theme for a party", "Great theme for a party"],
+    "at": ["taxes", "dentists", "vegetables", "pirates", "the eighties"]
+  },
+  {
+    "id": "en-bad-place-for-a-picnic-great-place-for-a-picnic",
+    "lang": "en",
+    "ends": ["Bad place for a picnic", "Great place for a picnic"],
+    "at": ["a motorway", "a car park", "a balcony", "a park", "a meadow by a lake"]
+  },
+  {
+    "id": "en-bad-place-for-a-phone-call-good-place-for-a-phone-call",
+    "lang": "en",
+    "ends": ["Bad place for a phone call", "Good place for a phone call"],
+    "at": ["under water", "a concert", "a train", "a balcony", "a quiet room"]
+  },
+  {
+    "id": "en-bad-place-for-a-tattoo-good-place-for-a-tattoo",
+    "lang": "en",
+    "ends": ["Bad place for a tattoo", "Good place for a tattoo"],
+    "at": ["the tongue", "the nose", "the neck", "a leg", "the upper arm"]
+  },
+  {
+    "id": "en-bad-place-to-propose-great-place-to-propose",
+    "lang": "en",
+    "ends": ["Bad place to propose", "Great place to propose"],
+    "at": ["a toilet", "a queue", "a cinema", "a bridge at night", "a beach at sunset"]
+  },
+  {
+    "id": "en-bad-to-do-on-a-monday-good-to-do-on-a-monday",
+    "lang": "en",
+    "ends": ["Bad to do on a Monday", "Good to do on a Monday"],
+    "at": ["cancel the weekend", "have an exam", "work", "start a diet", "have a day off"]
+  },
+  {
+    "id": "en-too-short-too-long",
+    "lang": "en",
+    "ends": ["Too short", "Too long"],
+    "at": ["a one-second song", "a weekend", "a film", "a queue", "waiting for a parcel"]
+  },
+  {
+    "id": "en-too-few-too-many",
+    "lang": "en",
+    "ends": ["Too few", "Too many"],
+    "at": ["one chip", "two spoons for ten people", "a dozen eggs", "forty cushions", "a million wasps"]
+  },
+  {
+    "id": "en-hated-chore-loved-chore",
+    "lang": "en",
+    "ends": ["Hated chore", "Loved chore"],
+    "at": ["cleaning the toilet", "ironing", "washing up", "cooking", "testing the cake"]
+  },
+  {
+    "id": "en-least-important-most-important",
+    "lang": "en",
+    "ends": ["Least important", "Most important"],
+    "at": ["the colour of a paper clip", "a hair ribbon", "a good chair", "sleep", "love"]
+  },
+  {
+    "id": "en-not-a-vehicle-very-much-a-vehicle",
+    "lang": "en",
+    "ends": ["Not a vehicle", "Very much a vehicle"],
+    "at": ["a tree", "a horse", "a skateboard", "a tractor", "a car"]
+  },
+  {
+    "id": "en-not-a-musical-instrument-very-much-an-instrument",
+    "lang": "en",
+    "ends": ["Not a musical instrument", "Very much an instrument"],
+    "at": ["a sandwich", "a bucket", "a whistle", "a triangle", "a piano"]
+  },
+  {
+    "id": "en-not-a-dinosaur-very-much-a-dinosaur",
+    "lang": "en",
+    "ends": ["Not a dinosaur", "Very much a dinosaur"],
+    "at": ["a poodle", "a chicken", "a crocodile", "a dragon", "a tyrannosaurus"]
+  },
+  {
+    "id": "en-not-a-soup-very-much-a-soup",
+    "lang": "en",
+    "ends": ["Not a soup", "Very much a soup"],
+    "at": ["a brick", "cereal with milk", "a sauce", "a stew", "chicken soup"]
+  },
+  {
+    "id": "en-not-a-sandwich-very-much-a-sandwich",
+    "lang": "en",
+    "ends": ["Not a sandwich", "Very much a sandwich"],
+    "at": ["a boat", "a pizza", "a hot dog", "a burger", "ham between two slices of bread"]
+  },
+  {
+    "id": "en-not-a-weapon-very-much-a-weapon",
+    "lang": "en",
+    "ends": ["Not a weapon", "Very much a weapon"],
+    "at": ["a flower", "a pillow", "a frying pan", "a bow", "a cannon"]
+  },
+  {
+    "id": "en-not-a-holiday-very-much-a-holiday",
+    "lang": "en",
+    "ends": ["Not a holiday", "Very much a holiday"],
+    "at": ["a Tuesday", "Father's Day", "a birthday", "Easter", "Christmas"]
+  },
+  {
+    "id": "en-not-a-planet-very-much-a-planet",
+    "lang": "en",
+    "ends": ["Not a planet", "Very much a planet"],
+    "at": ["a cheese", "the moon", "Pluto", "Mars", "Earth"]
+  },
+  {
+    "id": "en-not-a-pet-very-much-a-pet",
+    "lang": "en",
+    "ends": ["Not a pet", "Very much a pet"],
+    "at": ["a mosquito", "a cow", "a parrot", "a hamster", "a dog"]
+  },
+  {
+    "id": "en-not-hairy-hairy",
+    "lang": "en",
+    "ends": ["Not hairy", "Hairy"],
+    "at": ["an egg", "a pig", "a coconut", "a bear", "a yak"]
+  },
+  {
+    "id": "en-not-tasty-tasty",
+    "lang": "en",
+    "ends": ["Not tasty", "Tasty"],
+    "at": ["soap", "plain rice", "a boiled egg", "spaghetti", "chocolate cake"]
+  },
+  {
+    "id": "en-not-patient-patient",
+    "lang": "en",
+    "ends": ["Not patient", "Patient"],
+    "at": ["a hungry baby", "a driver in traffic", "a teacher", "a fisherman", "a tree"]
+  },
+  {
+    "id": "en-not-brave-brave",
+    "lang": "en",
+    "ends": ["Not brave", "Brave"],
+    "at": ["scared of a moth", "asks for the light on", "kills a spider", "a firefighter", "the first on the moon"]
+  },
+  {
+    "id": "en-not-lucky-lucky",
+    "lang": "en",
+    "ends": ["Not lucky", "Lucky"],
+    "at": ["hit by lightning", "a flat tyre", "a normal day", "a free coffee", "won the lottery twice"]
+  },
+  {
+    "id": "en-not-lonely-lonely",
+    "lang": "en",
+    "ends": ["Not lonely", "Lonely"],
+    "at": ["a wedding guest", "a pupil at break", "a cat", "a lighthouse keeper", "the last dinosaur"]
+  },
+  {
+    "id": "en-not-greedy-greedy",
+    "lang": "en",
+    "ends": ["Not greedy", "Greedy"],
+    "at": ["gives everything away", "shares chips", "a cat at dinner", "a seagull", "a dragon on its gold"]
+  },
+  {
+    "id": "en-not-famous-place-famous-place",
+    "lang": "en",
+    "ends": ["Not famous place", "Famous place"],
+    "at": ["my cellar", "a bus stop in a village", "a town hall", "Dubrovnik", "the Eiffel Tower"]
+  },
+  {
+    "id": "en-not-messy-messy",
+    "lang": "en",
+    "ends": ["Not messy", "Messy"],
+    "at": ["a new notebook", "an office desk", "a kitchen after lunch", "a teenager's room", "a food fight"]
+  },
+  {
+    "id": "en-not-surprising-surprising",
+    "lang": "en",
+    "ends": ["Not surprising", "Surprising"],
+    "at": ["Monday after Sunday", "rain in autumn", "a letter from a friend", "snow in May", "a cow in the lift"]
+  },
+  {
+    "id": "en-not-annoying-annoying",
+    "lang": "en",
+    "ends": ["Not annoying", "Annoying"],
+    "at": ["a cool breeze", "a ticking clock", "adverts", "a mosquito at night", "a car alarm at three in the morning"]
+  },
+  {
+    "id": "en-not-addictive-addictive",
+    "lang": "en",
+    "ends": ["Not addictive", "Addictive"],
+    "at": ["boiled cabbage", "a museum map", "crosswords", "crisps", "the phone"]
+  },
+  {
+    "id": "en-not-elegant-elegant",
+    "lang": "en",
+    "ends": ["Not elegant", "Elegant"],
+    "at": ["rubber boots", "a tracksuit", "a clean shirt", "a black dress", "a swan"]
+  },
+  {
+    "id": "en-not-magical-magical",
+    "lang": "en",
+    "ends": ["Not magical", "Magical"],
+    "at": ["a parking meter", "a kettle", "a full moon", "snow at Christmas", "a unicorn in the mist"]
+  },
+  {
+    "id": "en-not-mysterious-mysterious",
+    "lang": "en",
+    "ends": ["Not mysterious", "Mysterious"],
+    "at": ["a bus timetable", "a locked drawer", "fog", "a treasure map", "the Bermuda Triangle"]
+  },
+  {
+    "id": "en-not-heroic-heroic",
+    "lang": "en",
+    "ends": ["Not heroic", "Heroic"],
+    "at": ["taking the last biscuit", "holding a door", "giving blood", "saving a cat", "saving the world"]
+  },
+  {
+    "id": "en-not-crunchy-crunchy",
+    "lang": "en",
+    "ends": ["Not crunchy", "Crunchy"],
+    "at": ["pudding", "a ripe pear", "bread crust", "an apple", "crisps"]
+  },
+  {
+    "id": "en-not-fluffy-fluffy",
+    "lang": "en",
+    "ends": ["Not fluffy", "Fluffy"],
+    "at": ["a brick", "a towel", "a peach", "a pillow", "a baby duck"]
+  },
+  {
+    "id": "en-not-noisy-to-eat-noisy-to-eat",
+    "lang": "en",
+    "ends": ["Not noisy to eat", "Noisy to eat"],
+    "at": ["yoghurt", "a banana", "a salad", "an apple", "crackers"]
+  },
+  {
+    "id": "en-needs-no-water-needs-much-water",
+    "lang": "en",
+    "ends": ["Needs no water", "Needs much water"],
+    "at": ["a stone", "a cactus", "a cat", "a rice field", "a waterfall"]
+  },
+  {
+    "id": "en-not-worth-a-photo-worth-a-photo",
+    "lang": "en",
+    "ends": ["Not worth a photo", "Worth a photo"],
+    "at": ["a wall socket", "my lunch", "a nice shop window", "a sunset", "a whale jumping"]
+  },
+  {
+    "id": "en-seen-from-close-up-seen-from-space",
+    "lang": "en",
+    "ends": ["Seen from close up", "Seen from space"],
+    "at": ["a flea", "a postcard", "a lighthouse", "a big city", "a continent"]
+  },
+  {
+    "id": "en-said-once-said-all-the-time",
+    "lang": "en",
+    "ends": ["Said once", "Said all the time"],
+    "at": ["I do", "happy new year", "good luck", "good morning", "okay"]
+  },
+  {
+    "id": "en-fun-for-five-minutes-fun-for-a-year",
+    "lang": "en",
+    "ends": ["Fun for five minutes", "Fun for a year"],
+    "at": ["bubble wrap", "a balloon", "a jigsaw", "a video game", "a puppy"]
+  },
+  {
+    "id": "en-bad-in-a-hurry-great-in-a-hurry",
+    "lang": "en",
+    "ends": ["Bad in a hurry", "Great in a hurry"],
+    "at": ["a jigsaw", "a long queue", "a staircase", "a lift", "a fire engine"]
+  },
+  {
+    "id": "en-known-by-few-known-by-many",
+    "lang": "en",
+    "ends": ["Known by few", "Known by many"],
+    "at": ["my nickname at school", "a village legend", "the capital of Peru", "the rules of football", "one plus one"]
+  },
+  {
+    "id": "hr-hladna-hrana-vruca-hrana",
+    "lang": "hr",
+    "ends": ["Hladna hrana", "Vruća hrana"],
+    "at": ["sladoled", "jogurt", "sendvič", "palačinke", "juha s vatre"]
+  },
+  {
+    "id": "hr-tiho-glasno",
+    "lang": "hr",
+    "ends": ["Tiho", "Glasno"],
+    "at": ["snijeg koji pada", "knjižnica", "kafić", "usisavač", "lansiranje rakete"]
+  },
+  {
+    "id": "hr-meko-tvrdo",
+    "lang": "hr",
+    "ends": ["Meko", "Tvrdo"],
+    "at": ["oblak", "maslac", "gumica", "kuhača", "dijamant"]
+  },
+  {
+    "id": "hr-lagano-tesko",
+    "lang": "hr",
+    "ends": ["Lagano", "Teško"],
+    "at": ["pero", "jabuka", "kofer", "kauč", "kit"]
+  },
+  {
+    "id": "hr-maleno-golemo",
+    "lang": "hr",
+    "ends": ["Maleno", "Golemo"],
+    "at": ["mrav", "miš", "pas", "konj", "Velebit"]
+  },
+  {
+    "id": "hr-sporo-brzo",
+    "lang": "hr",
+    "ends": ["Sporo", "Brzo"],
+    "at": ["puž", "kornjača", "bicikl", "auto", "raketa"]
+  },
+  {
+    "id": "hr-jeftino-skupo",
+    "lang": "hr",
+    "ends": ["Jeftino", "Skupo"],
+    "at": ["žvakaća", "burek", "nove tenisice", "laptop", "dvorac"]
+  },
+  {
+    "id": "hr-staro-novo",
+    "lang": "hr",
+    "ends": ["Staro", "Novo"],
+    "at": ["piramide", "parna lokomotiva", "kazeta", "pametni telefon", "današnje novine"]
+  },
+  {
+    "id": "hr-dosadno-uzbudljivo",
+    "lang": "hr",
+    "ends": ["Dosadno", "Uzbudljivo"],
+    "at": ["gledati kako se boja suši", "glačanje", "vožnja vlakom", "finale prvenstva", "skok padobranom"]
+  },
+  {
+    "id": "hr-ruzno-lijepo",
+    "lang": "hr",
+    "ends": ["Ružno", "Lijepo"],
+    "at": ["začepljen odvod", "parkiralište", "obična šalica", "cvijet", "zalazak sunca nad morem"]
+  },
+  {
+    "id": "hr-beskorisno-korisno",
+    "lang": "hr",
+    "ends": ["Beskorisno", "Korisno"],
+    "at": ["čajnik od čokolade", "kamen kao ljubimac", "stalak za kišobrane", "škare", "čista voda"]
+  },
+  {
+    "id": "hr-sigurno-opasno",
+    "lang": "hr",
+    "ends": ["Sigurno", "Opasno"],
+    "at": ["jastuk", "bicikl", "ljestve", "motorna pila", "gladan lav"]
+  },
+  {
+    "id": "hr-suho-mokro",
+    "lang": "hr",
+    "ends": ["Suho", "Mokro"],
+    "at": ["pustinja", "dvopek", "jutarnja trava", "rabljen ručnik", "more"]
+  },
+  {
+    "id": "hr-slatko-kiselo",
+    "lang": "hr",
+    "ends": ["Slatko", "Kiselo"],
+    "at": ["med", "zrela banana", "naranča", "jogurt", "limun"]
+  },
+  {
+    "id": "hr-okruglo-siljasto",
+    "lang": "hr",
+    "ends": ["Okruglo", "Šiljasto"],
+    "at": ["lopta", "jaje", "žlica", "olovka", "igla"]
+  },
+  {
+    "id": "hr-smrdi-mirisi",
+    "lang": "hr",
+    "ends": ["Smrdi", "Miriši"],
+    "at": ["pokvareno jaje", "stare čarape", "benzin", "sapun", "svjež kruh"]
+  },
+  {
+    "id": "hr-slabo-snazno",
+    "lang": "hr",
+    "ends": ["Slabo", "Snažno"],
+    "at": ["leptir", "mačić", "tinejdžer", "konj", "gorila"]
+  },
+  {
+    "id": "hr-rijetko-cesto",
+    "lang": "hr",
+    "ends": ["Rijetko", "Često"],
+    "at": ["jednorog", "pomrčina Sunca", "duga", "crveni auto", "kamen"]
+  },
+  {
+    "id": "hr-kratko-traje-dugo-traje",
+    "lang": "hr",
+    "ends": ["Kratko traje", "Dugo traje"],
+    "at": ["kihanje", "pjesma", "film", "školska godina", "ledeno doba"]
+  },
+  {
+    "id": "hr-nisko-visoko",
+    "lang": "hr",
+    "ends": ["Nisko", "Visoko"],
+    "at": ["podrum", "prag", "stol", "stablo", "Mjesec"]
+  },
+  {
+    "id": "hr-mracno-svijetlo",
+    "lang": "hr",
+    "ends": ["Mračno", "Svijetlo"],
+    "at": ["špilja", "svijeća", "oblačan dan", "reflektor", "Sunce"]
+  },
+  {
+    "id": "hr-prazno-puno",
+    "lang": "hr",
+    "ends": ["Prazno", "Puno"],
+    "at": ["svemir", "škola u kolovozu", "pola čaše", "kino subotom", "konzerva sardina"]
+  },
+  {
+    "id": "hr-hrapavo-glatko",
+    "lang": "hr",
+    "ends": ["Hrapavo", "Glatko"],
+    "at": ["brusni papir", "kora drveta", "papir", "tanjur", "ogledalo"]
+  },
+  {
+    "id": "hr-tanko-debelo",
+    "lang": "hr",
+    "ends": ["Tanko", "Debelo"],
+    "at": ["vlas kose", "papir", "kriška kruha", "rječnik", "zid tvrđave"]
+  },
+  {
+    "id": "hr-usko-siroko",
+    "lang": "hr",
+    "ends": ["Usko", "Široko"],
+    "at": ["ušica igle", "hodnik", "ulica", "autocesta", "ocean"]
+  },
+  {
+    "id": "hr-mlado-staro",
+    "lang": "hr",
+    "ends": ["Mlado", "Staro"],
+    "at": ["novorođenče", "učenik", "roditelj", "djed", "mumija"]
+  },
+  {
+    "id": "hr-jednostavno-zamrseno",
+    "lang": "hr",
+    "ends": ["Jednostavno", "Zamršeno"],
+    "at": ["žlica", "bicikl", "perilica", "računalo", "ljudski mozak"]
+  },
+  {
+    "id": "hr-mirno-divlje",
+    "lang": "hr",
+    "ends": ["Mirno", "Divlje"],
+    "at": ["usnula mačka", "lagana šetnja", "školski odmor", "rock koncert", "orkan"]
+  },
+  {
+    "id": "hr-tuzno-veselo",
+    "lang": "hr",
+    "ends": ["Tužno", "Veselo"],
+    "at": ["sprovod", "kišni ponedjeljak", "običan utorak", "rođendan", "dobitak na lotu"]
+  },
+  {
+    "id": "hr-nezdravo-zdravo",
+    "lang": "hr",
+    "ends": ["Nezdravo", "Zdravo"],
+    "at": ["cigarete", "čips", "tjestenina", "šetnja", "povrće"]
+  },
+  {
+    "id": "hr-zna-svatko-znaju-rijetki",
+    "lang": "hr",
+    "ends": ["Zna svatko", "Znaju rijetki"],
+    "at": ["disati", "pomesti pod", "skuhati ručak", "svirati klavir", "operirati mozak"]
+  },
+  {
+    "id": "hr-los-poklon-sjajan-poklon",
+    "lang": "hr",
+    "ends": ["Loš poklon", "Sjajan poklon"],
+    "at": ["rabljena maramica", "jedna čarapa", "svijeća", "dobra knjiga", "put na more"]
+  },
+  {
+    "id": "hr-los-ljubimac-dobar-ljubimac",
+    "lang": "hr",
+    "ends": ["Loš ljubimac", "Dobar ljubimac"],
+    "at": ["krokodil", "osa", "zmija", "hrčak", "pas"]
+  },
+  {
+    "id": "hr-losa-supermoc-sjajna-supermoc",
+    "lang": "hr",
+    "ends": ["Loša supermoć", "Sjajna supermoć"],
+    "at": ["mirisati na luk", "uvijek znati koliko je sati", "razgovarati s golubovima", "hodati kroz zid", "letjeti"]
+  },
+  {
+    "id": "hr-los-dorucak-sjajan-dorucak",
+    "lang": "hr",
+    "ends": ["Loš doručak", "Sjajan doručak"],
+    "at": ["sirovi luk", "hladna pizza", "tost", "kajgana", "palačinke s jagodama"]
+  },
+  {
+    "id": "hr-nije-strasno-jako-strasno",
+    "lang": "hr",
+    "ends": ["Nije strašno", "Jako strašno"],
+    "at": ["plišani medo", "klaun", "mračan podrum", "velik pauk", "morski pas pokraj tebe"]
+  },
+  {
+    "id": "hr-divlja-zivotinja-pitoma-zivotinja",
+    "lang": "hr",
+    "ends": ["Divlja životinja", "Pitoma životinja"],
+    "at": ["tigar", "lisica", "golub", "konj", "zamorac"]
+  },
+  {
+    "id": "hr-za-djecu-za-odrasle",
+    "lang": "hr",
+    "ends": ["Za djecu", "Za odrasle"],
+    "at": ["zvečka", "balon", "društvena igra", "kava", "porezna prijava"]
+  },
+  {
+    "id": "hr-ozbiljno-blesavo",
+    "lang": "hr",
+    "ends": ["Ozbiljno", "Blesavo"],
+    "at": ["sudnica", "sastanak", "školska predstava", "crtić", "banana umjesto telefona"]
+  },
+  {
+    "id": "hr-nepoznato-slavno",
+    "lang": "hr",
+    "ends": ["Nepoznato", "Slavno"],
+    "at": ["susjedin bratić", "seoski pjevač", "kuhar s televizije", "nogometaš", "Nikola Tesla"]
+  },
+  {
+    "id": "hr-unutra-vani",
+    "lang": "hr",
+    "ends": ["Unutra", "Vani"],
+    "at": ["kada", "kauč", "tržnica", "piknik", "planinarenje"]
+  },
+  {
+    "id": "hr-ljetna-stvar-zimska-stvar",
+    "lang": "hr",
+    "ends": ["Ljetna stvar", "Zimska stvar"],
+    "at": ["bazen", "sunčane naočale", "kišobran", "šal", "snjegović"]
+  },
+  {
+    "id": "hr-jutarnja-stvar-vecernja-stvar",
+    "lang": "hr",
+    "ends": ["Jutarnja stvar", "Večernja stvar"],
+    "at": ["budilica", "tost", "ručak", "Dnevnik", "pidžama"]
+  },
+  {
+    "id": "hr-lako-pukne-nikad-ne-pukne",
+    "lang": "hr",
+    "ends": ["Lako pukne", "Nikad ne pukne"],
+    "at": ["mjehur od sapunice", "jaje", "telefon", "stolac", "nakovanj"]
+  },
+  {
+    "id": "hr-lako-se-gubi-tesko-se-gubi",
+    "lang": "hr",
+    "ends": ["Lako se gubi", "Teško se gubi"],
+    "at": ["čarapa", "ključevi", "kišobran", "kofer", "kuća"]
+  },
+  {
+    "id": "hr-ne-lijepi-se-lijepi-se",
+    "lang": "hr",
+    "ends": ["Ne lijepi se", "Lijepi se"],
+    "at": ["pikula", "list papira", "znojna ruka", "pekmez", "superljepilo"]
+  },
+  {
+    "id": "hr-lose-za-prvi-spoj-sjajno-za-prvi-spoj",
+    "lang": "hr",
+    "ends": ["Loše za prvi spoj", "Sjajno za prvi spoj"],
+    "at": ["čišćenje zahoda", "zubar", "supermarket", "kino", "večera uz more"]
+  },
+  {
+    "id": "hr-bez-tehnike-puno-tehnike",
+    "lang": "hr",
+    "ends": ["Bez tehnike", "Puno tehnike"],
+    "at": ["kamen", "drveni stolac", "bicikl", "televizor", "svemirska postaja"]
+  },
+  {
+    "id": "hr-bezbojno-sareno",
+    "lang": "hr",
+    "ends": ["Bezbojno", "Šareno"],
+    "at": ["bijeli zid", "sive hlače", "kuća od cigle", "štand s voćem", "duga"]
+  },
+  {
+    "id": "hr-nije-sport-pravi-sport",
+    "lang": "hr",
+    "ends": ["Nije sport", "Pravi sport"],
+    "at": ["spavanje", "belot", "šah", "boćanje", "nogomet"]
+  },
+  {
+    "id": "hr-tiha-zivotinja-glasna-zivotinja",
+    "lang": "hr",
+    "ends": ["Tiha životinja", "Glasna životinja"],
+    "at": ["riba", "zec", "mačka", "pijetao", "lav"]
+  },
+  {
+    "id": "hr-nitko-to-ne-voli-svi-to-vole",
+    "lang": "hr",
+    "ends": ["Nitko to ne voli", "Svi to vole"],
+    "at": ["plaćanje kazne", "brojanje trave", "pecanje", "vrtlarenje", "ljetni praznici"]
+  },
+  {
+    "id": "hr-losa-ideja-sjajna-ideja",
+    "lang": "hr",
+    "ends": ["Loša ideja", "Sjajna ideja"],
+    "at": ["žonglirati noževima", "plivati odmah nakon ručka", "sam se ošišati", "štedjeti", "piti dovoljno vode"]
+  },
+  {
+    "id": "hr-tesko-se-nade-lako-se-nade",
+    "lang": "hr",
+    "ends": ["Teško se nađe", "Lako se nađe"],
+    "at": ["zakopano blago", "djetelina s četiri lista", "mjesto za parkiranje", "pekara", "nebo"]
+  },
+  {
+    "id": "hr-lose-za-ples-sjajno-za-ples",
+    "lang": "hr",
+    "ends": ["Loše za ples", "Sjajno za ples"],
+    "at": ["uspavanka", "himna", "valcer", "pop pjesma", "disko hitovi"]
+  },
+  {
+    "id": "hr-gorko-slatko",
+    "lang": "hr",
+    "ends": ["Gorko", "Slatko"],
+    "at": ["crna kava", "pivo", "mrkva", "jabuka", "šećerna vuna"]
+  },
+  {
+    "id": "hr-nije-ljuto-jako-ljuto",
+    "lang": "hr",
+    "ends": ["Nije ljuto", "Jako ljuto"],
+    "at": ["mlijeko", "kruh", "luk", "papar", "čili papričica"]
+  },
+  {
+    "id": "hr-tupo-ostro",
+    "lang": "hr",
+    "ends": ["Tupo", "Oštro"],
+    "at": ["klupko vune", "nož za maslac", "olovka", "trn", "britva"]
+  },
+  {
+    "id": "hr-lijeno-vrijedno",
+    "lang": "hr",
+    "ends": ["Lijeno", "Vrijedno"],
+    "at": ["ljenivac", "mačka", "turist", "konobar", "mrav"]
+  },
+  {
+    "id": "hr-sramezljivo-drsko",
+    "lang": "hr",
+    "ends": ["Sramežljivo", "Drsko"],
+    "at": ["krtica", "srna", "novi učenik", "komičar", "krotitelj lavova"]
+  },
+  {
+    "id": "hr-siromasno-bogato",
+    "lang": "hr",
+    "ends": ["Siromašno", "Bogato"],
+    "at": ["prazan džep", "student", "učitelj", "zubar", "kralj"]
+  },
+  {
+    "id": "hr-posteno-neposteno",
+    "lang": "hr",
+    "ends": ["Pošteno", "Nepošteno"],
+    "at": ["ogledalo", "malo dijete", "ribarska priča", "reklama", "prevarant"]
+  },
+  {
+    "id": "hr-sljedbenik-voda",
+    "lang": "hr",
+    "ends": ["Sljedbenik", "Vođa"],
+    "at": ["ovca", "putnik", "konobar", "trener", "predsjednik"]
+  },
+  {
+    "id": "hr-nepristojno-pristojno",
+    "lang": "hr",
+    "ends": ["Nepristojno", "Pristojno"],
+    "at": ["pljuvanje", "govoriti punih usta", "glasno zijevati", "reći molim", "nakloniti se"]
+  },
+  {
+    "id": "hr-lose-za-stolom-pristojno-za-stolom",
+    "lang": "hr",
+    "ends": ["Loše za stolom", "Pristojno za stolom"],
+    "at": ["gađati se hranom", "podrignuti", "laktovi na stolu", "poželjeti dobar tek", "pričekati sve"]
+  },
+  {
+    "id": "hr-los-film-sjajan-film",
+    "lang": "hr",
+    "ends": ["Loš film", "Sjajan film"],
+    "at": ["mutna kućna snimka", "loš nastavak", "televizijska sapunica", "pametna komedija", "film koji znaš napamet"]
+  },
+  {
+    "id": "hr-strah-imaju-mnogi-strah-imaju-rijetki",
+    "lang": "hr",
+    "ends": ["Strah imaju mnogi", "Strah imaju rijetki"],
+    "at": ["pauci", "mrak", "zubari", "ptice", "gumbi"]
+  },
+  {
+    "id": "hr-lako-se-crta-tesko-se-crta",
+    "lang": "hr",
+    "ends": ["Lako se crta", "Teško se crta"],
+    "at": ["krug", "kuća", "stablo", "konj", "dvije ruke"]
+  },
+  {
+    "id": "hr-lako-se-cisti-tesko-se-cisti",
+    "lang": "hr",
+    "ends": ["Lako se čisti", "Teško se čisti"],
+    "at": ["prozor", "tanjur", "tepih", "pećnica", "dimnjak"]
+  },
+  {
+    "id": "hr-stane-u-dzep-ne-stane-u-dzep",
+    "lang": "hr",
+    "ends": ["Stane u džep", "Ne stane u džep"],
+    "at": ["kovanica", "telefon", "knjiga", "bicikl", "slon"]
+  },
+  {
+    "id": "hr-sporo-raste-brzo-raste",
+    "lang": "hr",
+    "ends": ["Sporo raste", "Brzo raste"],
+    "at": ["hrast", "dijete", "mačka", "trava", "balon na pumpi"]
+  },
+  {
+    "id": "hr-bolno-je-stati-na-to-ugodno-je-stati-na-to",
+    "lang": "hr",
+    "ends": ["Bolno je stati na to", "Ugodno je stati na to"],
+    "at": ["kockica za slaganje", "morski jež", "šljunak", "lokva", "tepih"]
+  },
+  {
+    "id": "hr-treba-jednoga-treba-mnoge",
+    "lang": "hr",
+    "ends": ["Treba jednoga", "Treba mnoge"],
+    "at": ["čitanje", "tenis", "bend", "nogomet", "karneval"]
+  },
+  {
+    "id": "hr-nije-romanticno-romanticno",
+    "lang": "hr",
+    "ends": ["Nije romantično", "Romantično"],
+    "at": ["porezna uprava", "autobusna stanica", "šetnja", "svijeće", "prosidba pod zvijezdama"]
+  },
+  {
+    "id": "hr-nije-smijesno-smijesno",
+    "lang": "hr",
+    "ends": ["Nije smiješno", "Smiješno"],
+    "at": ["gužva na cesti", "vremenska prognoza", "igra riječi", "video s mačkom", "poskliznuti se na banani"]
+  },
+  {
+    "id": "hr-lose-za-kisni-dan-dobro-za-kisni-dan",
+    "lang": "hr",
+    "ends": ["Loše za kišni dan", "Dobro za kišni dan"],
+    "at": ["ručnik za plažu", "piknik", "trčanje", "muzej", "dobar film"]
+  },
+  {
+    "id": "hr-lose-za-vruc-dan-dobro-za-vruc-dan",
+    "lang": "hr",
+    "ends": ["Loše za vruć dan", "Dobro za vruć dan"],
+    "at": ["sauna", "vruća juha", "duga šetnja", "hladna limunada", "kupanje u moru"]
+  },
+  {
+    "id": "hr-podcijenjeno-precijenjeno",
+    "lang": "hr",
+    "ends": ["Podcijenjeno", "Precijenjeno"],
+    "at": ["san", "radio", "doručak", "doček Nove godine", "zlatna slavina"]
+  },
+  {
+    "id": "hr-losa-isprika-dobra-isprika",
+    "lang": "hr",
+    "ends": ["Loša isprika", "Dobra isprika"],
+    "at": ["pojeo ju je zmaj", "pojeo ju je pas", "zaboravio sam", "autobus je kasnio", "bio sam u bolnici"]
+  },
+  {
+    "id": "hr-los-posao-posao-iz-snova",
+    "lang": "hr",
+    "ends": ["Loš posao", "Posao iz snova"],
+    "at": ["čišćenje kanalizacije", "prodaja telefonom", "rad u uredu", "pekar", "kušač čokolade"]
+  },
+  {
+    "id": "hr-lose-za-spavanje-sjajno-za-spavanje",
+    "lang": "hr",
+    "ends": ["Loše za spavanje", "Sjajno za spavanje"],
+    "at": ["kaktus", "pod zračne luke", "sjedalo u vlaku", "kauč", "hotelski krevet"]
+  },
+  {
+    "id": "hr-lose-skroviste-sjajno-skroviste",
+    "lang": "hr",
+    "ends": ["Loše skrovište", "Sjajno skrovište"],
+    "at": ["prazno polje", "iza ulične svjetiljke", "ispod kreveta", "ormar", "tajna soba"]
+  },
+  {
+    "id": "hr-los-odmor-odmor-iz-snova",
+    "lang": "hr",
+    "ends": ["Loš odmor", "Odmor iz snova"],
+    "at": ["tjedan dana u liftu", "kampiranje po kiši", "posjet teti", "tjedan u planinama", "otok pun palmi"]
+  },
+  {
+    "id": "hr-lose-na-pizzi-sjajno-na-pizzi",
+    "lang": "hr",
+    "ends": ["Loše na pizzi", "Sjajno na pizzi"],
+    "at": ["pasta za zube", "banane", "ananas", "šunka", "puno sira"]
+  },
+  {
+    "id": "hr-los-okus-sladoleda-sjajan-okus-sladoleda",
+    "lang": "hr",
+    "ends": ["Loš okus sladoleda", "Sjajan okus sladoleda"],
+    "at": ["riba", "češnjak", "kupus", "limun", "čokolada"]
+  },
+  {
+    "id": "hr-lose-je-to-zaboraviti-smije-se-zaboraviti",
+    "lang": "hr",
+    "ends": ["Loše je to zaboraviti", "Smije se zaboraviti"],
+    "at": ["dijete u trgovini", "putovnica", "užina", "vic", "stara lozinka"]
+  },
+  {
+    "id": "hr-lako-se-nosi-tesko-se-nosi",
+    "lang": "hr",
+    "ends": ["Lako se nosi", "Teško se nosi"],
+    "at": ["pismo", "knjiga", "pun kablić", "madrac", "klavir"]
+  },
+  {
+    "id": "hr-lose-na-kruhu-sjajno-na-kruhu",
+    "lang": "hr",
+    "ends": ["Loše na kruhu", "Sjajno na kruhu"],
+    "at": ["pijesak", "kora krastavca", "senf", "sir", "maslac i pekmez"]
+  },
+  {
+    "id": "hr-neugodno-na-dodir-ugodno-na-dodir",
+    "lang": "hr",
+    "ends": ["Neugodno na dodir", "Ugodno na dodir"],
+    "at": ["meduza", "sluz", "mokro drvo", "svila", "mačić"]
+  },
+  {
+    "id": "hr-lose-odjeven-lijepo-odjeven",
+    "lang": "hr",
+    "ends": ["Loše odjeven", "Lijepo odjeven"],
+    "at": ["vreća od krumpira", "kućni ogrtač", "traperice", "odijelo", "balska haljina"]
+  },
+  {
+    "id": "hr-kratko-zivi-dugo-zivi",
+    "lang": "hr",
+    "ends": ["Kratko živi", "Dugo živi"],
+    "at": ["vodencvijet", "miš", "pas", "čovjek", "golema kornjača"]
+  },
+  {
+    "id": "hr-prljavo-cisto",
+    "lang": "hr",
+    "ends": ["Prljavo", "Čisto"],
+    "at": ["svinjac", "nošena cipela", "klupa u parku", "svježa košulja", "operacijska dvorana"]
+  },
+  {
+    "id": "hr-sitna-nevolja-golema-nevolja",
+    "lang": "hr",
+    "ends": ["Sitna nevolja", "Golema nevolja"],
+    "at": ["labav konac", "hladna kava", "probušena guma", "slomljena noga", "asteroid"]
+  },
+  {
+    "id": "hr-besplatno-kosta-bogatstvo",
+    "lang": "hr",
+    "ends": ["Besplatno", "Košta bogatstvo"],
+    "at": ["zrak", "voda iz slavine", "ulaznica za kino", "ljetovanje", "privatni avion"]
+  },
+  {
+    "id": "hr-nitko-to-ne-jede-svi-to-jedu",
+    "lang": "hr",
+    "ends": ["Nitko to ne jede", "Svi to jedu"],
+    "at": ["karton", "puževi", "masline", "riža", "kruh"]
+  },
+  {
+    "id": "hr-ne-dijeli-se-rado-se-dijeli",
+    "lang": "hr",
+    "ends": ["Ne dijeli se", "Rado se dijeli"],
+    "at": ["četkica za zube", "ručnik", "piće", "kišobran", "pizza"]
+  },
+  {
+    "id": "hr-lose-ime-za-psa-sjajno-ime-za-psa",
+    "lang": "hr",
+    "ends": ["Loše ime za psa", "Sjajno ime za psa"],
+    "at": ["Mijau", "Porez", "Zdravko", "Reks", "Žućko"]
+  },
+  {
+    "id": "hr-lose-ime-za-brod-sjajno-ime-za-brod",
+    "lang": "hr",
+    "ends": ["Loše ime za brod", "Sjajno ime za brod"],
+    "at": ["Titanik Drugi", "Rupica", "Krumpir", "Plava zvijezda", "Kraljica mora"]
+  },
+  {
+    "id": "hr-lose-drustvo-u-liftu-dobro-drustvo-u-liftu",
+    "lang": "hr",
+    "ends": ["Loše društvo u liftu", "Dobro društvo u liftu"],
+    "at": ["osa", "uplakana beba", "šef", "susjeda", "serviser lifta"]
+  },
+  {
+    "id": "hr-nesreca-sreca",
+    "lang": "hr",
+    "ends": ["Nesreća", "Sreća"],
+    "at": ["razbijeno ogledalo", "pobjegao autobus", "zeleno svjetlo", "nađen novčić", "djetelina s četiri lista"]
+  },
+  {
+    "id": "hr-prirodno-umjetno",
+    "lang": "hr",
+    "ends": ["Prirodno", "Umjetno"],
+    "at": ["slap", "vuna", "kruh", "plastični cvijet", "robot"]
+  },
+  {
+    "id": "hr-ravno-zavijeno",
+    "lang": "hr",
+    "ends": ["Ravno", "Zavijeno"],
+    "at": ["ravnalo", "cesta kroz Slavoniju", "rijeka", "banana", "spirala"]
+  },
+  {
+    "id": "hr-glatka-cesta-neravna-cesta",
+    "lang": "hr",
+    "ends": ["Glatka cesta", "Neravna cesta"],
+    "at": ["novi asfalt", "autocesta", "kaldrma", "makadam", "korito potoka"]
+  },
+  {
+    "id": "hr-lako-se-otvara-tesko-se-otvara",
+    "lang": "hr",
+    "ends": ["Lako se otvara", "Teško se otvara"],
+    "at": ["kuverta", "vrata", "staklenka krastavaca", "kokos", "bankovni trezor"]
+  },
+  {
+    "id": "hr-dobro-pamti-lose-pamti",
+    "lang": "hr",
+    "ends": ["Dobro pamti", "Loše pamti"],
+    "at": ["slon", "šahist", "student", "zlatna ribica", "onaj tko opet traži ključeve"]
+  },
+  {
+    "id": "hr-radi-bez-struje-treba-struju",
+    "lang": "hr",
+    "ends": ["Radi bez struje", "Treba struju"],
+    "at": ["knjiga", "svijeća", "sat", "svjetiljka", "hladnjak"]
+  },
+  {
+    "id": "hr-dosadan-dar-za-dijete-sjajan-dar-za-dijete",
+    "lang": "hr",
+    "ends": ["Dosadan dar za dijete", "Sjajan dar za dijete"],
+    "at": ["klamerica", "čarape", "knjiga", "lopta", "štene"]
+  },
+  {
+    "id": "hr-pilot-to-ne-smije-reci-pilot-to-smije-reci",
+    "lang": "hr",
+    "ends": ["Pilot to ne smije reći", "Pilot to smije reći"],
+    "at": ["ups", "zna li tko voziti", "malo će tresti", "slijećemo na vrijeme", "piće za sve"]
+  },
+  {
+    "id": "hr-zubar-to-ne-smije-reci-zubar-to-smije-reci",
+    "lang": "hr",
+    "ends": ["Zubar to ne smije reći", "Zubar to smije reći"],
+    "at": ["gdje mi je bušilica", "ovo će boljeti", "otvorite usta", "samo pregled", "zubi su savršeni"]
+  },
+  {
+    "id": "hr-kuhar-to-ne-smije-reci-kuhar-to-smije-reci",
+    "lang": "hr",
+    "ends": ["Kuhar to ne smije reći", "Kuhar to smije reći"],
+    "at": ["zovite liječnika", "palo je na pod", "fali soli", "gotovo je", "jedite koliko želite"]
+  },
+  {
+    "id": "hr-lose-za-kosu-dobro-za-kosu",
+    "lang": "hr",
+    "ends": ["Loše za kosu", "Dobro za kosu"],
+    "at": ["žvakaća guma", "vatra", "bura", "češalj", "dobar šampon"]
+  },
+  {
+    "id": "hr-lose-za-planet-dobro-za-planet",
+    "lang": "hr",
+    "ends": ["Loše za planet", "Dobro za planet"],
+    "at": ["izlijevanje nafte", "avion", "auto na benzin", "bicikl", "sadnja drveća"]
+  },
+  {
+    "id": "hr-macke-to-mrze-macke-to-vole",
+    "lang": "hr",
+    "ends": ["Mačke to mrze", "Mačke to vole"],
+    "at": ["kupanje", "usisavač", "zatvorena vrata", "sunčan prozor", "kartonska kutija"]
+  },
+  {
+    "id": "hr-psi-to-mrze-psi-to-vole",
+    "lang": "hr",
+    "ends": ["Psi to mrze", "Psi to vole"],
+    "at": ["petarde", "kupanje", "kiša", "štap", "šetnja šumom"]
+  },
+  {
+    "id": "hr-djeca-to-mrze-djeca-to-vole",
+    "lang": "hr",
+    "ends": ["Djeca to mrze", "Djeca to vole"],
+    "at": ["cijepljenje", "zadaća", "povrće", "igralište", "bomboni"]
+  },
+  {
+    "id": "hr-treba-tisinu-treba-buku",
+    "lang": "hr",
+    "ends": ["Treba tišinu", "Treba buku"],
+    "at": ["ispit", "čitanje", "večera", "tulum", "navijači na utakmici"]
+  },
+  {
+    "id": "hr-lak-jezik-tezak-jezik",
+    "lang": "hr",
+    "ends": ["Lak jezik", "Težak jezik"],
+    "at": ["jezik beba", "vlastiti jezik", "talijanski", "njemački", "kineski"]
+  },
+  {
+    "id": "hr-lako-se-uci-tesko-se-uci",
+    "lang": "hr",
+    "ends": ["Lako se uči", "Teško se uči"],
+    "at": ["pljeskanje", "vožnja bicikla", "kuhanje", "violina", "upravljanje avionom"]
+  },
+  {
+    "id": "hr-brzo-se-pojede-dugo-se-jede",
+    "lang": "hr",
+    "ends": ["Brzo se pojede", "Dugo se jede"],
+    "at": ["zrno grožđa", "keks", "sendvič", "škampi", "svadbeni ručak"]
+  },
+  {
+    "id": "hr-brzo-se-skuha-dugo-se-kuha",
+    "lang": "hr",
+    "ends": ["Brzo se skuha", "Dugo se kuha"],
+    "at": ["čaj", "jaje", "tjestenina", "pečena piletina", "sarma za cijelo selo"]
+  },
+  {
+    "id": "hr-unisti-bijelu-majicu-ne-steti-bijeloj-majici",
+    "lang": "hr",
+    "ends": ["Uništi bijelu majicu", "Ne šteti bijeloj majici"],
+    "at": ["crno vino", "umak od rajčice", "trava", "voda", "zrak"]
+  },
+  {
+    "id": "hr-ne-vrijedi-nista-vrijedi-bogatstvo",
+    "lang": "hr",
+    "ends": ["Ne vrijedi ništa", "Vrijedi bogatstvo"],
+    "at": ["stara karta za tramvaj", "gumb", "bicikl", "zlatni prsten", "slavna slika"]
+  },
+  {
+    "id": "hr-lose-sjedalo-sjajno-sjedalo",
+    "lang": "hr",
+    "ends": ["Loše sjedalo", "Sjajno sjedalo"],
+    "at": ["vruć štednjak", "oštra stijena", "školski stolac", "fotelja", "prijestolje"]
+  },
+  {
+    "id": "hr-korisno-na-pustom-otoku-beskorisno-na-pustom-otoku",
+    "lang": "hr",
+    "ends": ["Korisno na pustom otoku", "Beskorisno na pustom otoku"],
+    "at": ["nož", "konop", "ogledalo", "roman", "kazna za parkiranje"]
+  },
+  {
+    "id": "hr-korisno-u-svemiru-beskorisno-u-svemiru",
+    "lang": "hr",
+    "ends": ["Korisno u svemiru", "Beskorisno u svemiru"],
+    "at": ["kisik", "svjetiljka", "olovka", "šešir", "kišobran"]
+  },
+  {
+    "id": "hr-korisno-u-kuhinji-beskorisno-u-kuhinji",
+    "lang": "hr",
+    "ends": ["Korisno u kuhinji", "Beskorisno u kuhinji"],
+    "at": ["nož", "krpa", "radio", "ljestve", "daska za jedrenje"]
+  },
+  {
+    "id": "hr-korisno-u-skoli-beskorisno-u-skoli",
+    "lang": "hr",
+    "ends": ["Korisno u školi", "Beskorisno u školi"],
+    "at": ["olovka", "kalkulator", "užina", "frizbi", "štap za pecanje"]
+  },
+  {
+    "id": "hr-slatka-zivotinja-ruzna-zivotinja",
+    "lang": "hr",
+    "ends": ["Slatka životinja", "Ružna životinja"],
+    "at": ["mačić", "pingvin", "koza", "krastača", "trakavica"]
+  },
+  {
+    "id": "hr-pametna-zivotinja-manje-pametna-zivotinja",
+    "lang": "hr",
+    "ends": ["Pametna životinja", "Manje pametna životinja"],
+    "at": ["dupin", "vrana", "svinja", "kokoš", "meduza"]
+  },
+  {
+    "id": "hr-prijazno-neprijazno",
+    "lang": "hr",
+    "ends": ["Prijazno", "Neprijazno"],
+    "at": ["zlatni retriver", "pekarica", "mačka", "čuvar", "ljutit labud"]
+  },
+  {
+    "id": "hr-zivi-u-vodi-zivi-na-kopnu",
+    "lang": "hr",
+    "ends": ["Živi u vodi", "Živi na kopnu"],
+    "at": ["morski pas", "žaba", "patka", "jež", "deva"]
+  },
+  {
+    "id": "hr-nocna-zivotinja-dnevna-zivotinja",
+    "lang": "hr",
+    "ends": ["Noćna životinja", "Dnevna životinja"],
+    "at": ["sova", "jež", "mačka", "krava", "leptir"]
+  },
+  {
+    "id": "hr-jede-bilje-jede-meso",
+    "lang": "hr",
+    "ends": ["Jede bilje", "Jede meso"],
+    "at": ["krava", "zec", "medvjed", "pas", "krokodil"]
+  },
+  {
+    "id": "hr-malo-nogu-puno-nogu",
+    "lang": "hr",
+    "ends": ["Malo nogu", "Puno nogu"],
+    "at": ["zmija", "ptica", "pas", "pauk", "stonoga"]
+  },
+  {
+    "id": "hr-sklisko-nije-sklisko",
+    "lang": "hr",
+    "ends": ["Sklisko", "Nije sklisko"],
+    "at": ["sapun", "led", "mokar pod", "drvene stube", "brusni papir"]
+  },
+  {
+    "id": "hr-odskace-ne-odskace",
+    "lang": "hr",
+    "ends": ["Odskače", "Ne odskače"],
+    "at": ["trampolin", "gumena lopta", "madrac", "drvena kocka", "cigla"]
+  },
+  {
+    "id": "hr-pluta-tone",
+    "lang": "hr",
+    "ends": ["Pluta", "Tone"],
+    "at": ["čep", "čamac", "jabuka", "mokra spužva", "sidro"]
+  },
+  {
+    "id": "hr-savitljivo-kruto",
+    "lang": "hr",
+    "ends": ["Savitljivo", "Kruto"],
+    "at": ["konop", "grana", "ravnalo", "cigla", "čelična greda"]
+  },
+  {
+    "id": "hr-dobro-gori-nikad-ne-gori",
+    "lang": "hr",
+    "ends": ["Dobro gori", "Nikad ne gori"],
+    "at": ["suha slama", "papir", "mokra cjepanica", "cipela", "kamen"]
+  },
+  {
+    "id": "hr-brzo-se-topi-nikad-se-ne-topi",
+    "lang": "hr",
+    "ends": ["Brzo se topi", "Nikad se ne topi"],
+    "at": ["led na suncu", "maslac", "čokolada", "vosak", "cigla"]
+  },
+  {
+    "id": "hr-privlaci-ga-magnet-magnetu-je-svejedno",
+    "lang": "hr",
+    "ends": ["Privlači ga magnet", "Magnetu je svejedno"],
+    "at": ["željezni čavao", "spajalica", "kovanica", "drvena žlica", "pamučna čarapa"]
+  },
+  {
+    "id": "hr-starinsko-suvremeno",
+    "lang": "hr",
+    "ends": ["Starinsko", "Suvremeno"],
+    "at": ["napudrana perika", "pisaći stroj", "kravata", "tenisice", "pametni sat"]
+  },
+  {
+    "id": "hr-izaslo-iz-mode-u-modi",
+    "lang": "hr",
+    "ends": ["Izašlo iz mode", "U modi"],
+    "at": ["viteški oklop", "zvonarice", "slamnati šešir", "traperice", "ovogodišnje tenisice"]
+  },
+  {
+    "id": "hr-svecano-lezerno",
+    "lang": "hr",
+    "ends": ["Svečano", "Ležerno"],
+    "at": ["kraljevsko vjenčanje", "razgovor za posao", "ured", "roštilj", "pidžama kod kuće"]
+  },
+  {
+    "id": "hr-privatno-javno",
+    "lang": "hr",
+    "ends": ["Privatno", "Javno"],
+    "at": ["dnevnik pod jastukom", "kupaonica", "dnevni boravak", "kafić", "gradski trg"]
+  },
+  {
+    "id": "hr-dopusteno-zabranjeno",
+    "lang": "hr",
+    "ends": ["Dopušteno", "Zabranjeno"],
+    "at": ["hodanje", "vikanje", "prelazak na crveno", "prebrza vožnja", "pljačka banke"]
+  },
+  {
+    "id": "hr-sitan-prekrsaj-velik-zlocin",
+    "lang": "hr",
+    "ends": ["Sitan prekršaj", "Velik zločin"],
+    "at": ["ubrati cvijet", "prijeći na crveno", "ukrasti bombon", "ukrasti auto", "pljačka banke"]
+  },
+  {
+    "id": "hr-mala-laz-velika-laz",
+    "lang": "hr",
+    "ends": ["Mala laž", "Velika laž"],
+    "at": [
+      "lijep ti je šešir",
+      "evo me za pet minuta",
+      "pročitao sam pravila",
+      "nisam dobio poruku",
+      "ja sam kralj Španjolske"
+    ]
+  },
+  {
+    "id": "hr-losa-recenica-za-upoznavanje-dobra-recenica-za-upoznavanj",
+    "lang": "hr",
+    "ends": ["Loša rečenica za upoznavanje", "Dobra rečenica za upoznavanje"],
+    "at": ["mirišeš na juhu", "voliš li porez", "dolaziš li često ovamo", "lijepo se smiješ", "jesi li za kavu"]
+  },
+  {
+    "id": "hr-mala-ozljeda-teska-ozljeda",
+    "lang": "hr",
+    "ends": ["Mala ozljeda", "Teška ozljeda"],
+    "at": ["porezotina od papira", "modrica", "ubod pčele", "slomljena ruka", "sudar s vlakom"]
+  },
+  {
+    "id": "hr-ne-boli-jako-boli",
+    "lang": "hr",
+    "ends": ["Ne boli", "Jako boli"],
+    "at": ["zagrljaj", "škakljanje", "štipanje", "ubod ose", "kockica pod bosom nogom"]
+  },
+  {
+    "id": "hr-malo-truda-puno-truda",
+    "lang": "hr",
+    "ends": ["Malo truda", "Puno truda"],
+    "at": ["treptanje", "skuhati čaj", "pospremiti sobu", "selidba", "uspon na Everest"]
+  },
+  {
+    "id": "hr-traje-jedan-dan-traje-vjecno",
+    "lang": "hr",
+    "ends": ["Traje jedan dan", "Traje vječno"],
+    "at": ["novine", "rezano cvijeće", "mobitel", "kuća", "fosil"]
+  },
+  {
+    "id": "hr-opustajuce-stresno",
+    "lang": "hr",
+    "ends": ["Opuštajuće", "Stresno"],
+    "at": ["ležaljka na mreži", "pecanje", "kuhanje za goste", "ispit", "rastavljanje bombe"]
+  },
+  {
+    "id": "hr-ne-dogada-se-nikad-dogada-se-svaki-dan",
+    "lang": "hr",
+    "ends": ["Ne događa se nikad", "Događa se svaki dan"],
+    "at": ["svinje lete", "dobitak na lotu", "šišanje", "pranje suđa", "pranje zuba"]
+  },
+  {
+    "id": "hr-nevjerojatno-vrlo-vjerojatno",
+    "lang": "hr",
+    "ends": ["Nevjerojatno", "Vrlo vjerojatno"],
+    "at": ["vanzemaljci na večeri", "snijeg u srpnju", "kiša na roštilju", "vlak koji kasni", "sunce će izaći"]
+  },
+  {
+    "id": "hr-mit-cinjenica",
+    "lang": "hr",
+    "ends": ["Mit", "Činjenica"],
+    "at": ["zmajevi", "duhovi", "sretni brojevi", "Vikinzi", "gravitacija"]
+  },
+  {
+    "id": "hr-bajka-znanost",
+    "lang": "hr",
+    "ends": ["Bajka", "Znanost"],
+    "at": ["čarobni štapić", "jednorog", "putovanje kroz vrijeme", "robot kuhar", "mikroskop"]
+  },
+  {
+    "id": "hr-za-male-ruke-za-velike-ruke",
+    "lang": "hr",
+    "ends": ["Za male ruke", "Za velike ruke"],
+    "at": ["uvući konac u iglu", "pletenje", "tipkanje", "košarka", "nošenje trupaca"]
+  },
+  {
+    "id": "hr-u-zadnji-cas-na-vrijeme",
+    "lang": "hr",
+    "ends": ["U zadnji čas", "Na vrijeme"],
+    "at": ["porezna prijava", "zadaća", "pakiranje", "kupnja karata", "božićni popis u srpnju"]
+  },
+  {
+    "id": "hr-pospano-budno",
+    "lang": "hr",
+    "ends": ["Pospano", "Budno"],
+    "at": ["medvjed u zimskom snu", "beba nakon mlijeka", "noćni čuvar", "učiteljica", "vjeverica nakon kave"]
+  },
+  {
+    "id": "hr-davni-izum-nov-izum",
+    "lang": "hr",
+    "ends": ["Davni izum", "Nov izum"],
+    "at": ["kotač", "papir", "teleskop", "telefon", "dron"]
+  },
+  {
+    "id": "hr-nikad-na-tv-u-stalno-na-tv-u",
+    "lang": "hr",
+    "ends": ["Nikad na TV-u", "Stalno na TV-u"],
+    "at": ["moja ladica s čarapama", "šahovski klub", "kuhanje", "prognoza", "reklame"]
+  },
+  {
+    "id": "hr-lose-za-svadbu-sjajno-za-svadbu",
+    "lang": "hr",
+    "ends": ["Loše za svadbu", "Sjajno za svadbu"],
+    "at": ["blatna bitka", "zagorjela torta", "predug govor", "tamburaši", "suze radosnice"]
+  },
+  {
+    "id": "hr-ne-govori-se-uciteljici-lijepo-je-cuti-uciteljici",
+    "lang": "hr",
+    "ends": ["Ne govori se učiteljici", "Lijepo je čuti učiteljici"],
+    "at": ["dosadni ste", "nisam ništa naučio", "smijem li na zahod", "dobar dan", "ovo mi je najdraži sat"]
+  },
+  {
+    "id": "hr-ne-govori-se-sefu-sef-to-voli-cuti",
+    "lang": "hr",
+    "ends": ["Ne govori se šefu", "Šef to voli čuti"],
+    "at": ["spavao sam cijeli dan", "to je vaš posao", "imam gužvu", "gotovo je", "imam sjajnu ideju"]
+  },
+  {
+    "id": "hr-lose-u-satoru-dobro-u-satoru",
+    "lang": "hr",
+    "ends": ["Loše u šatoru", "Dobro u šatoru"],
+    "at": ["logorska vatra", "tvor", "klavir", "svjetiljka", "vreća za spavanje"]
+  },
+  {
+    "id": "hr-lose-u-juhi-dobro-u-juhi",
+    "lang": "hr",
+    "ends": ["Loše u juhi", "Dobro u juhi"],
+    "at": ["cipela", "čokolada", "grožđice", "rezanci", "mrkva"]
+  },
+  {
+    "id": "hr-lose-u-caju-dobro-u-caju",
+    "lang": "hr",
+    "ends": ["Loše u čaju", "Dobro u čaju"],
+    "at": ["riba", "senf", "maslac", "mlijeko", "med i limun"]
+  },
+  {
+    "id": "hr-lose-u-perilici-dobro-u-perilici",
+    "lang": "hr",
+    "ends": ["Loše u perilici", "Dobro u perilici"],
+    "at": ["hrčak", "blatne čizme", "vuneni džemper", "traperice", "ručnici"]
+  },
+  {
+    "id": "hr-lose-u-ruksaku-dobro-u-ruksaku",
+    "lang": "hr",
+    "ends": ["Loše u ruksaku", "Dobro u ruksaku"],
+    "at": ["juha", "cigla", "jastuk", "knjiga", "boca vode"]
+  },
+  {
+    "id": "hr-lose-donijeti-na-tulum-dobro-donijeti-na-tulum",
+    "lang": "hr",
+    "ends": ["Loše donijeti na tulum", "Dobro donijeti na tulum"],
+    "at": ["gripa", "zadaća", "salata", "kolač", "dobra glazba"]
+  },
+  {
+    "id": "hr-lose-u-knjiznici-dobro-u-knjiznici",
+    "lang": "hr",
+    "ends": ["Loše u knjižnici", "Dobro u knjižnici"],
+    "at": ["bubnjati", "jesti čips", "šaptati", "pisati", "čitati"]
+  },
+  {
+    "id": "hr-lose-u-autu-dobro-u-autu",
+    "lang": "hr",
+    "ends": ["Loše u autu", "Dobro u autu"],
+    "at": ["spavati za volanom", "jesti juhu", "pjevati", "gledati cestu", "vezati pojas"]
+  },
+  {
+    "id": "hr-lose-u-avionu-dobro-u-avionu",
+    "lang": "hr",
+    "ends": ["Loše u avionu", "Dobro u avionu"],
+    "at": ["otvoriti vrata", "rezati nokte", "pjevati", "čitati", "spavati"]
+  },
+  {
+    "id": "hr-lose-po-kisi-dobro-po-kisi",
+    "lang": "hr",
+    "ends": ["Loše po kiši", "Dobro po kiši"],
+    "at": ["bojiti ogradu", "čitati novine", "trčati", "plesati", "otvoriti kišobran"]
+  },
+  {
+    "id": "hr-lose-nocu-dobro-nocu",
+    "lang": "hr",
+    "ends": ["Loše noću", "Dobro noću"],
+    "at": ["kositi travu", "usisavati", "kuhati", "gledati zvijezde", "spavati"]
+  },
+  {
+    "id": "hr-lose-raditi-sam-dobro-raditi-sam",
+    "lang": "hr",
+    "ends": ["Loše raditi sam", "Dobro raditi sam"],
+    "at": ["nositi klavir", "igrati tenis", "jesti u restoranu", "šetati", "čitati"]
+  },
+  {
+    "id": "hr-lose-sa-zavezanim-ocima-moze-sa-zavezanim-ocima",
+    "lang": "hr",
+    "ends": ["Loše sa zavezanim očima", "Može sa zavezanim očima"],
+    "at": ["voziti", "rezati kruh", "odjenuti se", "svirati klavir", "spavati"]
+  },
+  {
+    "id": "hr-lose-oruzje-za-dvoboj-sjajno-oruzje-za-dvoboj",
+    "lang": "hr",
+    "ends": ["Loše oružje za dvoboj", "Sjajno oružje za dvoboj"],
+    "at": ["rezanac", "jastuk", "kišobran", "štap", "mač"]
+  },
+  {
+    "id": "hr-los-alat-za-provalnika-sjajan-alat-za-provalnika",
+    "lang": "hr",
+    "ends": ["Loš alat za provalnika", "Sjajan alat za provalnika"],
+    "at": ["truba", "koturaljke", "svjetiljka", "rukavice", "glavni ključ"]
+  },
+  {
+    "id": "hr-lose-ime-za-bend-sjajno-ime-za-bend",
+    "lang": "hr",
+    "ends": ["Loše ime za bend", "Sjajno ime za bend"],
+    "at": ["Porezne prijave", "Mokre čarape", "Plava vrata", "Noćne sove", "Kraljice groma"]
+  },
+  {
+    "id": "hr-los-gusar-sjajan-gusar",
+    "lang": "hr",
+    "ends": ["Loš gusar", "Sjajan gusar"],
+    "at": ["boji se vode", "ima morsku bolest", "ima papigu", "čita zvijezde", "strah i trepet mora"]
+  },
+  {
+    "id": "hr-los-carobnjak-sjajan-carobnjak",
+    "lang": "hr",
+    "ends": ["Loš čarobnjak", "Sjajan čarobnjak"],
+    "at": ["gubi štapić", "trik s kartama", "zec iz šešira", "leteća metla", "pretvara olovo u zlato"]
+  },
+  {
+    "id": "hr-los-spijun-sjajan-spijun",
+    "lang": "hr",
+    "ends": ["Loš špijun", "Sjajan špijun"],
+    "at": ["nosi pločicu s imenom", "stalno kiše", "ima brkove", "govori šest jezika", "nitko ga nije vidio"]
+  },
+  {
+    "id": "hr-los-kralj-sjajan-kralj",
+    "lang": "hr",
+    "ends": ["Loš kralj", "Sjajan kralj"],
+    "at": ["prodao dvorac", "spava po cijele dane", "voli lov", "gradi ceste", "vole ga svi"]
+  },
+  {
+    "id": "hr-los-robot-sjajan-robot",
+    "lang": "hr",
+    "ends": ["Loš robot", "Sjajan robot"],
+    "at": ["spali tost", "govori samo bip", "mete pod", "kuha ručak", "spašava svijet"]
+  },
+  {
+    "id": "hr-los-susjed-sjajan-susjed",
+    "lang": "hr",
+    "ends": ["Loš susjed", "Sjajan susjed"],
+    "at": ["bubnja u tri ujutro", "nikad ne pozdravi", "ima psa", "zalijeva ti cvijeće", "donese kolače"]
+  },
+  {
+    "id": "hr-los-cimer-sjajan-cimer",
+    "lang": "hr",
+    "ends": ["Loš cimer", "Sjajan cimer"],
+    "at": ["jede tvoju hranu", "nikad ne pere suđe", "hrče", "plaća na vrijeme", "kuha za dvoje"]
+  },
+  {
+    "id": "hr-losa-dadilja-sjajna-dadilja",
+    "lang": "hr",
+    "ends": ["Loša dadilja", "Sjajna dadilja"],
+    "at": ["zaspi prva", "zaboravi dijete", "gleda televiziju", "čita priče", "zna sve igre"]
+  },
+  {
+    "id": "hr-los-vozac-sjajan-vozac",
+    "lang": "hr",
+    "ends": ["Loš vozač", "Sjajan vozač"],
+    "at": ["vozi zatvorenih očiju", "tipka po mobitelu", "učenik autoškole", "taksist", "prvak u reliju"]
+  },
+  {
+    "id": "hr-los-pjevac-sjajan-pjevac",
+    "lang": "hr",
+    "ends": ["Loš pjevač", "Sjajan pjevač"],
+    "at": ["magarac", "ja pod tušem", "član zbora", "pjevač na svadbi", "operna zvijezda"]
+  },
+  {
+    "id": "hr-los-plesac-sjajan-plesac",
+    "lang": "hr",
+    "ends": ["Loš plesač", "Sjajan plesač"],
+    "at": ["hladnjak", "umoran stric", "gost na svadbi", "mažoretkinja", "balerina"]
+  },
+  {
+    "id": "hr-los-plivac-sjajan-plivac",
+    "lang": "hr",
+    "ends": ["Loš plivač", "Sjajan plivač"],
+    "at": ["kamen", "mačka", "dijete s rukavićima", "spasilac", "dupin"]
+  },
+  {
+    "id": "hr-los-skakac-sjajan-skakac",
+    "lang": "hr",
+    "ends": ["Loš skakač", "Sjajan skakač"],
+    "at": ["slon", "svinja", "pas", "konj", "klokan"]
+  },
+  {
+    "id": "hr-los-penjac-sjajan-penjac",
+    "lang": "hr",
+    "ends": ["Loš penjač", "Sjajan penjač"],
+    "at": ["krava", "pas", "dijete", "mačka", "divokoza"]
+  },
+  {
+    "id": "hr-los-trkac-sjajan-trkac",
+    "lang": "hr",
+    "ends": ["Loš trkač", "Sjajan trkač"],
+    "at": ["puž", "pingvin", "svinja", "pas", "gepard"]
+  },
+  {
+    "id": "hr-los-letac-sjajan-letac",
+    "lang": "hr",
+    "ends": ["Loš letač", "Sjajan letač"],
+    "at": ["cigla", "kokoš", "papirnati avion", "golub", "orao"]
+  },
+  {
+    "id": "hr-kruh-kolac",
+    "lang": "hr",
+    "ends": ["Kruh", "Kolač"],
+    "at": ["bijela štruca", "pecivo", "kroasan", "pinca", "rođendanska torta"]
+  },
+  {
+    "id": "hr-voce-povrce",
+    "lang": "hr",
+    "ends": ["Voće", "Povrće"],
+    "at": ["jagoda", "jabuka", "rajčica", "krastavac", "krumpir"]
+  },
+  {
+    "id": "hr-zalogaj-obrok",
+    "lang": "hr",
+    "ends": ["Zalogaj", "Obrok"],
+    "at": ["kikiriki", "keks", "komad pizze", "ćevapi u lepinji", "pečenka s mlincima"]
+  },
+  {
+    "id": "hr-desert-glavno-jelo",
+    "lang": "hr",
+    "ends": ["Desert", "Glavno jelo"],
+    "at": ["sladoled", "palačinke", "sir", "juha", "odrezak"]
+  },
+  {
+    "id": "hr-pice-jelo",
+    "lang": "hr",
+    "ends": ["Piće", "Jelo"],
+    "at": ["voda", "voćni kašasti sok", "juha", "jogurt", "kruh"]
+  },
+  {
+    "id": "hr-igracka-alat",
+    "lang": "hr",
+    "ends": ["Igračka", "Alat"],
+    "at": ["plišani medo", "zmaj na uzici", "dron", "džepni nožić", "čekić"]
+  },
+  {
+    "id": "hr-kapa-kaciga",
+    "lang": "hr",
+    "ends": ["Kapa", "Kaciga"],
+    "at": ["vunena kapa", "šilterica", "kuharska kapa", "građevinska kaciga", "viteška kaciga"]
+  },
+  {
+    "id": "hr-papuca-cizma",
+    "lang": "hr",
+    "ends": ["Papuča", "Čizma"],
+    "at": ["japanka", "baletanka", "tenisica", "gojzerica", "gumena čizma"]
+  },
+  {
+    "id": "hr-stolac-krevet",
+    "lang": "hr",
+    "ends": ["Stolac", "Krevet"],
+    "at": ["barski stolac", "fotelja", "ležaljka", "kauč", "madrac"]
+  },
+  {
+    "id": "hr-kuca-dvorac",
+    "lang": "hr",
+    "ends": ["Kuća", "Dvorac"],
+    "at": ["šator", "koliba", "vila", "kula", "utvrda s opkopom"]
+  },
+  {
+    "id": "hr-selo-grad",
+    "lang": "hr",
+    "ends": ["Selo", "Grad"],
+    "at": ["tri kuće", "mala luka", "Samobor", "Zagreb", "Tokio"]
+  },
+  {
+    "id": "hr-brijeg-planina",
+    "lang": "hr",
+    "ends": ["Brijeg", "Planina"],
+    "at": ["krtičnjak", "pješčana dina", "Sljeme", "Biokovo", "Everest"]
+  },
+  {
+    "id": "hr-lokva-ocean",
+    "lang": "hr",
+    "ends": ["Lokva", "Ocean"],
+    "at": ["kaljuža", "ribnjak", "Plitvička jezera", "Jadran", "Tihi ocean"]
+  },
+  {
+    "id": "hr-camac-brod",
+    "lang": "hr",
+    "ends": ["Čamac", "Brod"],
+    "at": ["papirnati brodić", "kanu", "ribarica", "trajekt", "kruzer"]
+  },
+  {
+    "id": "hr-posao-hobi",
+    "lang": "hr",
+    "ends": ["Posao", "Hobi"],
+    "at": ["porezni inspektor", "taksist", "fotograf", "vrtlarenje", "skupljanje maraka"]
+  },
+  {
+    "id": "hr-umjetnost-sport",
+    "lang": "hr",
+    "ends": ["Umjetnost", "Sport"],
+    "at": ["slika", "balet", "umjetničko klizanje", "jedrenje", "boks"]
+  },
+  {
+    "id": "hr-igra-na-srecu-igra-znanja",
+    "lang": "hr",
+    "ends": ["Igra na sreću", "Igra znanja"],
+    "at": ["loto", "kocke", "belot", "pikado", "šah"]
+  },
+  {
+    "id": "hr-igra-rijeci-igra-loptom",
+    "lang": "hr",
+    "ends": ["Igra riječi", "Igra loptom"],
+    "at": ["križaljka", "pantomima", "tombola", "stolni nogomet", "košarka"]
+  },
+  {
+    "id": "hr-glazba-za-spavanje-glazba-za-trcanje",
+    "lang": "hr",
+    "ends": ["Glazba za spavanje", "Glazba za trčanje"],
+    "at": ["uspavanka", "harfa", "jazz", "rock", "tehno"]
+  },
+  {
+    "id": "hr-tiho-glazbalo-glasno-glazbalo",
+    "lang": "hr",
+    "ends": ["Tiho glazbalo", "Glasno glazbalo"],
+    "at": ["triangl", "harfa", "tamburica", "truba", "bubnjevi"]
+  },
+  {
+    "id": "hr-mala-zemlja-velika-zemlja",
+    "lang": "hr",
+    "ends": ["Mala zemlja", "Velika zemlja"],
+    "at": ["Vatikan", "Malta", "Hrvatska", "Francuska", "Rusija"]
+  },
+  {
+    "id": "hr-hladno-mjesto-vruce-mjesto",
+    "lang": "hr",
+    "ends": ["Hladno mjesto", "Vruće mjesto"],
+    "at": ["Južni pol", "Norveška", "Zagreb", "Egipat", "unutrašnjost vulkana"]
+  },
+  {
+    "id": "hr-blizu-daleko",
+    "lang": "hr",
+    "ends": ["Blizu", "Daleko"],
+    "at": ["moj nos", "kuhinja", "susjedni grad", "Australija", "druga galaksija"]
+  },
+  {
+    "id": "hr-mokro-vrijeme-suho-vrijeme",
+    "lang": "hr",
+    "ends": ["Mokro vrijeme", "Suho vrijeme"],
+    "at": ["poplava", "pljusak", "magla", "sunčan dan", "suša"]
+  },
+  {
+    "id": "hr-vesela-boja-tuzna-boja",
+    "lang": "hr",
+    "ends": ["Vesela boja", "Tužna boja"],
+    "at": ["žuta", "narančasta", "zelena", "tamnoplava", "siva"]
+  },
+  {
+    "id": "hr-topla-boja-hladna-boja",
+    "lang": "hr",
+    "ends": ["Topla boja", "Hladna boja"],
+    "at": ["crvena", "narančasta", "zelena", "ljubičasta", "ledeno plava"]
+  },
+  {
+    "id": "hr-dosadna-boja-uzbudljiva-boja",
+    "lang": "hr",
+    "ends": ["Dosadna boja", "Uzbudljiva boja"],
+    "at": ["bež", "siva", "smeđa", "ljubičasta", "drečavo ružičasta"]
+  },
+  {
+    "id": "hr-kratka-rijec-duga-rijec",
+    "lang": "hr",
+    "ends": ["Kratka riječ", "Duga riječ"],
+    "at": ["i", "pas", "prozor", "bicikl", "prijestolonasljednik"]
+  },
+  {
+    "id": "hr-smijesna-rijec-ozbiljna-rijec",
+    "lang": "hr",
+    "ends": ["Smiješna riječ", "Ozbiljna riječ"],
+    "at": ["papučica", "kvrgavo", "žlica", "stol", "ugovor"]
+  },
+  {
+    "id": "hr-malo-kalorija-puno-kalorija",
+    "lang": "hr",
+    "ends": ["Malo kalorija", "Puno kalorija"],
+    "at": ["voda", "krastavac", "jaje", "burek", "cijela kremšnita"]
+  },
+  {
+    "id": "hr-s-vremenom-je-bolje-s-vremenom-je-gore",
+    "lang": "hr",
+    "ends": ["S vremenom je bolje", "S vremenom je gore"],
+    "at": ["sir", "prijateljstvo", "kožna jakna", "kruh", "mlijeko"]
+  },
+  {
+    "id": "hr-kupuje-se-jednom-kupuje-se-svaki-dan",
+    "lang": "hr",
+    "ends": ["Kupuje se jednom", "Kupuje se svaki dan"],
+    "at": ["vjenčanica", "hladnjak", "cipele", "mlijeko", "svjež kruh"]
+  },
+  {
+    "id": "hr-lose-naci-u-krevetu-lijepo-naci-u-krevetu",
+    "lang": "hr",
+    "ends": ["Loše naći u krevetu", "Lijepo naći u krevetu"],
+    "at": ["škorpion", "mrvice", "čarapa", "mačka", "svjež jastuk"]
+  },
+  {
+    "id": "hr-lose-naci-u-cipeli-lijepo-naci-u-cipeli",
+    "lang": "hr",
+    "ends": ["Loše naći u cipeli", "Lijepo naći u cipeli"],
+    "at": ["pauk", "kamenčić", "pijesak", "kovanica", "dar svetog Nikole"]
+  },
+  {
+    "id": "hr-lose-naci-u-juhi-lijepo-naci-u-juhi",
+    "lang": "hr",
+    "ends": ["Loše naći u juhi", "Lijepo naći u juhi"],
+    "at": ["muha", "vlas kose", "lovorov list", "rezanac", "velika okruglica"]
+  },
+  {
+    "id": "hr-lose-naci-na-plazi-lijepo-naci-na-plazi",
+    "lang": "hr",
+    "ends": ["Loše naći na plaži", "Lijepo naći na plaži"],
+    "at": ["razbijeno staklo", "meduza", "cipela", "školjka", "škrinja s blagom"]
+  },
+  {
+    "id": "hr-ne-smije-pasti-smije-pasti",
+    "lang": "hr",
+    "ends": ["Ne smije pasti", "Smije pasti"],
+    "at": ["beba", "mobitel", "jaje", "žlica", "pero"]
+  },
+  {
+    "id": "hr-los-miris-u-vlaku-dobar-miris-u-vlaku",
+    "lang": "hr",
+    "ends": ["Loš miris u vlaku", "Dobar miris u vlaku"],
+    "at": ["riba", "noge", "parfem", "kava", "vruće pecivo"]
+  },
+  {
+    "id": "hr-los-razlog-za-plac-dobar-razlog-za-plac",
+    "lang": "hr",
+    "ends": ["Loš razlog za plač", "Dobar razlog za plač"],
+    "at": ["nema više keksa", "izgubljena čarapa", "luk", "tužan film", "zadnji oproštaj"]
+  },
+  {
+    "id": "hr-los-razlog-za-smijeh-dobar-razlog-za-smijeh",
+    "lang": "hr",
+    "ends": ["Loš razlog za smijeh", "Dobar razlog za smijeh"],
+    "at": ["tuđa bol", "sprovod", "stari vic", "smiješan šešir", "škakljanje"]
+  },
+  {
+    "id": "hr-los-razlog-za-policiju-dobar-razlog-za-policiju",
+    "lang": "hr",
+    "ends": ["Loš razlog za policiju", "Dobar razlog za policiju"],
+    "at": ["juha je hladna", "pas laje", "glasna glazba", "ukraden bicikl", "provalnik u kući"]
+  },
+  {
+    "id": "hr-los-razlog-za-kasnjenje-dobar-razlog-za-kasnjenje",
+    "lang": "hr",
+    "ends": ["Loš razlog za kašnjenje", "Dobar razlog za kašnjenje"],
+    "at": ["češljao sam psa", "prelazio sam razinu", "zaspao sam", "gužva na cesti", "spasio sam nekome život"]
+  },
+  {
+    "id": "hr-losa-zbirka-sjajna-zbirka",
+    "lang": "hr",
+    "ends": ["Loša zbirka", "Sjajna zbirka"],
+    "at": ["rabljene maramice", "kazne za parkiranje", "žlice", "marke", "zlatnici"]
+  },
+  {
+    "id": "hr-lose-za-zongliranje-dobro-za-zongliranje",
+    "lang": "hr",
+    "ends": ["Loše za žongliranje", "Dobro za žongliranje"],
+    "at": ["motorne pile", "jaja", "cipele", "jabuke", "loptice"]
+  },
+  {
+    "id": "hr-losa-odjeca-za-krevet-dobra-odjeca-za-krevet",
+    "lang": "hr",
+    "ends": ["Loša odjeća za krevet", "Dobra odjeća za krevet"],
+    "at": ["skijaške cipele", "kravata", "traperice", "majica", "pidžama"]
+  },
+  {
+    "id": "hr-losa-odjeca-za-plazu-dobra-odjeca-za-plazu",
+    "lang": "hr",
+    "ends": ["Loša odjeća za plažu", "Dobra odjeća za plažu"],
+    "at": ["bunda", "gumene čizme", "duge hlače", "šešir", "kupaći kostim"]
+  },
+  {
+    "id": "hr-losa-odjeca-za-skolu-dobra-odjeca-za-skolu",
+    "lang": "hr",
+    "ends": ["Loša odjeća za školu", "Dobra odjeća za školu"],
+    "at": ["vjenčanica", "pidžama", "dres", "džemper", "traperice i majica"]
+  },
+  {
+    "id": "hr-lose-vikati-u-kinu-smije-se-vikati-u-kinu",
+    "lang": "hr",
+    "ends": ["Loše vikati u kinu", "Smije se vikati u kinu"],
+    "at": ["požar", "znam kraj", "bu", "bravo", "ništa, samo šapćem"]
+  },
+  {
+    "id": "hr-los-materijal-za-kucu-dobar-materijal-za-kucu",
+    "lang": "hr",
+    "ends": ["Loš materijal za kuću", "Dobar materijal za kuću"],
+    "at": ["žele", "slama", "snijeg", "drvo", "cigla"]
+  },
+  {
+    "id": "hr-lose-dati-bebi-dobro-dati-bebi",
+    "lang": "hr",
+    "ends": ["Loše dati bebi", "Dobro dati bebi"],
+    "at": ["ljuta papričica", "bubanj", "keks", "plišani medo", "mlijeko"]
+  },
+  {
+    "id": "hr-ne-baca-se-baca-se",
+    "lang": "hr",
+    "ends": ["Ne baca se", "Baca se"],
+    "at": ["mačka", "tanjur", "cipela", "gruda snijega", "frizbi"]
+  },
+  {
+    "id": "hr-lose-sjesti-na-to-dobro-sjesti-na-to",
+    "lang": "hr",
+    "ends": ["Loše sjesti na to", "Dobro sjesti na to"],
+    "at": ["jež", "radijator", "kamen", "klupa", "mek jastuk"]
+  },
+  {
+    "id": "hr-los-dar-za-baku-sjajan-dar-za-baku",
+    "lang": "hr",
+    "ends": ["Loš dar za baku", "Sjajan dar za baku"],
+    "at": ["skejt", "bubnjevi", "šal", "cvijeće", "posjet"]
+  },
+  {
+    "id": "hr-los-dar-za-sefa-sjajan-dar-za-sefa",
+    "lang": "hr",
+    "ends": ["Loš dar za šefa", "Sjajan dar za šefa"],
+    "at": ["mrtva riba", "knjiga o dijeti", "šalica", "dobra olovka", "dan bez pitanja"]
+  },
+  {
+    "id": "hr-losa-tema-za-tulum-sjajna-tema-za-tulum",
+    "lang": "hr",
+    "ends": ["Loša tema za tulum", "Sjajna tema za tulum"],
+    "at": ["porezi", "zubari", "povrće", "gusari", "osamdesete"]
+  },
+  {
+    "id": "hr-lose-mjesto-za-piknik-sjajno-mjesto-za-piknik",
+    "lang": "hr",
+    "ends": ["Loše mjesto za piknik", "Sjajno mjesto za piknik"],
+    "at": ["autocesta", "parkiralište", "balkon", "park", "livada uz jezero"]
+  },
+  {
+    "id": "hr-lose-mjesto-za-telefoniranje-dobro-mjesto-za-telefoniranj",
+    "lang": "hr",
+    "ends": ["Loše mjesto za telefoniranje", "Dobro mjesto za telefoniranje"],
+    "at": ["pod vodom", "koncert", "vlak", "balkon", "tiha soba"]
+  },
+  {
+    "id": "hr-lose-mjesto-za-tetovazu-dobro-mjesto-za-tetovazu",
+    "lang": "hr",
+    "ends": ["Loše mjesto za tetovažu", "Dobro mjesto za tetovažu"],
+    "at": ["jezik", "nos", "vrat", "noga", "nadlaktica"]
+  },
+  {
+    "id": "hr-lose-mjesto-za-prosidbu-sjajno-mjesto-za-prosidbu",
+    "lang": "hr",
+    "ends": ["Loše mjesto za prosidbu", "Sjajno mjesto za prosidbu"],
+    "at": ["zahod", "red na šalteru", "kino", "most noću", "plaža u sumrak"]
+  },
+  {
+    "id": "hr-lose-za-ponedjeljak-sjajno-za-ponedjeljak",
+    "lang": "hr",
+    "ends": ["Loše za ponedjeljak", "Sjajno za ponedjeljak"],
+    "at": ["otkazan vikend", "ispit", "posao", "početak dijete", "slobodan dan"]
+  },
+  {
+    "id": "hr-prekratko-predugo",
+    "lang": "hr",
+    "ends": ["Prekratko", "Predugo"],
+    "at": ["pjesma od jedne sekunde", "vikend", "film", "red u pošti", "čekanje paketa"]
+  },
+  {
+    "id": "hr-premalo-previse",
+    "lang": "hr",
+    "ends": ["Premalo", "Previše"],
+    "at": ["jedan pomfrit", "dvije žlice za desetero", "tucet jaja", "četrdeset jastuka", "milijun osa"]
+  },
+  {
+    "id": "hr-omrazen-kucni-posao-omiljen-kucni-posao",
+    "lang": "hr",
+    "ends": ["Omražen kućni posao", "Omiljen kućni posao"],
+    "at": ["čišćenje zahoda", "glačanje", "pranje suđa", "kuhanje", "kušanje kolača"]
+  },
+  {
+    "id": "hr-nevazno-vazno",
+    "lang": "hr",
+    "ends": ["Nevažno", "Važno"],
+    "at": ["boja spajalice", "vrpca za kosu", "dobar stolac", "san", "ljubav"]
+  },
+  {
+    "id": "hr-nije-vozilo-pravo-vozilo",
+    "lang": "hr",
+    "ends": ["Nije vozilo", "Pravo vozilo"],
+    "at": ["stablo", "konj", "skejt", "traktor", "auto"]
+  },
+  {
+    "id": "hr-nije-glazbalo-pravo-glazbalo",
+    "lang": "hr",
+    "ends": ["Nije glazbalo", "Pravo glazbalo"],
+    "at": ["sendvič", "kanta", "zviždaljka", "triangl", "klavir"]
+  },
+  {
+    "id": "hr-nije-dinosaur-pravi-dinosaur",
+    "lang": "hr",
+    "ends": ["Nije dinosaur", "Pravi dinosaur"],
+    "at": ["pudlica", "kokoš", "krokodil", "zmaj", "tiranosaur"]
+  },
+  {
+    "id": "hr-nije-juha-prava-juha",
+    "lang": "hr",
+    "ends": ["Nije juha", "Prava juha"],
+    "at": ["cigla", "pahuljice s mlijekom", "umak", "gulaš", "goveđa juha"]
+  },
+  {
+    "id": "hr-nije-sendvic-pravi-sendvic",
+    "lang": "hr",
+    "ends": ["Nije sendvič", "Pravi sendvič"],
+    "at": ["čamac", "pizza", "hrenovka", "burger", "šunka među dvije kriške"]
+  },
+  {
+    "id": "hr-nije-oruzje-pravo-oruzje",
+    "lang": "hr",
+    "ends": ["Nije oružje", "Pravo oružje"],
+    "at": ["cvijet", "jastuk", "tava", "luk i strijela", "top"]
+  },
+  {
+    "id": "hr-nije-praznik-pravi-praznik",
+    "lang": "hr",
+    "ends": ["Nije praznik", "Pravi praznik"],
+    "at": ["utorak", "Valentinovo", "rođendan", "Uskrs", "Božić"]
+  },
+  {
+    "id": "hr-nije-planet-pravi-planet",
+    "lang": "hr",
+    "ends": ["Nije planet", "Pravi planet"],
+    "at": ["sir", "Mjesec", "Pluton", "Mars", "Zemlja"]
+  },
+  {
+    "id": "hr-nije-ljubimac-pravi-ljubimac",
+    "lang": "hr",
+    "ends": ["Nije ljubimac", "Pravi ljubimac"],
+    "at": ["komarac", "krava", "papiga", "hrčak", "pas"]
+  },
+  {
+    "id": "hr-nije-dlakavo-dlakavo",
+    "lang": "hr",
+    "ends": ["Nije dlakavo", "Dlakavo"],
+    "at": ["jaje", "svinja", "kokos", "medvjed", "jak"]
+  },
+  {
+    "id": "hr-nije-ukusno-ukusno",
+    "lang": "hr",
+    "ends": ["Nije ukusno", "Ukusno"],
+    "at": ["sapun", "bijela riža", "kuhano jaje", "špageti", "čokoladna torta"]
+  },
+  {
+    "id": "hr-nestrpljivo-strpljivo",
+    "lang": "hr",
+    "ends": ["Nestrpljivo", "Strpljivo"],
+    "at": ["gladna beba", "vozač u koloni", "učitelj", "ribič", "stablo"]
+  },
+  {
+    "id": "hr-plasljivo-hrabro",
+    "lang": "hr",
+    "ends": ["Plašljivo", "Hrabro"],
+    "at": ["boji se leptira", "spava uz svjetlo", "makne pauka", "vatrogasac", "prvi na Mjesecu"]
+  },
+  {
+    "id": "hr-pehist-sretnik",
+    "lang": "hr",
+    "ends": ["Pehist", "Sretnik"],
+    "at": ["pogođen gromom", "probušena guma", "običan dan", "besplatna kava", "dvaput dobio na lotu"]
+  },
+  {
+    "id": "hr-okruzen-ljudima-usamljen",
+    "lang": "hr",
+    "ends": ["Okružen ljudima", "Usamljen"],
+    "at": ["mladenka na svadbi", "učenik na odmoru", "mačka", "svjetioničar", "zadnji dinosaur"]
+  },
+  {
+    "id": "hr-velikodusno-pohlepno",
+    "lang": "hr",
+    "ends": ["Velikodušno", "Pohlepno"],
+    "at": ["dijeli sve što ima", "ponudi čips", "mačka za ručkom", "galeb", "zmaj na zlatu"]
+  },
+  {
+    "id": "hr-nepoznato-mjesto-slavno-mjesto",
+    "lang": "hr",
+    "ends": ["Nepoznato mjesto", "Slavno mjesto"],
+    "at": ["moj podrum", "stanica u selu", "gradska vijećnica", "Dubrovnik", "Eiffelov toranj"]
+  },
+  {
+    "id": "hr-uredno-neuredno",
+    "lang": "hr",
+    "ends": ["Uredno", "Neuredno"],
+    "at": ["nova bilježnica", "stol u uredu", "kuhinja nakon ručka", "tinejdžerova soba", "bitka hranom"]
+  },
+  {
+    "id": "hr-ocekivano-iznenadujuce",
+    "lang": "hr",
+    "ends": ["Očekivano", "Iznenađujuće"],
+    "at": ["ponedjeljak nakon nedjelje", "kiša u studenom", "pismo prijatelja", "snijeg u svibnju", "krava u liftu"]
+  },
+  {
+    "id": "hr-nije-naporno-naporno",
+    "lang": "hr",
+    "ends": ["Nije naporno", "Naporno"],
+    "at": ["lagani povjetarac", "sat koji kuca", "reklame", "komarac noću", "alarm auta u tri ujutro"]
+  },
+  {
+    "id": "hr-nije-zarazno-zarazno",
+    "lang": "hr",
+    "ends": ["Nije zarazno", "Zarazno"],
+    "at": ["kuhani kupus", "karta muzeja", "križaljka", "čips", "mobitel"]
+  },
+  {
+    "id": "hr-nije-elegantno-elegantno",
+    "lang": "hr",
+    "ends": ["Nije elegantno", "Elegantno"],
+    "at": ["gumene čizme", "trenirka", "čista košulja", "crna haljina", "labud"]
+  },
+  {
+    "id": "hr-nije-carobno-carobno",
+    "lang": "hr",
+    "ends": ["Nije čarobno", "Čarobno"],
+    "at": ["parkirni automat", "kuhalo za vodu", "pun Mjesec", "snijeg na Božić", "jednorog u magli"]
+  },
+  {
+    "id": "hr-nije-tajanstveno-tajanstveno",
+    "lang": "hr",
+    "ends": ["Nije tajanstveno", "Tajanstveno"],
+    "at": ["vozni red", "zaključana ladica", "magla", "karta s blagom", "Bermudski trokut"]
+  },
+  {
+    "id": "hr-nije-junacki-junacki",
+    "lang": "hr",
+    "ends": ["Nije junački", "Junački"],
+    "at": ["uzeti zadnji keks", "pridržati vrata", "dati krv", "spasiti mačku", "spasiti svijet"]
+  },
+  {
+    "id": "hr-ne-hrska-hrska",
+    "lang": "hr",
+    "ends": ["Ne hrska", "Hrska"],
+    "at": ["puding", "zrela kruška", "kora kruha", "jabuka", "čips"]
+  },
+  {
+    "id": "hr-nije-pahuljasto-pahuljasto",
+    "lang": "hr",
+    "ends": ["Nije pahuljasto", "Pahuljasto"],
+    "at": ["cigla", "ručnik", "breskva", "jastuk", "pače"]
+  },
+  {
+    "id": "hr-tiho-se-jede-glasno-se-jede",
+    "lang": "hr",
+    "ends": ["Tiho se jede", "Glasno se jede"],
+    "at": ["jogurt", "banana", "salata", "jabuka", "krekeri"]
+  },
+  {
+    "id": "hr-ne-treba-vodu-treba-puno-vode",
+    "lang": "hr",
+    "ends": ["Ne treba vodu", "Treba puno vode"],
+    "at": ["kamen", "kaktus", "mačka", "rižino polje", "slap"]
+  },
+  {
+    "id": "hr-nije-za-fotografiju-bas-za-fotografiju",
+    "lang": "hr",
+    "ends": ["Nije za fotografiju", "Baš za fotografiju"],
+    "at": ["utičnica", "moj ručak", "lijep izlog", "zalazak sunca", "skok kita"]
+  },
+  {
+    "id": "hr-vidi-se-izbliza-vidi-se-iz-svemira",
+    "lang": "hr",
+    "ends": ["Vidi se izbliza", "Vidi se iz svemira"],
+    "at": ["buha", "razglednica", "svjetionik", "velegrad", "kontinent"]
+  },
+  {
+    "id": "hr-kaze-se-jednom-kaze-se-stalno",
+    "lang": "hr",
+    "ends": ["Kaže se jednom", "Kaže se stalno"],
+    "at": ["uzimam", "sretna nova godina", "sretno", "dobro jutro", "okej"]
+  },
+  {
+    "id": "hr-zabavno-pet-minuta-zabavno-godinu-dana",
+    "lang": "hr",
+    "ends": ["Zabavno pet minuta", "Zabavno godinu dana"],
+    "at": ["folija s mjehurićima", "balon", "slagalica", "videoigra", "štene"]
+  },
+  {
+    "id": "hr-lose-kad-se-zuri-sjajno-kad-se-zuri",
+    "lang": "hr",
+    "ends": ["Loše kad se žuri", "Sjajno kad se žuri"],
+    "at": ["slagalica", "dugačak red", "stube", "lift", "vatrogasno vozilo"]
+  },
+  {
+    "id": "hr-zna-malo-ljudi-znaju-svi",
+    "lang": "hr",
+    "ends": ["Zna malo ljudi", "Znaju svi"],
+    "at": ["moj nadimak iz vrtića", "seoska legenda", "glavni grad Perua", "pravila nogometa", "jedan plus jedan"]
+  },
+  {
+    "id": "hr-dalmatinsko-slavonsko",
+    "lang": "hr",
+    "ends": ["Dalmatinsko", "Slavonsko"],
+    "at": ["pršut", "kamen", "tamburica", "pšenica", "kulen"]
+  },
+  {
+    "id": "hr-kava-na-brzinu-kava-od-dva-sata",
+    "lang": "hr",
+    "ends": ["Kava na brzinu", "Kava od dva sata"],
+    "at": ["kava s nogu", "kava iz automata", "kava na poslu", "kava s prijateljicom", "kava na špici"]
+  },
+  {
+    "id": "hr-dobro-s-ajvarom-lose-s-ajvarom",
+    "lang": "hr",
+    "ends": ["Dobro s ajvarom", "Loše s ajvarom"],
+    "at": ["ćevapi", "kruh", "jaje", "jabuka", "sladoled"]
+  },
+  {
+    "id": "hr-baka-odobrava-baka-se-ljuti",
+    "lang": "hr",
+    "ends": ["Baka odobrava", "Baka se ljuti"],
+    "at": ["pun tanjur", "topla potkošulja", "dugi vikend u krevetu", "bosa noga na pločicama", "preskočen ručak"]
+  },
+  {
+    "id": "hr-malo-propuha-opasan-propuh",
+    "lang": "hr",
+    "ends": ["Malo propuha", "Opasan propuh"],
+    "at": ["zatvoren prozor", "ventilator", "otvoren prozor u autobusu", "dva otvorena prozora", "bura kroz hodnik"]
+  },
+  {
+    "id": "hr-los-prilog-uz-ribu-dobar-prilog-uz-ribu",
+    "lang": "hr",
+    "ends": ["Loš prilog uz ribu", "Dobar prilog uz ribu"],
+    "at": ["šlag", "kiseli kupus", "riža", "krumpir", "blitva"]
+  }
+]

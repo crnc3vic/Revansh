@@ -1,0 +1,66 @@
+export const en = {
+  title: "Split Decision",
+  tagline: "Stick your axes. Knock out theirs. Beat the bell.",
+  how: {
+    goal: "Most points win. Every axe still in the wood pays when the bell rings.",
+    play: "Flick up on your phone. Direction aims, and a faster flick goes higher.",
+    tip: "Hit a rival's axe before the bell and it falls out.",
+  },
+  awards: {
+    deadCentre: "Dead centre",
+    goldDigger: "Gold digger",
+    lumberBully: "Lumber bully",
+    everyonesTarget: "Everyone's target",
+    busiestArm: "Busiest arm",
+    bestSingleBell: "Best single bell",
+    wallDecorator: "Wall decorator",
+    steadyHand: "Steady hand",
+    goodSport: "Good sport",
+  },
+  targets: {
+    oldOak: { name: "Old Oak", tip: "It stands still." },
+    slowTurn: { name: "Slow Turn", tip: "It turns. The middle stays put." },
+    theSwing: { name: "The Swing", tip: "Throw where it will be." },
+    threeStumps: { name: "Three Stumps", tip: "Pick one. They rise and fall." },
+    millWheel: { name: "Mill Wheel", tip: "Last target. Points count double." },
+  },
+
+  // Phone
+  watching: "Watching",
+  points: (n: number) => (n === 1 ? "1 point" : `${n} points`),
+  nextTarget: "Next target coming up.",
+  thatWasAll: "That was the last bell.",
+  playoff: "Play-off!",
+  playoffRule: "One axe each. Closest to the middle wins.",
+  thrown: "Thrown!",
+  watchTv: "Watch the TV.",
+  oneAxe: "One axe",
+  closestWins: "Closest to the middle wins.",
+  flying: "Flying…",
+  theBell: "The bell!",
+  missed: "Missed",
+  atTheBell: (n: number) => `+${n} at the bell`,
+  ifItStays: "If it stays in.",
+  flick: "Flick to throw",
+  firstHint: "Up, towards the TV. Faster flies higher.",
+  fasterIsHigher: "Faster flies higher.",
+  advice: {
+    tooHigh: "Too high. Flick slower.",
+    tooLow: "Too low. Flick faster.",
+    tooFarRight: "Too far right.",
+    tooFarLeft: "Too far left.",
+  },
+
+  // TV
+  playoffName: "Play-off",
+  oneTarget: "One target",
+  target: (n: number, of: number) => `Target ${n} of ${of}`,
+  closest: "Closest to the middle",
+  doublePoints: "Double points",
+  tie: "It's a tie!",
+  allLevel: "All level",
+  leads: (name: string) => `${name} leads`,
+  wins: (name: string) => `${name} wins!`,
+};
+
+export type Text = typeof en;

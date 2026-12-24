@@ -1,0 +1,507 @@
+.bc-hud {
+  --ivory: #f3e7cf;
+  --night: #1d0b11;
+  --brass: #e0a83f;
+  --red: #b3293a;
+  position: absolute;
+  inset: 0;
+  color: var(--ivory);
+}
+
+.bc-top {
+  position: absolute;
+  left: 96px;
+  top: 54px;
+  display: flex;
+  gap: 18px;
+  font-size: 34px;
+  font-weight: 800;
+  font-stretch: 112%;
+}
+
+.bc-top span,
+.bc-top strong,
+.bc-top b {
+  padding: 6px 20px 8px;
+  background: var(--night);
+}
+
+.bc-top b {
+  background: var(--brass);
+  color: var(--night);
+}
+
+.bc-clock {
+  position: absolute;
+  right: 96px;
+  top: 44px;
+  width: 150px;
+  text-align: center;
+  background: var(--red);
+  font-size: 96px;
+  line-height: 1;
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+  opacity: 0;
+}
+
+.bc-clock.show {
+  opacity: 1;
+}
+
+.bc-board {
+  width: 1560px;
+  padding: 32px 60px 40px;
+  background: var(--ivory);
+  color: var(--night);
+  text-align: center;
+  font-size: 82px;
+  line-height: 1.12;
+  font-weight: 780;
+  text-wrap: balance;
+  box-shadow: 0 12px 0 #0006;
+}
+
+.bc-board.long {
+  font-size: 72px;
+}
+
+.bc-gap {
+  display: inline-block;
+  min-width: 3.4em;
+  border-bottom: 0.09em solid var(--red);
+  color: transparent;
+  font-style: normal;
+  line-height: 1;
+}
+
+.bc-gap.filled,
+[data-phase="truth"].marked .bc-gap {
+  color: var(--red);
+  min-width: 0;
+}
+
+.bc-bar {
+  position: absolute;
+  left: 96px;
+  right: 96px;
+  top: 906px;
+  height: 16px;
+  background: var(--brass);
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+}
+
+.bc-flow {
+  position: absolute;
+  left: 96px;
+  right: 96px;
+  top: 54px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+}
+
+[data-phase="write"] .bc-flow {
+  top: 142px;
+}
+
+.bc-middle {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  width: 100%;
+}
+
+.bc-middle:empty {
+  display: none;
+}
+
+/* The question makes room for the answers. The clock stands to its right. */
+[data-phase="vote"] .bc-board,
+[data-phase="truth"] .bc-board,
+[data-phase="point"] .bc-board,
+[data-phase="lie"] .bc-board,
+[data-phase^="duel"] .bc-board {
+  width: 1390px;
+  padding: 12px 36px 18px;
+  font-size: 46px;
+}
+
+[data-phase="vote"] .bc-top,
+[data-phase="truth"] .bc-top,
+[data-phase="point"] .bc-top,
+[data-phase="lie"] .bc-top,
+[data-phase="scores"] .bc-board,
+[data-phase="scores"] .bc-top,
+[data-phase^="duel"] .bc-top {
+  display: none;
+}
+
+[data-phase="intro"] .bc-board {
+  display: none;
+}
+
+[data-phase="write"] .bc-board {
+  animation: bc-drop 0.5s cubic-bezier(0.2, 1.3, 0.4, 1);
+}
+
+.bc-call {
+  margin-top: 170px;
+  text-align: center;
+  font-size: 150px;
+  font-weight: 900;
+  font-stretch: 122%;
+  text-shadow: 0 8px 0 #0008;
+  animation: bc-drop 0.5s cubic-bezier(0.2, 1.3, 0.4, 1);
+}
+
+.bc-first {
+  padding: 8px 28px 11px;
+  background: var(--night);
+  font-size: 44px;
+  font-weight: 760;
+}
+
+.bc-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px;
+  width: 100%;
+}
+
+.bc-card {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 564px;
+  height: 104px;
+  padding: 4px 22px;
+  background: var(--ivory);
+  color: var(--night);
+  text-align: center;
+  font-size: 44px;
+  line-height: 1;
+  font-weight: 800;
+  box-shadow: 0 8px 0 #0006;
+}
+
+.bc-card.small {
+  font-size: 34px;
+}
+
+.two .bc-card {
+  width: 760px;
+}
+
+[data-phase="vote"] .bc-card,
+[data-phase="duel"] .bc-card {
+  animation: bc-deal 0.35s calc(var(--i) * 0.09s) backwards cubic-bezier(0.2, 1.2, 0.4, 1);
+}
+
+.bc-voters {
+  position: absolute;
+  right: 0;
+  bottom: -22px;
+  display: flex;
+  padding: 0 6px;
+}
+
+.bc-voters svg {
+  width: 52px;
+  height: 52px;
+  margin-left: -8px;
+  animation: bc-pop 0.3s backwards cubic-bezier(0.2, 1.6, 0.4, 1);
+}
+
+.marked .bc-card.lie {
+  background: #b7a58b;
+}
+
+.marked .bc-card.truth {
+  background: var(--brass);
+  outline: 8px solid var(--ivory);
+}
+
+.marked .bc-card.truth::before {
+  content: attr(data-mark);
+  position: absolute;
+  left: -8px;
+  top: -26px;
+  padding: 2px 16px 4px;
+  background: var(--night);
+  color: var(--ivory);
+  font-size: 32px;
+}
+
+.bc-big {
+  width: 1300px;
+  padding: 22px 40px 26px;
+  background: var(--night);
+  text-align: center;
+  outline: 6px solid var(--brass);
+}
+
+.bc-big p,
+.bc-believed {
+  font-size: 40px;
+}
+
+.bc-big h2 {
+  margin: 10px 0 14px;
+  font-size: 96px;
+}
+
+.bc-big h2.small {
+  font-size: 66px;
+}
+
+.bc-believed {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}
+
+.bc-by {
+  display: flex;
+}
+
+.bc-by svg {
+  width: 48px;
+  height: 48px;
+}
+
+[data-phase="lie"] .bc-big {
+  padding: 12px 40px 16px;
+}
+
+[data-phase="lie"] .bc-big p {
+  margin-top: 14px;
+  font-size: 34px;
+}
+
+[data-phase="lie"] .bc-big h2 {
+  margin: 4px 0 12px;
+  font-size: 66px;
+}
+
+.bc-writer {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  height: 84px;
+  font-size: 72px;
+  font-weight: 900;
+  font-stretch: 116%;
+  color: var(--brass);
+  opacity: 0;
+}
+
+.bc-writer span {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.bc-writer svg {
+  width: 72px;
+}
+
+.bc-reveal {
+  opacity: 0;
+}
+
+.named .bc-reveal {
+  opacity: 1;
+}
+
+.named .bc-writer {
+  opacity: 1;
+  animation: bc-pop 0.35s cubic-bezier(0.2, 1.6, 0.4, 1);
+}
+
+.bc-ranking {
+  display: grid;
+  gap: 8px;
+  width: 1390px;
+  padding: 16px 28px;
+  background: var(--night);
+}
+
+.bc-row {
+  display: grid;
+  grid-template-columns: 56px 48px 300px 1fr;
+  align-items: center;
+  gap: 16px;
+  height: 46px;
+  font-size: 34px;
+  font-weight: 760;
+}
+
+.bc-row span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.bc-row svg {
+  width: 42px;
+}
+
+.bc-score {
+  width: calc(150px + (100% - 150px) * var(--w));
+  padding: 0 14px;
+  background: var(--c);
+  color: var(--ink);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.bc-plate {
+  position: absolute;
+  left: calc(var(--plate) / -2);
+  bottom: 58px;
+  width: var(--plate);
+  height: 84px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 14px 0 10px;
+  background: var(--night);
+  border-top: 8px solid var(--c);
+}
+
+.bc-plate svg {
+  flex: none;
+  width: 44px;
+}
+
+.bc-name {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 34px;
+  font-weight: 760;
+}
+
+.bc-plate strong {
+  font-size: 48px;
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Two lines, so that a name keeps its room beside a score of five digits. */
+.many .bc-plate {
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr);
+  gap: 0 8px;
+  padding: 0 10px;
+}
+
+.many .bc-plate svg {
+  grid-row: 1 / 3;
+  width: 34px;
+}
+
+.many .bc-name {
+  align-self: end;
+  font-size: 26px;
+  line-height: 1.1;
+}
+
+.many .bc-plate strong {
+  align-self: start;
+  font-size: 36px;
+  line-height: 1;
+}
+
+.bc-plate.off {
+  opacity: 0.35;
+}
+
+.bc-plate em {
+  position: absolute;
+  right: -4px;
+  top: -76px;
+  padding: 0 14px 3px;
+  background: var(--brass);
+  color: var(--night);
+  font-size: 46px;
+  font-weight: 900;
+  font-style: normal;
+  opacity: 0;
+}
+
+.bc-plate em.show {
+  opacity: 1;
+  animation: bc-pop 0.35s cubic-bezier(0.2, 1.6, 0.4, 1);
+}
+
+.bc-tag {
+  position: absolute;
+  left: 0;
+  top: 0;
+  opacity: 0;
+}
+
+.bc-tag > div {
+  position: absolute;
+  left: -36px;
+  top: 806px;
+  padding: 8px;
+  background: var(--night);
+  outline: 5px solid #8d7a70;
+}
+
+.bc-tag > .right {
+  background: var(--ivory);
+  outline-color: var(--brass);
+}
+
+.bc-tag svg {
+  display: block;
+  width: 52px;
+}
+
+/* Not before the writer is named, because the writer is the one without a tag. */
+[data-phase="lie"].named .bc-tag {
+  opacity: 1;
+}
+
+[data-phase="duel"]:not(.open) .bc-grid,
+[data-phase="duel"].open .bc-first {
+  display: none;
+}
+
+@keyframes bc-drop {
+  from {
+    transform: translateY(-120px);
+    opacity: 0;
+  }
+}
+
+@keyframes bc-deal {
+  from {
+    transform: translateY(90px) rotate(3deg);
+    opacity: 0;
+  }
+}
+
+@keyframes bc-pop {
+  from {
+    transform: scale(0.3);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bc-hud * {
+    animation: none !important;
+  }
+}

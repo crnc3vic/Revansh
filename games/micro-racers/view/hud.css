@@ -1,0 +1,130 @@
+.pr-hud {
+  position: absolute;
+  inset: 0;
+  color: #2b2226;
+}
+
+.pr-lap {
+  position: absolute;
+  right: 96px;
+  top: 44px;
+  padding: 10px 28px;
+  background: #fff3da;
+  font-size: 60px;
+  font-weight: 880;
+  font-stretch: 114%;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+}
+
+.pr-lap.closing {
+  background: #e8472f;
+  color: #fff3da;
+}
+
+.pr-order {
+  position: absolute;
+  left: 96px;
+  top: 44px;
+  height: 86px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pr-order li {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 82px;
+  height: 86px;
+  background: #fff3da;
+  border-bottom: 10px solid var(--c);
+  transition: transform 0.3s cubic-bezier(0.3, 1.3, 0.5, 1);
+}
+
+.pr-order li.home {
+  background: #2b2226;
+}
+
+.pr-order svg {
+  width: 54px;
+  height: 54px;
+}
+
+.pr-call {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 380px;
+  text-align: center;
+  font-size: 190px;
+  font-weight: 900;
+  font-stretch: 122%;
+  color: #fff3da;
+  -webkit-text-stroke: 22px #2b2226;
+  paint-order: stroke fill;
+  opacity: 0;
+}
+
+.pr-call.show {
+  opacity: 1;
+  animation: pr-call 0.35s cubic-bezier(0.2, 1.5, 0.4, 1);
+}
+
+@keyframes pr-call {
+  from {
+    transform: scale(0.4);
+  }
+}
+
+.pr-table {
+  position: absolute;
+  left: 50%;
+  top: 170px;
+  width: 760px;
+  margin-left: -380px;
+  padding: 34px 44px 30px;
+  background: #fff3da;
+  opacity: 0;
+  transform: translateY(60px) rotate(-1deg);
+  transition:
+    opacity 0.25s,
+    transform 0.35s cubic-bezier(0.2, 1.4, 0.4, 1);
+}
+
+[data-phase="table"] .pr-table {
+  opacity: 1;
+  transform: rotate(-1deg);
+}
+
+.pr-table h2 {
+  font-size: 52px;
+}
+
+.pr-table ol {
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pr-table li {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  height: 72px;
+  font-size: 42px;
+}
+
+.pr-table svg {
+  width: 50px;
+}
+
+.pr-name {
+  flex: 1;
+}
+
+.pr-table strong {
+  font-weight: 880;
+  font-variant-numeric: tabular-nums;
+}

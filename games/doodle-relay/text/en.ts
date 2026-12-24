@@ -1,0 +1,66 @@
+/** Everything that people read in this game. The other languages have the same shape. */
+export const en = {
+  title: "Doodle Relay",
+  tagline: "Draw it, guess it, pass it on. Snail mail gets everything wrong.",
+  how: {
+    goal: "Pass words on so that they arrive unchanged, and win votes with your drawings.",
+    play: "Draw the word on your phone. Next, type what somebody else's drawing shows.",
+    tip: "Everybody works at the same time. Mistakes are fine: the funniest one wins votes.",
+  },
+  awards: {
+    bestDrawing: "Drawing of the day",
+    funniestMistake: "Funniest mistake",
+    reliablePost: "Reliable post",
+    mostLoved: "Most loved",
+    biggestFan: "Biggest fan",
+    mostInk: "Used the most ink",
+    goodSport: "Good sport",
+  },
+
+  options: { time: { name: "Time", values: { usual: "Usual", long: "Long" } } },
+
+  // Phone
+  watching: "Watching",
+  draw: "Draw:",
+  drawNothing: "Nobody knew. Surprise us!",
+  done: "Done",
+  whatIsIt: "What is this?",
+  emptyPage: "The page is empty! What could it be?",
+  yourGuess: "Your guess",
+  tooRude: "Keep it friendly. Try another one.",
+  sent: "Your letter is sealed",
+  waitingFor: (names: string) => `Still busy: ${names}`,
+  soon: "The others are still busy.",
+  posting: "The post is on its way",
+  look: "Look at the TV",
+  heartsSoon: "You can give hearts here in a moment.",
+  giveHearts: "Tap what you like",
+  drew: (name: string) => `${name}'s drawing`,
+  quote: (words: string) => `“${words}”`,
+  voteDrawing: "Which drawing is the best?",
+  voteMistake: "Which mistake is the funniest?",
+  onlyYours: "Only yours are left. The others vote.",
+  bestDrawing: "Yours is the best drawing!",
+  bestMistake: "Yours is the funniest mistake!",
+  votes: (n: number) => (n === 1 ? "You got 1 vote." : `You got ${n} votes.`),
+
+  // TV
+  drawNow: "Draw what your letter says",
+  guessNow: "What did you get? Write it down",
+  step: (n: number, of: number) => `Step ${n} of ${of}`,
+  stepDraw: "Draw",
+  stepGuess: "Guess",
+  stepShow: "Open",
+  letter: (n: number, of: number) => `Letter ${n} of ${of}`,
+  theWord: "The word was",
+  delivered: "Delivered!",
+  deliveredEach: (points: string) => `${points} points for everyone who helped`,
+  lost: "Lost in the post",
+  became: (from: string, to: string) => `“${from}” became “${to}”`,
+  wasMeant: (word: string) => `was: ${word}`,
+  winnerDrawing: "Best drawing",
+  winnerMistake: "Funniest mistake",
+  noVotes: "Nobody voted",
+};
+
+export type Text = typeof en;

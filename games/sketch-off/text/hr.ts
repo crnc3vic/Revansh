@@ -1,0 +1,60 @@
+import { plural } from "@gamerr/kit";
+import type { Text } from "./en.ts";
+
+export const hr: Text = {
+  title: "Škrabotina",
+  tagline: "Dvije slike, jedna tajna i puna soba likovnih kritičara.",
+  how: {
+    goal: "Brzo pogodi riječ. Ako crtaš, neka je drugi pogode s tvoje slike.",
+    play: "Dvoje crta istu riječ na mobitelu. Ostali upisuju što vide.",
+    tip: "Pogađaj koliko puta želiš. Ali na slici ne smije biti slova!",
+  },
+  awards: {
+    sharpestEye: "Oko sokolovo",
+    crowdFavourite: "Ljubav publike",
+    boldestGuesser: "Rafalno pogađanje",
+    fineArtExpert: "Doktorat iz škrabotina",
+    fastestThinker: "Mozak na struju",
+    misunderstoodGenius: "Neshvaćeni genij",
+  },
+
+  watching: "Gledaš",
+  eyesUp: "Pogled na TV",
+  typeWhatYouSee: "Upiši što vidiš. Tko prije pogodi, dobiva više.",
+  drawNext: "Sad ti crtaš",
+  yourPage: { 0: "Tvoja je lijeva slika. Nikome ni riječi!", 1: "Tvoja je desna slika. Nikome ni riječi!" },
+  // The word stands after a colon, because the game cannot decline it.
+  drawThis: {
+    0: "Lijeva slika. Nacrtaj:",
+    1: "Desna slika. Nacrtaj:",
+  },
+  whatIsIt: "Što je to?",
+  yourGuess: "Tvoj odgovor",
+  pensDown: "Olovke dolje!",
+  timeIsUp: "Vrijeme je isteklo!",
+  whichPage: "To! Koja je slika presudila?",
+  pages: { 0: "Lijeva slika", 1: "Desna slika" },
+  gotIt: "Pogodak!",
+  straightFace: "Sad glumi da nemaš pojma. Ostali još pogađaju.",
+  gained: (n) => `+${n} ${plural("hr", n, { one: "bod", few: "boda", other: "bodova" })}`,
+  itWas: (word) => `Točan odgovor: ${word}`,
+  nextIsYours: "Sljedeći je tvoj.",
+  whatAnEvening: "Kakva večer!",
+
+  draw: "Crtaj!",
+  lastCall: "Zadnji čas!",
+  first: "Najbrže!",
+  second: "Odmah iza!",
+  tieBreak: "Doigravanje",
+  finalDouble: "Zadnja runda ×2",
+  roundOf: (n, of) => `Runda ${n} od ${of}`,
+  and: "i",
+  decider: "Doigravanje!",
+  finalRound: "Zadnja runda",
+  round: (n) => `${n}. runda`,
+  tied: "Izjednačeno! Slika s više glasova nosi pobjedu.",
+  double: "Ista tajna, dvije slike. Svi bodovi vrijede duplo!",
+  whose: "Ista tajna, dvije slike. Čija je koja?",
+  nobody: "Nitko ne nasjeda",
+  votes: (n) => `${n} ${plural("hr", n, { one: "glas", few: "glasa", other: "glasova" })}`,
+};

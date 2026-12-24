@@ -1,0 +1,20 @@
+{
+  "name": "@gamerr/kit",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./testing": "./src/testing.ts",
+    "./stage": "./src/stage.ts",
+    "./clay": "./src/clay.ts",
+    "./audio": "./src/audio.ts",
+    "./ink": "./src/ink.ts",
+    "./questions": "./src/questions.ts",
+    "./doodles": "./src/doodles.ts",
+    "./hand": "./src/hand.ts",
+    "./dom": "./src/dom.ts",
+    "./nouns": "./src/nouns.ts",
+    "./content": "./src/content.ts"
+  }
+}

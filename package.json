@@ -1,0 +1,46 @@
+{
+  "name": "gamerr",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "node apps/server/src/main.ts --dev",
+    "build": "vite build apps/web",
+    "image": "node tools/image.mjs",
+    "release-app": "node tools/release-app.mjs",
+    "start": "node apps/server/src/main.ts",
+    "new-game": "node tools/new-game.mjs",
+    "content": "node tools/content.ts",
+    "types": "tsc --noEmit",
+    "lint": "biome check .",
+    "format": "biome check --write .",
+    "test": "vitest run",
+    "check": "pnpm types && pnpm lint && pnpm test && pnpm build && pnpm image",
+    "playtest": "node tools/playtest.mjs",
+    "playtest:all": "node tools/playtest-all.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "^5.3.1",
+    "@gamerr/kit": "workspace:*",
+    "qrcode-generator": "^2.0.4",
+    "three": "^0.188.0",
+    "ws": "^8.23.4"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.12",
+    "@types/node": "^22.20.8",
+    "@types/three": "^0.188.0",
+    "@types/ws": "^8.18.2",
+    "playwright": "1.63.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
+  },
+  "packageManager": "pnpm@10.28.0",
+  "pnpm": {
+    "onlyBuiltDependencies": []
+  }
+}

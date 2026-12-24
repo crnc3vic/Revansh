@@ -1,0 +1,65 @@
+export const en = {
+  title: "Twelve Yards",
+  tagline: "One kicks, everyone else dives, and somebody is lying.",
+  how: {
+    goal: "Score when you kick. Save the ball when you are a keeper.",
+    play: "Kicking: flick at the goal. In goal: move with the stick, then tap Dive.",
+    tip: "In goal, your phone says where the kicker will aim. That may be a lie.",
+  },
+  awards: {
+    safestHands: "Safest hands",
+    sharpestBoot: "Sharpest boot",
+    bestLiar: "Best liar",
+    honestAndDeadly: "Honest and deadly",
+    rowZRegular: "Row Z regular",
+    muddiestShirt: "Muddiest shirt",
+    goodSport: "Good sport",
+  },
+
+  // Phone
+  watching: "Watching",
+  dive: "Dive",
+  points: (n: number) => (n === 1 ? "1 point" : `${n} points`),
+  /** By what the shooter can tell: left, middle, right, as buttons and as a loud word. */
+  sides: { left: "← Left", middle: "Middle", right: "Right →" },
+  loudSides: { left: "← LEFT", middle: "MIDDLE", right: "RIGHT →" },
+  yourKick: "Your kick! Tell the keepers where. Lie if you like.",
+  flick: "Flick to kick",
+  theyHear: (side: string) => `They hear: ${side}. One in five hears the truth. Too hard goes over.`,
+  hereGoes: "Here goes…",
+  straightFace: "Keep a straight face.",
+  over: "Over the bar",
+  softer: "Flick a little softer.",
+  wide: "Wide",
+  straighter: "Flick a little straighter.",
+  post: "Off the frame!",
+  soClose: "So close.",
+  allSaved: "All saved",
+  savedIt: "Saved!",
+  beaten: "Beaten",
+  missedGoal: "Missed the goal",
+  waitForTip: "Wait for your tip",
+  tip: (side: string) => `Tip: ${side}`,
+
+  // TV
+  whispers: (name: string) => `${name} whispers to the keepers`,
+  takesAim: (name: string) => `${name} takes aim`,
+  checkYourTip: "Keepers, check your tip!",
+  verdict: { over: "Over the bar!", wide: "Wide!", post: "Off the frame!", saved: "Saved!", goal: "Goal!" },
+  beatAll: "Beat them all!",
+  beat: (n: number, of: number) => `Beat ${n} of ${of}`,
+  justRolled: "Too slow, so it just rolled",
+  saidSides: { left: "left", middle: "middle", right: "right" },
+  saidTrue: (side: string) => `Said ${side}. It was true.`,
+  saidFalse: (side: string, real: string) => `Said ${side}. Went ${real}.`,
+  suddenDeath: "Sudden death",
+  suddenDeathCall: "Sudden death!",
+  doublePoints: "Double points!",
+  lastRound: "Last round: double",
+  oneKickEach: "One kick each",
+  round: (n: number, of: number) => `Round ${n} of ${of}`,
+  /** On the boards behind the goal, beside the title. */
+  slogan: "Never trust a tip",
+};
+
+export type Text = typeof en;

@@ -1,0 +1,261 @@
+.sg-hud {
+  position: absolute;
+  inset: 0;
+  color: #2a1a2c;
+  --cloth: #f3e6ca;
+  --ink: #2a1a2c;
+}
+
+.sg-shade {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 70% 78% at 48% 50%, transparent 58%, rgb(12 6 18 / 0.55) 100%);
+}
+
+/* Every plate is a cloth label with a sewn edge. */
+.sg-label {
+  background: var(--cloth);
+  outline: 3px dashed #b99a78;
+  outline-offset: -9px;
+}
+
+.sg-tiles {
+  position: absolute;
+  left: 96px;
+  top: 54px;
+  display: flex;
+  gap: 12px;
+}
+
+.sg-tile {
+  position: relative;
+  width: 176px;
+  height: 118px;
+  border-bottom: 12px solid var(--c);
+  transition: opacity 0.2s;
+}
+
+.sg-tile > svg {
+  position: absolute;
+  left: 18px;
+  top: 16px;
+  width: 42px;
+  height: 42px;
+}
+
+.sg-tile strong {
+  position: absolute;
+  right: 20px;
+  top: 8px;
+  font-size: 52px;
+  font-weight: 900;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+
+.sg-tile span {
+  position: absolute;
+  left: 18px;
+  right: 16px;
+  bottom: 9px;
+  overflow: hidden;
+  font-size: 28px;
+  font-weight: 680;
+  line-height: 1.2;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sg-tile.home {
+  background: #cfe3bd;
+}
+
+.sg-tile.out {
+  opacity: 0.4;
+}
+
+.sg-tile > .sg-crown {
+  left: 50%;
+  top: -40px;
+  width: 60px;
+  height: 60px;
+  margin-left: -30px;
+  opacity: 0;
+}
+
+.sg-tile.crowned > .sg-crown {
+  opacity: 1;
+}
+
+.sg-tile.paid strong {
+  animation: sg-paid 0.5s ease-out;
+}
+
+@keyframes sg-paid {
+  30% {
+    transform: scale(1.5);
+  }
+}
+
+.sg-clock {
+  position: absolute;
+  right: 96px;
+  top: 54px;
+  width: 150px;
+  height: 118px;
+  text-align: center;
+  font-size: 96px;
+  font-weight: 900;
+  line-height: 118px;
+  font-variant-numeric: tabular-nums;
+}
+
+.sg-clock.soon {
+  background: #c23a35;
+  color: #fff3da;
+  outline-color: #f0b0a0;
+}
+
+.sg-name {
+  position: absolute;
+  left: 96px;
+  bottom: 54px;
+  padding: 14px 28px;
+  font-size: 32px;
+  font-weight: 780;
+}
+
+.sg-card {
+  position: absolute;
+  left: 50%;
+  bottom: 84px;
+  width: 900px;
+  margin-left: -450px;
+  padding: 26px 40px 32px;
+  text-align: center;
+  opacity: 0;
+  transform: translateY(80px);
+  transition:
+    opacity 0.2s,
+    transform 0.35s cubic-bezier(0.2, 1.4, 0.4, 1);
+}
+
+[data-phase="intro"] .sg-card {
+  opacity: 1;
+  transform: none;
+}
+
+.sg-card p {
+  font-size: 34px;
+  font-weight: 700;
+  color: #93304a;
+}
+
+.sg-card h2 {
+  font-size: 80px;
+  line-height: 1.05;
+}
+
+.sg-card h3 {
+  margin-top: 6px;
+  font-size: 42px;
+  font-weight: 640;
+}
+
+.sg-call {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 400px;
+  text-align: center;
+  font-size: 170px;
+  font-weight: 900;
+  font-stretch: 120%;
+  color: #fff3da;
+  -webkit-text-stroke: 22px var(--ink);
+  paint-order: stroke fill;
+  opacity: 0;
+}
+
+.sg-call.show {
+  opacity: 1;
+  animation: sg-call 0.3s cubic-bezier(0.2, 1.5, 0.4, 1);
+}
+
+@keyframes sg-call {
+  from {
+    transform: scale(0.4);
+  }
+}
+
+.sg-pop {
+  position: absolute;
+  left: -110px;
+  top: -44px;
+  width: 220px;
+  text-align: center;
+  font-size: 68px;
+  font-weight: 900;
+  -webkit-text-stroke: 14px var(--ink);
+  paint-order: stroke fill;
+  opacity: 0;
+}
+
+.sg-table {
+  position: absolute;
+  left: 50%;
+  top: 212px;
+  width: 940px;
+  margin-left: -470px;
+  padding: 30px 48px;
+  opacity: 0;
+  transform: translateY(70px);
+  transition:
+    opacity 0.2s,
+    transform 0.35s cubic-bezier(0.2, 1.4, 0.4, 1);
+}
+
+[data-phase="table"] .sg-table {
+  opacity: 1;
+  transform: none;
+}
+
+.sg-row {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  height: 74px;
+  font-size: 42px;
+  font-weight: 680;
+}
+
+.sg-row svg {
+  width: 50px;
+}
+
+.sg-row span {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sg-row small {
+  font-size: 30px;
+  font-weight: 700;
+  color: #3f6b3a;
+}
+
+.sg-row em {
+  font-style: normal;
+  font-weight: 800;
+  color: #93304a;
+}
+
+.sg-row strong {
+  width: 90px;
+  text-align: right;
+  font-size: 52px;
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+}

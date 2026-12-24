@@ -1,0 +1,2292 @@
+[
+  {
+    "id": "en-s001",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things you should never say to a policeman",
+    "ready": [
+      ["Is that hat real?", "Hold my beer", "Race you"],
+      ["You first", "I know a shortcut", "Tag!"],
+      ["Guess what is in the boot", "Warmer", "Cold again"]
+    ]
+  },
+  {
+    "id": "en-s002",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three steps to the perfect Sunday",
+    "ready": [
+      ["Wake up", "Regret it", "Soup"],
+      ["Lie down", "Turn over", "Applause"],
+      ["Hide the phone", "Hide the kids", "Hide"]
+    ]
+  },
+  {
+    "id": "en-s003",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three items on the shopping list of a supervillain",
+    "ready": [
+      ["Lava", "More lava", "Oat milk"],
+      ["Rope", "A better cat", "Rope for the cat"],
+      ["Laser", "Batteries", "Birthday card for Mum"]
+    ]
+  },
+  {
+    "id": "en-s004",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three warning signs that your neighbour is a wizard",
+    "ready": [
+      ["The robe", "The owl", "The parking"],
+      ["No bins, ever", "Purple smoke", "He is polite to frogs"],
+      ["His cat pays rent", "Tuesday repeats", "Nice hedge"]
+    ]
+  },
+  {
+    "id": "en-s005",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three words that describe the smell of a school bus",
+    "ready": [["Banana", "Feet", "Destiny"], ["Wet", "Egg", "Tuesday"], ["Crisps", "Fear", "More egg"]]
+  },
+  {
+    "id": "en-s006",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things in the suitcase of a time traveller",
+    "ready": [
+      ["Toga", "Spare toga", "Last week's milk"],
+      ["Lottery numbers", "Fake beard", "My own dad"],
+      ["Dinosaur snacks", "A clock", "An apology"]
+    ]
+  },
+  {
+    "id": "en-s007",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three rules of the worst hotel in the world",
+    "ready": [
+      ["Bring a bed", "Bring a door", "No crying"],
+      ["Share the towel", "Feed the wall", "Out by five"],
+      ["Do not wake Gary", "Do not look at Gary", "Tip Gary"]
+    ]
+  },
+  {
+    "id": "en-s008",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things a dog would do as mayor",
+    "ready": [
+      ["Ban the vacuum", "More trees", "Resign for ham"],
+      ["Free sausages", "Chase the budget", "Nap"],
+      ["Bark at the post", "Ask who is good", "Me"]
+    ]
+  },
+  {
+    "id": "en-s009",
+    "kind": "three",
+    "lang": "en",
+    "text": "The three courses of a terrible dinner",
+    "ready": [
+      ["Foam", "Hot foam", "The bill"],
+      ["Cold soup", "Warm salad", "Mystery"],
+      ["Toast", "Burnt toast", "An explanation"]
+    ]
+  },
+  {
+    "id": "en-s010",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three reasons to be late for your own wedding",
+    "ready": [
+      ["Good match", "Bad knee", "Better offer"],
+      ["Traffic", "Horse", "Traffic with a horse"],
+      ["Wrong church", "Wrong bride", "Great buffet"]
+    ]
+  },
+  {
+    "id": "en-s011",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things to shout while you jump out of a cake",
+    "ready": [
+      ["Refund!", "Wrong room!", "Who ordered cream?"],
+      ["Taxes!", "Boo!", "I live here now"],
+      ["Help", "No, really", "It is vegan"]
+    ]
+  },
+  {
+    "id": "en-s012",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three chapters in the life story of a pigeon",
+    "ready": [["Bread", "No bread", "The statue"], ["An egg", "A roof", "Revenge"], ["Coo", "Coo?", "Coo!"]]
+  },
+  {
+    "id": "en-s013",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things found under the sofa of a famous wizard",
+    "ready": [
+      ["Nine socks", "A goblin", "The goblin's socks"],
+      ["A wand", "A pizza", "Same thing"],
+      ["Crumbs", "A portal", "Older crumbs"]
+    ]
+  },
+  {
+    "id": "en-s014",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three ways to get out of a boring party",
+    "ready": [
+      ["Faint", "Faint again", "Taxi"],
+      ["Fake a call", "Fake a baby", "Real window"],
+      ["Say \"right\"", "Slap knees", "Stay two hours"]
+    ]
+  },
+  {
+    "id": "en-s015",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things you do not want to hear at the zoo",
+    "ready": [
+      ["Count again", "Run", "He likes you"],
+      ["Who has the key?", "Not me", "Nice kitty"],
+      ["Free hugs", "New tiger!", "Where is Dave?"]
+    ]
+  },
+  {
+    "id": "en-s016",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three secret ingredients of a school lunch",
+    "ready": [["Water", "Grey", "Hope"], ["Yesterday", "Salt", "A plaster"], ["Chalk", "More chalk", "Gravy"]]
+  },
+  {
+    "id": "en-s017",
+    "kind": "three",
+    "lang": "en",
+    "text": "The three stages of putting up a tent",
+    "ready": [["Joy", "Rain", "Divorce"], ["Instructions", "Fire", "Hotel"], ["Poles", "More poles", "Whose poles?"]]
+  },
+  {
+    "id": "en-s018",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three hobbies of a bored king",
+    "ready": [
+      ["Crowns", "Bigger crowns", "War"],
+      ["Pointing", "Sighing", "Swans"],
+      ["Moat fishing", "Knighting ducks", "Naps"]
+    ]
+  },
+  {
+    "id": "en-s019",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things a baby would write in a review of its parents",
+    "ready": [
+      ["Slow", "Loud", "Good milk"],
+      ["Sings badly", "Wipes well", "Two stars"],
+      ["They clap at burps", "Weird", "Would cry again"]
+    ]
+  },
+  {
+    "id": "en-s020",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things that make a gull happy",
+    "ready": [
+      ["Chips", "Your chips", "Your face"],
+      ["Screaming", "Ice cream", "The hand too"],
+      ["A clean car", "Aim", "Speed"]
+    ]
+  },
+  {
+    "id": "en-s021",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three lines from the diary of a lost sock",
+    "ready": [
+      ["Day 1: dark", "Day 9: a coin!", "I am a puppet now"],
+      ["I was a pair", "I was loved", "I was left"],
+      ["It is warm", "It spins", "Freedom"]
+    ]
+  },
+  {
+    "id": "en-s022",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three complaints from the horse of a cowboy",
+    "ready": [
+      ["Heavy", "Smelly", "He sings"],
+      ["Always west", "Never lunch", "No name"],
+      ["Boots", "Beans", "Sunset again"]
+    ]
+  },
+  {
+    "id": "en-s023",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things on the to-do list of the Grim Reaper",
+    "ready": [
+      ["Sharpen", "Dry-clean", "Call Mum"],
+      ["Feed the goldfish", "Sorry, goldfish", "New goldfish"],
+      ["Bob, 4 p.m.", "Bob, again", "Give up on Bob"]
+    ]
+  },
+  {
+    "id": "en-s024",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three bad names for triplets",
+    "ready": [["One", "Two", "Spare"], ["Salt", "Pepper", "Kevin"], ["Oops", "Again", "Stop"]]
+  },
+  {
+    "id": "hr-s001",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje ne smiješ reći budućoj rodbini",
+    "ready": [
+      ["Slano", "Mama kuha bolje", "Kad ideš?"],
+      ["Imaš recept?", "A onaj pravi?", "Šala!"],
+      ["Lijepa zavjesa", "Je l' to zavjesa?", "Ups"]
+    ]
+  },
+  {
+    "id": "hr-s002",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari u gepeku svakog Dalmatinca",
+    "ready": [["Mriža", "Stolac", "Opet stolac"], ["Ulje", "Još ulja", "Rođak"], ["Peraja", "Kapula", "Tajna"]]
+  },
+  {
+    "id": "hr-s003",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje galeb radi prije doručka",
+    "ready": [["Vrišti", "Opet vrišti", "Tvoj auto"], ["Gađa", "Pogađa", "Slavi"], ["Krade", "Žali se", "Krade opet"]]
+  },
+  {
+    "id": "hr-s004",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje majstor kaže kad vidi tvoju kupaonicu",
+    "ready": [
+      ["Uf", "Tko je ovo radio?", "Uf uf"],
+      ["Hm", "To će koštati", "Imaš pivo?"],
+      ["Nije dobro", "Bit će gore", "Dolazim sutra"]
+    ]
+  },
+  {
+    "id": "hr-s005",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri želje umornog konobara",
+    "ready": [
+      ["Sitno", "Tišina", "Stol manje"],
+      ["Napojnica", "Druga napojnica", "Vikend"],
+      ["Bez „samo vodu“", "Bez djece", "Bez gostiju"]
+    ]
+  },
+  {
+    "id": "hr-s006",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri žalbe Djeda Božićnjaka na posao",
+    "ready": [
+      ["Dimnjaci", "Kolači", "Jedan dan plaće"],
+      ["Čađa", "Sobovi", "Rodbina"],
+      ["Noćna smjena", "Bez putnog naloga", "Bez božićnice"]
+    ]
+  },
+  {
+    "id": "hr-s007",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri dokaza da je more ledeno",
+    "ready": [
+      ["Teta kaže „super je“", "Plave usne", "Pingvin"],
+      ["Vrisak u tenoru", "Vrisak u sopranu", "Tišina"],
+      ["Do koljena", "Do sat vremena", "Do ručka"]
+    ]
+  },
+  {
+    "id": "hr-s008",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri faze svake „kratke“ kave",
+    "ready": [
+      ["Kratko", "Još malo", "Mrak je"],
+      ["Narudžba", "Tračevi", "Ja ću platiti"],
+      ["Espreso", "Voda", "Cijeli život"]
+    ]
+  },
+  {
+    "id": "hr-s009",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje baka kaže kad odbiješ repete",
+    "ready": [
+      ["Nije ti fino?", "Jedi", "Evo, samo malo"],
+      ["Kost i koža", "Jednu žlicu", "Tri žlice"],
+      ["Dobro", "Dobro", "Pakiram ti"]
+    ]
+  },
+  {
+    "id": "hr-s010",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri razloga zašto majstor danas ne dolazi",
+    "ready": [["Kiša", "Nema kiše", "Fešta"], ["Auto", "Kombi", "Savjest"], ["Zub", "Kum", "Kumov zub"]]
+  },
+  {
+    "id": "hr-s011",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari bez kojih nema svatova",
+    "ready": [["Suza", "Sarma", "Svađa"], ["Truba", "Kum", "Potraga za kumom"], ["Šator", "Blato", "Bijele cipele"]]
+  },
+  {
+    "id": "hr-s012",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri rečenice s obiteljskog puta na more",
+    "ready": [
+      ["Jesmo li?", "Nismo", "Stani, muka mi je"],
+      ["Ćevapi?", "Tek je šest ujutro", "Ćevapi"],
+      ["Kolona", "Tunel", "Tko je zaključao?"]
+    ]
+  },
+  {
+    "id": "hr-s013",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje čuješ na svakom placu",
+    "ready": [["Domaće", "Moje", "Iz uvoza"], ["Probaj", "Opet probaj", "Kupi već"], ["Sir!", "Vrhnje!", "Nemam sitno"]]
+  },
+  {
+    "id": "hr-s014",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri lijeka u koja djed vjeruje",
+    "ready": [["Rakija", "Luk", "Rakija na luk"], ["Šetnja", "Mast", "Inat"], ["Med", "Mir", "Marenda"]]
+  },
+  {
+    "id": "hr-s015",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri znaka da je bura ozbiljna",
+    "ready": [
+      ["Nema mosta", "Nema krova", "Nema kume"],
+      ["Galeb hoda", "Auto leti", "Kava ide ukoso"],
+      ["Kanta", "Druga kanta", "Susjed"]
+    ]
+  },
+  {
+    "id": "hr-s016",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari iz ladice koju nitko ne otvara",
+    "ready": [
+      ["Baterije", "Ključ", "Čiji ključ?"],
+      ["Punjač", "Punjač", "Pradjedov punjač"],
+      ["Špaga", "Svijeća", "Upute za video"]
+    ]
+  },
+  {
+    "id": "hr-s017",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri točke programa na vatrogasnoj zabavi",
+    "ready": [["Govor", "Odojak", "Požar"], ["Tombola", "Pršut", "Opet tombola"], ["Bend", "Kiša", "Bend pod šankom"]]
+  },
+  {
+    "id": "hr-s018",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri zapovijedi dobrog roštilja",
+    "ready": [
+      ["Ne diraj", "Ne pitaj", "Donesi pivo"],
+      ["Okreni", "Ne okreći", "Kasno je"],
+      ["Tko peče, šuti", "Tko jede, hvali", "Luk"]
+    ]
+  },
+  {
+    "id": "hr-s019",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri žalbe koze na život u planini",
+    "ready": [
+      ["Strmo", "Opet strmo", "Pogled na strmo"],
+      ["Trava", "Trava", "Gdje je jelovnik?"],
+      ["Zvono", "Pas", "Zvono na psu"]
+    ]
+  },
+  {
+    "id": "hr-s020",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje turisti nauče prvi dan",
+    "ready": [
+      ["Hvala", "Fjaka", "Pauk nosi auto"],
+      ["Ježinac", "Drugi ježinac", "Ocat"],
+      ["Bok", "Pivo", "Nema mjesta"]
+    ]
+  },
+  {
+    "id": "hr-s021",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje na šalteru traže od tebe",
+    "ready": [
+      ["Kopiju", "Kopiju kopije", "Dušu"],
+      ["Rodni list", "Biljeg", "Suzu"],
+      ["Broj", "Drugi broj", "Dođi sutra"]
+    ]
+  },
+  {
+    "id": "hr-s022",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje susjedi dijele preko ograde",
+    "ready": [
+      ["Rajčice", "Tračeve", "Onaj pogled"],
+      ["Ljestve", "Šutnju", "Višak tikvica"],
+      ["Tikvice", "Još tikvica", "Molim te, dosta"]
+    ]
+  },
+  {
+    "id": "hr-s023",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje čekaju na djedovu tavanu",
+    "ready": [["Skije", "Jedna skija", "Ose"], ["Harmonika", "Miš", "Miš koji svira"], ["Prašina", "Gramofon", "Stric"]]
+  },
+  {
+    "id": "hr-s024",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri zadnje misli ribe na gradelama",
+    "ready": [["Toplo", "Vruće", "Blitva?"], ["More", "Mreža", "Maslina"], ["Dobar dan", "Okreni me", "Limun, molim"]]
+  },
+  {
+    "id": "en-s025",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things you should never say at a funeral",
+    "ready": [
+      ["He looks good", "Is there cake?", "Who is next?"],
+      ["Finally", "Dibs on the car", "I give it four stars"]
+    ]
+  },
+  {
+    "id": "en-s026",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three signs that your cat plans to leave you",
+    "ready": [
+      ["It reads bus times", "A tiny suitcase", "It paid its rent"],
+      ["It has a lawyer", "It says bye", "Your card is gone"]
+    ]
+  },
+  {
+    "id": "en-s027",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things a pirate keeps in the fridge",
+    "ready": [["Rum", "Rum, but light", "A cold parrot"], ["Limes", "His other hook", "Rum"]]
+  },
+  {
+    "id": "en-s028",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three rules for living with a dragon",
+    "ready": [["No candles", "No knights", "Never say barbecue"], ["Hide the gold", "Buy insurance", "Cook outside"]]
+  },
+  {
+    "id": "en-s029",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things to say when you fall down in public",
+    "ready": [
+      ["I meant that", "Nice floor", "Who put the world here?"],
+      ["Ten points?", "Just resting", "Gravity works"]
+    ]
+  },
+  {
+    "id": "en-s030",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three jobs for a man with no talent",
+    "ready": [["Cloud guard", "Door", "My boss"], ["Shoe holder", "Rain taster", "Minister"]]
+  },
+  {
+    "id": "en-s031",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things in the bag of a tooth fairy",
+    "ready": [["Coins", "More teeth", "A small hammer"], ["Pliers", "Toothpaste", "A map of pillows"]]
+  },
+  {
+    "id": "en-s032",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things you hear in a bad restaurant",
+    "ready": [["Uh-oh", "Is it dead now?", "Just wipe it"], ["Ping!", "We had fish", "Run"]]
+  },
+  {
+    "id": "en-s033",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three steps to a terrible haircut",
+    "ready": [["Close your eyes", "Snip", "Sell a hat"], ["Borrow a bowl", "Sneeze", "Cry"]]
+  },
+  {
+    "id": "en-s034",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things a snowman does in summer",
+    "ready": [["Drips", "Regrets", "Evaporates"], ["Hides in the freezer", "Prays", "Is a puddle"]]
+  },
+  {
+    "id": "en-s035",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three names for a nervous bodyguard",
+    "ready": [["Eek", "Shaky Bob", "You First"], ["Mister Behind", "Duck", "Faint"]]
+  },
+  {
+    "id": "en-s036",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things to do with four hundred eggs",
+    "ready": [["Omelette", "Apologise", "Move away"], ["Wait three weeks", "Name them", "Run a farm"]]
+  },
+  {
+    "id": "en-s037",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three complaints of the Loch Ness monster",
+    "ready": [["Tourists", "Cold", "Bad photos"], ["No neighbours", "No Wi-Fi", "Everybody says \"log\""]]
+  },
+  {
+    "id": "en-s038",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things a knight takes to the beach",
+    "ready": [["Tin opener", "Rust cream", "A dry horse"], ["Sun shield", "Bucket", "Squire"]]
+  },
+  {
+    "id": "en-s039",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three words for the taste of airport food",
+    "ready": [["Expensive", "Beige", "Late"], ["Tray", "Sorrow", "Warmish"]]
+  },
+  {
+    "id": "en-s040",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things a mummy does on Friday night",
+    "ready": [["Unwinds", "Orders wraps", "Scares a guard"], ["Loosens up", "Coughs dust", "Calls Dad"]]
+  },
+  {
+    "id": "en-s041",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three ways to annoy a librarian",
+    "ready": [["Yodel", "Eat a book", "Ask for the film"], ["Popcorn", "Tap shoes", "Whisper loudly"]]
+  },
+  {
+    "id": "en-s042",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things your phone knows about you",
+    "ready": [["Everything", "Your ex", "Your neck"], ["You cry at adverts", "You are lost", "You cheat at quizzes"]]
+  },
+  {
+    "id": "en-s043",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things to shout at the moon",
+    "ready": [["Turn it down!", "Are you full?", "I saw that!"], ["Cheese!", "Go to bed!", "Call me!"]]
+  },
+  {
+    "id": "en-s044",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three reasons to send a pizza back",
+    "ready": [["It waved", "It is a cake", "There was a tooth"], ["It is square", "It is cold", "It knows my name"]]
+  },
+  {
+    "id": "en-s045",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things a bear says about campers",
+    "ready": [["Crunchy", "Noisy", "Bad at hiding"], ["Free wrap", "Nice socks", "They play guitar"]]
+  },
+  {
+    "id": "en-s046",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things in the desk of a bad boss",
+    "ready": [["A smaller desk", "Your holiday", "A whip"], ["A crown", "Naps", "Old apologies"]]
+  },
+  {
+    "id": "en-s047",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three warnings on a cursed teapot",
+    "ready": [["No tea", "No rubbing", "No Mondays"], ["Hot", "Haunted", "Not for Gary"]]
+  },
+  {
+    "id": "en-s048",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things to say to a talking dog",
+    "ready": [
+      ["Who is a... sorry, sir", "Do you vote?", "Explain the bin"],
+      ["How was work?", "Sit? Please?", "Why the postman?"]
+    ]
+  },
+  {
+    "id": "en-s049",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things a grandma keeps in her handbag",
+    "ready": [["Sweets", "A second handbag", "A brick"], ["Tissues", "1974", "Another grandma"]]
+  },
+  {
+    "id": "en-s050",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three bad things to do on ice",
+    "ready": [["Turn", "Argue", "Tango"], ["Hammer", "Barbecue", "Trust it"]]
+  },
+  {
+    "id": "en-s051",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three phases of a family board game",
+    "ready": [["Joy", "Rules", "Silence"], ["Set up", "Cheat", "Divorce"]]
+  },
+  {
+    "id": "en-s052",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things a vampire does before bed",
+    "ready": [
+      ["Brushes two teeth", "Closes the lid", "Prays, carefully"],
+      ["One last neck", "Draws the curtains", "Says good morning"]
+    ]
+  },
+  {
+    "id": "en-s053",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three songs that nobody should sing at karaoke",
+    "ready": [["The long one", "The high one", "The anthem"], ["My own", "Yours", "Happy Birthday, slowly"]]
+  },
+  {
+    "id": "en-s054",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things to say when you forget a name",
+    "ready": [["Hello, you!", "Boss!", "And this is... wow"], ["Big man!", "Spell it for me", "I also forgot mine"]]
+  },
+  {
+    "id": "en-s055",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three facts about the worst zoo in the world",
+    "ready": [["One dog", "It is painted", "It bites"], ["The lion is Steve", "No cages", "Free entry, no exit"]]
+  },
+  {
+    "id": "en-s056",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things a camel keeps in its hump",
+    "ready": [["Water", "Snacks", "Secrets"], ["Another camel", "Sand", "A bigger hump"]]
+  },
+  {
+    "id": "en-s057",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three ways to stay awake in a meeting",
+    "ready": [["Stand on one leg", "Bees", "Quit"], ["Bite a pen", "Pinch the boss", "Dream loudly"]]
+  },
+  {
+    "id": "en-s058",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things that ruin a picnic",
+    "ready": [["Ants", "Uncles", "Snow"], ["A bull", "Poetry", "The lake moves"]]
+  },
+  {
+    "id": "en-s059",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things a mermaid wants for her birthday",
+    "ready": [["Legs", "Socks", "A dry day"], ["A towel", "Shoes, just to look", "Less salt"]]
+  },
+  {
+    "id": "en-s060",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things to hide before your mother visits",
+    "ready": [["The plants", "The cat", "Yourself"], ["Dust", "The tattoo", "The husband"]]
+  },
+  {
+    "id": "en-s061",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three lines from a bad love song",
+    "ready": [["Baby", "Your knees", "Your other knees"], ["I saw you", "You ran", "I run too"]]
+  },
+  {
+    "id": "en-s062",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things a caveman calls the police for",
+    "ready": [["Fire theft", "Big cat", "Wheel too round"], ["Ugh", "Loud painting", "Neighbour evolved"]]
+  },
+  {
+    "id": "en-s063",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three useless inventions",
+    "ready": [["A dry sponge", "Indoor sun hat", "Quiet bell"], ["A chair for cats", "Soup fork", "A slower clock"]]
+  },
+  {
+    "id": "en-s064",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things a statue does at night",
+    "ready": [["Stretches", "Finds the pigeon", "Pees at last"], ["Yoga", "Nose repair", "Swaps horses"]]
+  },
+  {
+    "id": "en-s065",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things you find at the bottom of a school bag",
+    "ready": [["A banana, once", "A letter to parents", "Sand"], ["Half a sandwich", "2019", "Something wet"]]
+  },
+  {
+    "id": "en-s066",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things to say to an angry goose",
+    "ready": [["Your lake, sir", "Take the bread", "Take my child"], ["Sorry", "So sorry", "Aaah"]]
+  },
+  {
+    "id": "en-s067",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things that a robot finds disgusting",
+    "ready": [["Soup", "Hugs", "Feet"], ["Rain", "Magnets", "The toaster's ex"]]
+  },
+  {
+    "id": "en-s068",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three rules in a school for ghosts",
+    "ready": [["No walls", "No breathing", "Boo quietly"], ["Sheets on", "Wail in turn", "Die before you apply"]]
+  },
+  {
+    "id": "en-s069",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three words that ruin a wedding toast",
+    "ready": [["Allegedly", "Again", "Bail"], ["First wife", "Rash", "Loan"]]
+  },
+  {
+    "id": "en-s070",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things a king is bad at",
+    "ready": [["Queues", "Zips", "No"], ["Sharing", "Buses", "Losing his head"]]
+  },
+  {
+    "id": "en-s071",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things to put in a sandwich to end a friendship",
+    "ready": [["Glue", "Bees", "A bill"], ["A sock", "Raisins", "Truth"]]
+  },
+  {
+    "id": "en-s072",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things a penguin learns at school",
+    "ready": [["Waddle", "Slide", "Huddle maths"], ["Fish", "More fish", "How to look smart"]]
+  },
+  {
+    "id": "en-s073",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things you regret buying at three in the morning",
+    "ready": [["A canoe", "Another canoe", "The lake"], ["A drum", "Forty hats", "A llama"]]
+  },
+  {
+    "id": "en-s074",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three excuses for a speeding ticket",
+    "ready": [["Late for my slow class", "Downhill", "Bees"], ["A wasp drove", "My foot fell asleep", "I was winning"]]
+  },
+  {
+    "id": "en-s075",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things a witch sells online",
+    "ready": [["Used broom", "Warts, new", "Prince, green"], ["Frog legs", "Cat, rude", "Slightly bitten apple"]]
+  },
+  {
+    "id": "en-s076",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three ways to describe your cooking",
+    "ready": [["Brave", "Brown", "Legal, mostly"], ["Hot", "Crunchy soup", "Smoky, very smoky"]]
+  },
+  {
+    "id": "en-s077",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things in the first aid kit of a clown",
+    "ready": [["Red nose", "Smaller plasters", "A pie"], ["A horn", "Long bandage, very long", "Tears"]]
+  },
+  {
+    "id": "en-s078",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things that go wrong on a date with a giant",
+    "ready": [["The bill", "The hug", "The canoe"], ["Shoes in the soup", "One step, he is home", "Sneeze"]]
+  },
+  {
+    "id": "en-s079",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things a pigeon would do with a million",
+    "ready": [["Bread", "More bread", "Buy the statue"], ["A roof", "Bread", "Fly business"]]
+  },
+  {
+    "id": "en-s080",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things to say at the end of the world",
+    "ready": [["Well", "Who had this day?", "I just paid rent"], ["Typical", "Any crisps left?", "Told you"]]
+  },
+  {
+    "id": "en-s081",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things a football is tired of",
+    "ready": [["Heads", "Feet", "Mud"], ["Being hit", "Penalties", "Going out"]]
+  },
+  {
+    "id": "en-s082",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things on the menu of a prison for chefs",
+    "ready": [["Regret soup", "Bars", "Life with peas"], ["Time", "Hard cheese", "Tunnel cake"]]
+  },
+  {
+    "id": "en-s083",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three hobbies of a very old turtle",
+    "ready": [["Waiting", "Remembering", "Slowing down"], ["Lettuce", "Outliving", "Naps until spring"]]
+  },
+  {
+    "id": "en-s084",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three bad places to propose",
+    "ready": [["The dentist", "A funeral", "Her wedding"], ["A queue", "In court", "By fax"]]
+  },
+  {
+    "id": "en-s085",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things a baby is thinking",
+    "ready": [["Milk", "Who are you?", "I will scream now"], ["Nap", "My foot!", "You look tired"]]
+  },
+  {
+    "id": "en-s086",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things a wizard does with a mobile phone",
+    "ready": [
+      ["Turns it into a toad", "Calls the toad", "Pays roaming"],
+      ["Waves it", "Eats it", "Asks an owl for help"]
+    ]
+  },
+  {
+    "id": "en-s087",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things you should not do in a lift",
+    "ready": [["Dance", "Cook", "Move in"], ["Whistle", "Face the others", "Farm"]]
+  },
+  {
+    "id": "en-s088",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three secrets of a hotel towel",
+    "ready": [
+      ["I was in Rome", "I saw your belly", "I leave with you"],
+      ["Who before you?", "Everything", "I am not a swan"]
+    ]
+  },
+  {
+    "id": "en-s089",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things that make a bad spy",
+    "ready": [["A bell", "Business cards", "Snoring"], ["Tap shoes", "A parrot", "Saying \"I am a spy\""]]
+  },
+  {
+    "id": "en-s090",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three ways to say no to a second helping",
+    "ready": [["I am full", "I am dead", "Is that a spider?"], ["Diet", "Fire!", "I speak no English"]]
+  },
+  {
+    "id": "en-s091",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things a tree hates",
+    "ready": [["Dogs", "Swings", "Paper"], ["Autumn", "Names with hearts", "Beavers called Kyle"]]
+  },
+  {
+    "id": "en-s092",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things to shout during a massage",
+    "ready": [["Uncle!", "That is a rib!", "I will talk!"], ["Lower", "Higher", "Off!"]]
+  },
+  {
+    "id": "en-s093",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things a cow writes on a postcard",
+    "ready": [
+      ["Grass here too", "Moo", "Wish you were beef"],
+      ["Nice view", "Chewed the stamp", "Love, all four stomachs"]
+    ]
+  },
+  {
+    "id": "en-s094",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three worst toppings for ice cream",
+    "ready": [["Gravy", "Hair", "Ice"], ["Mustard", "Shrimp", "Regret"]]
+  },
+  {
+    "id": "en-s095",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things you hear at midnight from the kitchen",
+    "ready": [["Crunch", "Shh", "Meow, but deep"], ["The fridge", "My diet", "A second crunch"]]
+  },
+  {
+    "id": "en-s096",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three signs that you are getting old",
+    "ready": [
+      ["You groan at chairs", "Bins are exciting", "Nice towel!"],
+      ["You say \"ooh, sale\"", "Knees talk", "You like soup"]
+    ]
+  },
+  {
+    "id": "en-s097",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things an alien takes home from Earth",
+    "ready": [["A traffic cone", "Gravy", "Kevin"], ["A cow", "Another cow", "A trolley"]]
+  },
+  {
+    "id": "en-s098",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three bad gifts from a rich uncle",
+    "ready": [["His portrait", "Debt", "A cousin"], ["Advice", "A lake, far away", "Half a yacht"]]
+  },
+  {
+    "id": "en-s099",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things a hedgehog cannot do",
+    "ready": [["Hug", "Balloons", "Sit on a sofa"], ["Wear wool", "Pillow fights", "Whistle"]]
+  },
+  {
+    "id": "en-s100",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three rules at the pirate school",
+    "ready": [
+      ["No homework", "Bring a plank", "One eye on the board"],
+      ["Say arr", "Steal the chalk", "Parrots outside"]
+    ]
+  },
+  {
+    "id": "en-s101",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things you never want to see in a pool",
+    "ready": [["A fin", "Steam", "Uncle Bob, free"], ["Soup", "A plug, out", "The hotel cook"]]
+  },
+  {
+    "id": "en-s102",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things a bus driver dreams about",
+    "ready": [["Empty roads", "Exact change", "Leaving you behind"], ["The sea", "A train", "Doors that bite"]]
+  },
+  {
+    "id": "en-s103",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three uses for an old wedding dress",
+    "ready": [["Curtain", "Ghost", "Second wedding"], ["Tent", "Fishing net", "Angry flag"]]
+  },
+  {
+    "id": "en-s104",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things a dentist does for fun",
+    "ready": [["Drills", "Hums", "Asks you things, hands in"], ["Eats toffee", "Sells toffee", "Counts to 32"]]
+  },
+  {
+    "id": "en-s105",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things to say when the parachute does not open",
+    "ready": [["Hm", "Refund!", "Nice view"], ["Mum", "Bird?", "I left the oven on"]]
+  },
+  {
+    "id": "en-s106",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three facts about your imaginary friend",
+    "ready": [["He moved out", "He owes me money", "He is taller"], ["He is a lawyer", "He likes you less", "Steve"]]
+  },
+  {
+    "id": "en-s107",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things a fish says about the weather",
+    "ready": [["Wet", "Wet again", "Wet with nets"], ["Damp", "No idea", "What is a sky?"]]
+  },
+  {
+    "id": "en-s108",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things that should be illegal before breakfast",
+    "ready": [["Talking", "News", "Joy"], ["Jogging", "Singing", "Trousers"]]
+  },
+  {
+    "id": "en-s109",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things on the business card of a chicken",
+    "ready": [["Eggs", "Roads crossed", "No soup"], ["Early riser", "Layer", "Do not call Sunday"]]
+  },
+  {
+    "id": "en-s110",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three words your cat uses about you",
+    "ready": [["Staff", "Warm", "Loud"], ["Slow", "Mine", "Snack, one day"]]
+  },
+  {
+    "id": "en-s111",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things a giraffe sees before everybody else",
+    "ready": [["Rain", "Balconies", "Bald spots"], ["The end", "Tall dogs", "Your secret roof"]]
+  },
+  {
+    "id": "en-s112",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three ways to make a taxi driver quiet",
+    "ready": [["Snore", "Sing", "Know the way"], ["Cry", "Say you are a poet", "Jump out"]]
+  },
+  {
+    "id": "en-s113",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things a ninja puts on a CV",
+    "ready": [["You did not see this", "Smoke", "Behind you"], ["Quiet", "Very quiet", "(empty)"]]
+  },
+  {
+    "id": "en-s114",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things you find in the pocket of a scarecrow",
+    "ready": [["Straw", "A crow", "A resignation"], ["More straw", "Mouse rent", "Love letters to a pole"]]
+  },
+  {
+    "id": "en-s115",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three ways to lose a cooking show",
+    "ready": [["Raw", "Fire", "Licking the judge"], ["Order in", "Cry in the soup", "Serve a shoe"]]
+  },
+  {
+    "id": "en-s116",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things a horse says at the hairdresser",
+    "ready": [["Just the tail", "Not a pony cut", "Do my feet"], ["Volume", "Hold the bow", "Neigh"]]
+  },
+  {
+    "id": "en-s117",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three bad things to say to a pregnant woman",
+    "ready": [["How many?", "Still?", "Are you sure?"], ["Wow", "Is it yours?", "Twins? No? Oh."]]
+  },
+  {
+    "id": "en-s118",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things to do in a power cut",
+    "ready": [["Trip", "Blame Dad", "Eat all the ice cream"], ["Sit", "Miss the toaster", "Meet the family"]]
+  },
+  {
+    "id": "en-s119",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things that a mosquito finds delicious",
+    "ready": [["Ankles", "Tourists", "Your ear at three"], ["Gary", "Only Gary", "Gary's brother"]]
+  },
+  {
+    "id": "en-s120",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three titles for the diary of a toilet",
+    "ready": [["I Have Seen It All", "The Sitting", "Down Again"], ["Bottoms Up", "Flushed", "Why Me?"]]
+  },
+  {
+    "id": "en-s121",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things you say when you lose at a game",
+    "ready": [["Rigged", "I let you win", "It is a children's game"], ["My phone froze", "Again!", "I hate gulls"]]
+  },
+  {
+    "id": "en-s122",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three stops on the worst city tour",
+    "ready": [["Car park", "Bigger car park", "Gift shop"], ["Bins", "My ex's house", "The bins again"]]
+  },
+  {
+    "id": "en-s123",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things a troll asks under a bridge",
+    "ready": [["Got change?", "Got goats?", "Can I come up?"], ["Who tramples?", "Any mail?", "Is it still 1300?"]]
+  },
+  {
+    "id": "en-s124",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three bad words to find in a contract",
+    "ready": [["Kidney", "Forever", "Oops"], ["Firstborn", "Barefoot", "Maybe"]]
+  },
+  {
+    "id": "en-s125",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things a sloth does in a hurry",
+    "ready": [["Blinks", "Blinks back", "Rests"], ["Plans", "Naps on it", "Next week"]]
+  },
+  {
+    "id": "en-s126",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things to say when a stranger has your umbrella",
+    "ready": [["Nice stick", "That is my wife's", "Can we share?"], ["Give", "It bites", "Then I take your hat"]]
+  },
+  {
+    "id": "en-s127",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things in the sea that should not be there",
+    "ready": [["Forks", "A bus stop", "Dave"], ["A sofa", "The hotel key", "Tuesday's fish, alive"]]
+  },
+  {
+    "id": "en-s128",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three sounds of a car that is about to die",
+    "ready": [["Tick", "Tock", "Bus stop"], ["Cough", "Goodbye", "Silence, hill"]]
+  },
+  {
+    "id": "en-s129",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things a hen party leaves behind",
+    "ready": [["Glitter", "The bride", "A fireman's hat"], ["One shoe", "More glitter", "Apologies"]]
+  },
+  {
+    "id": "en-s130",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three ways to thank a neighbour for his loud music",
+    "ready": [["Bagpipes", "Cake, but salty", "Join in, naked"], ["A drum for his son", "Clap at six", "Mow at five"]]
+  },
+  {
+    "id": "en-s131",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things to find in a wizard's beard",
+    "ready": [["Soup", "The keys", "A smaller wizard"], ["An owl", "Toast", "Last winter"]]
+  },
+  {
+    "id": "en-s132",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things that a tourist always says",
+    "ready": [["How much?", "It is closed?", "We have this at home"], ["Is it far?", "Is it free?", "One more photo"]]
+  },
+  {
+    "id": "en-s133",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three rules of a very lazy gym",
+    "ready": [["No sweat", "Lift the lift", "Cake at ten"], ["Sit", "Stay", "Good boy"]]
+  },
+  {
+    "id": "en-s134",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things a queen does when nobody is watching",
+    "ready": [
+      ["Slippers", "Beans from the tin", "Crown on the dog"],
+      ["Burps", "Slides down the stairs", "Pays for something"]
+    ]
+  },
+  {
+    "id": "en-s135",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things you can hear from inside a piano",
+    "ready": [["Plink", "Help", "A mouse in C"], ["The cat", "Lost keys, haha", "Dust in minor"]]
+  },
+  {
+    "id": "en-s136",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three reasons why the plane is late",
+    "ready": [["Pilot is lost", "It is shy", "Wind, his fault"], ["Tea", "More tea", "One wing"]]
+  },
+  {
+    "id": "en-s137",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things a wolf says to its dentist",
+    "ready": [["All the better... ow", "No garlic", "Was that Gran?"], ["Sharper", "Grrr, sorry", "I floss with wool"]]
+  },
+  {
+    "id": "en-s138",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three items in a bad survival kit",
+    "ready": [["A spoon", "A bigger spoon", "A menu"], ["Perfume", "Ice skates", "Book: Drowning"]]
+  },
+  {
+    "id": "en-s139",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things nobody believes about you",
+    "ready": [
+      ["I was a baby", "I like mornings", "I can swim"],
+      ["I am the king", "I read the rules", "I do not snore"]
+    ]
+  },
+  {
+    "id": "en-s140",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things to say to win every argument",
+    "ready": [["No", "Louder no", "I have cake"], ["Your shoe is open", "My lawyer is a goose", "Because"]]
+  },
+  {
+    "id": "en-s141",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three words on a very honest perfume",
+    "ready": [["Sweat", "Lemon", "Panic"], ["Bus", "Effort", "Tuesday"]]
+  },
+  {
+    "id": "en-s142",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things a snail does on holiday",
+    "ready": [["Stays home", "In its home", "Slides"], ["Checks in, always", "Room service", "Leaves a trail"]]
+  },
+  {
+    "id": "en-s143",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things you hear at a wedding of two mimes",
+    "ready": [["(nothing)", "A sneeze", "Boo!"], ["Rain", "The priest, confused", "A real wall"]]
+  },
+  {
+    "id": "en-s144",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things in the lunchbox of a vampire",
+    "ready": [["Beetroot", "A small neck", "No garlic bread"], ["Ketchup", "Tomato, scared", "A note from Mum"]]
+  },
+  {
+    "id": "en-s145",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three complaints about heaven",
+    "ready": [["Harps", "Stairs", "My uncle is here"], ["Too white", "No crisps", "Closed on Sundays"]]
+  },
+  {
+    "id": "en-s146",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things a cheap superhero can do",
+    "ready": [["Fly low", "Lift bread", "Be late"], ["See through glass", "Stop buses, at stops", "Hover, on a chair"]]
+  },
+  {
+    "id": "en-s147",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three ways to impress a gull",
+    "ready": [["Drop chips", "Drop more", "Drop everything"], ["Scream back", "Steal its chips", "Have no hat"]]
+  },
+  {
+    "id": "en-s148",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three last words of a houseplant",
+    "ready": [["Water", "Not coffee", "Tell the fern"], ["Finally", "Too much!", "He sang to me"]]
+  },
+  {
+    "id": "en-s149",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things you see when you look behind the fridge",
+    "ready": [["1998", "A magnet", "Eyes"], ["A pea", "Its family", "A door"]]
+  },
+  {
+    "id": "en-s150",
+    "kind": "three",
+    "lang": "en",
+    "text": "Three things a lighthouse keeper says to a boat",
+    "ready": [["Left!", "Your other left!", "Welcome ashore"], ["Hello", "Goodbye", "Ooh, that hurt"]]
+  },
+  {
+    "id": "hr-s025",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje se ne govore na sprovodu",
+    "ready": [["Dobro izgleda", "Ima kolača?", "Tko je sljedeći?"], ["Napokon", "Čiji je sad auto?", "Pet zvjezdica"]]
+  },
+  {
+    "id": "hr-s026",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri znaka da te mačka planira ostaviti",
+    "ready": [
+      ["Čita vozni red", "Mali kovčeg", "Ima odvjetnika"],
+      ["Pozdravlja", "Nema tvoje kartice", "Platila je račun"]
+    ]
+  },
+  {
+    "id": "hr-s027",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari u gusarovu hladnjaku",
+    "ready": [["Rum", "Lagani rum", "Hladna papiga"], ["Limun", "Druga kuka", "Rum"]]
+  },
+  {
+    "id": "hr-s028",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri pravila za život sa zmajem",
+    "ready": [["Bez svijeća", "Bez vitezova", "Nikad „roštilj“"], ["Sakrij zlato", "Osiguraj kuću", "Kuhaj vani"]]
+  },
+  {
+    "id": "hr-s029",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje kažeš kad padneš na cesti",
+    "ready": [["To je bilo namjerno", "Lijep asfalt", "Tko gleda?"], ["Deset bodova?", "Odmaram", "Radi gravitacija"]]
+  },
+  {
+    "id": "hr-s030",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri posla za nekoga bez talenta",
+    "ready": [["Čuvar oblaka", "Vrata", "Šef"], ["Držač cipela", "Kušač kiše", "Savjetnik"]]
+  },
+  {
+    "id": "hr-s031",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri koraka do groznog frizeraja",
+    "ready": [["Zatvori oči", "Šiš", "Kupi kapu"], ["Uzmi zdjelu", "Kihni", "Plači"]]
+  },
+  {
+    "id": "hr-s032",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje snjegović radi ljeti",
+    "ready": [["Kaplje", "Žali", "Nestaje"], ["Živi u zamrzivaču", "Moli se", "Lokva je"]]
+  },
+  {
+    "id": "hr-s033",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri imena za plašljivog tjelohranitelja",
+    "ready": [["Joj", "Drhtavi Drago", "Prvo Ti"], ["Iza Tebe", "Patka", "Pao"]]
+  },
+  {
+    "id": "hr-s034",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje napraviš s četiristo jaja",
+    "ready": [["Kajganu", "Ispriku", "Selidbu"], ["Čekaš tri tjedna", "Daš im imena", "Farma"]]
+  },
+  {
+    "id": "hr-s035",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje vitez nosi na plažu",
+    "ready": [["Otvarač za konzerve", "Krema za hrđu", "Konj"], ["Štit za sunce", "Kantica", "Sluga"]]
+  },
+  {
+    "id": "hr-s036",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri riječi za okus hrane u avionu",
+    "ready": [["Skupo", "Bež", "Kasni"], ["Tuga", "Mlako", "Folija"]]
+  },
+  {
+    "id": "hr-s037",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri načina da naljutiš knjižničarku",
+    "ready": [["Jodlaj", "Pojedi knjigu", "Traži film"], ["Kokice", "Step", "Šapći jako glasno"]]
+  },
+  {
+    "id": "hr-s038",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje tvoj mobitel zna o tebi",
+    "ready": [["Sve", "Bivše", "Vrat"], ["Plačeš na reklame", "Varaš u kvizu", "Izgubljen je punjač"]]
+  },
+  {
+    "id": "hr-s039",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri razloga za vraćanje pizze",
+    "ready": [["Mahnula je", "To je torta", "Unutra je zub"], ["Četvrtasta je", "Zna mi ime", "Ima ananasa"]]
+  },
+  {
+    "id": "hr-s040",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje medvjed kaže o kamperima",
+    "ready": [["Hrskavi", "Glasni", "Loše se skrivaju"], ["Dobro zamotani", "Fine čarape", "Sviraju gitaru"]]
+  },
+  {
+    "id": "hr-s041",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari u ladici lošeg šefa",
+    "ready": [["Tvoj godišnji", "Kruna", "Bič"], ["Jastuk", "Stare isprike", "Manja ladica"]]
+  },
+  {
+    "id": "hr-s042",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje pitaš psa koji govori",
+    "ready": [["Zašto poštar?", "Glasaš li?", "Tko je dobar?"], ["Kako na poslu?", "Što je u smeću?", "Sjedi, molim?"]]
+  },
+  {
+    "id": "hr-s043",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari iz babine torbice",
+    "ready": [["Bonboni", "Druga torbica", "Cigla"], ["Maramice", "1974.", "Još jedna baka"]]
+  },
+  {
+    "id": "hr-s044",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri loše ideje na ledu",
+    "ready": [["Skretanje", "Svađa", "Tango"], ["Čekić", "Roštilj", "Povjerenje"]]
+  },
+  {
+    "id": "hr-s045",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri faze obiteljske igre na ploči",
+    "ready": [["Veselje", "Pravila", "Tišina"], ["Slaganje", "Varanje", "Rastava"]]
+  },
+  {
+    "id": "hr-s046",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje vampir radi prije spavanja",
+    "ready": [
+      ["Pere dva zuba", "Zatvara poklopac", "Laku noć, vrate"],
+      ["Spušta rolete", "Kaže dobro jutro", "Još jedna čaša"]
+    ]
+  },
+  {
+    "id": "hr-s047",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje kažeš kad zaboraviš ime",
+    "ready": [["Eee, ti!", "Šefe!", "A ovo je… vau"], ["Legendo!", "Slovo po slovo?", "I ja svoje"]]
+  },
+  {
+    "id": "hr-s048",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri činjenice o najgorem zoološkom vrtu",
+    "ready": [["Jedan pas", "Obojen je", "Grize"], ["Lav je Stipe", "Nema kaveza", "Ulaz da, izlaz ne"]]
+  },
+  {
+    "id": "hr-s049",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje deva čuva u grbi",
+    "ready": [["Vodu", "Grickalice", "Tajne"], ["Manju devu", "Pijesak", "Rezervnu grbu"]]
+  },
+  {
+    "id": "hr-s050",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri načina da ne zaspiš na sastanku",
+    "ready": [["Stoj na jednoj nozi", "Pčele", "Otkaz"], ["Grizi olovku", "Štipaj šefa", "Sanjaj glasno"]]
+  },
+  {
+    "id": "hr-s051",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje pokvare piknik",
+    "ready": [["Mravi", "Ujaci", "Snijeg"], ["Bik", "Poezija", "Jezero dođe bliže"]]
+  },
+  {
+    "id": "hr-s052",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri rođendanske želje jedne sirene",
+    "ready": [["Noge", "Čarape", "Suh dan"], ["Ručnik", "Cipele, za gledanje", "Manje soli"]]
+  },
+  {
+    "id": "hr-s053",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje sakriješ prije maminog dolaska",
+    "ready": [["Suho cvijeće", "Mačku", "Sebe"], ["Prašinu", "Tetovažu", "Kutije od pizze"]]
+  },
+  {
+    "id": "hr-s054",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stiha loše ljubavne pjesme",
+    "ready": [["Ej, mala", "Tvoja koljena", "I drugo koljeno"], ["Vidim te", "Bježiš", "I ja trčim"]]
+  },
+  {
+    "id": "hr-s055",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri beskorisna izuma",
+    "ready": [["Suha spužva", "Tiho zvono", "Vilica za juhu"], ["Stolac za mačke", "Sporiji sat", "Kapa za sobu"]]
+  },
+  {
+    "id": "hr-s056",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje kip radi noću",
+    "ready": [["Isteže se", "Traži goluba", "Napokon zahod"], ["Joga", "Popravak nosa", "Mijenja konja"]]
+  },
+  {
+    "id": "hr-s057",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari s dna školske torbe",
+    "ready": [["Banana, nekad", "Obavijest", "Pijesak"], ["Pola sendviča", "Nešto mokro", "Prvi razred"]]
+  },
+  {
+    "id": "hr-s058",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje kažeš ljutoj guski",
+    "ready": [["Vaše jezero, gospođo", "Evo kruha", "Uzmi brata"], ["Oprosti", "Stvarno oprosti", "Aaaa"]]
+  },
+  {
+    "id": "hr-s059",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri pravila u školi za duhove",
+    "ready": [["Bez zidova", "Bez disanja", "Tiho „bu“"], ["Plahta na glavu", "Red za vrisak", "Prvo umri"]]
+  },
+  {
+    "id": "hr-s060",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri riječi koje unište zdravicu mladencima",
+    "ready": [["Navodno", "Opet", "Jamčevina"], ["Bivša", "Osip", "Kredit"]]
+  },
+  {
+    "id": "hr-s061",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari u kojima je kralj loš",
+    "ready": [["Red u pošti", "Patentni zatvarač", "„Molim“"], ["Dijeljenje", "Autobus", "Čuvanje glave"]]
+  },
+  {
+    "id": "hr-s062",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje požališ kupiti u tri ujutro",
+    "ready": [["Kanu", "Drugi kanu", "Jezero"], ["Bubanj", "Četrdeset kapa", "Ljama"]]
+  },
+  {
+    "id": "hr-s063",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri isprike za prebrzu vožnju",
+    "ready": [["Nizbrdica", "Osa", "Pobjeđujem"], ["Noga mi spava", "Burek se hladi", "Sarma je na plinu"]]
+  },
+  {
+    "id": "hr-s064",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje vještica prodaje na internetu",
+    "ready": [
+      ["Metla, rabljena", "Bradavice, nove", "Zeleni princ"],
+      ["Žablji kraci", "Bezobrazna mačka", "Jabuka, zagrizena"]
+    ]
+  },
+  {
+    "id": "hr-s065",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri riječi za tvoje kuhanje",
+    "ready": [["Hrabro", "Smeđe", "Uglavnom legalno"], ["Hrskava juha", "Dimljeno", "Opet jaja"]]
+  },
+  {
+    "id": "hr-s066",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari u prvoj pomoći za klauna",
+    "ready": [["Crveni nos", "Manji flaster", "Torta"], ["Truba", "Zavoj bez kraja", "Suze"]]
+  },
+  {
+    "id": "hr-s067",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje golub kupi za milijun eura",
+    "ready": [["Kruh", "Još kruha", "Spomenik"], ["Krov", "Kruh", "Biznis klasu"]]
+  },
+  {
+    "id": "hr-s068",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri rečenice za kraj svijeta",
+    "ready": [["Eto", "A račun je plaćen", "Tko je ovo dirao?"], ["Tipično", "Ima li čipsa?", "Baka je znala"]]
+  },
+  {
+    "id": "hr-s069",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari s kojima je lopta gotova",
+    "ready": [["Glave", "Noge", "Blato"], ["Udarci", "Penali", "Susjedov krov"]]
+  },
+  {
+    "id": "hr-s070",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri jela u zatvorskoj kantini",
+    "ready": [["Juha od kajanja", "Tvrdi sir", "Tunel-torta"], ["Rešetke sa žara", "Doživotni grah", "Kruh i vrijeme"]]
+  },
+  {
+    "id": "hr-s071",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri hobija jako stare kornjače",
+    "ready": [["Čekanje", "Sjećanje", "Usporavanje"], ["Salata", "Nadživljavanje", "Spavanje do proljeća"]]
+  },
+  {
+    "id": "hr-s072",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri loša mjesta za prosidbu",
+    "ready": [["Zubar", "Sprovod", "Tuđi svatovi"], ["Red na šalteru", "Sud", "Zahod u vlaku"]]
+  },
+  {
+    "id": "hr-s073",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri misli jedne bebe",
+    "ready": [["Mlijeko", "Tko si ti?", "Sad vrištim"], ["Spavanac", "Moja noga!", "Izgledaš umorno"]]
+  },
+  {
+    "id": "hr-s074",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje ne treba raditi u liftu",
+    "ready": [["Plesati", "Kuhati", "Useliti"], ["Zviždati", "Gledati ljude", "Saditi krumpir"]]
+  },
+  {
+    "id": "hr-s075",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri tajne hotelskog ručnika",
+    "ready": [["Idem s tobom", "Tko prije tebe?", "Nisam labud"], ["Vidjeli smo sve", "Rim", "Trbuh"]]
+  },
+  {
+    "id": "hr-s076",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri osobine lošeg špijuna",
+    "ready": [["Zvono", "Posjetnica", "Hrkanje"], ["Step cipele", "Papiga", "Kaže „ja sam špijun“"]]
+  },
+  {
+    "id": "hr-s077",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri načina da baki kažeš „ne mogu više“",
+    "ready": [["Ne mogu", "Srce ne da", "Je li to pauk?"], ["Dijeta", "Požar!", "Zove me posao"]]
+  },
+  {
+    "id": "hr-s078",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje smetaju drveću",
+    "ready": [["Psi", "Ljuljačke", "Papir"], ["Jesen", "Srca s inicijalima", "Dabar Željko"]]
+  },
+  {
+    "id": "hr-s079",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje vičeš na masaži",
+    "ready": [["Ujače!", "To je rebro!", "Sve ću priznati!"], ["Niže", "Više", "Dolje s mene!"]]
+  },
+  {
+    "id": "hr-s080",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri rečenice s kravine razglednice",
+    "ready": [["I ovdje trava", "Mu", "Lijep pogled"], ["Marka je bila fina", "Sve četiri želuca", "Pozdrav biku"]]
+  },
+  {
+    "id": "hr-s081",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri najgora dodatka na sladoled",
+    "ready": [["Umak od pečenja", "Dlaka", "Led"], ["Senf", "Škampi", "Kajanje"]]
+  },
+  {
+    "id": "hr-s082",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri zvuka iz kuhinje u ponoć",
+    "ready": [["Hrsk", "Pssst", "Mijau, ali dubok"], ["Hladnjak", "Moja dijeta", "Drugi hrsk"]]
+  },
+  {
+    "id": "hr-s083",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri znaka da više nisi u cvijetu mladosti",
+    "ready": [
+      ["Uzdišeš kad sjedneš", "Lijep ručnik!", "Koljena govore"],
+      ["„Oho, akcija!“", "Voliš juhu", "Budiš se prije budilice"]
+    ]
+  },
+  {
+    "id": "hr-s084",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje izvanzemaljac nosi doma",
+    "ready": [["Prometni čunj", "Sarma", "Stipu"], ["Krava", "Još jedna krava", "Kolica iz dućana"]]
+  },
+  {
+    "id": "hr-s085",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri loša poklona bogatog ujaka",
+    "ready": [["Njegov portret", "Dug", "Bratić"], ["Savjet", "Daleko jezero", "Pola jahte"]]
+  },
+  {
+    "id": "hr-s086",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje jež ne može",
+    "ready": [["Grljenje", "Baloni", "Kauč"], ["Vuneni džemper", "Borba jastucima", "Zviždanje"]]
+  },
+  {
+    "id": "hr-s087",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri pravila gusarske škole",
+    "ready": [["Bez zadaće", "Ponesi dasku", "Papige vani"], ["Kaži arrr", "Ukradi kredu", "Jedno oko na ploču"]]
+  },
+  {
+    "id": "hr-s088",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje ne želiš vidjeti u bazenu",
+    "ready": [["Peraju", "Paru", "Ujaka, opet"], ["Juhu", "Izvučen čep", "Hotelskog kuhara"]]
+  },
+  {
+    "id": "hr-s089",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri sna vozača autobusa",
+    "ready": [["Prazna cesta", "Točan novac", "Vrata koja grizu"], ["More", "Vlak", "Bez tebe"]]
+  },
+  {
+    "id": "hr-s090",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje zubar radi iz zabave",
+    "ready": [["Buši", "Pjevuši", "Pita, s rukama u ustima"], ["Prodaje karamele", "Broji do 32", "Zuji"]]
+  },
+  {
+    "id": "hr-s091",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje kažeš kad se padobran ne otvori",
+    "ready": [["Hm", "Gdje je račun?", "Lijep pogled"], ["Mama", "Ptica?", "Pećnica je uključena"]]
+  },
+  {
+    "id": "hr-s092",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri riblje rečenice o vremenu",
+    "ready": [["Mokro", "Opet mokro", "Mreže prema večeri"], ["Vlažno", "Što je nebo?", "Pojma nemam"]]
+  },
+  {
+    "id": "hr-s093",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje treba zabraniti prije doručka",
+    "ready": [["Razgovor", "Vijesti", "Radost"], ["Trčanje", "Pjevanje", "Hlače"]]
+  },
+  {
+    "id": "hr-s094",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri riječi koje mačka koristi za tebe",
+    "ready": [["Osoblje", "Toplo", "Glasno"], ["Moje", "Sporo", "Ručak, jednom"]]
+  },
+  {
+    "id": "hr-s095",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri načina da ušutkaš taksista",
+    "ready": [["Hrči", "Pjevaj", "Znaj put"], ["Plači", "Recitiraj", "Iskoči"]]
+  },
+  {
+    "id": "hr-s096",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari u životopisu jednog nindže",
+    "ready": [["Ovo se nije dogodilo", "Dim", "Iza tebe"], ["Tiho", "Jako tiho", "(prazno)"]]
+  },
+  {
+    "id": "hr-s097",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari iz džepa strašila",
+    "ready": [["Slama", "Vrana", "Otkaz"], ["Još slame", "Stanarina od miša", "Pismo stupu"]]
+  },
+  {
+    "id": "hr-s098",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri načina da izgubiš na natjecanju u kuhanju",
+    "ready": [["Sirovo", "Vatra", "Polizati suca"], ["Naruči dostavu", "Plači u juhu", "Posluži cipelu"]]
+  },
+  {
+    "id": "hr-s099",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri želje konja kod frizera",
+    "ready": [["Samo rep", "Bez mašnice", "I kopita"], ["Volumen", "Lijeva strana je bolja", "Njih!"]]
+  },
+  {
+    "id": "hr-s100",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje radiš kad nestane struje",
+    "ready": [
+      ["Padneš", "Kriviš tatu", "Pojedeš sav sladoled"],
+      ["Sjediš", "Tražiš svijeću svijećom", "Upoznaš obitelj"]
+    ]
+  },
+  {
+    "id": "hr-s101",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri omiljena jela komarca",
+    "ready": [["Gležanj", "Turist", "Uho u tri ujutro"], ["Samo Darko", "Opet Darko", "Darkov brat"]]
+  },
+  {
+    "id": "hr-s102",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri naslova za dnevnik WC školjke",
+    "ready": [["Sve sam vidjela", "Opet Dolje", "Povuci"], ["Zašto Ja?", "Sjedi i šuti", "Poplava"]]
+  },
+  {
+    "id": "hr-s103",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri isprike kad izgubiš u igri",
+    "ready": [
+      ["Namješteno", "To je bio poklon", "To je za djecu"],
+      ["Mobitel je stao", "Još jednom!", "Mrzim galebove"]
+    ]
+  },
+  {
+    "id": "hr-s104",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stanice najgoreg obilaska grada",
+    "ready": [["Parkiralište", "Veće parkiralište", "Suvenirnica"], ["Kontejneri", "Bivša", "Opet kontejneri"]]
+  },
+  {
+    "id": "hr-s105",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri pitanja trola ispod mosta",
+    "ready": [["Imaš sitno?", "Imaš kozu?", "Mogu i ja gore?"], ["Tko to lupa?", "Ima li pošte?", "Koje je stoljeće?"]]
+  },
+  {
+    "id": "hr-s106",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri loše riječi u ugovoru",
+    "ready": [["Bubreg", "Zauvijek", "Ups"], ["Prvorođenac", "Bos", "Možda"]]
+  },
+  {
+    "id": "hr-s107",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje ljenivac radi u žurbi",
+    "ready": [["Trepne", "Trepne natrag", "Odmori se"], ["Planira", "Odspava plan", "Idući tjedan"]]
+  },
+  {
+    "id": "hr-s108",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari u moru koje ne bi trebale biti tamo",
+    "ready": [["Vilica", "Autobusna stanica", "Ante"], ["Kauč", "Ključ od sobe", "Trajekt, ispod"]]
+  },
+  {
+    "id": "hr-s109",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri zvuka auta koji umire",
+    "ready": [["Tik", "Tak", "Tramvaj"], ["Kašalj", "Zbogom", "Tišina na uzbrdici"]]
+  },
+  {
+    "id": "hr-s110",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri zahvale susjedu za glasnu glazbu",
+    "ready": [["Gajde", "Slana torta", "Sinu bubanj"], ["Pljesak u šest", "Kosilica u pet", "Dođem u pidžami"]]
+  },
+  {
+    "id": "hr-s111",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari iz čarobnjakove brade",
+    "ready": [["Juha", "Ključevi", "Manji čarobnjak"], ["Sova", "Tost", "Prošla zima"]]
+  },
+  {
+    "id": "hr-s112",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri pravila lijene teretane",
+    "ready": [["Bez znoja", "Lift do utega", "Kolač u deset"], ["Sjedi", "Ostani", "Bravo"]]
+  },
+  {
+    "id": "hr-s113",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje kraljica radi kad nitko ne gleda",
+    "ready": [["Papuče", "Grah iz konzerve", "Kruna na psu"], ["Podrigne", "Niz ogradu", "Nešto plati"]]
+  },
+  {
+    "id": "hr-s114",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri zvuka iz klavira",
+    "ready": [["Plink", "Upomoć", "Miš u C-duru"], ["Mačka", "Ključevi", "Prašina u molu"]]
+  },
+  {
+    "id": "hr-s115",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri razloga za kašnjenje aviona",
+    "ready": [["Pilot je izgubljen", "Sramežljiv je", "Čaj"], ["Vjetar je kriv", "Krilo viška", "Čekamo kuma"]]
+  },
+  {
+    "id": "hr-s116",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari u lošem paketu za preživljavanje",
+    "ready": [["Žlica", "Veća žlica", "Jelovnik"], ["Parfem", "Klizaljke", "Knjiga „Utapanje“"]]
+  },
+  {
+    "id": "hr-s117",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri rečenice za pobjedu u svakoj svađi",
+    "ready": [["Ne", "Glasnije ne", "Imam kolač"], ["Otvoren ti je šlic", "Odvjetnik mi je guska", "Zato"]]
+  },
+  {
+    "id": "hr-s118",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri riječi na poštenom parfemu",
+    "ready": [["Znoj", "Limun", "Panika"], ["Autobus", "Trud", "Utorak"]]
+  },
+  {
+    "id": "hr-s119",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje puž radi na odmoru",
+    "ready": [["Ostaje doma", "Doma je s njim", "Kliže"], ["Uvijek je prijavljen", "Ručak u krevet", "Trag"]]
+  },
+  {
+    "id": "hr-s120",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri zvuka na svatovima dvoje pantomimičara",
+    "ready": [["(ništa)", "Kih!", "Buu!"], ["Kiša", "Zbunjeni svećenik", "Pravi zid"]]
+  },
+  {
+    "id": "hr-s121",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari u vampirovoj kutiji za užinu",
+    "ready": [["Cikla", "Mali vrat", "Mamina poruka"], ["Kečap", "Preplašena rajčica", "Bez češnjaka"]]
+  },
+  {
+    "id": "hr-s122",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri pritužbe na raj",
+    "ready": [["Harfe", "Stepenice", "Ujak je ovdje"], ["Prebijelo", "Nema čipsa", "Nedjeljom zatvoreno"]]
+  },
+  {
+    "id": "hr-s123",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri moći jeftinog superjunaka",
+    "ready": [["Leti nisko", "Diže kruh", "Kasni"], ["Vidi kroz staklo", "Zaustavi bus, na stanici", "Lebdi na stolcu"]]
+  },
+  {
+    "id": "hr-s124",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri načina da zadiviš galeba",
+    "ready": [["Ispusti pomfrit", "Ispusti još", "Ispusti sve"], ["Vrišti natrag", "Ukradi njemu", "Bez šešira"]]
+  },
+  {
+    "id": "hr-s125",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri zadnje riječi sobne biljke",
+    "ready": [["Vode", "Ne kavu", "Recite paprati"], ["Napokon", "Previše!", "Pjevao mi je"]]
+  },
+  {
+    "id": "hr-s126",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari iza hladnjaka",
+    "ready": [["1998.", "Magnet", "Oči"], ["Grašak", "Njegova obitelj", "Vrata"]]
+  },
+  {
+    "id": "hr-s127",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje se čuju na svakom ljetovanju",
+    "ready": [["Tko ima ključ?", "Još pet minuta", "Izgorio je"], ["Voda je topla", "Nije", "Gdje je mama?"]]
+  },
+  {
+    "id": "hr-s128",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri vrste ljudi na plaži",
+    "ready": [["Lubenica", "Zvučnik", "Lopta u glavu"], ["Rak", "Čuvar ručnika", "Nestali tata"]]
+  },
+  {
+    "id": "hr-s129",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje bura odnese prvu minutu",
+    "ready": [["Čarape", "Suncobran", "Dostojanstvo"], ["Rublje", "Perika", "Susjed"]]
+  },
+  {
+    "id": "hr-s130",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri rečenice koje kapetan trajekta ne smije reći",
+    "ready": [["Ups", "Tko vozi?", "Je li ovo Vis?"], ["Gdje je čep?", "Plivate li?", "Krivi otok"]]
+  },
+  {
+    "id": "hr-s131",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri faze čekanja trajekta",
+    "ready": [["Strpljenje", "Sladoled", "Vikanje"], ["Red", "Sunce", "Prestigli su nas"]]
+  },
+  {
+    "id": "hr-s132",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri jela koja bi galeb stavio na jelovnik",
+    "ready": [["Tvoj sendvič", "Tuđi pomfrit", "Mobitel"], ["Vrećica", "Riba na krađu", "Tvoj sladoled"]]
+  },
+  {
+    "id": "hr-s133",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri razloga zašto sarma mora biti u velikom loncu",
+    "ready": [["Manji ne postoji", "Dolazi teta", "Zbog četvrtka"], ["Baka", "Opet baka", "I njezina sestra"]]
+  },
+  {
+    "id": "hr-s134",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje su uvijek u kutiji od keksa",
+    "ready": [["Igla", "Konac", "Izdaja"], ["Gumbi", "Još gumba", "Nikad keksi"]]
+  },
+  {
+    "id": "hr-s135",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje kaže tata za volanom",
+    "ready": [["Znam put", "Ne treba mi karta", "Tko je ovo gradio?"], ["Još malo", "Nema stajanja", "Budale"]]
+  },
+  {
+    "id": "hr-s136",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri mamine rečenice o zimi",
+    "ready": [["Kapu!", "Jedi!", "Prehladit ćeš bubrege"], ["Potkošulja!", "Zatvori prozor", "Bosi? Bosi?"]]
+  },
+  {
+    "id": "hr-s137",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje susjed buši nedjeljom",
+    "ready": [["Zid", "Moje živce", "Isti zid"], ["Rupu do rupe", "Do nafte", "Vikend"]]
+  },
+  {
+    "id": "hr-s138",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri načina za izlaz iz parkirališta u centru",
+    "ready": [["Prodaj auto", "Živi tamo", "Plači rampi"], ["Helikopter", "Kredit", "Tunel"]]
+  },
+  {
+    "id": "hr-s139",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje policajac čuje svaki dan",
+    "ready": [["Samo jedno pivo", "Ali svi voze tako", "Znam načelnika"], ["Žurim", "Žena rađa", "Koje ograničenje?"]]
+  },
+  {
+    "id": "hr-s140",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri znaka da si u selu",
+    "ready": [["Svi mašu", "Svi znaju", "Pijetao u četiri"], ["Traktor ispred", "Čiji si ti?", "Rakija u osam"]]
+  },
+  {
+    "id": "hr-s141",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri znaka da si u gradu",
+    "ready": [["Nitko ne maše", "Nema parkinga", "Golub gleda"], ["Tramvaj cvili", "Kava na nogama", "Svi žure"]]
+  },
+  {
+    "id": "hr-s142",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri najčešće laži na kavi",
+    "ready": [["Ja častim", "Samo na brzinu", "Idem sad"], ["Nije problem", "Super ti stoji", "Još jedna i gotovo"]]
+  },
+  {
+    "id": "hr-s143",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari za koje je kriv propuh",
+    "ready": [["Vrat", "Leđa", "Inflacija"], ["Zubi", "Otkaz", "Izgubljen finale"]]
+  },
+  {
+    "id": "hr-s144",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri rečenice s kućnog savjeta",
+    "ready": [["Tko je to potpisao?", "Lift", "Nisam ja"], ["Krov", "Pričuva", "Dolje kod vas smrdi"]]
+  },
+  {
+    "id": "hr-s145",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje turist krivo izgovori",
+    "ready": [["Krk", "Hvala", "Crikvenica"], ["Vrlika", "Čevapčići", "Dobar dan"]]
+  },
+  {
+    "id": "hr-s146",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje kažeš kad dođe račun",
+    "ready": [["Ja ću", "Ne, ja ću", "Dobro, ti"], ["Zahod", "Gdje mi je novčanik?", "Joj, sitno"]]
+  },
+  {
+    "id": "hr-s147",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari u džepu svake zimske jakne",
+    "ready": [["Maramica", "Kesten", "Pet kuna"], ["Rukavica, jedna", "Karta za kino", "Kamenčić"]]
+  },
+  {
+    "id": "hr-s148",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri dokaza da je ovo pravi roštilj",
+    "ready": [["Dim u očima", "Pet savjetnika", "Izgorjelo"], ["Luk", "Još luka", "Tko je donio salatu?"]]
+  },
+  {
+    "id": "hr-s149",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri rečenice koje gosti kažu na vratima",
+    "ready": [["Idemo mi", "Stvarno idemo", "Još samo ovo"], ["Ma nismo gladni", "Izuti se?", "Donijeli smo kavu"]]
+  },
+  {
+    "id": "hr-s150",
+    "kind": "three",
+    "lang": "hr",
+    "text": "Tri stvari koje svjetioničar kaže brodu",
+    "ready": [["Lijevo!", "Drugo lijevo!", "Dobro došli na kopno"], ["Zdravo", "Zbogom", "Joj, to boli"]]
+  }
+]

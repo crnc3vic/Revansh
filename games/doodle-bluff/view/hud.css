@@ -1,0 +1,331 @@
+.ml-hud {
+  position: absolute;
+  inset: 0;
+  color: #f7e9cb;
+}
+
+.ml-round {
+  position: absolute;
+  left: 884px;
+  top: 58px;
+  font-size: 34px;
+  font-weight: 700;
+  color: #f2b45c;
+}
+
+.ml-head {
+  position: absolute;
+  left: 884px;
+  top: 100px;
+  max-width: 740px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 46px;
+  font-weight: 640;
+  white-space: nowrap;
+}
+
+.ml-head b {
+  font-weight: 860;
+}
+
+.ml-head svg {
+  width: 54px;
+  height: 54px;
+}
+
+.ml-clock {
+  position: absolute;
+  right: 96px;
+  top: 46px;
+  font-size: 120px;
+  font-weight: 860;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.ml-clock.late {
+  color: #ffb13b;
+}
+
+.ml-task {
+  position: absolute;
+  left: 884px;
+  top: 166px;
+  font-size: 38px;
+  font-weight: 600;
+}
+
+/* While people draw and write, the right side has one message, so it may be large. */
+[data-phase="pick"] .ml-head,
+[data-phase="draw"] .ml-head {
+  top: 250px;
+  font-size: 68px;
+  max-width: 940px;
+  flex-wrap: wrap;
+}
+
+[data-phase="pick"] .ml-head svg,
+[data-phase="draw"] .ml-head svg {
+  width: 84px;
+  height: 84px;
+}
+
+[data-phase="draw"] .ml-task {
+  top: 440px;
+  max-width: 940px;
+  box-sizing: border-box;
+  padding: 26px 40px 30px;
+  background: #efe2c4;
+  color: #2a1610;
+  font-size: 50px;
+  font-weight: 800;
+  text-wrap: balance;
+  line-height: 1.12;
+  clip-path: polygon(1% 6%, 34% 0, 99% 4%, 100% 90%, 62% 100%, 0 95%);
+}
+
+[data-phase="draw"] .ml-clock {
+  font-size: 170px;
+}
+
+[data-phase="over"] .ml-round,
+[data-phase="over"] .ml-head,
+[data-phase="over"] .ml-task {
+  opacity: 0;
+}
+
+.ml-sticks {
+  position: absolute;
+  left: 844px;
+  top: 74px;
+  display: grid;
+  gap: 14px;
+  opacity: 0;
+}
+
+.ml-sticks.show {
+  opacity: 1;
+}
+
+.ml-sticks i {
+  width: 20px;
+  height: 86px;
+  background: linear-gradient(90deg, #15100e, #6d5f58 45%, #1c1512);
+  border: 2px solid #c9a06a;
+  border-radius: 8px 8px 11px 11px;
+  transition:
+    opacity 0.3s,
+    transform 0.3s;
+}
+
+.ml-sticks i.used {
+  opacity: 0.16;
+  transform: scale(0.6);
+}
+
+.ml-slabs {
+  position: absolute;
+  left: 884px;
+  top: 226px;
+  width: 940px;
+  display: grid;
+  gap: 12px;
+}
+
+.ml-slabs.many {
+  grid-template-columns: 1fr 1fr;
+}
+
+.ml-slab {
+  position: relative;
+  box-sizing: border-box;
+  height: 94px;
+  padding: 0 26px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  background: linear-gradient(#f6ebd0, #e2cfa6);
+  color: #2a1610;
+  animation: ml-hang 0.4s cubic-bezier(0.2, 1.4, 0.4, 1) backwards;
+  transition:
+    opacity 0.35s,
+    transform 0.35s;
+}
+
+.ml-slab.s0 {
+  clip-path: polygon(0.6% 8%, 40% 0, 99% 5%, 100% 93%, 55% 100%, 0 96%);
+}
+
+.ml-slab.s1 {
+  clip-path: polygon(0 3%, 70% 7%, 100% 0, 99.2% 100%, 30% 95%, 0.5% 100%);
+}
+
+.ml-slab.s2 {
+  clip-path: polygon(0.7% 0, 52% 5%, 99.4% 2%, 100% 95%, 74% 100%, 0 93%);
+}
+
+.ml-slab.s3 {
+  clip-path: polygon(0 7%, 24% 0, 100% 6%, 99.4% 97%, 46% 94%, 0.8% 100%);
+}
+
+@keyframes ml-hang {
+  from {
+    opacity: 0;
+    transform: translateY(-26px);
+  }
+}
+
+.ml-words {
+  font-size: 40px;
+  font-weight: 800;
+  line-height: 1.04;
+  overflow-wrap: anywhere;
+}
+
+.ml-foot {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.ml-by,
+.ml-fans {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ml-by {
+  font-size: 28px;
+  font-weight: 760;
+  white-space: nowrap;
+}
+
+.ml-by svg {
+  width: 32px;
+  height: 32px;
+}
+
+.ml-fans svg {
+  width: 38px;
+  height: 38px;
+}
+
+.many .ml-slab {
+  height: 118px;
+  padding: 4px 20px;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+  gap: 4px;
+}
+
+.many .ml-words {
+  font-size: 32px;
+}
+
+.many .ml-foot {
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.many .ml-foot:not(:has(svg, .ml-by:not(:empty))) {
+  display: none;
+}
+
+.many .ml-by svg,
+.many .ml-fans svg {
+  width: 30px;
+  height: 30px;
+}
+
+.ml-slab.fell {
+  background: linear-gradient(#c9ab84, #b3946c);
+  transform: translateY(5px) rotate(-0.8deg);
+}
+
+.ml-slab.fell .ml-words {
+  text-decoration: line-through;
+  text-decoration-thickness: 5px;
+  text-decoration-color: #7d2413;
+}
+
+.ml-slab.unseen {
+  background: linear-gradient(#b5a07e, #a18c6b);
+}
+
+.ml-slab.true {
+  background: linear-gradient(#ffd878, #f2a93a);
+  transform: scale(1.025);
+}
+
+.ml-plate {
+  position: absolute;
+  top: 962px;
+  height: 64px;
+  box-sizing: border-box;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 0 12px;
+  background: #1c100b;
+  border-top: 8px solid var(--c);
+  transition: opacity 0.3s;
+}
+
+.ml-plate span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 28px;
+  font-weight: 680;
+}
+
+.ml-plate strong {
+  font-size: 40px;
+  font-weight: 860;
+  font-variant-numeric: tabular-nums;
+}
+
+.ml-plate.done {
+  background: #efe2c4;
+  color: #2a1610;
+}
+
+.ml-plate.leads strong {
+  padding: 0 10px;
+  background: #ffb93f;
+  color: #2a1610;
+}
+
+.ml-plate.out {
+  opacity: 0.4;
+}
+
+.ml-gain {
+  position: absolute;
+  top: 716px;
+  transform: translate(-50%, 24px);
+  padding: 2px 18px 4px;
+  background: var(--c);
+  color: var(--ink);
+  font-size: 48px;
+  font-weight: 860;
+  opacity: 0;
+  transition:
+    opacity 0.2s,
+    transform 0.35s cubic-bezier(0.2, 1.6, 0.4, 1);
+}
+
+.ml-gain.show {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}

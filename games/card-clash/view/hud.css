@@ -1,0 +1,130 @@
+.cc-hud {
+  --cream: #fff3d8;
+  --night: #1b1626;
+  position: absolute;
+  inset: 0;
+  color: var(--cream);
+}
+
+.cc-sign {
+  position: absolute;
+  left: 50%;
+  top: 54px;
+  transform: translateX(-50%);
+  box-sizing: border-box;
+  max-width: 900px;
+  padding: 3px 34px 7px;
+  background: var(--night);
+  border-bottom: 6px solid #e9b44c;
+  font-size: 48px;
+  line-height: 1.1;
+  font-weight: 850;
+  font-stretch: 112%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cc-sign.alarm {
+  background: #b3202c;
+  border-color: var(--cream);
+}
+
+.cc-sign.glad {
+  background: #e9b44c;
+  border-color: var(--night);
+  color: var(--night);
+}
+
+.cc-clock {
+  position: absolute;
+  left: 1290px;
+  top: 54px;
+  min-width: 120px;
+  text-align: center;
+  background: #b3202c;
+  font-size: 96px;
+  line-height: 1.05;
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+  opacity: 0;
+}
+
+.cc-clock.show {
+  opacity: 1;
+}
+
+.cc-plate {
+  position: absolute;
+  box-sizing: border-box;
+  width: 404px;
+  height: 60px;
+  padding: 0 16px 0 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--night);
+  border-bottom: 7px solid var(--c);
+  font-size: 34px;
+  font-weight: 750;
+}
+
+.cc-plate svg {
+  width: 40px;
+  height: 40px;
+  flex: none;
+}
+
+.cc-name {
+  flex: 1;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.cc-plate strong {
+  font-size: 48px;
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+}
+
+.cc-plate em {
+  font-style: normal;
+  font-weight: 850;
+  color: #ffd06b;
+}
+
+.cc-plate.ahead strong {
+  color: #ffd06b;
+}
+
+.cc-plate.won {
+  background: #6b4a12;
+}
+
+.cc-plate.off {
+  opacity: 0.45;
+}
+
+.cc-count {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  text-align: center;
+  background: var(--cream);
+  color: var(--night);
+  border-radius: 50%;
+  box-shadow: 0 0 0 5px var(--night);
+  font-size: 46px;
+  line-height: 58px;
+  font-weight: 900;
+}
+
+.cc-count.few {
+  background: #e23a35;
+  color: var(--cream);
+}
+
+.cc-count.none {
+  visibility: hidden;
+}

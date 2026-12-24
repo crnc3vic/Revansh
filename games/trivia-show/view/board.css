@@ -1,0 +1,393 @@
+.bk {
+  position: absolute;
+  inset: 0;
+  color: #f6e9cd;
+}
+
+.bk ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* The numbers match BOARD in space.ts. */
+.bk-board {
+  position: absolute;
+  left: 132px;
+  top: 66px;
+  width: 1656px;
+  height: 464px;
+  padding: 20px 40px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: #0f332f;
+  border-radius: 10px;
+  box-shadow:
+    inset 0 0 0 4px #c99a48,
+    inset 0 0 90px #061a18;
+  text-align: center;
+}
+
+.bk-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  height: 50px;
+  font-size: 34px;
+  color: #c4d3c2;
+}
+
+.bk-top strong {
+  color: #ffd98a;
+  font-weight: 850;
+}
+
+.bk-prize strong {
+  margin-left: 34px;
+}
+
+.bk-ask {
+  flex: 1;
+  font-size: 40px;
+}
+
+.bk-question {
+  flex: 1;
+  display: grid;
+  place-items: center;
+  font-size: 68px;
+  line-height: 1.04;
+  font-weight: 800;
+  font-stretch: 104%;
+  text-wrap: balance;
+}
+
+.bk-question.long {
+  font-size: 60px;
+}
+
+.bk-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 14px;
+}
+
+.bk-options.hidden {
+  visibility: hidden;
+}
+
+.bk-options li {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  height: 88px;
+  padding: 0 24px 4px;
+  background: #f4e4bf;
+  color: #241a12;
+  border-bottom: 7px solid #b98f4c;
+  border-radius: 8px;
+  text-align: left;
+}
+
+.answer .bk-options li {
+  animation: bk-drop 0.28s backwards cubic-bezier(0.2, 1.4, 0.4, 1);
+}
+
+.bk-options li:nth-child(2) {
+  animation-delay: 0.05s;
+}
+
+.bk-options li:nth-child(3) {
+  animation-delay: 0.1s;
+}
+
+.bk-options li:nth-child(4) {
+  animation-delay: 0.15s;
+}
+
+.bk-option {
+  font-size: 42px;
+  font-weight: 780;
+  line-height: 1;
+}
+
+.bk-options li.wrong {
+  background: #28453f;
+  border-color: #1b322e;
+  color: #a5b8a9;
+}
+
+.bk-options li.right {
+  background: #ffcf5e;
+  border-color: #fff0c0;
+}
+
+.s2 .bk-options li.right {
+  animation: bk-flare 0.45s cubic-bezier(0.2, 1.6, 0.4, 1);
+}
+
+.bk-chips {
+  display: flex;
+  flex: none;
+}
+
+.bk-chips svg {
+  width: 54px;
+  height: 54px;
+}
+
+.s1 .bk-chips svg {
+  animation: bk-drop 0.3s backwards cubic-bezier(0.2, 1.5, 0.4, 1);
+}
+
+.bk-chips.tight svg {
+  width: 44px;
+  height: 44px;
+}
+
+.bk-chips.tight svg + svg {
+  margin-left: -9px;
+}
+
+.bk-small {
+  font-size: 42px;
+  color: #ffd98a;
+}
+
+.bk-sub {
+  margin-top: 22px;
+  font-size: 44px;
+}
+
+.bk-board h1 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px 56px;
+  margin-top: 12px;
+  font-size: 128px;
+  font-weight: 900;
+  animation: bk-rise 0.4s cubic-bezier(0.2, 1.4, 0.4, 1);
+}
+
+.bk-board h1 svg {
+  width: 0.8em;
+  height: 0.8em;
+  align-self: center;
+}
+
+.bk-who {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  font-size: 84px;
+}
+
+.bk-board h1.bk-winner {
+  gap: 36px;
+  font-size: 170px;
+}
+
+.bk-line {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin: 14px 0 34px;
+  font-size: 68px;
+  white-space: pre;
+}
+
+.bk-line svg {
+  width: 72px;
+}
+
+.bk-topics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.bk-topics li {
+  display: grid;
+  place-items: center;
+  height: 170px;
+  padding: 0 24px 6px;
+  background: #f4e4bf;
+  color: #241a12;
+  border-bottom: 8px solid #b98f4c;
+  border-radius: 8px;
+  font-size: 46px;
+  font-weight: 820;
+  line-height: 1.05;
+}
+
+.bk-topics li.on {
+  background: #ffcf5e;
+}
+
+.bk-topics li.off {
+  opacity: 0.3;
+}
+
+.bk-clock {
+  position: absolute;
+  left: 960px;
+  top: 520px;
+  width: 132px;
+  margin-left: -66px;
+  text-align: center;
+  font-size: 96px;
+  font-weight: 900;
+  line-height: 0.96;
+  background: #b3261b;
+  border-radius: 10px;
+  font-variant-numeric: tabular-nums;
+}
+
+.bk-plate {
+  position: absolute;
+  top: 846px;
+  width: var(--w);
+  margin-left: calc(var(--w) / -2);
+  padding: 8px 8px 6px;
+  background: #1c120d;
+  border: 4px solid #8f5a26;
+  border-top: 10px solid var(--c);
+  border-radius: 8px;
+  text-align: center;
+}
+
+.bk-plate.first {
+  background: #ffcf5e;
+  border-color: #fff0c0;
+  border-top-color: var(--c);
+  color: #241a12;
+}
+
+.bk-name {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  height: 42px;
+  font-size: 32px;
+  white-space: nowrap;
+}
+
+.bk-name span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.bk-name svg {
+  flex: none;
+  width: 36px;
+}
+
+.many .bk-name {
+  font-size: 28px;
+}
+
+.many .bk-name svg {
+  width: 30px;
+}
+
+.bk-score {
+  display: block;
+  font-size: 98px;
+  font-weight: 880;
+  line-height: 0.98;
+  font-variant-numeric: tabular-nums;
+}
+
+.many .bk-score {
+  font-size: 66px;
+  line-height: 1.2;
+}
+
+.bk-note {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 18px);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 46px;
+  padding: 0 14px;
+  transform: translateX(-50%);
+  background: #1c120d;
+  color: #f6e9cd;
+  border-radius: 6px;
+  font-size: 30px;
+  white-space: nowrap;
+  opacity: 0;
+}
+
+.bk-note.in,
+.bk-note.call {
+  opacity: 1;
+  animation: bk-rise 0.25s cubic-bezier(0.2, 1.5, 0.4, 1);
+}
+
+.bk-note.in {
+  background: #f4e4bf;
+  color: #241a12;
+}
+
+.bk-note svg {
+  width: 36px;
+}
+
+.bk-note.good {
+  background: #ffcf5e;
+  color: #241a12;
+}
+
+.bk-gain {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 196px);
+  padding: 0 16px;
+  transform: translateX(-50%);
+  border-radius: 6px;
+  font-size: 66px;
+  font-weight: 900;
+  line-height: 1.12;
+  opacity: 0;
+}
+
+.bk-gain.up,
+.bk-gain.down {
+  opacity: 1;
+  background: #1c120d;
+  color: #ffd98a;
+  animation: bk-rise 0.35s cubic-bezier(0.2, 1.6, 0.4, 1);
+}
+
+.bk-gain.down {
+  color: #ff9b86;
+}
+
+@keyframes bk-drop {
+  from {
+    opacity: 0;
+    transform: translateY(-26px);
+  }
+}
+
+@keyframes bk-rise {
+  from {
+    opacity: 0;
+    translate: 0 40px;
+  }
+}
+
+@keyframes bk-flare {
+  from {
+    transform: scale(0.9);
+  }
+}

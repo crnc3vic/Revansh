@@ -1,0 +1,60 @@
+export const en = {
+  title: "Bad Sketch",
+  tagline: "Two artists, one secret, and a room full of critics.",
+  how: {
+    goal: "Guess the word quickly. Drawing? Make sure that others guess it from you.",
+    play: "Two players draw the same word on their phones. The others type what they see.",
+    tip: "Guess as often as you like. But no letters in the drawings!",
+  },
+  awards: {
+    sharpestEye: "Sharpest eye",
+    crowdFavourite: "Crowd favourite",
+    boldestGuesser: "Boldest guesser",
+    fineArtExpert: "Fine art expert",
+    fastestThinker: "Fastest thinker",
+    misunderstoodGenius: "Misunderstood genius",
+  },
+
+  // Phone
+  watching: "Watching",
+  eyesUp: "Eyes on the TV",
+  typeWhatYouSee: "Type what you see. Early guesses pay more.",
+  drawNext: "You draw next",
+  yourPage: { 0: "Yours is the left page. Tell nobody!", 1: "Yours is the right page. Tell nobody!" },
+  drawThis: {
+    0: "Draw on the left page:",
+    1: "Draw on the right page:",
+  },
+  whatIsIt: "What is it?",
+  yourGuess: "Your guess",
+  pensDown: "Pens down!",
+  timeIsUp: "Time is up!",
+  whichPage: "Yes! Which page gave it away?",
+  pages: { 0: "Left page", 1: "Right page" },
+  gotIt: "Got it!",
+  straightFace: "Keep a straight face. The others are still guessing.",
+  gained: (n: number) => (n === 1 ? "+1 point" : `+${n} points`),
+  itWas: (word: string) => `It was: ${word}`,
+  nextIsYours: "Next one is yours.",
+  whatAnEvening: "What an evening.",
+
+  // TV
+  draw: "Draw!",
+  lastCall: "Last call!",
+  first: "First!",
+  second: "Second!",
+  tieBreak: "Tie-break",
+  finalDouble: "Final round ×2",
+  roundOf: (n: number, of: number) => `Round ${n} of ${of}`,
+  and: "and",
+  decider: "Sketch-off!",
+  finalRound: "Final round",
+  round: (n: number) => `Round ${n}`,
+  tied: "They tied. The page with more votes wins it all.",
+  double: "Same secret, two pages. All points count double!",
+  whose: "Same secret, two pages. Whose is whose?",
+  nobody: "Nobody was convinced",
+  votes: (n: number) => (n === 1 ? "1 vote" : `${n} votes`),
+};
+
+export type Text = typeof en;

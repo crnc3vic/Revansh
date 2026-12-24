@@ -1,0 +1,44 @@
+@import "@fontsource-variable/archivo/standard.css";
+
+:root {
+  --ground: #2a0f3a;
+  --ground-2: #38174b;
+  --ground-3: #522a6b;
+  --paper: #fff1de;
+  --paper-2: #ecd8c0;
+  --ink: #1d0a29;
+  --signal: #ff6b3d;
+  --quiet: #ccb3dc;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+  background: var(--ground);
+  color: var(--paper);
+  font-family: "Archivo Variable", system-ui, sans-serif;
+  font-weight: 560;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+  border: 0;
+  background: none;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 860;
+  font-stretch: 118%;
+  line-height: 0.98;
+  letter-spacing: -0.015em;
+}

@@ -1,0 +1,272 @@
+.sf-hud {
+  position: absolute;
+  inset: 0;
+  color: #fff3da;
+}
+
+.sf-seats {
+  position: absolute;
+  left: 96px;
+  top: 54px;
+  display: flex;
+  gap: 10px;
+}
+
+.sf-seat {
+  height: 118px;
+  width: 158px;
+  padding: 6px 10px 0;
+  background: #17343b;
+  border-top: 8px solid var(--c);
+  border-radius: 14px;
+}
+
+.sf-top {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  height: 56px;
+  font-size: 54px;
+  font-weight: 880;
+  font-variant-numeric: tabular-nums;
+}
+
+.sf-top svg {
+  width: 44px;
+  height: 44px;
+}
+
+.sf-powers {
+  display: flex;
+  justify-content: center;
+  gap: 3px;
+  height: 36px;
+  margin-top: 3px;
+}
+
+.sf-powers svg {
+  width: 33px;
+  height: 33px;
+  padding: 5px;
+  background: var(--plate);
+  border-radius: 9px;
+}
+
+.sf-seat.out {
+  opacity: 0.42;
+}
+
+.sf-seat.leads {
+  background: #fff3da;
+  color: #17343b;
+}
+
+.sf-seat.bump,
+.sf-head strong.bump {
+  animation: sf-bump 0.35s cubic-bezier(0.2, 1.6, 0.4, 1);
+}
+
+@keyframes sf-bump {
+  30% {
+    transform: scale(1.2);
+  }
+}
+
+.sf-team {
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: #17343b;
+  border-bottom: 10px solid var(--t);
+  border-radius: 16px;
+}
+
+.sf-head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 170px;
+}
+
+.sf-head small {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.05;
+  text-align: center;
+}
+
+.sf-head strong {
+  font-size: 58px;
+  font-weight: 880;
+  line-height: 1;
+}
+
+.sf-members {
+  display: flex;
+  gap: 4px;
+}
+
+.sf-team .sf-seat {
+  width: 126px;
+  height: 108px;
+  padding: 4px 2px 0;
+  background: #21454d;
+}
+
+.sf-team .sf-powers {
+  gap: 1px;
+}
+
+.sf-team .sf-powers svg {
+  width: 29px;
+  height: 29px;
+  padding: 4px;
+}
+
+.sf-clock {
+  position: absolute;
+  right: 96px;
+  top: 54px;
+  min-width: 130px;
+  max-width: 260px;
+  padding: 12px 22px;
+  background: #17343b;
+  border-radius: 14px;
+  text-align: center;
+  font-size: 40px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.sf-clock.late {
+  background: #c23d22;
+  font-size: 84px;
+  line-height: 1;
+}
+
+.sf-call {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 176px;
+  text-align: center;
+  opacity: 0;
+}
+
+.sf-call b {
+  display: block;
+  font-size: 124px;
+  font-weight: 900;
+  font-stretch: 120%;
+  line-height: 1.05;
+  -webkit-text-stroke: 22px #17343b;
+  paint-order: stroke fill;
+}
+
+.sf-call b.long {
+  font-size: 104px;
+}
+
+.sf-call span {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 8px 30px;
+  background: #17343b;
+  border-radius: 14px;
+  font-size: 44px;
+  font-weight: 700;
+}
+
+.sf-call span:empty {
+  display: none;
+}
+
+.sf-call.show {
+  opacity: 1;
+  animation: sf-call 0.3s cubic-bezier(0.2, 1.5, 0.4, 1);
+}
+
+@keyframes sf-call {
+  from {
+    transform: scale(0.5);
+  }
+}
+
+.sf-pop {
+  position: absolute;
+  left: 0;
+  top: 0;
+  padding: 0 16px;
+  background: var(--c);
+  color: var(--ink);
+  border: 5px solid #17343b;
+  border-radius: 14px;
+  font-size: 40px;
+  font-weight: 880;
+  white-space: nowrap;
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+.sf-vote {
+  display: none;
+  position: absolute;
+  left: 50%;
+  top: 150px;
+  width: 1180px;
+  margin-left: -590px;
+  padding: 40px 56px 44px;
+  background: #17343b;
+  border-radius: 30px;
+}
+
+.voting .sf-vote {
+  display: block;
+}
+
+.voting .sf-seats,
+.voting .sf-clock {
+  display: none;
+}
+
+.sf-vote h2 {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  font-size: 66px;
+}
+
+.sf-vote em {
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+  color: #ffc229;
+}
+
+.sf-vote ul {
+  margin: 26px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sf-vote li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 92px;
+  margin-top: 12px;
+  padding: 0 28px;
+  background: #21454d;
+  border-radius: 18px;
+  font-size: 48px;
+  font-weight: 750;
+}
+
+.sf-vote li span {
+  flex: 1;
+}
+
+.sf-vote li svg {
+  width: 56px;
+}

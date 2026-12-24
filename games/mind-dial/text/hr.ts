@@ -1,0 +1,63 @@
+import { plural } from "@gamerr/kit";
+import type { Text } from "./en.ts";
+
+export const hr: Text = {
+  title: "Na istom valu",
+  tagline: "Jedno od vas zna mjesto. Ostali vrte radio.",
+  how: {
+    goal: "Dovedite kazaljku na tajno mjesto. Što bliže, to više bodova za ekipu.",
+    play: "Jedan igrač vidi mjesto i upisuje trag. Ekipa pomiče kazaljku.",
+    tip: "Dogovorite se, pa dodirni Potvrdi. Vrijedi kad potvrdi više od pola ekipe.",
+  },
+  awards: {
+    sender: "Najčišća postaja",
+    sense: "Čuje i prije nego što se kaže",
+    doubter: "Zdrava sumnja",
+    hand: "Ne pušta gumb",
+    chatter: "Stalno u eteru",
+    listener: "Vjerno uho",
+  },
+  options: { time: { name: "Vrijeme", values: { usual: "Obično", double: "Dvostruko" } } },
+  teams: { short: "Kratkovalci", long: "Dugovalci" },
+
+  youAre: (team) => `Tvoja ekipa: ${team}`,
+  youSend: "Prvi trag je tvoj.",
+  whatFits: "Što pripada na oznaku?",
+  anything: "Stvar, osoba ili mjesto",
+  refused: {
+    empty: "Bar nekoliko slova. Što pripada na oznaku?",
+    number: "Bez brojeva! Što pripada na oznaku?",
+    rude: "To ne, molim. Što pripada na oznaku?",
+  },
+  blind: (name) => `${name} vidi mjesto. Osjećaš li gdje je?`,
+  pokerFace: "Ni riječi, ni pogleda!",
+  prepare: "Gdje je to po tebi? Poslije se kladite.",
+  whereIs: "Zajedno pomaknite kazaljku",
+  lock: "Potvrdi",
+  locked: "Potvrđeno",
+  theyBet: (team) => `${team} se klade protiv vas`,
+  betSide: "Gdje je pravo mjesto?",
+  left: "Lijevo",
+  right: "Desno",
+  points: (n) =>
+    n === 0 ? "Samo šum" : plural("hr", n, { one: `${n} bod!`, few: `${n} boda!`, other: `${n} bodova!` }),
+  noBet: "Niste se složili",
+  goodBet: "Dobra oklada: 1 bod!",
+  badBet: "Oklada bez boda",
+  noClue: "Bez traga nema bodova",
+  lookAtTv: "Pogled na TV",
+  weWin: "Vaš val pobjeđuje!",
+  theyWin: "Drugi je val bio čišći",
+
+  begins: (team) => `Prvi u eteru: ${team}`,
+  goal: (n) => `Igra se do ${n}`,
+  searching: (name) => `${name} smišlja trag`,
+  turning: (team) => `${team}: gdje to pripada?`,
+  betting: (team) => `${team}: je li mjesto lijevo ili desno?`,
+  perfect: "Čisto kao suza!",
+  near: "Dobar prijem",
+  far: "Slab signal",
+  static: "Samo šum",
+  bonus: (team) => `${team} imaju dobru okladu: 1 bod`,
+  wins: (team) => `${team} pobjeđuju!`,
+};

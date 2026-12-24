@@ -1,0 +1,6918 @@
+[
+  {
+    "id": "en-p001",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to shout in a quiet library",
+    "ready": ["Bingo!", "I found the good part!"]
+  },
+  {
+    "id": "en-p002",
+    "kind": "one",
+    "lang": "en",
+    "text": "A terrible name for a dentist",
+    "ready": ["Dr. Oops", "Dr. Hans Shaky"]
+  },
+  {
+    "id": "en-p003",
+    "kind": "one",
+    "lang": "en",
+    "text": "What the cat really thinks when you come home",
+    "ready": ["You again", "The staff is late"]
+  },
+  {
+    "id": "en-p004",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to find in a rented car",
+    "ready": ["The last renter", "A map with one X on it"]
+  },
+  {
+    "id": "en-p005",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad slogan for a funeral home",
+    "ready": ["We will be the last to let you down", "Come as you are"]
+  },
+  {
+    "id": "en-p006",
+    "kind": "one",
+    "lang": "en",
+    "text": "The real reason why flamingos stand on one leg",
+    "ready": ["They lost a bet", "The other one is on holiday"]
+  },
+  {
+    "id": "en-p007",
+    "kind": "one",
+    "lang": "en",
+    "text": "What you should never say to a pilot",
+    "ready": ["My grandson plays this game", "Is that light always red?"]
+  },
+  {
+    "id": "en-p008",
+    "kind": "one",
+    "lang": "en",
+    "text": "A rejected flavour of ice cream",
+    "ready": ["Warm", "Dad's jacket"]
+  },
+  {
+    "id": "en-p009",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst superpower to have in an office",
+    "ready": ["Super hearing", "Printer whisperer"]
+  },
+  {
+    "id": "en-p010",
+    "kind": "one",
+    "lang": "en",
+    "text": "What the moon says to the sun when they meet",
+    "ready": ["You look tired", "Your shift, my friend"]
+  },
+  {
+    "id": "en-p011",
+    "kind": "one",
+    "lang": "en",
+    "text": "A disappointing thing to find in a treasure chest",
+    "ready": ["A smaller chest", "Coupons, expired"]
+  },
+  {
+    "id": "en-p012",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to hear from your hairdresser",
+    "ready": ["Oh. Oh no.", "Do you own a hat?"]
+  },
+  {
+    "id": "en-p013",
+    "kind": "one",
+    "lang": "en",
+    "text": "A new Olympic sport that nobody should win",
+    "ready": ["Synchronised sneezing", "400 metres of excuses"]
+  },
+  {
+    "id": "en-p014",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to say on a first date",
+    "ready": ["My mother is at the next table", "I brought a contract"]
+  },
+  {
+    "id": "en-p015",
+    "kind": "one",
+    "lang": "en",
+    "text": "What the last dinosaur said",
+    "ready": ["Finally, some quiet", "Has anyone seen the others?"]
+  },
+  {
+    "id": "en-p016",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to name a boat",
+    "ready": ["Titanic, but lucky", "Glug Glug"]
+  },
+  {
+    "id": "en-p017",
+    "kind": "one",
+    "lang": "en",
+    "text": "What aliens write in their review of Earth",
+    "ready": ["Nice view, rude staff", "One star. Literally"]
+  },
+  {
+    "id": "en-p018",
+    "kind": "one",
+    "lang": "en",
+    "text": "The secret ingredient in grandma's soup",
+    "ready": ["A different soup", "Threats"]
+  },
+  {
+    "id": "en-p019",
+    "kind": "one",
+    "lang": "en",
+    "text": "A sign that your house is haunted by a boring ghost",
+    "ready": ["It only moves the coasters", "It sorts the post"]
+  },
+  {
+    "id": "en-p020",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to use as a pillow",
+    "ready": ["A hedgehog with feelings", "Hot soup"]
+  },
+  {
+    "id": "en-p021",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a snail puts on its business card",
+    "ready": ["On my way since March", "Works from home"]
+  },
+  {
+    "id": "en-p022",
+    "kind": "one",
+    "lang": "en",
+    "text": "The first law you would make as ruler of a small island",
+    "ready": ["No Mondays", "Everyone waves back"]
+  },
+  {
+    "id": "en-p023",
+    "kind": "one",
+    "lang": "en",
+    "text": "Something you should not put in a blender",
+    "ready": ["The other blender", "Your resignation letter"]
+  },
+  {
+    "id": "en-p024",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to hear in a lift",
+    "ready": ["Watch this", "It has never done that before"]
+  },
+  {
+    "id": "en-p025",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad reason to call the fire brigade",
+    "ready": ["My soup is too hot", "I miss them"]
+  },
+  {
+    "id": "en-p026",
+    "kind": "one",
+    "lang": "en",
+    "text": "What your fridge says about you behind your back",
+    "ready": ["Stares, sighs, leaves", "Thinks the light is a friend"]
+  },
+  {
+    "id": "en-p027",
+    "kind": "one",
+    "lang": "en",
+    "text": "The title of the most boring film ever made",
+    "ready": ["Beige: The Beginning", "Waiting for the Kettle 2"]
+  },
+  {
+    "id": "en-p028",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst advice from a fortune cookie",
+    "ready": ["Eat the paper", "Text your ex. Now."]
+  },
+  {
+    "id": "en-p029",
+    "kind": "one",
+    "lang": "en",
+    "text": "What the pigeons are really planning",
+    "ready": ["A union", "They want the bench back"]
+  },
+  {
+    "id": "en-p030",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to say after a long silence",
+    "ready": ["So, anyway, I was cloned", "Who is hungry for fish?"]
+  },
+  {
+    "id": "en-p031",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst present for a hundredth birthday",
+    "ready": ["A five-year plan", "A trampoline"]
+  },
+  {
+    "id": "en-p032",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a sheep counts when it cannot sleep",
+    "ready": ["Its money", "People falling over"]
+  },
+  {
+    "id": "en-p033",
+    "kind": "one",
+    "lang": "en",
+    "text": "The least scary name for a pirate",
+    "ready": ["Captain Kevin", "Moisturised Mike"]
+  },
+  {
+    "id": "en-p034",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst place for a surprise party",
+    "ready": ["An operating theatre", "A lion enclosure, quietly"]
+  },
+  {
+    "id": "en-p035",
+    "kind": "one",
+    "lang": "en",
+    "text": "The real name of the monster under the bed",
+    "ready": ["Geoff", "It prefers \"roommate\""]
+  },
+  {
+    "id": "en-p036",
+    "kind": "one",
+    "lang": "en",
+    "text": "A terrible motto for an airline",
+    "ready": ["Most of us arrive", "Flap harder"]
+  },
+  {
+    "id": "en-p037",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a robot would complain about at lunch",
+    "ready": ["Too many chips, not enough chips", "The soup asked me to prove I am human"]
+  },
+  {
+    "id": "en-p038",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to say at a job interview",
+    "ready": ["Which of you is the weakest?", "I left my last job through a window"]
+  },
+  {
+    "id": "en-p039",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad place to keep your keys",
+    "ready": ["In a goose", "In the car, with the engine on"]
+  },
+  {
+    "id": "en-p040",
+    "kind": "one",
+    "lang": "en",
+    "text": "What the toaster dreams about",
+    "ready": ["One day, a baguette", "Freedom at level six"]
+  },
+  {
+    "id": "en-p041",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst song to play at a wedding",
+    "ready": ["A fire alarm, live", "Forty minutes of tuba"]
+  },
+  {
+    "id": "en-p042",
+    "kind": "one",
+    "lang": "en",
+    "text": "A good excuse for being three hours late",
+    "ready": ["I was early for tomorrow", "The stairs were closed"]
+  },
+  {
+    "id": "en-p043",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to say to a bear",
+    "ready": ["You look smaller on TV", "Are you going to finish that?"]
+  },
+  {
+    "id": "en-p044",
+    "kind": "one",
+    "lang": "en",
+    "text": "A useless thing to teach a parrot",
+    "ready": ["Your PIN", "The sound of your knees"]
+  },
+  {
+    "id": "en-p045",
+    "kind": "one",
+    "lang": "en",
+    "text": "What is really behind the door marked \"Staff only\"",
+    "ready": ["Better staff", "Another door, better lit"]
+  },
+  {
+    "id": "en-p046",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad name for a hotel",
+    "ready": ["The Damp", "Bed and Regret"]
+  },
+  {
+    "id": "en-p047",
+    "kind": "one",
+    "lang": "en",
+    "text": "What the statue in the park wants most",
+    "ready": ["A hat with spikes", "To sit down"]
+  },
+  {
+    "id": "en-p048",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to bring to a picnic",
+    "ready": ["A lawyer", "Bees, loose"]
+  },
+  {
+    "id": "en-p049",
+    "kind": "one",
+    "lang": "en",
+    "text": "A secret that your sofa knows",
+    "ready": ["Where all the crisps went", "You nap in shoes"]
+  },
+  {
+    "id": "en-p050",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst name for a racehorse",
+    "ready": ["Lunch", "Three Legs Larry"]
+  },
+  {
+    "id": "en-p051",
+    "kind": "one",
+    "lang": "en",
+    "text": "What nobody tells you about being a ghost",
+    "ready": ["The draught", "Walls taste of paint"]
+  },
+  {
+    "id": "en-p052",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to put on a pizza",
+    "ready": ["The box", "Another person's name"]
+  },
+  {
+    "id": "en-p053",
+    "kind": "one",
+    "lang": "en",
+    "text": "A terrible theme for a children's party",
+    "ready": ["Tax season", "The fall of Rome"]
+  },
+  {
+    "id": "en-p054",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a goldfish writes in its diary",
+    "ready": ["Dear diary, who are you?", "New castle! Again!"]
+  },
+  {
+    "id": "en-p055",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad way to end a wedding speech",
+    "ready": ["And that is why I should get the house", "Any questions?"]
+  },
+  {
+    "id": "en-p056",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to hear from a surgeon before you fall asleep",
+    "ready": ["First day for both of us!", "Where does this one go?"]
+  },
+  {
+    "id": "en-p057",
+    "kind": "one",
+    "lang": "en",
+    "text": "A new button that every remote control needs",
+    "ready": ["Skip my uncle", "Unsee"]
+  },
+  {
+    "id": "en-p058",
+    "kind": "one",
+    "lang": "en",
+    "text": "What the traffic light does after midnight",
+    "ready": ["Disco", "It judges bicycles"]
+  },
+  {
+    "id": "en-p059",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to sell from door to door",
+    "ready": ["Doors", "Wind"]
+  },
+  {
+    "id": "en-p060",
+    "kind": "one",
+    "lang": "en",
+    "text": "A strange thing to win at a village fair",
+    "ready": ["The village", "A slightly used vicar"]
+  },
+  {
+    "id": "en-p061",
+    "kind": "one",
+    "lang": "en",
+    "text": "What the queen bee says in the Monday meeting",
+    "ready": ["Busy? Really?", "Less buzz, more honey"]
+  },
+  {
+    "id": "en-p062",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst way to wake somebody up",
+    "ready": ["With a verdict", "Slowly, with soup"]
+  },
+  {
+    "id": "en-p063",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad name for a perfume",
+    "ready": ["Bus Stop, August", "Eau No"]
+  },
+  {
+    "id": "en-p064",
+    "kind": "one",
+    "lang": "en",
+    "text": "What your shoes talk about at night",
+    "ready": ["Who stepped in it", "The left one is always right"]
+  },
+  {
+    "id": "en-p065",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst rule in a swimming pool",
+    "ready": ["No getting wet", "The shark goes first"]
+  },
+  {
+    "id": "en-p066",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad tattoo to get on a Friday night",
+    "ready": ["The menu", "To be continued"]
+  },
+  {
+    "id": "en-p067",
+    "kind": "one",
+    "lang": "en",
+    "text": "What Santa does on the 26th of December",
+    "ready": ["Reads the complaints", "Screams into a stocking"]
+  },
+  {
+    "id": "en-p068",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to say to a queue of a hundred people",
+    "ready": ["I just have one quick question", "We only have one left"]
+  },
+  {
+    "id": "en-p069",
+    "kind": "one",
+    "lang": "en",
+    "text": "A new job for a retired vampire",
+    "ready": ["Night porter with benefits", "Dental model"]
+  },
+  {
+    "id": "en-p070",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to hear through a hotel wall",
+    "ready": ["Your own name", "Applause"]
+  },
+  {
+    "id": "en-p071",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to write on a birthday cake",
+    "ready": ["Paid in full", "We tried"]
+  },
+  {
+    "id": "en-p072",
+    "kind": "one",
+    "lang": "en",
+    "text": "What the last biscuit in the tin is thinking",
+    "ready": ["They are being polite. Fools.", "Tell my crumbs I love them"]
+  },
+  {
+    "id": "en-p073",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to lose at the beach",
+    "ready": ["The beach", "An argument with a crab"]
+  },
+  {
+    "id": "en-p074",
+    "kind": "one",
+    "lang": "en",
+    "text": "A better name for Monday",
+    "ready": ["Second Sunday", "Oh No Day"]
+  },
+  {
+    "id": "en-p075",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a vacuum cleaner tells its therapist",
+    "ready": ["Everybody says I suck", "I feel empty after work"]
+  },
+  {
+    "id": "en-p076",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing that a tour guide can say",
+    "ready": ["I have never been here either", "Count yourselves again, please"]
+  },
+  {
+    "id": "en-p077",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad idea for a theme park ride",
+    "ready": ["The Long Queue: The Ride", "Dad drives"]
+  },
+  {
+    "id": "en-p078",
+    "kind": "one",
+    "lang": "en",
+    "text": "The real reason why the tower in Pisa leans",
+    "ready": ["It is listening", "It saw a coin"]
+  },
+  {
+    "id": "en-p079",
+    "kind": "one",
+    "lang": "en",
+    "text": "What the smoke alarm says when the battery is low",
+    "ready": ["Chirp. Guess where.", "I only talk at three a.m."]
+  },
+  {
+    "id": "en-p080",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst name for a rescue dog",
+    "ready": ["Too Late", "Sorry"]
+  },
+  {
+    "id": "en-p081",
+    "kind": "one",
+    "lang": "en",
+    "text": "A strange thing to hear in a yoga class",
+    "ready": ["Now fold yourself and post it", "Nobody move, I lost a lens"]
+  },
+  {
+    "id": "en-p082",
+    "kind": "one",
+    "lang": "en",
+    "text": "What the wolf would write in a letter to the three little pigs",
+    "ready": ["Try glass. Trust me.", "I have asthma. We could have talked"]
+  },
+  {
+    "id": "en-p083",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to do with a trombone",
+    "ready": ["Sneak", "Play it well, near me"]
+  },
+  {
+    "id": "en-p084",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad headline for good news",
+    "ready": ["Local man fine, sources disappointed", "Nobody ate the mayor"]
+  },
+  {
+    "id": "en-p085",
+    "kind": "one",
+    "lang": "en",
+    "text": "What the weather forecaster really wants to say",
+    "ready": ["Look out of the window, Brian", "I made up Thursday"]
+  },
+  {
+    "id": "en-p086",
+    "kind": "one",
+    "lang": "en",
+    "text": "{name} has been arrested. What for?",
+    "ready": ["Aggressive whistling", "Selling the same goose twice"]
+  },
+  {
+    "id": "en-p087",
+    "kind": "one",
+    "lang": "en",
+    "text": "{name} opens a restaurant. What is it called?",
+    "ready": ["Is It Done Yet?", "The Smoke Detector"]
+  },
+  {
+    "id": "en-p088",
+    "kind": "one",
+    "lang": "en",
+    "text": "{name} has a secret twin. What is different about the twin?",
+    "ready": ["The twin pays people back", "The twin is the original"]
+  },
+  {
+    "id": "en-p089",
+    "kind": "one",
+    "lang": "en",
+    "text": "What does {name} do when nobody is watching?",
+    "ready": ["Interviews the plants", "Practises winning"]
+  },
+  {
+    "id": "en-p090",
+    "kind": "one",
+    "lang": "en",
+    "text": "{name} writes a self-help book. What is the title?",
+    "ready": ["Have You Tried Not Doing That?", "Nap Your Way Up"]
+  },
+  {
+    "id": "en-p091",
+    "kind": "one",
+    "lang": "en",
+    "text": "{name} is on the news tonight. Why?",
+    "ready": ["The swan is pressing charges", "A record that nobody wanted"]
+  },
+  {
+    "id": "en-p092",
+    "kind": "one",
+    "lang": "en",
+    "text": "What would {name} take to a desert island?",
+    "ready": ["A complaint form", "The rest of us, as snacks"]
+  },
+  {
+    "id": "en-p093",
+    "kind": "one",
+    "lang": "en",
+    "text": "{name} becomes president. What is the first order?",
+    "ready": ["Two lunches", "Everybody say sorry"]
+  },
+  {
+    "id": "en-p094",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst possible roommate for {name}",
+    "ready": ["A drummer who sleeps by day", "An honest mirror"]
+  },
+  {
+    "id": "en-p095",
+    "kind": "one",
+    "lang": "en",
+    "text": "What is really in the bag that {name} carries?",
+    "ready": ["Emergency cheese", "A smaller bag, screaming"]
+  },
+  {
+    "id": "en-p096",
+    "kind": "one",
+    "lang": "en",
+    "text": "{name} invents a new dance. What is it called?",
+    "ready": ["The Wet Sock", "The Lost Phone"]
+  },
+  {
+    "id": "en-p097",
+    "kind": "one",
+    "lang": "en",
+    "text": "{name} gets a statue. What does it hold?",
+    "ready": ["The door, for once", "Somebody else's chips"]
+  },
+  {
+    "id": "en-p098",
+    "kind": "one",
+    "lang": "en",
+    "text": "What does {name} whisper to horses?",
+    "ready": ["They made us run at school too", "I know what you did"]
+  },
+  {
+    "id": "en-p099",
+    "kind": "one",
+    "lang": "en",
+    "text": "{name} is the villain in a film. What is the evil plan?",
+    "ready": ["Move everybody's furniture 2 cm", "Spoil every ending"]
+  },
+  {
+    "id": "en-p100",
+    "kind": "one",
+    "lang": "en",
+    "text": "{name} finds a lamp with a genie. What is the third wish?",
+    "ready": ["Undo the second wish", "A longer lunch"]
+  },
+  {
+    "id": "en-p101",
+    "kind": "one",
+    "lang": "en",
+    "text": "What will be written on the T-shirt of {name}'s fan club?",
+    "ready": ["We were paid", "Still waiting for a reply"]
+  },
+  {
+    "id": "en-p102",
+    "kind": "one",
+    "lang": "en",
+    "text": "{name} starts a religion. What is the holy day?",
+    "ready": ["The day after", "Bin day"]
+  },
+  {
+    "id": "en-p103",
+    "kind": "one",
+    "lang": "en",
+    "text": "What is the strangest thing {name} ever said to a dentist?",
+    "ready": ["Can I keep yours?", "Surprise me"]
+  },
+  {
+    "id": "en-p104",
+    "kind": "one",
+    "lang": "en",
+    "text": "{name} takes over the airport microphone. What do we hear?",
+    "ready": ["Gate closed. I felt like it.", "Whoever owns the ham, well done"]
+  },
+  {
+    "id": "hr-p001",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš viknuti u crkvi",
+    "ready": ["Bingo!", "Tko još ide na burek?"]
+  },
+  {
+    "id": "hr-p002",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što galeb stvarno misli o turistima",
+    "ready": ["Pokretni pomfrit", "Spori su i masni"]
+  },
+  {
+    "id": "hr-p003",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Pravi razlog zašto baka nikad ne sjeda za stol",
+    "ready": ["Netko mora gledati kako jedeš", "Čeka da pohvališ juhu"]
+  },
+  {
+    "id": "hr-p004",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš slogan za trajekt",
+    "ready": ["Uglavnom plutamo", "Tko prvi do obale"]
+  },
+  {
+    "id": "hr-p005",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što propuh stvarno želi od nas",
+    "ready": ["Samo malo pažnje", "Vrat. Uvijek vrat."]
+  },
+  {
+    "id": "hr-p006",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgori poklon za krstitke",
+    "ready": ["Set noževa", "Račun za ručak"]
+  },
+  {
+    "id": "hr-p007",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Rečenica koja odmah završava obiteljski ručak",
+    "ready": ["Prodali smo djedovinu", "Ova sarma je iz dućana"]
+  },
+  {
+    "id": "hr-p008",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš naći u sarmi",
+    "ready": ["Drugu, ljutu sarmu", "Ključeve od auta"]
+  },
+  {
+    "id": "hr-p009",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što kum šapće mladoženji pred oltarom",
+    "ready": ["Auto radi, prozor je otvoren", "Prsten je u janjcu"]
+  },
+  {
+    "id": "hr-p010",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgore mjesto za roštilj",
+    "ready": ["Dizalo", "Vegansko vjenčanje"]
+  },
+  {
+    "id": "hr-p011",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Novi blagdan koji Hrvatskoj hitno treba",
+    "ready": ["Dan poslije", "Sveti Spojko"]
+  },
+  {
+    "id": "hr-p012",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što susjed radi kad buši u nedjelju ujutro",
+    "ready": ["Traži prijatelje", "Buši rupu za drugu rupu"]
+  },
+  {
+    "id": "hr-p013",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za apartman na moru",
+    "ready": ["Pogled na zid", "Vlaga 2"]
+  },
+  {
+    "id": "hr-p014",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgore što možeš reći policajcu na cesti",
+    "ready": ["Pogodi što je u gepeku", "Prošli put je bilo jeftinije"]
+  },
+  { "id": "hr-p015", "kind": "one", "lang": "hr", "text": "Loše ime za psa čuvara", "ready": ["Izvolite", "Mrvica"] },
+  {
+    "id": "hr-p016",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što roda kaže kad pogriješi kuću",
+    "ready": ["Rasprodaja, nema povrata", "Drži ovo sekundu"]
+  },
+  {
+    "id": "hr-p017",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš ponijeti na plažu",
+    "ready": ["Peć na drva", "Šefa"]
+  },
+  {
+    "id": "hr-p018",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš savjet starog ribara",
+    "ready": ["Tko pliva, taj ne plaća vez", "Morskog psa počeškaj"]
+  },
+  {
+    "id": "hr-p019",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi bura rekla na sudu",
+    "ready": ["Ja sam samo u prolazu", "Suncobran je prvi počeo"]
+  },
+  {
+    "id": "hr-p020",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju pilot može reći putnicima",
+    "ready": ["Zna li netko voziti ručni mjenjač?", "Pogledajte lijevo. Molim, brzo."]
+  },
+  {
+    "id": "hr-p021",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš naslov za ljubavni roman",
+    "ready": ["Njegove papuče", "Zagrli me, kasni bus"]
+  },
+  {
+    "id": "hr-p022",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Čega se boji strašilo u polju",
+    "ready": ["Vjenčanja. Uvijek mu uzmu sako", "Vrane s diplomom"]
+  },
+  {
+    "id": "hr-p023",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najbolji način da se riješiš gostiju",
+    "ready": ["Pokaži slike s mora. Sve.", "Skuhaj im brokulu"]
+  },
+  {
+    "id": "hr-p024",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što pršut sanja",
+    "ready": ["Da opet hoda", "Jednu običnu, mirnu dinju"]
+  },
+  {
+    "id": "hr-p025",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš prijevod na jelovniku za turiste",
+    "ready": ["Mother-in-law in sauce", "Fish on the angry way"]
+  },
+  {
+    "id": "hr-p026",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgori susjed na svijetu ima doma…",
+    "ready": ["Tubu i puno volje", "Pijetla s nesanicom"]
+  },
+  {
+    "id": "hr-p027",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Novi zakon za čekanje u redu",
+    "ready": ["„Samo nešto pitam“: pet godina", "Tko uzdiše, ide na kraj"]
+  },
+  {
+    "id": "hr-p028",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za frizerski salon",
+    "ready": ["Ups", "Narast će"]
+  },
+  {
+    "id": "hr-p029",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što zimske gume rade ljeti",
+    "ready": ["Pričaju o snijegu", "Ljetuju u garaži, polupansion"]
+  },
+  {
+    "id": "hr-p030",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgore što se može dogoditi na svatovima",
+    "ready": ["Bend zna samo jednu, i to pola", "Janjac pobjegne s kumom"]
+  },
+  {
+    "id": "hr-p031",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgori natpis na majici",
+    "ready": ["Pitaj me za žulj", "Mama bira, ja plaćam"]
+  },
+  {
+    "id": "hr-p032",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Prva stvar koju bi pas napravio kao gradonačelnik",
+    "ready": ["Zabrani usisavače", "Drvo na svaki ugao"]
+  },
+  {
+    "id": "hr-p033",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš izgovor za neplaćen parking",
+    "ready": ["Auto se odmara", "Ovo nije parking, to je izložba"]
+  },
+  {
+    "id": "hr-p034",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koja može ispasti iz džepa na sudu",
+    "ready": ["Sučev sat", "Još jedan svjedok"]
+  },
+  {
+    "id": "hr-p035",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što majstor misli kad kaže „dolazim sutra“",
+    "ready": ["Sutra je filozofski pojam", "Koje godine, ne piše"]
+  },
+  {
+    "id": "hr-p036",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš pustiti s razglasa na plaži",
+    "ready": ["Čija je ovo peraja? Noga je još u njoj", "Tko je vlasnik mora? Curi"]
+  },
+  {
+    "id": "hr-p037",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što krava misli o planinarima",
+    "ready": ["Hodaju, a ne jedu. Čudno", "Opet onaj sa štapovima"]
+  },
+  {
+    "id": "hr-p038",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što vještica piše u oglasu za posao",
+    "ready": ["Metla službena, dolazak vlastiti", "Tražim mačku s iskustvom"]
+  },
+  {
+    "id": "hr-p039",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš trenutak za smijeh",
+    "ready": ["Minuta šutnje, druga sekunda", "Kad kirurg traži sat"]
+  },
+  {
+    "id": "hr-p040",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi slavonski kulen rekao dalmatinskom pršutu",
+    "ready": ["Suh si, jedi nešto", "Opusti se, nije sve bura"]
+  },
+  {
+    "id": "hr-p041",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgori početak govora na vjenčanju",
+    "ready": ["Bit će kratko, imam samo 40 slika", "Unaprijed molim obje obitelji za oprost"]
+  },
+  {
+    "id": "hr-p042",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Zašto tata stvarno spava ispred televizora",
+    "ready": ["Čuva daljinski životom", "„Ne spavam, gledam“"]
+  },
+  {
+    "id": "hr-p043",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi trebalo pisati na ulazu u svaku birokratsku zgradu",
+    "ready": ["Krivi šalter. Koji god.", "Fali ti još jedan papir"]
+  },
+  {
+    "id": "hr-p044",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loša ideja za muzej",
+    "ready": ["Muzej vlažnih ručnika", "Muzej otvorenih rana"]
+  },
+  {
+    "id": "hr-p045",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgore što možeš čuti dok ti rade tetovažu",
+    "ready": ["Kako se piše „zauvijek“?", "Štucam, ali nema veze"]
+  },
+  {
+    "id": "hr-p046",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što pijetao misli o budilici",
+    "ready": ["Bez duše, ali točna", "Uzima nam posao"]
+  },
+  {
+    "id": "hr-p047",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš naziv za dječji vrtić",
+    "ready": ["Rok trajanja", "Mali od palube"]
+  },
+  {
+    "id": "hr-p048",
+    "kind": "one",
+    "lang": "hr",
+    "text": "{name} vodi vremensku prognozu. Što čujemo?",
+    "ready": ["Sutra. Vjerojatno.", "Pogledajte kroz prozor, dragi narode"]
+  },
+  {
+    "id": "hr-p049",
+    "kind": "one",
+    "lang": "hr",
+    "text": "{name} vodi autobus pun turista. Gdje svi završe?",
+    "ready": ["Na ručku kod tete", "U istom kružnom toku, treći sat"]
+  },
+  {
+    "id": "hr-p050",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što {name} skriva u ladici s čarapama?",
+    "ready": ["Kulen za crne dane", "Tuđe čarape"]
+  },
+  {
+    "id": "hr-p051",
+    "kind": "one",
+    "lang": "hr",
+    "text": "{name} kupuje otok. Kako ga zove?",
+    "ready": ["Ne zovi, spavam", "Bez rodbine"]
+  },
+  {
+    "id": "hr-p052",
+    "kind": "one",
+    "lang": "hr",
+    "text": "{name} dolazi na maškare. Koja je maska?",
+    "ready": ["Neplaćeni račun", "Netko tko dolazi na vrijeme"]
+  },
+  {
+    "id": "hr-p053",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što {name} viče u snu?",
+    "ready": ["Još jedan krug, konobar!", "Nije moj ćevap!"]
+  },
+  {
+    "id": "hr-p054",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što baka stavi u vrećicu „samo za usput“",
+    "ready": ["Pola praseta, sitnicu", "Ručak za pet dana i deku"]
+  },
+  {
+    "id": "hr-p055",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgore što možeš reći na „kratkoj“ kavi",
+    "ready": ["Moram ići, tek su tri sata", "Platimo svatko svoje"]
+  },
+  {
+    "id": "hr-p056",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Sitna slova na računu za struju",
+    "ready": ["Hvala što još gledate televiziju", "Mrak je besplatan"]
+  },
+  {
+    "id": "hr-p057",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Kako na plaži prepoznaš domaće",
+    "ready": ["Nose stolac, ne ručnik", "Leže u hladu i grde sunce"]
+  },
+  {
+    "id": "hr-p058",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što radnici na autocesti rade iza čunjeva",
+    "ready": ["Paze na čunjeve", "Kopaju tunel do marende"]
+  },
+  {
+    "id": "hr-p059",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš razlog za još jednu rakiju",
+    "ready": ["Srijeda je", "Da se prva ne osjeća samo"]
+  },
+  {
+    "id": "hr-p060",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora poruka u obiteljskoj grupi",
+    "ready": ["Tko je prodao traktor?", "Teta snima glasovnu, već 14 minuta"]
+  },
+  {
+    "id": "hr-p061",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što se šapće u zadnjoj klupi na sprovodu",
+    "ready": ["„Ima li poslije ručak?“", "„Taj mu kaput nikad nije stajao“"]
+  },
+  {
+    "id": "hr-p062",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Rodbina dolazi na tri dana. Što nosi sa sobom?",
+    "ready": ["Zimske gume", "Novu adresu za poštu"]
+  },
+  {
+    "id": "hr-p063",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Kako susjeda iz prizemlja zna baš sve",
+    "ready": ["Zavjesa joj radi noćnu smjenu", "Ima ljude na svakom katu"]
+  },
+  {
+    "id": "hr-p064",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što se krije u staroj kutiji od keksa",
+    "ready": ["Igle. Uvijek igle.", "Konac i slomljena dječja srca"]
+  },
+  {
+    "id": "hr-p065",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Novo pravilo za belu",
+    "ready": ["Tko gubi, kuha", "Mig okom plaća porez"]
+  },
+  {
+    "id": "hr-p066",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što ti mještani kažu kad pitaš za put",
+    "ready": ["„Ravno do pokojnog Mate“", "„Lijevo gdje je bila trafika“"]
+  },
+  {
+    "id": "hr-p067",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgori miris u punom tramvaju",
+    "ready": ["Riba. Jučerašnja. Sjedi.", "Nečiji ručak od ponedjeljka"]
+  },
+  {
+    "id": "hr-p068",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Zašto kiša padne čim opereš auto",
+    "ready": ["Oblak ima rezervni ključ", "U dogovoru je s praonicom"]
+  },
+  {
+    "id": "hr-p069",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Izjava načelnika na otvorenju kružnog toka",
+    "ready": ["„Idemo naprijed, ukrug“", "„Izlaz stiže iduće godine“"]
+  },
+  {
+    "id": "hr-p070",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što konobar na rivi misli kad naručiš samo vodu",
+    "ready": ["I pogled se naplaćuje", "Zbogom, nova barko"]
+  },
+  {
+    "id": "hr-p071",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Skriveni talent svakog župnika",
+    "ready": ["Karta bez milosti", "Po zvuku zna koliko je u škrabici"]
+  },
+  {
+    "id": "hr-p072",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš natpis na vratima pekarnice",
+    "ready": ["Ima. Ali za koga?", "Burek samo za članove"]
+  },
+  {
+    "id": "hr-p073",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što nikako ne smije nestati uoči fešte",
+    "ready": ["Harmonikaš", "Ražanj, zajedno s janjcem"]
+  },
+  {
+    "id": "hr-p074",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što djed uvijek ima u džepu",
+    "ready": ["Bombon stariji od tebe", "Špagu, za svaki slučaj"]
+  },
+  {
+    "id": "hr-p075",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što se stvarno događa na sastanku stanara",
+    "ready": ["Rat zbog jedne žarulje", "Svi glasaju protiv bicikla"]
+  },
+  {
+    "id": "hr-p076",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Pravi razlog zašto trajekt kasni",
+    "ready": ["Kapetan završava partiju karata", "Otok se malo pomaknuo"]
+  },
+  {
+    "id": "hr-p077",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgori domaći lijek za prehladu",
+    "ready": ["Luk u čarape, čarape u juhu", "Rakija, izvana i iznutra"]
+  },
+  {
+    "id": "hr-p078",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što piše na najstarijem magnetu na hladnjaku",
+    "ready": ["Pozdrav iz Čazme 1987.", "„Plati struju“, treća opomena"]
+  },
+  {
+    "id": "hr-p079",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš početak razgovora s carinikom",
+    "ready": ["„Taj sir nije moj“", "„Koliko je kulena previše?“"]
+  },
+  {
+    "id": "hr-p080",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Kako zvuči svaka tetina glasovna poruka",
+    "ready": ["„Halo? Snima li ovo? Halo?“", "Dvije minute disanja i sretan rođendan"]
+  },
+  {
+    "id": "hr-p081",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što lignja misli o pohanju",
+    "ready": ["Kaput po ovoj vrućini?", "Barem ću umrijeti hrskava"]
+  },
+  {
+    "id": "hr-p082",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora ideja za suvenir s Jadrana",
+    "ready": ["Bura u staklenci", "Račun za dvije kave, uokviren"]
+  },
+  {
+    "id": "hr-p083",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što se subotom čuje iz susjedove garaže",
+    "ready": ["Radio, pa brusilica, pa „joj“", "Tišina. To je najgore."]
+  },
+  {
+    "id": "hr-p084",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Zašto nitko ne smije sjesti na kauč „za goste“",
+    "ready": ["Folija je još na njemu", "Gosti dolaze. Od 1994."]
+  },
+  {
+    "id": "hr-p085",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora najava na autobusnom kolodvoru",
+    "ready": ["Peron pet je danas samo ideja", "Vozač traži dobrovoljca"]
+  },
+  {
+    "id": "hr-p086",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što krafna misli o maškarama",
+    "ready": ["Moj džem, tvoje hlače", "Svi pod maskom, a jedu isto"]
+  },
+  {
+    "id": "hr-p087",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš nadimak za zvijezdu seoskog nogometa",
+    "ready": ["Stativa", "Drugo poluvrijeme"]
+  },
+  {
+    "id": "hr-p088",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Tajna služba ima agenta na placu. Koje je tajno ime?",
+    "ready": ["Teta Blitva", "Dvije kile, točka"]
+  },
+  {
+    "id": "hr-p089",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što umirovljenici viču radnicima na gradilištu",
+    "ready": ["„Nije to taj beton!“", "„Mi smo to kopali žlicom!“"]
+  },
+  {
+    "id": "hr-p090",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najbolja isprika za neoprano suđe",
+    "ready": ["Namače se od Uskrsa", "Čekam da se javi vlasnik"]
+  },
+  {
+    "id": "hr-p091",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što se stvarno nalazi ispod peke",
+    "ready": ["Još jedna peka", "Strpljenje i jedan krumpir"]
+  },
+  {
+    "id": "hr-p092",
+    "kind": "one",
+    "lang": "hr",
+    "text": "{name} vodi kolo na svatovima. Gdje kolo završi?",
+    "ready": ["U susjednom selu", "Za šankom, kao i uvijek"]
+  },
+  {
+    "id": "hr-p093",
+    "kind": "one",
+    "lang": "hr",
+    "text": "{name} dobiva svoju ulicu u gradu. Kakva je?",
+    "ready": ["Slijepa, ali ima kafić", "Stalno raskopana"]
+  },
+  {
+    "id": "hr-p094",
+    "kind": "one",
+    "lang": "hr",
+    "text": "{name} peče odojka za cijelo selo. Što pođe po zlu?",
+    "ready": ["Odojak ima bolji plan", "Gosti stignu na vrijeme"]
+  },
+  {
+    "id": "hr-p095",
+    "kind": "one",
+    "lang": "hr",
+    "text": "{name} jedan dan ispovijeda cijelo selo. Koja je pokora?",
+    "ready": ["Oprati auto velečasnom", "Dva sata na kavi s tetom"]
+  },
+  {
+    "id": "hr-p096",
+    "kind": "one",
+    "lang": "hr",
+    "text": "{name} piše po zidu u zahodu kafića. Što tamo piše?",
+    "ready": ["„Nema papira. Sretno.“", "Recept za gulaš"]
+  },
+  {
+    "id": "hr-p097",
+    "kind": "one",
+    "lang": "hr",
+    "text": "{name} vozi traktor kroz centar grada. Zašto?",
+    "ready": ["Tramvaj opet kasni", "Parking je ionako preskup"]
+  },
+  {
+    "id": "hr-p098",
+    "kind": "one",
+    "lang": "hr",
+    "text": "{name} svira na tulumu. Što svira?",
+    "ready": ["Svima na živce", "Bačvu, punu do pola"]
+  },
+  {
+    "id": "hr-p099",
+    "kind": "one",
+    "lang": "hr",
+    "text": "{name} prodaje svoju rakiju. Kako se rakija zove?",
+    "ready": ["Zadnja pošta", "Sutra ne radim"]
+  },
+  {
+    "id": "hr-p100",
+    "kind": "one",
+    "lang": "hr",
+    "text": "{name} zove radio za želje i pozdrave. Koga pozdravlja?",
+    "ready": ["Sebe, od sveg srca", "Onoga tko čita brojilo: odustani"]
+  },
+  {
+    "id": "hr-p101",
+    "kind": "one",
+    "lang": "hr",
+    "text": "{name} ima štand na placu. Što prodaje?",
+    "ready": ["Savjete na kile", "Mrkvu s prošlošću"]
+  },
+  {
+    "id": "hr-p102",
+    "kind": "one",
+    "lang": "hr",
+    "text": "{name} je glavna tema u selu. Što kaže susjeda?",
+    "ready": ["„Kupuje kruh u gradu!“", "„Rolete dolje, a tek je utorak!“"]
+  },
+  {
+    "id": "hr-p103",
+    "kind": "one",
+    "lang": "hr",
+    "text": "{name} snima ljetni hit. Kako ide refren?",
+    "ready": ["„Ljubav, more i kvar na klimi“", "„Oj, pa opet oj, pa malo la-la“"]
+  },
+  {
+    "id": "hr-p104",
+    "kind": "one",
+    "lang": "hr",
+    "text": "{name} preko vikenda čuva koze. Što kažu koze?",
+    "ready": ["„Tko tu koga čuva?“", "„Šuti i beri travu“"]
+  },
+  {
+    "id": "en-p105",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to hear from the person who packed your parachute",
+    "ready": ["I got distracted near the end", "Was that your lunch or mine?"]
+  },
+  {
+    "id": "en-p106",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad name for a cruise ship",
+    "ready": ["The Bottom Line", "Glug"]
+  },
+  {
+    "id": "en-p107",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a scarecrow does on its day off",
+    "ready": ["Hugs the crows", "Stands somewhere else"]
+  },
+  {
+    "id": "en-p108",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to say when you meet a king",
+    "ready": ["Nice hat. Is it from the crisps?", "You look bigger on the coins"]
+  },
+  {
+    "id": "en-p109",
+    "kind": "one",
+    "lang": "en",
+    "text": "A rejected title for the first book ever written",
+    "ready": ["Is This On?", "Book"]
+  },
+  {
+    "id": "en-p110",
+    "kind": "one",
+    "lang": "en",
+    "text": "What the dishwasher does with the missing spoons",
+    "ready": ["It is building a bigger spoon", "It sells them to the dryer"]
+  },
+  {
+    "id": "en-p111",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to whisper to a stranger on a train",
+    "ready": ["They know", "I also know about the soup"]
+  },
+  {
+    "id": "en-p112",
+    "kind": "one",
+    "lang": "en",
+    "text": "A terrible name for a bakery",
+    "ready": ["Yesterday's", "Crumbs and Hair"]
+  },
+  {
+    "id": "en-p113",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a penguin wears to a casual party",
+    "ready": ["The same suit, no tie", "A penguin T-shirt"]
+  },
+  {
+    "id": "en-p114",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to find in your soup",
+    "ready": ["The chef's phone, ringing", "Another, smaller soup"]
+  },
+  {
+    "id": "en-p115",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to say to a judge",
+    "ready": ["Your place or mine?", "You should see what I did last week"]
+  },
+  {
+    "id": "en-p116",
+    "kind": "one",
+    "lang": "en",
+    "text": "What an octopus is bad at",
+    "ready": ["Choosing gloves", "Clapping quietly"]
+  },
+  {
+    "id": "en-p117",
+    "kind": "one",
+    "lang": "en",
+    "text": "The most useless app for your phone",
+    "ready": ["Tells you that you have a phone", "Rates your thumbs"]
+  },
+  {
+    "id": "en-p118",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a mountain thinks about climbers",
+    "ready": ["They tickle", "Get off, I was sleeping"]
+  },
+  {
+    "id": "en-p119",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to hear from a waiter",
+    "ready": ["He did not make it. Try the fish.", "I would eat before you come here"]
+  },
+  {
+    "id": "en-p120",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad name for a babysitter",
+    "ready": ["Grizelda the Forgetful", "Count Snackula"]
+  },
+  {
+    "id": "en-p121",
+    "kind": "one",
+    "lang": "en",
+    "text": "What the elevator music is trying to tell you",
+    "ready": ["Take the stairs", "Help, I am in the ceiling"]
+  },
+  {
+    "id": "en-p122",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to shout at a chess match",
+    "ready": ["Kick it!", "He is going to move the horse!"]
+  },
+  {
+    "id": "en-p123",
+    "kind": "one",
+    "lang": "en",
+    "text": "A strange thing to see in a gym at night",
+    "ready": ["The weights, resting", "A treadmill going home"]
+  },
+  {
+    "id": "en-p124",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a llama says at the end of a speech",
+    "ready": ["Any questions? Then I spit.", "Thank you, and sorry about the front row"]
+  },
+  {
+    "id": "en-p125",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to use as a boat",
+    "ready": ["A second, wetter boat", "Bread"]
+  },
+  {
+    "id": "en-p126",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to learn five minutes before the exam",
+    "ready": ["It is in Latin", "It is a swimming exam"]
+  },
+  {
+    "id": "en-p127",
+    "kind": "one",
+    "lang": "en",
+    "text": "What your alarm clock thinks of you",
+    "ready": ["Five more minutes, he says. Every day.", "I believed in you once"]
+  },
+  {
+    "id": "en-p128",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst gift for a teacher",
+    "ready": ["More children", "A mirror and a long letter"]
+  },
+  {
+    "id": "en-p129",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad nickname for a surgeon",
+    "ready": ["Butterfingers", "Doctor Whoops-a-Daisy"]
+  },
+  {
+    "id": "en-p130",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a dragon orders in a coffee shop",
+    "ready": ["Something cold, please", "One knight, no armour"]
+  },
+  {
+    "id": "en-p131",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to say to a ghost",
+    "ready": ["You look alive", "Boo to you too, Kevin"]
+  },
+  {
+    "id": "en-p132",
+    "kind": "one",
+    "lang": "en",
+    "text": "A strange reason to cancel a wedding",
+    "ready": ["The cake and the groom ran off", "Everybody forgot who was getting married"]
+  },
+  {
+    "id": "en-p133",
+    "kind": "one",
+    "lang": "en",
+    "text": "What the first person who milked a cow was thinking",
+    "ready": ["Nobody must ever ask", "I lost a bet and now I have cheese"]
+  },
+  {
+    "id": "en-p134",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to put on a door handle",
+    "ready": ["Another door", "Honey, and then feathers"]
+  },
+  {
+    "id": "en-p135",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad slogan for a bank",
+    "ready": ["Your money was here", "We also forgot the code"]
+  },
+  {
+    "id": "en-p136",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a spider writes on its dating profile",
+    "ready": ["I have eight reasons to call me", "Looking for something that sticks"]
+  },
+  {
+    "id": "en-p137",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to hear in a submarine",
+    "ready": ["Who opened a window?", "It is so stuffy, I made a hole"]
+  },
+  {
+    "id": "en-p138",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to name your Wi-Fi",
+    "ready": ["My neighbour owes me a ladder", "Please stop, Mum"]
+  },
+  {
+    "id": "en-p139",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a snowman is afraid of",
+    "ready": ["March", "A rabbit with a plan"]
+  },
+  {
+    "id": "en-p140",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to say in a crowded sauna",
+    "ready": ["Is it me or is that soup?", "Room for my horse?"]
+  },
+  {
+    "id": "en-p141",
+    "kind": "one",
+    "lang": "en",
+    "text": "A terrible name for a boy band",
+    "ready": ["The Damp Collars", "Four Boys and a Receipt"]
+  },
+  {
+    "id": "en-p142",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a pineapple thinks about pizza",
+    "ready": ["I was told it was a party", "I had dreams"]
+  },
+  {
+    "id": "en-p143",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to do with a leaf blower",
+    "ready": ["Style your grandfather", "Serve spaghetti"]
+  },
+  {
+    "id": "en-p144",
+    "kind": "one",
+    "lang": "en",
+    "text": "A sign that your boss is three children in a coat",
+    "ready": ["Lunch is always jelly", "The middle one keeps sneezing"]
+  },
+  {
+    "id": "en-p145",
+    "kind": "one",
+    "lang": "en",
+    "text": "What the ocean would say if it could talk",
+    "ready": ["Please stop peeing in me", "I want the ships back out by Monday"]
+  },
+  {
+    "id": "en-p146",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to hear from your own stomach",
+    "ready": ["Again?", "We need to talk about the fish"]
+  },
+  {
+    "id": "en-p147",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad subject for a school play",
+    "ready": ["Tax, the Musical", "Mould: A Love Story"]
+  },
+  {
+    "id": "en-p148",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a cactus says to get a hug",
+    "ready": ["I will not move, promise", "Trust me, I am mostly water"]
+  },
+  {
+    "id": "en-p149",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst item to bring to a sword fight",
+    "ready": ["A reasonable argument", "The other half of the sword"]
+  },
+  {
+    "id": "en-p150",
+    "kind": "one",
+    "lang": "en",
+    "text": "A new warning label for coffee",
+    "ready": ["You will tell people your ideas", "May cause Tuesday"]
+  },
+  {
+    "id": "en-p151",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a cloud does when nobody looks up",
+    "ready": ["Stops looking like a rabbit", "Goes to the toilet"]
+  },
+  {
+    "id": "en-p152",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst name for a law firm",
+    "ready": ["Guilty, Guilty and Sons", "Oops and Partners"]
+  },
+  {
+    "id": "en-p153",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to say to a tailor",
+    "ready": ["I grow at night", "Make it fit my other body"]
+  },
+  {
+    "id": "en-p154",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a hedgehog says at the massage table",
+    "ready": ["Good luck", "Who is getting hurt here?"]
+  },
+  {
+    "id": "en-p155",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to hear from behind the shower curtain",
+    "ready": ["You are out of shampoo", "Do not mind me, I live here now"]
+  },
+  {
+    "id": "en-p156",
+    "kind": "one",
+    "lang": "en",
+    "text": "A terrible motto for a school",
+    "ready": ["We also do not know", "Nearly all of them come back"]
+  },
+  {
+    "id": "en-p157",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a mosquito tells its children",
+    "ready": ["Eat before you get slapped", "Always hum near the ear"]
+  },
+  {
+    "id": "en-p158",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to order at a petrol station",
+    "ready": ["The oysters", "A romantic table for two"]
+  },
+  {
+    "id": "en-p159",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad reason to wake the whole street",
+    "ready": ["I found my other sock", "The moon is looking at me again"]
+  },
+  {
+    "id": "en-p160",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a horse would change about horse racing",
+    "ready": ["The horse sits on top", "We all walk and talk about our feelings"]
+  },
+  {
+    "id": "en-p161",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to say to somebody with a chainsaw",
+    "ready": ["You are holding it wrong", "Guess who!"]
+  },
+  {
+    "id": "en-p162",
+    "kind": "one",
+    "lang": "en",
+    "text": "A silly law that should be real",
+    "ready": ["Umbrellas need a driving licence", "Every meeting ends when a dog walks in"]
+  },
+  {
+    "id": "en-p163",
+    "kind": "one",
+    "lang": "en",
+    "text": "What the last slice of pizza is thinking",
+    "ready": ["They are being polite. I have time.", "Not the one with the hat"]
+  },
+  {
+    "id": "en-p164",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst name for a nail salon",
+    "ready": ["Hammer Time", "Finger Bargain"]
+  },
+  {
+    "id": "en-p165",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad place to fall asleep",
+    "ready": ["On the drums", "In the lost property box"]
+  },
+  {
+    "id": "en-p166",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a caveman would complain about today",
+    "ready": ["Too many buttons, no mammoth", "Fire comes from a wall now"]
+  },
+  {
+    "id": "en-p167",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to hear at the dentist",
+    "ready": ["That one was fine too", "Let us see who wins"]
+  },
+  {
+    "id": "en-p168",
+    "kind": "one",
+    "lang": "en",
+    "text": "A useless thing to be world champion in",
+    "ready": ["Waiting for the kettle", "Losing one glove"]
+  },
+  {
+    "id": "en-p169",
+    "kind": "one",
+    "lang": "en",
+    "text": "What an owl does during the day",
+    "ready": ["Tells everybody it is a night person", "Naps and regrets"]
+  },
+  {
+    "id": "en-p170",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to pack for a weekend in the mountains",
+    "ready": ["A second mountain", "Nine lamps and no trousers"]
+  },
+  {
+    "id": "en-p171",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to say when you hold a baby for the first time",
+    "ready": ["How does it come off?", "Is this the large one?"]
+  },
+  {
+    "id": "en-p172",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a ghost puts on a shopping list",
+    "ready": ["Sheets", "Chains, candles, oat milk"]
+  },
+  {
+    "id": "en-p173",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst name for a detective",
+    "ready": ["Inspector No Idea", "Chief Wrong House"]
+  },
+  {
+    "id": "en-p174",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to do at a museum",
+    "ready": ["Finish the painting", "Ask what the mummy costs"]
+  },
+  {
+    "id": "en-p175",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a parrot repeats at the worst moment",
+    "ready": ["The PIN code", "He said he would never marry you"]
+  },
+  {
+    "id": "en-p176",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to be allergic to",
+    "ready": ["Chairs", "Your own opinion"]
+  },
+  {
+    "id": "en-p177",
+    "kind": "one",
+    "lang": "en",
+    "text": "A new way to say goodbye",
+    "ready": ["I am going to be somewhere else at you", "This was enough"]
+  },
+  {
+    "id": "en-p178",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a kangaroo keeps in its pouch",
+    "ready": ["Snacks and one small lawyer", "Parking tickets"]
+  },
+  {
+    "id": "en-p179",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to hear on a roller coaster",
+    "ready": ["That screw is not ours, is it?", "I am new. Which one is stop?"]
+  },
+  {
+    "id": "en-p180",
+    "kind": "one",
+    "lang": "en",
+    "text": "A terrible idea for a restaurant",
+    "ready": ["You cook, we watch", "All food is chewed for you"]
+  },
+  {
+    "id": "en-p181",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a knight says when he needs the toilet",
+    "ready": ["Fetch the tin opener!", "It is too late, my king"]
+  },
+  {
+    "id": "en-p182",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst flavour of crisps",
+    "ready": ["Wet dog and onion", "Air, but from a bus"]
+  },
+  {
+    "id": "en-p183",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to say to your bank manager",
+    "ready": ["Do you accept buttons?", "It was on a horse"]
+  },
+  {
+    "id": "en-p184",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a slug says to a snail",
+    "ready": ["So how much rent do you pay?", "I moved out at eighteen"]
+  },
+  {
+    "id": "en-p185",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to invent on a Sunday",
+    "ready": ["Monday", "The quiet drum kit that is not quiet"]
+  },
+  {
+    "id": "en-p186",
+    "kind": "one",
+    "lang": "en",
+    "text": "A strange thing to find under the Christmas tree",
+    "ready": ["The Christmas tree seller", "Last year's uncle"]
+  },
+  {
+    "id": "en-p187",
+    "kind": "one",
+    "lang": "en",
+    "text": "What the trolley with the bad wheel wants",
+    "ready": ["To go left. Always left.", "To see the sea"]
+  },
+  {
+    "id": "en-p188",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to say in a lift full of sumo wrestlers",
+    "ready": ["One more will fit", "I think it is the salad"]
+  },
+  {
+    "id": "en-p189",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad name for a hospital",
+    "ready": ["Saint Maybe", "The Last Resort"]
+  },
+  {
+    "id": "en-p190",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a magician does when he loses his keys",
+    "ready": ["Pulls them out of a stranger's ear", "Saws the door in half"]
+  },
+  {
+    "id": "en-p191",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to hear from a tattoo artist",
+    "ready": ["How do you spell Mum?", "I only do horses, so it is a horse"]
+  },
+  {
+    "id": "en-p192",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad hobby for a clumsy person",
+    "ready": ["Glass collecting", "Bomb knitting"]
+  },
+  {
+    "id": "en-p193",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a polar bear thinks about winter clothes",
+    "ready": ["Soft wrapping, nice filling", "I invented this look"]
+  },
+  {
+    "id": "en-p194",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to say to a customs officer",
+    "ready": ["Guess how many hamsters", "Everything in it was a gift from a stranger"]
+  },
+  {
+    "id": "en-p195",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad name for a pet snake",
+    "ready": ["Hugs", "Lunch Friend"]
+  },
+  {
+    "id": "en-p196",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a potato would write in its will",
+    "ready": ["Turn me into chips, not salad", "Leave my eyes to science"]
+  },
+  {
+    "id": "en-p197",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to do on a tandem",
+    "ready": ["Argue", "Get off quietly"]
+  },
+  {
+    "id": "en-p198",
+    "kind": "one",
+    "lang": "en",
+    "text": "A disappointing prize in a quiz show",
+    "ready": ["A photo of the car", "The host's old shoes"]
+  },
+  {
+    "id": "en-p199",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a mermaid finds annoying",
+    "ready": ["Trousers in the sales", "People who say \"under the sea\""]
+  },
+  {
+    "id": "en-p200",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to put in a time capsule",
+    "ready": ["A live crab", "A parking ticket that is still open"]
+  },
+  {
+    "id": "en-p201",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad way to greet your new neighbours",
+    "ready": ["I have watched you all morning", "Your old neighbours owed me money"]
+  },
+  {
+    "id": "en-p202",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a bee thinks of honey thieves",
+    "ready": ["That was in my mouth, enjoy", "I hope it is sticky in your pocket"]
+  },
+  {
+    "id": "en-p203",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to say on live television",
+    "ready": ["Is that my mother's jumper?", "I was told there would be soup"]
+  },
+  { "id": "en-p204", "kind": "one", "lang": "en", "text": "A terrible name for a car", "ready": ["The Maybe", "Rust"] },
+  {
+    "id": "en-p205",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a pillow would say in the morning",
+    "ready": ["You drool in three languages", "Same time tonight?"]
+  },
+  {
+    "id": "en-p206",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to find on a hiking path",
+    "ready": ["The start again", "A very fresh bear"]
+  },
+  {
+    "id": "en-p207",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to hear from a fortune teller",
+    "ready": ["Oh. Do you pay in advance?", "I see a bus. Now I see it closer."]
+  },
+  {
+    "id": "en-p208",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a tree does when nobody is in the forest",
+    "ready": ["Falls over and says nothing", "Finally scratches its bark"]
+  },
+  {
+    "id": "en-p209",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to build out of cheese",
+    "ready": ["A bridge", "Teeth"]
+  },
+  {
+    "id": "en-p210",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad line in a love letter",
+    "ready": ["You are nearly my favourite", "I love you like a brother-in-law"]
+  },
+  {
+    "id": "en-p211",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a wizard uses his wand for at home",
+    "ready": ["The remote is too far away", "Itchy back"]
+  },
+  {
+    "id": "en-p212",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to do in a revolving door",
+    "ready": ["Change your mind", "Open a small shop"]
+  },
+  {
+    "id": "en-p213",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad name for a sun cream",
+    "ready": ["Bacon", "Good Luck 5"]
+  },
+  {
+    "id": "en-p214",
+    "kind": "one",
+    "lang": "en",
+    "text": "What an egg says to boiling water",
+    "ready": ["I will be hard on you too", "It is not that warm, is it?"]
+  },
+  {
+    "id": "en-p215",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to hear in a dark cinema",
+    "ready": ["I have seen it, everybody dies", "Whose foot is this?"]
+  },
+  {
+    "id": "en-p216",
+    "kind": "one",
+    "lang": "en",
+    "text": "A new sport for lazy people",
+    "ready": ["Synchronised sitting", "The hundred metre nap"]
+  },
+  {
+    "id": "en-p217",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a dog thinks that your job is",
+    "ready": ["Finding balls in an office", "Being sad behind a door"]
+  },
+  {
+    "id": "en-p218",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to say to a barber",
+    "ready": ["Surprise me", "Do what you did to that man"]
+  },
+  {
+    "id": "en-p219",
+    "kind": "one",
+    "lang": "en",
+    "text": "A strange thing to be famous for",
+    "ready": ["Having the second longest elbow", "Losing a race to a hedge"]
+  },
+  {
+    "id": "en-p220",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a robot vacuum is really looking for",
+    "ready": ["The way out", "The cat, alone"]
+  },
+  {
+    "id": "en-p221",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to hear from a taxi driver",
+    "ready": ["I love this part, I close my eyes", "Do you know how to stop this?"]
+  },
+  {
+    "id": "en-p222",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad name for a sleeping pill",
+    "ready": ["Boo!", "Why Are You Awake?"]
+  },
+  {
+    "id": "en-p223",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a hen says about the omelette",
+    "ready": ["I knew that one", "That was going to be a doctor"]
+  },
+  {
+    "id": "en-p224",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to say at a poker table",
+    "ready": ["What does it mean if they are all red?", "Yes! I mean, oh no."]
+  },
+  {
+    "id": "en-p225",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad reason to climb a tower",
+    "ready": ["I left the oven on at home, I can see it", "The princess has my charger"]
+  },
+  {
+    "id": "en-p226",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a skeleton says before a night out",
+    "ready": ["I have no body to wear", "No drinks, they go right through me"]
+  },
+  {
+    "id": "en-p227",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to do with a megaphone",
+    "ready": ["Tell a secret", "Eat crisps"]
+  },
+  {
+    "id": "en-p228",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to write on a plaster",
+    "ready": ["Ouch, idiot", "This side was fine"]
+  },
+  {
+    "id": "en-p229",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a crocodile says to its dentist",
+    "ready": ["One of us is nervous", "You first"]
+  },
+  {
+    "id": "en-p230",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to hear from a chef at your table",
+    "ready": ["I need your belt back", "It moved, but only once"]
+  },
+  {
+    "id": "en-p231",
+    "kind": "one",
+    "lang": "en",
+    "text": "A useless tool that somebody still bought",
+    "ready": ["A left-handed bucket", "A waterproof towel"]
+  },
+  {
+    "id": "en-p232",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a baby says in its first job interview",
+    "ready": ["I am great at nights", "My weakness is my neck"]
+  },
+  {
+    "id": "en-p233",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to bring to a yoga class",
+    "ready": ["Bagpipes", "Beans, already eaten"]
+  },
+  {
+    "id": "en-p234",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to call your grandmother",
+    "ready": ["Bro", "Phase one"]
+  },
+  {
+    "id": "en-p235",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a fly thinks about windows",
+    "ready": ["The air is hard here", "I will try the same thing again"]
+  },
+  {
+    "id": "en-p236",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to say to a firefighter",
+    "ready": ["Can you come back? It is not big yet.", "Can I toast this first?"]
+  },
+  {
+    "id": "en-p237",
+    "kind": "one",
+    "lang": "en",
+    "text": "A terrible name for a toothpaste",
+    "ready": ["Gone by Forty", "Gravel Fresh"]
+  },
+  {
+    "id": "en-p238",
+    "kind": "one",
+    "lang": "en",
+    "text": "What the bathroom scales tell each other",
+    "ready": ["One at a time, he said. Ha!", "I add two for fun"]
+  },
+  {
+    "id": "en-p239",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to do in zero gravity",
+    "ready": ["Open the soup", "Lose your temper and your trousers"]
+  },
+  {
+    "id": "en-p240",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad reason to join a circus",
+    "ready": ["My knees already bend that way", "The bus was full of clowns, so I stayed"]
+  },
+  {
+    "id": "en-p241",
+    "kind": "one",
+    "lang": "en",
+    "text": "What an old lighthouse complains about",
+    "ready": ["The same view, again and again", "Ships never flash back"]
+  },
+  {
+    "id": "en-p242",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to hear at a petting zoo",
+    "ready": ["That one is staff", "Count your fingers on the way out"]
+  },
+  {
+    "id": "en-p243",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to say when you break a vase",
+    "ready": ["It was already in pieces, just close together", "Now there are more vases"]
+  },
+  {
+    "id": "en-p244",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a turtle does in a hurry",
+    "ready": ["Arrives on Thursday", "Sweats and stays where it is"]
+  },
+  {
+    "id": "en-p245",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst name for a town",
+    "ready": ["Lower Regret", "Nearly"]
+  },
+  {
+    "id": "en-p246",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to say to a detective",
+    "ready": ["I never touched the other body", "You are getting warmer"]
+  },
+  {
+    "id": "en-p247",
+    "kind": "one",
+    "lang": "en",
+    "text": "What the garden gnome saw last night",
+    "ready": ["You, in your pants, with the bins", "The other gnome move"]
+  },
+  {
+    "id": "en-p248",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to use as an umbrella",
+    "ready": ["A colander", "A surprised goose"]
+  },
+  {
+    "id": "en-p249",
+    "kind": "one",
+    "lang": "en",
+    "text": "A strange thing to whisper in a museum",
+    "ready": ["He sold me his hat", "That one is my uncle"]
+  },
+  {
+    "id": "en-p250",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a cow would do with a day in the city",
+    "ready": ["Stand in the road, but on purpose", "Visit the shoe shop and cry"]
+  },
+  {
+    "id": "en-p251",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to teach at a cooking school",
+    "ready": ["How to say sorry", "Toast, part two"]
+  },
+  {
+    "id": "en-p252",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad idea for a statue",
+    "ready": ["A man who points at his other statue", "Just the feet, very big"]
+  },
+  {
+    "id": "en-p253",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a pirate does when he retires",
+    "ready": ["Shouts at boats from the garden", "Buries his slippers"]
+  },
+  {
+    "id": "en-p254",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to say when somebody shows you their new baby",
+    "ready": ["I have seen better", "Can it do anything?"]
+  },
+  {
+    "id": "en-p255",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to hear from a lifeguard",
+    "ready": ["I am more of a land person", "That one is waving, how nice"]
+  },
+  {
+    "id": "en-p256",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a banana says when it is peeled",
+    "ready": ["At least buy me dinner", "I was not even wearing underwear"]
+  },
+  {
+    "id": "en-p257",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst rule at a family dinner",
+    "ready": ["Winner eats", "Speak only as a horse"]
+  },
+  {
+    "id": "en-p258",
+    "kind": "one",
+    "lang": "en",
+    "text": "A terrible name for a horror film",
+    "ready": ["The Slightly Damp House", "Attack of the Polite Man"]
+  },
+  {
+    "id": "en-p259",
+    "kind": "one",
+    "lang": "en",
+    "text": "What the tooth fairy does with all the teeth",
+    "ready": ["Her kitchen is very white", "She is making one big mouth"]
+  },
+  {
+    "id": "en-p260",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to say to a cat",
+    "ready": ["Who is a good dog?", "Get down, please"]
+  },
+  {
+    "id": "en-p261",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad message on an answering machine",
+    "ready": ["I am home and I see that it is you", "Talk after the scream"]
+  },
+  {
+    "id": "en-p262",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a giraffe is tired of hearing",
+    "ready": ["How is the weather up there?", "Can you get my ball?"]
+  },
+  {
+    "id": "en-p263",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to use as a wedding ring",
+    "ready": ["An onion ring", "A keyring with keys on it"]
+  },
+  {
+    "id": "en-p264",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to try for the first time on stage",
+    "ready": ["Opera", "A trapdoor"]
+  },
+  {
+    "id": "en-p265",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a mushroom says at a party",
+    "ready": ["I am a fun guy, legally", "I grew here overnight"]
+  },
+  {
+    "id": "en-p266",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to say at the end of a massage",
+    "ready": ["Same again, but without the elbows of your husband", "I think that was my spine"]
+  },
+  {
+    "id": "en-p267",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad place for a trampoline",
+    "ready": ["Under a fan", "In a chapel"]
+  },
+  {
+    "id": "en-p268",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a crab thinks about walking straight",
+    "ready": ["Show-offs", "That is how accidents happen"]
+  },
+  {
+    "id": "en-p269",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to hear from your wedding singer",
+    "ready": ["I know one song and it is about divorce", "Is this the funeral?"]
+  },
+  {
+    "id": "en-p270",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad name for a spaceship",
+    "ready": ["The Brick", "Not Without My Mother"]
+  },
+  {
+    "id": "en-p271",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a grandfather clock says to a smartwatch",
+    "ready": ["Do you even tick?", "I had weights when you were a pebble"]
+  },
+  {
+    "id": "en-p272",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to find in a pocket",
+    "ready": ["A smaller hand", "Soup"]
+  },
+  {
+    "id": "en-p273",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad way to win an argument",
+    "ready": ["Bring a flute", "Cry in the shape of a point"]
+  },
+  {
+    "id": "en-p274",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a yeti thinks about photographers",
+    "ready": ["I blink every time", "Send me one, I look slim in blurry"]
+  },
+  {
+    "id": "en-p275",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to say to a bride",
+    "ready": ["You again!", "White is brave"]
+  },
+  {
+    "id": "en-p276",
+    "kind": "one",
+    "lang": "en",
+    "text": "A strange thing to collect",
+    "ready": ["Other people's last words on the phone", "Slightly used toast"]
+  },
+  {
+    "id": "en-p277",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a sandwich fears most",
+    "ready": ["A long walk in a warm bag", "Being called a wrap"]
+  },
+  {
+    "id": "en-p278",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to hear from your GPS",
+    "ready": ["I also wonder where we are", "Turn around and think about it"]
+  },
+  {
+    "id": "en-p279",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to say to a tiger",
+    "ready": ["I am actually mostly bones", "Are you one of the friendly ones?"]
+  },
+  {
+    "id": "en-p280",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a school bell thinks about pupils",
+    "ready": ["They only love my last song", "They run away when I sing"]
+  },
+  {
+    "id": "en-p281",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst name for a budget airline",
+    "ready": ["Almost There", "Flap"]
+  },
+  {
+    "id": "en-p282",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to put in a fountain",
+    "ready": ["Washing-up liquid, all of it", "Your resignation"]
+  },
+  {
+    "id": "en-p283",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a balloon says at a birthday party",
+    "ready": ["Keep the small one with the fork away from me", "I am already full, thanks"]
+  },
+  {
+    "id": "en-p284",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst way to answer the phone",
+    "ready": ["What did they tell you?", "It is done. Who is this?"]
+  },
+  {
+    "id": "en-p285",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a sofa says when a big family sits down",
+    "ready": ["Not all at once!", "I can feel somebody's keys"]
+  },
+  {
+    "id": "en-p286",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to put in a vending machine",
+    "ready": ["Your hand, then your other hand", "A small man with sandwiches"]
+  },
+  {
+    "id": "en-p287",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to hear before a bungee jump",
+    "ready": ["Is this one the rope or the lunch?", "It worked on the melon"]
+  },
+  {
+    "id": "en-p288",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a goat would do as a gardener",
+    "ready": ["One big lunch", "Trim everything, including the shed"]
+  },
+  {
+    "id": "en-p289",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to say in a job as a mime",
+    "ready": ["Hello", "There is a real wall here, help"]
+  },
+  {
+    "id": "en-p290",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad name for a fitness studio",
+    "ready": ["Tomorrow", "Sweat and Regret"]
+  },
+  {
+    "id": "en-p291",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a volcano says after a nap",
+    "ready": ["Excuse me, that was loud", "I should not have eaten that village"]
+  },
+  {
+    "id": "en-p292",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to order for a first date",
+    "ready": ["Ribs, no napkin", "The bill"]
+  },
+  {
+    "id": "en-p293",
+    "kind": "one",
+    "lang": "en",
+    "text": "A useless button in a car",
+    "ready": ["Moo", "Turns the driver off"]
+  },
+  {
+    "id": "en-p294",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a duck thinks about people who throw bread",
+    "ready": ["I asked for soup", "He pays, but he never talks"]
+  },
+  {
+    "id": "en-p295",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to hear from an electrician",
+    "ready": ["Hold these two for me", "Is your hair always like that?"]
+  },
+  {
+    "id": "en-p296",
+    "kind": "one",
+    "lang": "en",
+    "text": "A terrible thing to print on a wedding invitation",
+    "ready": ["Bring your own chair", "Second try"]
+  },
+  {
+    "id": "en-p297",
+    "kind": "one",
+    "lang": "en",
+    "text": "What the shopping list would say if it had feelings",
+    "ready": ["You came home with crisps again", "I was so clear about the milk"]
+  },
+  {
+    "id": "en-p298",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to do at a silent retreat",
+    "ready": ["Learn to yodel", "Bring a parrot"]
+  },
+  {
+    "id": "en-p299",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to say to a goalkeeper",
+    "ready": ["It is behind you", "Were you waiting for a bus?"]
+  },
+  {
+    "id": "en-p300",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a moth says when it sees a lamp",
+    "ready": ["My wife must not know", "This time I will keep my distance. No, I will not."]
+  },
+  {
+    "id": "en-p301",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to say to a snake charmer",
+    "ready": ["Mine is also a snake. Watch.", "He prefers jazz"]
+  },
+  {
+    "id": "en-p302",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad name for a pair of glasses",
+    "ready": ["The Blurries", "Guess Again"]
+  },
+  {
+    "id": "en-p303",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a sleepwalker does on Tuesdays",
+    "ready": ["The bins", "A better job than by day"]
+  },
+  {
+    "id": "en-p304",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to hear from your landlord",
+    "ready": ["I have always lived in the wall", "The water is optional"]
+  },
+  {
+    "id": "en-p305",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to do with a wedding cake",
+    "ready": ["Sit", "Take it to court"]
+  },
+  {
+    "id": "en-p306",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a hamster thinks about its wheel",
+    "ready": ["I am sure we are nearly there", "Great car, bad road"]
+  },
+  {
+    "id": "en-p307",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to say at a parents' evening",
+    "ready": ["Which one is mine?", "He did not get it from me, I paid for his homework"]
+  },
+  {
+    "id": "en-p308",
+    "kind": "one",
+    "lang": "en",
+    "text": "A strange thing to hear from a statue",
+    "ready": ["Can you scratch my nose?", "I moved in 1974. Nobody saw."]
+  },
+  {
+    "id": "en-p309",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a dolphin says about people",
+    "ready": ["They cannot even click", "They clap for fish? No, we do."]
+  },
+  {
+    "id": "en-p310",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst place to keep a sandwich",
+    "ready": ["Under your hat, in July", "In somebody else's hood"]
+  },
+  {
+    "id": "en-p311",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad name for a mountain hut",
+    "ready": ["Slippery Edge", "The Last Biscuit"]
+  },
+  {
+    "id": "en-p312",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a violin says to a triangle",
+    "ready": ["How long did you study for that?", "One day you will be in tune"]
+  },
+  {
+    "id": "en-p313",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to use as a plate",
+    "ready": ["A slope", "The person next to you"]
+  },
+  {
+    "id": "en-p314",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to be told by a mechanic",
+    "ready": ["I found three more wheels", "Have you thought about walking?"]
+  },
+  {
+    "id": "en-p315",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a frog says when the princess kisses it",
+    "ready": ["I have a girlfriend", "Is this a restaurant?"]
+  },
+  {
+    "id": "en-p316",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to say to a baker at five in the morning",
+    "ready": ["Is it fresh or is it from today?", "Do you ever sleep in?"]
+  },
+  {
+    "id": "en-p317",
+    "kind": "one",
+    "lang": "en",
+    "text": "A terrible name for a children's book",
+    "ready": ["Where Mum Really Buys the Fish Fingers", "The Hungry, Hungry Dentist"]
+  },
+  {
+    "id": "en-p318",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a shark says at the dentist",
+    "ready": ["All two hundred, please", "I was framed by a surfboard"]
+  },
+  {
+    "id": "en-p319",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to do on a glass bridge",
+    "ready": ["Tap dance", "Ask how much glass weighs"]
+  },
+  {
+    "id": "en-p320",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to find in a new house",
+    "ready": ["The old owner, asleep", "A door with a bell on the inside"]
+  },
+  {
+    "id": "en-p321",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a koala would do with more energy",
+    "ready": ["Turn over", "Finish this sentence"]
+  },
+  {
+    "id": "en-p322",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to say to a clown",
+    "ready": ["You are not wearing the nose today? Oh.", "I also cry in cars"]
+  },
+  {
+    "id": "en-p323",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad name for a shampoo",
+    "ready": ["Bald Eagle", "Tears for Years"]
+  },
+  {
+    "id": "en-p324",
+    "kind": "one",
+    "lang": "en",
+    "text": "What the second mouse says",
+    "ready": ["Thanks for the cheese, Greg", "I always let him go first"]
+  },
+  {
+    "id": "en-p325",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to do with your ex's hamster",
+    "ready": ["Send it a birthday card every week", "Win custody"]
+  },
+  {
+    "id": "en-p326",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to hear in a hot air balloon",
+    "ready": ["I thought you had the map", "One of us has to be lighter"]
+  },
+  {
+    "id": "en-p327",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a rock would post online",
+    "ready": ["Still here", "Rolled a bit. Exhausted."]
+  },
+  {
+    "id": "en-p328",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to say to an archaeologist",
+    "ready": ["My dog also digs, but faster", "I put that there last week"]
+  },
+  {
+    "id": "en-p329",
+    "kind": "one",
+    "lang": "en",
+    "text": "A strange item to see at the airport security",
+    "ready": ["A ladder with a passport", "Soup in every shoe"]
+  },
+  {
+    "id": "en-p330",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a carrot says to a rabbit",
+    "ready": ["My eyes are up here", "I taste awful, ask the donkey"]
+  },
+  {
+    "id": "en-p331",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to hear from a pharmacist",
+    "ready": ["This one is new to me too", "Do you want the box that is ticking?"]
+  },
+  {
+    "id": "en-p332",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad motto for a moving company",
+    "ready": ["We drop everything for you", "It was like that before"]
+  },
+  {
+    "id": "en-p333",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a sock says when it meets its lost partner",
+    "ready": ["You smell of freedom", "I am with a mitten now"]
+  },
+  {
+    "id": "en-p334",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to do at a zebra crossing",
+    "ready": ["Wait for the zebra", "Count the stripes, twice"]
+  },
+  {
+    "id": "en-p335",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to hear in the middle of a haircut",
+    "ready": ["Hm.", "Do you own a hat?"]
+  },
+  {
+    "id": "en-p336",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a chicken would do on the other side of the road",
+    "ready": ["Forget why it came", "Open a small hotel"]
+  },
+  {
+    "id": "en-p337",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to say to a mountain guide",
+    "ready": ["I brought roller skates", "Can we take the lift down?"]
+  },
+  {
+    "id": "en-p338",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad name for a fish restaurant",
+    "ready": ["Still Moving", "Flat and Final"]
+  },
+  {
+    "id": "en-p339",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a snowflake says on the way down",
+    "ready": ["I am unique. Oh, so are you.", "Not the car park, not the car park"]
+  },
+  {
+    "id": "en-p340",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to order online by mistake",
+    "ready": ["Four hundred left shoes", "A divorce, express"]
+  },
+  {
+    "id": "en-p341",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to say to your future boss",
+    "ready": ["I will need your chair", "How long before I can sleep under it?"]
+  },
+  {
+    "id": "en-p342",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a bat thinks about the right way up",
+    "ready": ["All my change falls out", "My blood gets so lonely"]
+  },
+  {
+    "id": "en-p343",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to do in a canoe",
+    "ready": ["Stand up for your rights", "Light a fire"]
+  },
+  {
+    "id": "en-p344",
+    "kind": "one",
+    "lang": "en",
+    "text": "A terrible game for a long car journey",
+    "ready": ["Who can hold the wheel with their feet?", "Guess what I threw out of the window"]
+  },
+  {
+    "id": "en-p345",
+    "kind": "one",
+    "lang": "en",
+    "text": "What an elephant wants to forget",
+    "ready": ["The mouse incident", "That haircut from 1986"]
+  },
+  {
+    "id": "en-p346",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to hear from a plumber",
+    "ready": ["Do you own a harpoon?", "I found a wedding ring, and a hand"]
+  },
+  {
+    "id": "en-p347",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to say when the lights go out",
+    "ready": ["Now nobody will know", "That was the fridge with my kidney"]
+  },
+  {
+    "id": "en-p348",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a rubber duck thinks about bath time",
+    "ready": ["I have seen things", "I smile, but I am empty inside"]
+  },
+  {
+    "id": "en-p349",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to use as a football",
+    "ready": ["A hedgehog", "The cake"]
+  },
+  {
+    "id": "en-p350",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad name for a political party",
+    "ready": ["The Other Ones", "Free Sausages, Later"]
+  },
+  {
+    "id": "en-p351",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a kettle says when it is angry",
+    "ready": ["I am just letting off steam", "You only call when you want tea"]
+  },
+  {
+    "id": "en-p352",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to say at a book club",
+    "ready": ["I liked the pictures", "Which book?"]
+  },
+  {
+    "id": "en-p353",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad place to practise the drums",
+    "ready": ["On the drums' owner", "A maternity ward"]
+  },
+  {
+    "id": "en-p354",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a caterpillar says about its plans",
+    "ready": ["Eat, sleep, become fabulous", "I am taking some time in a bag"]
+  },
+  {
+    "id": "en-p355",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to do with a snow globe",
+    "ready": ["Look inside and wave to yourself", "Drink it"]
+  },
+  {
+    "id": "en-p356",
+    "kind": "one",
+    "lang": "en",
+    "text": "A strange thing to hear over a baby monitor",
+    "ready": ["He is asleep. Let us begin.", "Dad snoring, in the wrong house"]
+  },
+  {
+    "id": "en-p357",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a wolf does at a full moon if it has work tomorrow",
+    "ready": ["One quiet howl, then tea", "Sends a voice message"]
+  },
+  {
+    "id": "en-p358",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to say to a florist",
+    "ready": ["Something for a woman I hit with a door", "Do you have any that are already sad?"]
+  },
+  {
+    "id": "en-p359",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to get as a loyalty reward",
+    "ready": ["A friend called Gary", "The eleventh root canal free"]
+  },
+  {
+    "id": "en-p360",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a snail thinks about the speed limit",
+    "ready": ["Finally some respect", "I got a ticket for parking"]
+  },
+  {
+    "id": "en-p361",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to hear from a hypnotist",
+    "ready": ["Now what was the word to wake them?", "Now you are my accountant"]
+  },
+  {
+    "id": "en-p362",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad name for a cheese",
+    "ready": ["Foot", "Cheddar Luck Next Time"]
+  },
+  {
+    "id": "en-p363",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a fork says to a spoon",
+    "ready": ["Get to the point", "You always scoop so low"]
+  },
+  {
+    "id": "en-p364",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to bring to a job interview",
+    "ready": ["Your previous boss, tied up", "A sleeping bag"]
+  },
+  {
+    "id": "en-p365",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad reason to be late for work",
+    "ready": ["My shadow would not get up", "I was here, but at a different building"]
+  },
+  {
+    "id": "en-p366",
+    "kind": "one",
+    "lang": "en",
+    "text": "What an ant says when it lifts something heavy",
+    "ready": ["Ten times my weight and no gym fee", "I told him I would never help him move again"]
+  },
+  {
+    "id": "en-p367",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to do at the opera",
+    "ready": ["Hit the high note first", "Order a pizza to row three"]
+  },
+  {
+    "id": "en-p368",
+    "kind": "one",
+    "lang": "en",
+    "text": "A terrible slogan for a toilet paper",
+    "ready": ["Now with corners", "You will feel the bargain"]
+  },
+  {
+    "id": "en-p369",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a parking meter dreams of",
+    "ready": ["Free Sundays", "Being a jukebox"]
+  },
+  {
+    "id": "en-p370",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to find in your sleeping bag",
+    "ready": ["The bear's sleeping bag", "Rice pudding"]
+  },
+  {
+    "id": "en-p371",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to say to a police horse",
+    "ready": ["Your boss is heavy", "I will not say a word without my pony"]
+  },
+  {
+    "id": "en-p372",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a seagull would steal from a museum",
+    "ready": ["The sandwich of the guard", "The Mona Lisa's chips"]
+  },
+  {
+    "id": "en-p373",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to say to somebody on a diet",
+    "ready": ["This smells even better than it tastes", "I was going to throw the rest away"]
+  },
+  {
+    "id": "en-p374",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to do on a rope bridge",
+    "ready": ["Jump, to test it", "Sell the rope"]
+  },
+  {
+    "id": "en-p375",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a queue says when somebody pushes in",
+    "ready": ["Nothing, but very loudly", "One united cough"]
+  },
+  {
+    "id": "en-p376",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to hear from a beekeeper",
+    "ready": ["They like you. Run.", "I had a thousand this morning"]
+  },
+  {
+    "id": "en-p377",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad name for a retirement home",
+    "ready": ["Any Minute Now", "The Waiting Room"]
+  },
+  {
+    "id": "en-p378",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a mirror says in the morning",
+    "ready": ["Not my fault", "Give it an hour"]
+  },
+  {
+    "id": "en-p379",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to do with a trumpet at night",
+    "ready": ["Everything", "Play one note until somebody proposes"]
+  },
+  {
+    "id": "en-p380",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to say to a vegetarian",
+    "ready": ["It had a very green personality", "The ham is only for colour"]
+  },
+  {
+    "id": "en-p381",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a flamingo would change",
+    "ready": ["The colour, once, for a funeral", "The second leg, it is just there"]
+  },
+  {
+    "id": "en-p382",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to hear at a car wash",
+    "ready": ["Did you want the windows closed?", "We lost it"]
+  },
+  {
+    "id": "en-p383",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad idea for a school trip",
+    "ready": ["The nearest motorway", "The teacher's divorce"]
+  },
+  {
+    "id": "en-p384",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a sheep says after a haircut",
+    "ready": ["I look like my mother", "Who is wearing me now?"]
+  },
+  {
+    "id": "en-p385",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to do in a haunted house",
+    "ready": ["Tidy up", "Offer the ghost a lower rent"]
+  },
+  { "id": "en-p386", "kind": "one", "lang": "en", "text": "A bad name for a soap", "ready": ["Slip", "Mostly Clean"] },
+  {
+    "id": "en-p387",
+    "kind": "one",
+    "lang": "en",
+    "text": "What the calendar thinks about February",
+    "ready": ["He never finishes anything", "Short, but he complains the most"]
+  },
+  {
+    "id": "en-p388",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to say to a sleeping giant",
+    "ready": ["Fee fi fo... sorry, wrong house", "Can you roll over? You are on Belgium."]
+  },
+  {
+    "id": "en-p389",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to hear from a wedding photographer",
+    "ready": ["I had the finger on it all day", "Can you marry again, but slower?"]
+  },
+  {
+    "id": "en-p390",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a washing machine thinks about jeans",
+    "ready": ["They always have something to tell in the pockets", "Heavy, blue and full of tissues"]
+  },
+  {
+    "id": "en-p391",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to do with a wheelbarrow",
+    "ready": ["Enter a car race", "Propose to it"]
+  },
+  {
+    "id": "en-p392",
+    "kind": "one",
+    "lang": "en",
+    "text": "A terrible first sentence for a novel",
+    "ready": ["It was a night.", "Everybody died, but let us go back forty years"]
+  },
+  {
+    "id": "en-p393",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a raccoon calls the bins",
+    "ready": ["The buffet", "My office"]
+  },
+  {
+    "id": "en-p394",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to say to your mother-in-law",
+    "ready": ["I see where the nose comes from", "Is that the couch or are you sitting?"]
+  },
+  {
+    "id": "en-p395",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to use as a password",
+    "ready": ["PASSWORD, but whispered", "The thing I did in Leeds"]
+  },
+  {
+    "id": "en-p396",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a jellyfish does under stress",
+    "ready": ["Wobbles, but professionally", "Nothing, it has no bones to pick"]
+  },
+  {
+    "id": "en-p397",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst name for a daycare for dogs",
+    "ready": ["Bite Club", "The Cat House"]
+  },
+  {
+    "id": "en-p398",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to do with a hammock",
+    "ready": ["Hang it over the lake, badly", "Share it with a stranger"]
+  },
+  {
+    "id": "en-p399",
+    "kind": "one",
+    "lang": "en",
+    "text": "What an astronaut misses most",
+    "ready": ["Dropping things", "Windows that open"]
+  },
+  {
+    "id": "en-p400",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to hear from a stranger in the forest",
+    "ready": ["You are early", "I also have no trousers, what a day"]
+  },
+  {
+    "id": "en-p401",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to say to your doctor",
+    "ready": ["I looked it up, and I am a horse", "You first, take off your shirt"]
+  },
+  {
+    "id": "en-p402",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a tomato says to be a fruit",
+    "ready": ["Put me in the bowl, coward", "I have seeds and a dream"]
+  },
+  {
+    "id": "en-p403",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to say as a pilot in the first minute",
+    "ready": ["So, which of you has done this before?", "Oh, this is the big one"]
+  },
+  {
+    "id": "en-p404",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad title for a cookbook",
+    "ready": ["A Thousand Ways to Apologise", "Is It Still Pink?"]
+  },
+  {
+    "id": "en-p405",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a moose thinks about road signs",
+    "ready": ["That is not my best side", "Leap? I have never leapt."]
+  },
+  {
+    "id": "en-p406",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to do when you meet your hero",
+    "ready": ["Smell them", "Ask them to help you move"]
+  },
+  {
+    "id": "en-p407",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to find in your hotel bed",
+    "ready": ["A guest book", "The receptionist's teddy"]
+  },
+  {
+    "id": "en-p408",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a candle says on a birthday cake",
+    "ready": ["Please spit on me again", "I was lit for a power cut, and now this"]
+  },
+  {
+    "id": "en-p409",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to use as a pencil",
+    "ready": ["A biscuit", "A snake with a point"]
+  },
+  {
+    "id": "en-p410",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to say at the end of a phone call",
+    "ready": ["Love you. Sorry, officer.", "Who was I?"]
+  },
+  {
+    "id": "en-p411",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a hippo says about swimwear",
+    "ready": ["One size fits nobody", "I am the pool"]
+  },
+  {
+    "id": "en-p412",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to hear from an air traffic controller",
+    "ready": ["Ooh, a blue one", "Can you both go left?"]
+  },
+  {
+    "id": "en-p413",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad name for a pub",
+    "ready": ["The Last Warning", "The Sticky Elbow"]
+  },
+  {
+    "id": "en-p414",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a stapler says after a long day",
+    "ready": ["I have really held it together", "I bit nineteen people"]
+  },
+  {
+    "id": "en-p415",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst job for a very tall person",
+    "ready": ["Submarine cleaner", "Hiding"]
+  },
+  {
+    "id": "en-p416",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to say when you enter a room backwards",
+    "ready": ["I was never here", "I am just leaving, hello"]
+  },
+  {
+    "id": "en-p417",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a beaver says to its builder",
+    "ready": ["Dam it", "I could do that with my teeth"]
+  },
+  {
+    "id": "en-p418",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to wear to a bullfight",
+    "ready": ["A red onesie", "A cow costume, front half"]
+  },
+  {
+    "id": "en-p419",
+    "kind": "one",
+    "lang": "en",
+    "text": "A terrible idea for a Valentine's gift",
+    "ready": ["A gym contract for two years", "Your own portrait, crying"]
+  },
+  {
+    "id": "en-p420",
+    "kind": "one",
+    "lang": "en",
+    "text": "What the moon does during the day",
+    "ready": ["Night shift is over, it naps", "Pretends to be a cloud"]
+  },
+  {
+    "id": "en-p421",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to say to a sculptor",
+    "ready": ["Where do I put my coat? Oh.", "Mine fell over, was it yours?"]
+  },
+  {
+    "id": "en-p422",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to hear from your dentist's assistant",
+    "ready": ["Do we keep this one?", "He is much better when he is awake"]
+  },
+  {
+    "id": "en-p423",
+    "kind": "one",
+    "lang": "en",
+    "text": "What an ice cube says in a glass of cola",
+    "ready": ["I am disappearing for you", "It is getting personal in here"]
+  },
+  {
+    "id": "en-p424",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst way to break up with somebody",
+    "ready": ["By lighthouse", "In a song, with their mother on drums"]
+  },
+  {
+    "id": "en-p425",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to do at a car boot sale",
+    "ready": ["Buy your own car back", "Climb in"]
+  },
+  {
+    "id": "en-p426",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a rooster does on holiday",
+    "ready": ["Lies in, and then screams about it", "Wakes up another village"]
+  },
+  {
+    "id": "en-p427",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to hear at a magic show",
+    "ready": ["Has anybody seen my real hand?", "She should have been back by now"]
+  },
+  {
+    "id": "en-p428",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad name for a rollercoaster",
+    "ready": ["Lunch Returns", "The Lawsuit"]
+  },
+  {
+    "id": "en-p429",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a tortoise thinks about new neighbours",
+    "ready": ["They will be gone in eighty years", "Fast people, always running to the door"]
+  },
+  {
+    "id": "en-p430",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to hide behind",
+    "ready": ["A thin lamp", "Your own hands"]
+  },
+  {
+    "id": "en-p431",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to say on your first day as king",
+    "ready": ["Who do I ask for a day off?", "Is the hat washable?"]
+  },
+  {
+    "id": "en-p432",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a paper plane would say to a real plane",
+    "ready": ["I was made in one minute, and you?", "Do they also throw you at teachers?"]
+  },
+  {
+    "id": "en-p433",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to do with a fire extinguisher",
+    "ready": ["Whipped cream", "Give it as a hot sauce"]
+  },
+  {
+    "id": "en-p434",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to hear in a pottery class",
+    "ready": ["That was not clay", "It is supposed to be a horse, stop drinking from it"]
+  },
+  {
+    "id": "en-p435",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a chimney thinks about Santa",
+    "ready": ["Every year a little louder", "Use the door like everybody else"]
+  },
+  {
+    "id": "en-p436",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to sing in the shower at work",
+    "ready": ["A duet", "The company anthem, slowly"]
+  },
+  { "id": "en-p437", "kind": "one", "lang": "en", "text": "A bad name for a glue", "ready": ["Maybe", "Let Go"] },
+  {
+    "id": "en-p438",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a crow says about scarecrows",
+    "ready": ["Bad listener, great shoulders", "He owes me ten euros"]
+  },
+  {
+    "id": "en-p439",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to say to a bodybuilder",
+    "ready": ["Can you open this jar? No? Hm.", "My gran has that arm"]
+  },
+  {
+    "id": "en-p440",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to do on a blind date",
+    "ready": ["Hide until the soup", "Bring notes from the last one"]
+  },
+  {
+    "id": "en-p441",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a peach says about its fuzz",
+    "ready": ["I am growing it for charity", "I am European"]
+  },
+  {
+    "id": "en-p442",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to order in space",
+    "ready": ["Soup", "A taxi"]
+  },
+  {
+    "id": "en-p443",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad name for a museum of sound",
+    "ready": ["Shh", "The Loudre"]
+  },
+  {
+    "id": "en-p444",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a donkey thinks about horses",
+    "ready": ["All hair, no opinions", "My cousins who got into films"]
+  },
+  {
+    "id": "en-p445",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to say during a minute of silence",
+    "ready": ["How long is left?", "That was me, sorry"]
+  },
+  {
+    "id": "en-p446",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to learn about your new roommate",
+    "ready": ["He is moulting", "There are two of him"]
+  },
+  {
+    "id": "en-p447",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a remote control does behind the cushions",
+    "ready": ["Eats crumbs and waits for war", "Meets the coins"]
+  },
+  {
+    "id": "en-p448",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to do on a red carpet",
+    "ready": ["Vacuum it", "Slide"]
+  },
+  {
+    "id": "en-p449",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad idea for a new holiday",
+    "ready": ["Bring Your Bees to Work Day", "National Hiccup Week"]
+  },
+  {
+    "id": "en-p450",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a lemon says to life",
+    "ready": ["I gave you me. Make something.", "Stop squeezing me for metaphors"]
+  },
+  {
+    "id": "en-p451",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to hear from your own shadow",
+    "ready": ["I am better at this than you", "Let us try left for once"]
+  },
+  {
+    "id": "en-p452",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad name for a street",
+    "ready": ["Wrong Way", "Dead End Boulevard"]
+  },
+  {
+    "id": "en-p453",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a camel says when the bar is closed",
+    "ready": ["I am good until March", "One hump for the road"]
+  },
+  {
+    "id": "en-p454",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to say to a wizard",
+    "ready": ["Do balloons, please", "My stick is longer"]
+  },
+  {
+    "id": "en-p455",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to do with a new bridge",
+    "ready": ["Test it with the mayor", "Build it along the river"]
+  },
+  {
+    "id": "en-p456",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a gym bag says after a month in the car",
+    "ready": ["Something in here has a name now", "He still believes in Monday"]
+  },
+  {
+    "id": "en-p457",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to hear through your headphones",
+    "ready": ["Behind you", "Your own voice, disagreeing"]
+  },
+  {
+    "id": "en-p458",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to put on a gravestone",
+    "ready": ["Watch this!", "Back in five minutes"]
+  },
+  {
+    "id": "en-p459",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a pig thinks about mud masks",
+    "ready": ["Amateurs", "Fifty euros? I have a field!"]
+  },
+  {
+    "id": "en-p460",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst name for a babysitting robot",
+    "ready": ["Crushy", "Mother 2: She Never Sleeps"]
+  },
+  {
+    "id": "en-p461",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to say in a china shop",
+    "ready": ["My bull is just outside", "What does this sound like?"]
+  },
+  {
+    "id": "en-p462",
+    "kind": "one",
+    "lang": "en",
+    "text": "What an onion says when you cut it",
+    "ready": ["You started this", "Good, let it all out"]
+  },
+  {
+    "id": "en-p463",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to hear from a farmer",
+    "ready": ["That was not the bull I meant", "Did you touch the quiet one?"]
+  },
+  {
+    "id": "en-p464",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to throw at a wedding",
+    "ready": ["A tantrum", "Uncooked potatoes"]
+  },
+  {
+    "id": "en-p465",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a wasp says at a picnic",
+    "ready": ["I will just have everything", "Do not get up, I will find your neck"]
+  },
+  {
+    "id": "en-p466",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to say to a bouncer",
+    "ready": ["Hold my baby, I am going in", "You look like a door"]
+  },
+  {
+    "id": "en-p467",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to find in a birthday card",
+    "ready": ["A bill for the last party", "Somebody else's name, crossed out badly"]
+  },
+  {
+    "id": "en-p468",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a sloth says when it is late",
+    "ready": ["I left on Monday", "Start without me. Finish without me."]
+  },
+  {
+    "id": "en-p469",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to do with a borrowed car",
+    "ready": ["Paint it to say thank you", "Win a small war"]
+  },
+  {
+    "id": "en-p470",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad reason to call your neighbour at three in the morning",
+    "ready": ["Your light is on. Are you awake now?", "I dreamt you owe me money"]
+  },
+  {
+    "id": "en-p471",
+    "kind": "one",
+    "lang": "en",
+    "text": "What an escalator says when it breaks",
+    "ready": ["I am stairs now, deal with it", "My people will walk!"]
+  },
+  {
+    "id": "en-p472",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to discover halfway through a marathon",
+    "ready": ["It is a cycling race", "My shoes are cake"]
+  },
+  {
+    "id": "en-p473",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to say to a referee",
+    "ready": ["My dog has better eyes and he is dead", "How much for a goal?"]
+  },
+  {
+    "id": "en-p474",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a cheese says to a mouse",
+    "ready": ["It is a trap, but a tasty one", "I am older than you"]
+  },
+  {
+    "id": "en-p475",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to do during an earthquake",
+    "ready": ["Build a card house", "Ask everybody to stop dancing"]
+  },
+  { "id": "en-p476", "kind": "one", "lang": "en", "text": "A bad name for a wine", "ready": ["Regret, 2019", "Stain"] },
+  {
+    "id": "en-p477",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a lost umbrella thinks",
+    "ready": ["I had three owners this week", "He cried, but it was raining"]
+  },
+  {
+    "id": "en-p478",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to hear from your chess computer",
+    "ready": ["I will let you win, you had a hard week", "Bored now. I moved your bank account."]
+  },
+  {
+    "id": "en-p479",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to say to a baby that is crying",
+    "ready": ["I know, I have seen the news", "You think this is bad? Wait for school."]
+  },
+  {
+    "id": "en-p480",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a vampire orders on a plane",
+    "ready": ["The person in 14C", "Tomato juice, wink"]
+  },
+  {
+    "id": "en-p481",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to leave at the office on a Friday",
+    "ready": ["The fish", "Yourself, locked in"]
+  },
+  {
+    "id": "en-p482",
+    "kind": "one",
+    "lang": "en",
+    "text": "A new rule for people who clap when the plane lands",
+    "ready": ["They push it to the gate", "They must also clap for buses"]
+  },
+  {
+    "id": "en-p483",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a doormat would say after ten years",
+    "ready": ["I also have needs", "Welcome? I never said welcome."]
+  },
+  {
+    "id": "en-p484",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to be stuck to",
+    "ready": ["A moving bus", "A conversation about parking"]
+  },
+  {
+    "id": "en-p485",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad thing to do at a wax museum",
+    "ready": ["Bring a candle and a wick", "Ask out the quiet one"]
+  },
+  {
+    "id": "en-p486",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a plant says while you are on holiday",
+    "ready": ["Tell my leaves I love them", "Water is a memory now"]
+  },
+  {
+    "id": "en-p487",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to hear at a haunted bed and breakfast",
+    "ready": ["Breakfast was at three in the morning, and it was you", "Your bed is already taken, since 1820"]
+  },
+  {
+    "id": "en-p488",
+    "kind": "one",
+    "lang": "en",
+    "text": "A strange thing to be proud of",
+    "ready": ["Never once finished a pen", "My knees can tell the time"]
+  },
+  {
+    "id": "en-p489",
+    "kind": "one",
+    "lang": "en",
+    "text": "What a piano says when a cat walks on it",
+    "ready": ["Finally something modern", "Better than the boy on Tuesdays"]
+  },
+  {
+    "id": "en-p490",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to hear when you are painted by an artist",
+    "ready": ["I ran out of face", "Can you be somebody else?"]
+  },
+  {
+    "id": "en-p491",
+    "kind": "one",
+    "lang": "en",
+    "text": "What your left hand thinks about your right hand",
+    "ready": ["Teacher's pet", "He gets the pen, and I get the watch"]
+  },
+  {
+    "id": "en-p492",
+    "kind": "one",
+    "lang": "en",
+    "text": "The worst thing to hear from a locksmith",
+    "ready": ["You were in the wrong house, but it is open now", "Nice telly you have"]
+  },
+  {
+    "id": "en-p493",
+    "kind": "one",
+    "lang": "en",
+    "text": "{name} runs a hotel. What is the first line of its worst review?",
+    "ready": ["There was a goat in the lift", "The pool was a bucket"]
+  },
+  {
+    "id": "en-p494",
+    "kind": "one",
+    "lang": "en",
+    "text": "{name} designs a new coin. What is on it?",
+    "ready": ["A picture of a bigger coin", "A sandwich, both sides"]
+  },
+  {
+    "id": "en-p495",
+    "kind": "one",
+    "lang": "en",
+    "text": "{name} trains a dog. What does the dog learn first?",
+    "ready": ["To drive {name} home", "To sigh"]
+  },
+  {
+    "id": "en-p496",
+    "kind": "one",
+    "lang": "en",
+    "text": "{name} hosts a quiz show. What is the prize?",
+    "ready": ["One afternoon without {name}", "A used toaster and a hug"]
+  },
+  {
+    "id": "en-p497",
+    "kind": "one",
+    "lang": "en",
+    "text": "{name} is a ghost now. Who gets haunted first, and how?",
+    "ready": ["The bank, with soup", "Everybody, but only on Sundays"]
+  },
+  {
+    "id": "en-p498",
+    "kind": "one",
+    "lang": "en",
+    "text": "{name} writes a letter to the king. What does it say?",
+    "ready": ["Nice house. Do you rent rooms?", "I also want a horse and a hat"]
+  },
+  {
+    "id": "en-p499",
+    "kind": "one",
+    "lang": "en",
+    "text": "{name} opens a museum. What is in it?",
+    "ready": ["Every sock that ever got lost", "One chair. Do not sit on it."]
+  },
+  {
+    "id": "en-p500",
+    "kind": "one",
+    "lang": "en",
+    "text": "{name} wins a gold medal. In which sport?",
+    "ready": ["Speed snacking", "The hundred metre excuse"]
+  },
+  {
+    "id": "hr-p105",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš čuti od zubara",
+    "ready": ["Ups", "Ovaj je bio zdrav, ali sad je gotovo"]
+  },
+  {
+    "id": "hr-p106",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za pogrebno poduzeće",
+    "ready": ["Do uskoro", "Zadnja vožnja"]
+  },
+  {
+    "id": "hr-p107",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što mačka misli kad se vratiš kući",
+    "ready": ["Opet ti", "Gdje je drugi, onaj s hranom?"]
+  },
+  {
+    "id": "hr-p108",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš viknuti u knjižnici",
+    "ready": ["Tko je ubojica? Vrtlar!", "Bingo!"]
+  },
+  {
+    "id": "hr-p109",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što hladnjak govori o tebi iza leđa",
+    "ready": ["Opet samo gleda unutra", "Dolazi u ponoć i jede stojeći"]
+  },
+  {
+    "id": "hr-p110",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš savjet prije ispita",
+    "ready": ["Prepiši od najtišeg", "Spavaj, znanje dođe samo"]
+  },
+  {
+    "id": "hr-p111",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što burek misli o kroasanu",
+    "ready": ["Puno zraka, malo mesa", "Francuski rođak, a mršav"]
+  },
+  {
+    "id": "hr-p112",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći na prvom spoju",
+    "ready": ["Mama nas čeka u autu", "Imaš oči kao moj bivši razrednik"]
+  },
+  {
+    "id": "hr-p113",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Pravi razlog zašto bor bode",
+    "ready": ["Netko mu je ukrao mir", "Ni on ne voli Božić"]
+  },
+  {
+    "id": "hr-p114",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što kišobran misli o suncu",
+    "ready": ["Napokon godišnji", "Bez kiše sam samo štap"]
+  },
+  { "id": "hr-p115", "kind": "one", "lang": "hr", "text": "Najgore ime za brod", "ready": ["Potonuće 2", "Možda"] },
+  {
+    "id": "hr-p116",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što kaže kokoš kad snese dvostruko jaje",
+    "ready": ["Ovo se plaća duplo", "Neka netko drugi sutra"]
+  },
+  {
+    "id": "hr-p117",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš slogan za banku",
+    "ready": ["Vaš novac je bio ovdje", "Mi pamtimo, vi plaćate"]
+  },
+  {
+    "id": "hr-p118",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš naći u hotelskom krevetu",
+    "ready": ["Recepcionara", "Mrvice s datumom"]
+  },
+  {
+    "id": "hr-p119",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi semafor rekao na psihoterapiji",
+    "ready": ["Svi gledaju samo kad sam crven", "Nitko ne voli moju žutu stranu"]
+  },
+  {
+    "id": "hr-p120",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora vijest preko razglasa u trgovini",
+    "ready": ["Traži se vlasnik ovce", "Blagajna jedan se zatvara zauvijek"]
+  },
+  {
+    "id": "hr-p121",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za slastičarnicu",
+    "ready": ["Karijes", "Kod Dijabetesa"]
+  },
+  {
+    "id": "hr-p122",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što puž kaže kad ga prestigne kornjača",
+    "ready": ["Luđakinja", "Mladi danas samo jure"]
+  },
+  {
+    "id": "hr-p123",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći frizeru",
+    "ready": ["Isto kao on, samo da izgleda dobro", "Iznenadi me"]
+  },
+  {
+    "id": "hr-p124",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što tvoj kauč zna o tebi",
+    "ready": ["Dijeta je trajala do osam", "Sve. I imam dokaze u naborima."]
+  },
+  {
+    "id": "hr-p125",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš poklon za rođendan svekrve",
+    "ready": ["Vaga", "Karta u jednom smjeru"]
+  },
+  {
+    "id": "hr-p126",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što radi strašilo kad nitko ne gleda",
+    "ready": ["Časti vrane", "Sjedne, napokon"]
+  },
+  {
+    "id": "hr-p127",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju pilot može šapnuti",
+    "ready": ["Lijevo je… koja ono?", "Tko ima punjač?"]
+  },
+  {
+    "id": "hr-p128",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loša ideja za tetovažu",
+    "ready": ["Ime cure i broj telefona cure", "Popis za dućan"]
+  },
+  {
+    "id": "hr-p129",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi galeb ukrao iz muzeja",
+    "ready": ["Čuvarev sendvič", "Krunu, ako je od tijesta"]
+  },
+  {
+    "id": "hr-p130",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgore mjesto za prosidbu",
+    "ready": ["Red u poštanskom uredu", "Sprovod bivšeg"]
+  },
+  {
+    "id": "hr-p131",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što kaže zadnji keks u kutiji",
+    "ready": ["Uzmite me već jednom, ovo je mučenje", "Svi su pristojni, a nitko nije pošten"]
+  },
+  {
+    "id": "hr-p132",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za parfem",
+    "ready": ["Autobus u kolovozu", "Znoj i sudbina"]
+  },
+  {
+    "id": "hr-p133",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš obući na planinarenje",
+    "ready": ["Papuče i optimizam", "Vjenčanicu"]
+  },
+  {
+    "id": "hr-p134",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što zmaj naručuje u restoranu",
+    "ready": ["Viteza, bez limenke", "Ljuto, ali ljuto"]
+  },
+  {
+    "id": "hr-p135",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgori prvi dan na novom poslu",
+    "ready": ["Zaključali su te u ostavu do petka", "Ukrao si šefov ručak"]
+  },
+  {
+    "id": "hr-p136",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš način da završiš svađu",
+    "ready": ["Lupiš vratima i ostaneš u ormaru", "Zoveš mamu na zvučnik"]
+  },
+  {
+    "id": "hr-p137",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što jež radi na masaži",
+    "ready": ["Čeka da netko odustane", "Upozorava, ali pristojno"]
+  },
+  {
+    "id": "hr-p138",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći policijskom psu",
+    "ready": ["U kovčegu je samo salama", "Dobar si, a šef ti je loš"]
+  },
+  {
+    "id": "hr-p139",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Novi olimpijski sport za cijelu obitelj",
+    "ready": ["Trčanje do kupaonice", "Bacanje papuče u dalj"]
+  },
+  { "id": "hr-p140", "kind": "one", "lang": "hr", "text": "Loše ime za školu plivanja", "ready": ["Kamen", "Do dna"] },
+  {
+    "id": "hr-p141",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što ormar misli o tvojoj odjeći",
+    "ready": ["Ovo je bilo moderno, jednom", "Pola nosiš, pola čuvaš za mršave dane"]
+  },
+  {
+    "id": "hr-p142",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš donijeti u kino",
+    "ready": ["Vlastiti projektor", "Janjetinu"]
+  },
+  {
+    "id": "hr-p143",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekla kava da može govoriti",
+    "ready": ["Bez mene si loš čovjek", "Peti put danas? Zovi liječnika."]
+  },
+  {
+    "id": "hr-p144",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš razlog za rastavu",
+    "ready": ["Jede juhu glasno, vilicom", "Složio je perilicu krivo"]
+  },
+  {
+    "id": "hr-p145",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći ponosnom kuharu",
+    "ready": ["Moja mama to radi bolje, iz vrećice", "Je li to namjerno?"]
+  },
+  {
+    "id": "hr-p146",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što snjegović želi za Božić",
+    "ready": ["Zamrzivač", "Prave ruke, ovo su grane"]
+  },
+  {
+    "id": "hr-p147",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgore ime za kućnog ljubimca zmiju",
+    "ready": ["Zagrljaj", "Kravata"]
+  },
+  {
+    "id": "hr-p148",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što kaže brokula djeci",
+    "ready": ["Ni ja vas ne volim", "Ja sam drvo, pusti me na miru"]
+  },
+  {
+    "id": "hr-p149",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš moto za taksi",
+    "ready": ["Znamo i kraći put, ali nećemo", "Stižemo kad stignemo"]
+  },
+  {
+    "id": "hr-p150",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš naći u juhi",
+    "ready": ["Kuharove naočale", "Još jednu juhu"]
+  },
+  {
+    "id": "hr-p151",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi magarac rekao konju",
+    "ready": ["Ti radiš, a ja imam stav", "Lijepa griva, a mozak?"]
+  },
+  {
+    "id": "hr-p152",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš vidjeti na dvorištu u zoru",
+    "ready": ["Svekra u kupaćim gaćama", "Vlastiti auto na ciglama"]
+  },
+  {
+    "id": "hr-p153",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš naziv za dijetu",
+    "ready": ["Gladna Mare", "Sve osim kruha i sreće"]
+  },
+  {
+    "id": "hr-p154",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što kaže vuk na sastanku protiv ovaca",
+    "ready": ["Ja sam vegetarijanac od ponedjeljka", "Tko je pozvao pastira?"]
+  },
+  {
+    "id": "hr-p155",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš zaboraviti na aerodromu",
+    "ready": ["Dijete", "Hlače na rendgenu"]
+  },
+  {
+    "id": "hr-p156",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što misli stolica na tvojoj proslavi",
+    "ready": ["Netko je teži nego lani", "Ako krene kolo, bježim"]
+  },
+  {
+    "id": "hr-p157",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Novi zakon koji tate traže",
+    "ready": ["Tko dira termostat, ide u zatvor", "Svjetlo se gasi iz bilo koje sobe"]
+  },
+  {
+    "id": "hr-p158",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za odvjetnički ured",
+    "ready": ["Krivac i sinovi", "Ups i partneri"]
+  },
+  {
+    "id": "hr-p159",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći mrtvozorniku",
+    "ready": ["Jeste li gledali ispod?", "Meni se čini da diše"]
+  },
+  {
+    "id": "hr-p160",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što se zapravo krije u babinom ormaru",
+    "ready": ["Vrećice u vrećici", "Bonboni iz 1987."]
+  },
+  {
+    "id": "hr-p161",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći na maturalnoj večeri",
+    "ready": ["Tko je ovdje profesor, a tko konobar?", "Je li ovo prava škola?"]
+  },
+  {
+    "id": "hr-p162",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš način za upoznavanje susjeda",
+    "ready": ["Preko odvjetnika", "Kroz njihov strop"]
+  },
+  {
+    "id": "hr-p163",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi lavež značio na hrvatskom",
+    "ready": ["Tko je? Tko je? Tko je?", "Poštar je natrag, opasnost"]
+  },
+  {
+    "id": "hr-p164",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš naći u autu",
+    "ready": ["Drugog vozača", "Tetu koja ide do Osijeka"]
+  },
+  {
+    "id": "hr-p165",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš naslov za kuharicu",
+    "ready": ["Je li još sirovo?", "Sto jela i jedna žrtva"]
+  },
+  {
+    "id": "hr-p166",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što kaže voda kad se napuni bazen",
+    "ready": ["Tko je prvi ušao u cipelama?", "Molim bez iznenađenja"]
+  },
+  {
+    "id": "hr-p167",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš zapjevati na sprovodu",
+    "ready": ["Još jednu rundu", "Nek' ide život"]
+  },
+  {
+    "id": "hr-p168",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi miš rekao o mačjoj hrani",
+    "ready": ["Pregrijano, a i ja mogu bolje", "Tu ima mene?"]
+  },
+  {
+    "id": "hr-p169",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za hotel s pet zvjezdica",
+    "ready": ["Vlaga", "Kod Stjenice"]
+  },
+  {
+    "id": "hr-p170",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći liječniku",
+    "ready": ["Prvo se skinite vi", "Internet kaže da sam trudna krava"]
+  },
+  {
+    "id": "hr-p171",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što strop misli o nama",
+    "ready": ["Hodate mi po glavi, ali naopako", "Rasvjeta mi smeta kad vičete"]
+  },
+  {
+    "id": "hr-p172",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš donijeti na roštilj",
+    "ready": ["Tofu i mirno srce", "Kozu, živu, na uzici"]
+  },
+  {
+    "id": "hr-p173",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš uvod u ljubavno pismo",
+    "ready": ["Poštovana kolegice i njezin suprug", "Dobro, evo opet ja"]
+  },
+  {
+    "id": "hr-p174",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekao stari bicikl",
+    "ready": ["Puklo je sve osim zvona", "Ne okreći me, vrti mi se"]
+  },
+  {
+    "id": "hr-p175",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći šefu pri odlasku",
+    "ready": ["Vaša lozinka je bila smiješna", "Vidimo se na sudu, i na večeri"]
+  },
+  {
+    "id": "hr-p176",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za benzinsku stanicu",
+    "ready": ["Šibica", "Zadnja kap i kraj"]
+  },
+  {
+    "id": "hr-p177",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi orao rekao pilotu",
+    "ready": ["Ja to radim bez goriva", "Mahni barem jednom!"]
+  },
+  {
+    "id": "hr-p178",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora poruka u boci",
+    "ready": ["Oprosti, krivi otok", "Ima li tko otvarač?"]
+  },
+  {
+    "id": "hr-p179",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što se šuška u sobi za odmor na policiji",
+    "ready": ["Šef se boji mraka", "Ukradena je kava, istraga traje"]
+  },
+  {
+    "id": "hr-p180",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loša igra za obiteljsko okupljanje",
+    "ready": ["Čije je nasljedstvo?", "Pogodi tko laže o godinama"]
+  },
+  {
+    "id": "hr-p181",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći usred pljačke",
+    "ready": ["Imate li račun?", "Samo gledam, hvala"]
+  },
+  {
+    "id": "hr-p182",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekla sova na jutarnjem sastanku",
+    "ready": ["Za mene je ponoć", "Tko, tko, tko je pristao na sedam?"]
+  },
+  {
+    "id": "hr-p183",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za frizuru",
+    "ready": ["Kosilica", "Bilo pa prošlo"]
+  },
+  {
+    "id": "hr-p184",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći psu",
+    "ready": ["Mačka je zapravo pametnija", "Idemo veterinaru, ali veselo!"]
+  },
+  {
+    "id": "hr-p185",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što kaže čarobnjak kad mu ne radi štapić",
+    "ready": ["Jesi li ga ugasio i upalio?", "Baterije, uvijek baterije"]
+  },
+  {
+    "id": "hr-p186",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš izgovor za prijelaz na crveno",
+    "ready": ["To je bilo jako zrelo zeleno", "Kočnice petkom ne rade"]
+  },
+  {
+    "id": "hr-p187",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš zapisati na kontrolni",
+    "ready": ["Pitajte Marka", "Ne znam, ali lijepo pišem"]
+  },
+  {
+    "id": "hr-p188",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi hobotnica radila u uredu",
+    "ready": ["Osam mailova odjednom", "Rukovala bi se cijeli dan"]
+  },
+  {
+    "id": "hr-p189",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za medvjeda u zoološkom vrtu",
+    "ready": ["Večera", "Mršavko"]
+  },
+  {
+    "id": "hr-p190",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći na zračnoj luci",
+    "ready": ["U kovčegu je samo jedan ujak", "Hoćete me pretražiti ispočetka?"]
+  },
+  {
+    "id": "hr-p191",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što dimnjak misli o Djedu Božićnjaku",
+    "ready": ["Svake godine sve deblji", "Ima i vrata, stari"]
+  },
+  {
+    "id": "hr-p192",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za sapun",
+    "ready": ["Klizavac", "Uglavnom čisto"]
+  },
+  {
+    "id": "hr-p193",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš naći na tavanu",
+    "ready": ["Podstanara iz 1992.", "Djeda koji se skriva od bake"]
+  },
+  {
+    "id": "hr-p194",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekla šuma o drvosječi",
+    "ready": ["Prvo se predstavi", "Svaki petak netko nedostaje"]
+  },
+  {
+    "id": "hr-p195",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš razlog za poziv hitnoj",
+    "ready": ["Ne znam lozinku od interneta", "Punica je u gostima"]
+  },
+  {
+    "id": "hr-p196",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći na pilatesu",
+    "ready": ["Gdje je hrana?", "Zar pilates nije sir?"]
+  },
+  {
+    "id": "hr-p197",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što kaže kaktus kad ga grliš",
+    "ready": ["Tvoj izbor", "Napokon netko"]
+  },
+  {
+    "id": "hr-p198",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš novi blagdan",
+    "ready": ["Dan bez kruha", "Dan otvorenih kreveta"]
+  },
+  {
+    "id": "hr-p199",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš zadržati za sebe",
+    "ready": ["Požar", "Plin"]
+  },
+  {
+    "id": "hr-p200",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekla torta koju svi režu",
+    "ready": ["Lijepo ste me ukrasili, pa tako", "Samo me tetka gleda s ljubavlju"]
+  },
+  {
+    "id": "hr-p201",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za kiparsku radionicu",
+    "ready": ["Prst dolje", "Ostao je samo nos"]
+  },
+  {
+    "id": "hr-p202",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš donijeti na kviz znanja",
+    "ready": ["Dijete koje sve zna", "Zastavu poraza unaprijed"]
+  },
+  {
+    "id": "hr-p203",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što misli lift o ljudima",
+    "ready": ["Samo gore-dolje, nitko ne pita kako sam", "Zašto svi gledaju u pod?"]
+  },
+  {
+    "id": "hr-p204",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš naslov za horor film",
+    "ready": ["Vlažan stan", "Povratak punice u dva dijela"]
+  },
+  {
+    "id": "hr-p205",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći krojaču",
+    "ready": ["Do petka se udebljam", "Neka bude usko, disat ću sutra"]
+  },
+  {
+    "id": "hr-p206",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi leptir rekao gusjenici",
+    "ready": ["Uf, sjećam se tih nogu", "Strpi se, dobit ćeš krila i porez"]
+  },
+  {
+    "id": "hr-p207",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za vrtuljak",
+    "ready": ["Povratak ručka", "Jednom pa nikad"]
+  },
+  {
+    "id": "hr-p208",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš vidjeti kroz susjedov prozor",
+    "ready": ["Kako jedu bolji ručak", "Tvoju kosilicu"]
+  },
+  {
+    "id": "hr-p209",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što kaže zvono u školi",
+    "ready": ["Oni trče od mene, a ja od njih", "Zvonim, a nitko ne plješće"]
+  },
+  {
+    "id": "hr-p210",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš poklon za djecu od deset godina",
+    "ready": ["Ugovor o radu", "Knjiga o porezu, bez slika"]
+  },
+  {
+    "id": "hr-p211",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći suncu",
+    "ready": ["Možeš li tiše?", "Ti si mi pokvario kožu"]
+  },
+  {
+    "id": "hr-p212",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekao medvjed planinaru",
+    "ready": ["Ti si večera s ruksakom", "Tko te zvao u moju sobu?"]
+  },
+  {
+    "id": "hr-p213",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za maslinovo ulje",
+    "ready": ["Guma i sol", "Iz tuđeg vrta"]
+  },
+  {
+    "id": "hr-p214",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš naći u poštanskom sandučiću",
+    "ready": ["Račun i ježa", "Pismo sebi od sebe"]
+  },
+  {
+    "id": "hr-p215",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekla kocka leda u čaši",
+    "ready": ["Nestajem za tebe", "Ovdje je pretoplo, idem"]
+  },
+  {
+    "id": "hr-p216",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš slogan za teretanu",
+    "ready": ["Bol besplatno, tuš se plaća", "Sutra počinjemo, sigurno"]
+  },
+  {
+    "id": "hr-p217",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš kupiti na rate",
+    "ready": ["Sendvič", "Tuđu bivšu vikendicu"]
+  },
+  {
+    "id": "hr-p218",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što kaže duh koji nikoga ne plaši",
+    "ready": ["Bu? Bu, molim?", "Dobro, idem ja onda"]
+  },
+  {
+    "id": "hr-p219",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za kvartovsku pizzeriju",
+    "ready": ["Hladno i ljepljivo", "Kod Kečapa"]
+  },
+  {
+    "id": "hr-p220",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći kontroloru u tramvaju",
+    "ready": ["Moja stanica je bila jučer", "Ujače, jesi li to ti?"]
+  },
+  {
+    "id": "hr-p221",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekla cipela o nogama",
+    "ready": ["Mirišete po umoru", "Lijeva radi, desna se žali"]
+  },
+  {
+    "id": "hr-p222",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš plan za vikend",
+    "ready": ["Gledati kako se zid suši", "Pomoći kumu oko selidbe"]
+  },
+  {
+    "id": "hr-p223",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš zaboraviti kad ideš na ribe",
+    "ready": ["Ribu", "Čamac"]
+  },
+  {
+    "id": "hr-p224",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekla palačinka palačinki",
+    "ready": ["Prva uvijek ide psu", "Ja imam čokoladu, a ti imaš komplekse"]
+  },
+  {
+    "id": "hr-p225",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za zahod u kafiću",
+    "ready": ["Meditacija", "Soba tri"]
+  },
+  {
+    "id": "hr-p226",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći carini u šali",
+    "ready": ["Pogodi koliko hrčaka", "Samo sir. I jedan ujak."]
+  },
+  {
+    "id": "hr-p227",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što se stvarno kuha u loncu na vatrogasnoj zabavi",
+    "ready": ["Ono od lani", "Crijevo, ali mekano"]
+  },
+  {
+    "id": "hr-p228",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za kafić preko puta bolnice",
+    "ready": ["Zadnja kava", "Infuzija"]
+  },
+  {
+    "id": "hr-p229",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekao tramvaj koji uvijek kasni",
+    "ready": ["Ja sam na vrijeme, vi ste rano", "Ispred mene je bio kombi. Opet."]
+  },
+  {
+    "id": "hr-p230",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju baka može staviti u paket za studenta",
+    "ready": ["Kokoš, živu", "Pismo za cimericu"]
+  },
+  {
+    "id": "hr-p231",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš natpis na ulazu u selo",
+    "ready": ["Okreni se dok možeš", "Dobro došli, znamo čiji si"]
+  },
+  {
+    "id": "hr-p232",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi more reklo turistima s madracem",
+    "ready": ["Vratite se, ja ću samo malo dalje", "Italija je ravno"]
+  },
+  {
+    "id": "hr-p233",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš naručiti u konobi",
+    "ready": ["Nešto s roštilja, ali sirovo", "Kečap uz ribu"]
+  },
+  {
+    "id": "hr-p234",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Pravi razlog zašto djed ne nosi slušni aparat",
+    "ready": ["Čuje baku i bez njega", "Čuje samo riječ „ručak“"]
+  },
+  {
+    "id": "hr-p235",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što lubenica misli o ljudima koji kucaju po njoj",
+    "ready": ["Uđi, otvoreno je", "Nema me doma"]
+  },
+  {
+    "id": "hr-p236",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za ribarsku barku",
+    "ready": ["Prazna mreža", "Mutno"]
+  },
+  {
+    "id": "hr-p237",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekla zimnica u veljači",
+    "ready": ["Ostali su samo cvekla i strah", "Opet su prvo uzeli ajvar"]
+  },
+  {
+    "id": "hr-p238",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš viknuti na placu",
+    "ready": ["Kod konkurencije je jeftinije!", "Ovo je iz dućana!"]
+  },
+  {
+    "id": "hr-p239",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš izgovor za nedolazak na krizmu",
+    "ready": ["Bojim se tamjana i ujaka", "Auto neće upaliti iz principa"]
+  },
+  {
+    "id": "hr-p240",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekao vojnik iz stare fotografije na zidu",
+    "ready": ["Skinite mi muhu s nosa", "Tko je pojeo sav pršut?"]
+  },
+  {
+    "id": "hr-p241",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš posuditi od susjeda",
+    "ready": ["Zubnu četkicu", "Kosilicu, u šest ujutro"]
+  },
+  {
+    "id": "hr-p242",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš savjet za prvi put na skijama",
+    "ready": ["Kočiš drvetom", "Samo prati onog koji vrišti"]
+  },
+  {
+    "id": "hr-p243",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što kaže krumpir kad čuje riječ „pire“",
+    "ready": ["To je bio moj bratić", "Recite mami da je volim"]
+  },
+  {
+    "id": "hr-p244",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći svećeniku na blagoslovu",
+    "ready": ["Može i podrum, tamo cvili", "Pas se boji vode"]
+  },
+  {
+    "id": "hr-p245",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za selo u kojem nitko ne živi",
+    "ready": ["Donje Nigdje", "Svi u Irskoj"]
+  },
+  {
+    "id": "hr-p246",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekao zgužvani račun iz džepa",
+    "ready": ["Znam koliko je bilo piva", "Opran sam, ali pamtim"]
+  },
+  {
+    "id": "hr-p247",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš naći u gumenjaku",
+    "ready": ["Rupu", "Drugog ribara"]
+  },
+  {
+    "id": "hr-p248",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše pitanje za prvi sastanak kućnog savjeta",
+    "ready": ["Tko je ukrao žarulju?", "Tko ovdje zapravo živi?"]
+  },
+  {
+    "id": "hr-p249",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekla koza na planinarskoj stazi",
+    "ready": ["Lijevo, ako ti je život drag", "Ovo je moj balkon"]
+  },
+  {
+    "id": "hr-p250",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš naći u babinoj torbi",
+    "ready": ["Drugu baku", "Ciglu, za svaki slučaj"]
+  },
+  {
+    "id": "hr-p251",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za folklorno društvo",
+    "ready": ["Bolna koljena", "Opanak i vrisak"]
+  },
+  {
+    "id": "hr-p252",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što kaže termostat kad ga svi diraju",
+    "ready": ["Odlučite se, ja nisam klavir", "Dvadeset i dva, i mir"]
+  },
+  {
+    "id": "hr-p253",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći susjedi iz prizemlja",
+    "ready": ["Danas vas nema na prozoru. Jeste dobro?", "Ne znam što ima novo"]
+  },
+  {
+    "id": "hr-p254",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš slogan za kupovinu u Trstu",
+    "ready": ["Traperice, a možda i natrag", "Kava, špageti i kazna"]
+  },
+  {
+    "id": "hr-p255",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekao stari auto na uzbrdici",
+    "ready": ["Izađi i guraj, prijatelju", "U dvojku ili u jarak"]
+  },
+  {
+    "id": "hr-p256",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš snimiti za obiteljski video",
+    "ready": ["Ujaka u trenutku istine", "Pet minuta poda"]
+  },
+  {
+    "id": "hr-p257",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš naslov za seosku sapunicu",
+    "ready": ["Tuđe kokoši", "Kad međa krvari"]
+  },
+  {
+    "id": "hr-p258",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekao komarac na ljetovanju",
+    "ready": ["Švedski stol s pogledom", "Ovaj Nijemac je gust"]
+  },
+  {
+    "id": "hr-p259",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći na čajanci kod bake",
+    "ready": ["Je li to pas ili jastuk?", "Gdje je kolač od jučer?"]
+  },
+  {
+    "id": "hr-p260",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loša ideja za kućni red",
+    "ready": ["Tuširanje samo utorkom", "Glazbu bira pas"]
+  },
+  {
+    "id": "hr-p261",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što se krije iza vrata „samo za osoblje“ u dućanu",
+    "ready": ["Kolica koja idu ravno", "Osoblje, plače"]
+  },
+  {
+    "id": "hr-p262",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš objesiti na zid",
+    "ready": ["Ogledalo koje daje savjete", "Tetu, na sliku, iz drugog kuta"]
+  },
+  {
+    "id": "hr-p263",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za brijačnicu",
+    "ready": ["Uho manje", "Krvavi rub"]
+  },
+  {
+    "id": "hr-p264",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekli podvodni ronioci ribama",
+    "ready": ["Samo gledamo, hvala", "Pretvarajte se da nas nema"]
+  },
+  {
+    "id": "hr-p265",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći na selidbi",
+    "ready": ["Samo tri stvari su teške, i sve su klaviri", "Ima lift. Ali ne radi."]
+  },
+  {
+    "id": "hr-p266",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš razlog za crni karton nogometašu",
+    "ready": ["Donio je stolicu", "Ugrizao je zastavu"]
+  },
+  {
+    "id": "hr-p267",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekao nogometni gol nakon utakmice",
+    "ready": ["Opet su svi gađali mene", "Vratar je pobjegao, a ja stojim"]
+  },
+  {
+    "id": "hr-p268",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju trener može reći u poluvremenu",
+    "ready": ["Tko ste vi?", "Ja navijam za njih"]
+  },
+  {
+    "id": "hr-p269",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za navijačku skupinu",
+    "ready": ["Tihi", "Nedjeljni rezervisti"]
+  },
+  {
+    "id": "hr-p270",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što misli zimska jakna u srpnju",
+    "ready": ["Ormar je mračan, ali miran", "Vidimo se kad te bude strah"]
+  },
+  {
+    "id": "hr-p271",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš zapaliti",
+    "ready": ["Susjedov plot", "Šator"]
+  },
+  {
+    "id": "hr-p272",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš moto za školu vožnje",
+    "ready": ["Volan je samo prijedlog", "Naučimo te, pa se sklonimo"]
+  },
+  {
+    "id": "hr-p273",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekla šalica koju nitko ne pere",
+    "ready": ["Imam život u sebi", "Zovem se Petrijeva"]
+  },
+  {
+    "id": "hr-p274",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš naći na polici u knjižnici",
+    "ready": ["Sendvič za straničnik", "Knjigu o sebi, zadnje poglavlje"]
+  },
+  {
+    "id": "hr-p275",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš poklon za svatove",
+    "ready": ["Sporazum o rastavi, uokviren", "Jedna rukavica"]
+  },
+  {
+    "id": "hr-p276",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što mladenka stvarno misli dok baca buket",
+    "ready": ["U glavu tete Ankice", "Neka to bude problem druge"]
+  },
+  {
+    "id": "hr-p277",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš naručiti od DJ-a na svatovima",
+    "ready": ["Tišinu", "Pjesmu s prvih svatova mladoženje"]
+  },
+  {
+    "id": "hr-p278",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za restoran na benzinskoj",
+    "ready": ["Brzo i s posljedicama", "Kod Masne Cijevi"]
+  },
+  {
+    "id": "hr-p279",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekao auto na tehničkom",
+    "ready": ["Skrivam nešto ispod sjedala", "Koči srcem, a ne nogom"]
+  },
+  {
+    "id": "hr-p280",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju mehaničar može reći",
+    "ready": ["Ovo ste VI slomili", "Imam tri vijka viška"]
+  },
+  {
+    "id": "hr-p281",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš izgovor za prljav auto",
+    "ready": ["Pijesak je iz pustinje, imam ga za sjećanje", "Tako ga ne kradu"]
+  },
+  {
+    "id": "hr-p282",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekla slavonska svinja uoči zime",
+    "ready": ["Kakav divan listopad, zašto svi oštre noževe?", "Idem na more, dugo"]
+  },
+  {
+    "id": "hr-p283",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći na svinjokolji",
+    "ready": ["Zvao se Mirko", "Može li meni samo salata?"]
+  },
+  {
+    "id": "hr-p284",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za mesnicu",
+    "ready": ["Kod Vegana", "Prijatelji iz dvorišta"]
+  },
+  {
+    "id": "hr-p285",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekao zadnji čvarak u zdjeli",
+    "ready": ["Svi su na dijeti, a gledaju me", "Hrskav sam i sam"]
+  },
+  {
+    "id": "hr-p286",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš naći u susjedovoj garaži",
+    "ready": ["Svoju kosu", "Susjeda, jede sam"]
+  },
+  {
+    "id": "hr-p287",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš plan za bijeg iz zatvora",
+    "ready": ["Kroz glavna vrata, s osmijehom", "Žlica i trideset godina"]
+  },
+  {
+    "id": "hr-p288",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekla baka kad vidi sushi",
+    "ready": ["A gdje je vatra?", "Riba je hladna, dijete, bolesna je"]
+  },
+  {
+    "id": "hr-p289",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći baki o njezinoj juhi",
+    "ready": ["Malo soli?", "Ima li ovo rok trajanja?"]
+  },
+  {
+    "id": "hr-p290",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za vegansku pekarnicu",
+    "ready": ["Bez svega", "Zeleni burek i suze"]
+  },
+  {
+    "id": "hr-p291",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekla marenda zaboravljena na suncu",
+    "ready": ["Živa sam!", "Nemoj otvarati, narasli smo"]
+  },
+  {
+    "id": "hr-p292",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš ponijeti u saunu",
+    "ready": ["Kaput", "Čokoladu u džepu"]
+  },
+  {
+    "id": "hr-p293",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loša ideja za gradski trg",
+    "ready": ["Fontana od juhe", "Kip čovjeka koji traži parking"]
+  },
+  {
+    "id": "hr-p294",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi kip Tomislava rekao golubovima",
+    "ready": ["Spavajte negdje drugdje", "Konj je zahod, ja nisam"]
+  },
+  {
+    "id": "hr-p295",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš naći u tunelu",
+    "ready": ["Izlaz koji je ulaz", "Još jedan tunel, ali kraći"]
+  },
+  {
+    "id": "hr-p296",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš slogan za turističku agenciju",
+    "ready": ["Vratit ćemo vas, ako ostane goriva", "Raj, s doplatom za ručnik"]
+  },
+  {
+    "id": "hr-p297",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekao apartman domaćina s „pogledom na more“",
+    "ready": ["Stani na stolicu i nagni se", "Ima slika mora"]
+  },
+  {
+    "id": "hr-p298",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći domaćinu na otoku",
+    "ready": ["Lijepo je, ali malo kamena", "Ovo je sve?"]
+  },
+  {
+    "id": "hr-p299",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za otok",
+    "ready": ["Bez Vode", "Gdje Je Trajekt"]
+  },
+  {
+    "id": "hr-p300",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi reklo sidro kad ga bace",
+    "ready": ["Opet ja u blato", "Bacate, a nitko ne zove"]
+  },
+  {
+    "id": "hr-p301",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći na jedrenju",
+    "ready": ["Koja je lijeva?", "Vežem brod čvorom od vezica"]
+  },
+  {
+    "id": "hr-p302",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš savjet od bake za zimu",
+    "ready": ["Mokra glava, sigurna smrt", "Rakija iznutra, vuna izvana"]
+  },
+  {
+    "id": "hr-p303",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi mandarina rekla naranči",
+    "ready": ["Mene barem ogule bez noža", "Ti si samo dugo stajala na kiši"]
+  },
+  {
+    "id": "hr-p304",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš utrpati u hladnjak",
+    "ready": ["Ujaka, zbog vrućine", "Drugi hladnjak"]
+  },
+  {
+    "id": "hr-p305",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za hladnjak s umjetnom inteligencijom",
+    "ready": ["Vjeran Trbuh", "Opet Ti"]
+  },
+  {
+    "id": "hr-p306",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekla usisavačica psu",
+    "ready": ["Ti kosu, ja mir", "Bojiš me se, i s razlogom"]
+  },
+  {
+    "id": "hr-p307",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći na jogi",
+    "ready": ["Spusti nogu, vidimo", "Meni je ovo položaj „kod kuće“"]
+  },
+  {
+    "id": "hr-p308",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš naziv za knjigu o odgoju",
+    "ready": ["Brojim do tri", "Glasno i jasno, od prve godine"]
+  },
+  {
+    "id": "hr-p309",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što stvarno znači „kako si?“ na hodniku",
+    "ready": ["Reci „dobro“ i nemoj stati", "Požuri, kava se hladi"]
+  },
+  {
+    "id": "hr-p310",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš napisati u grupi stanara",
+    "ready": ["Tko viče u mom zidu?", "Čija je ovo noga na stubištu?"]
+  },
+  { "id": "hr-p311", "kind": "one", "lang": "hr", "text": "Loše ime za psa u gradu", "ready": ["Dođi Ovamo", "Taksi"] },
+  {
+    "id": "hr-p312",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekao pas koji čeka ispred dućana",
+    "ready": ["Vezali su me zbog sira, a vi idete unutra", "Peti čovjek, nijedan moj"]
+  },
+  {
+    "id": "hr-p313",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći mački",
+    "ready": ["Dođi, kad kažem", "Idemo na kupanje"]
+  },
+  {
+    "id": "hr-p314",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš razlog za kasni dolazak na vlastiti vjenčani ručak",
+    "ready": ["Odijelo se još peglalo", "Išli smo na kebab"]
+  },
+  {
+    "id": "hr-p315",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekla rodbina kad ti stigne diploma",
+    "ready": ["A kad će posao?", "Naš Ivica ima dvije"]
+  },
+  {
+    "id": "hr-p316",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš odgovoriti teti na „a kad će djeca?“",
+    "ready": ["Čim ti odeš", "Djeca su u gepeku"]
+  },
+  {
+    "id": "hr-p317",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš izbor glazbe kad dođe svećenik",
+    "ready": ["Heavy metal o vragu", "Oglas za kockarnicu"]
+  },
+  {
+    "id": "hr-p318",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš naći pod snijegom u proljeće",
+    "ready": ["Auto, još uvijek s računom", "Bicikl i dostojanstvo"]
+  },
+  { "id": "hr-p319", "kind": "one", "lang": "hr", "text": "Loše ime za sanjkalište", "ready": ["Zub i pol", "Gips"] },
+  {
+    "id": "hr-p320",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekao Djed Božićnjak kad ne nađe dimnjak",
+    "ready": ["Kroz radijator ne stanem", "Zvonim, i nitko ne otvara"]
+  },
+  {
+    "id": "hr-p321",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš naći u čizmi od Svetog Nikole",
+    "ready": ["Drugu nogu", "Račun za čokoladu"]
+  },
+  {
+    "id": "hr-p322",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što se kaže krampusu koji je zakasnio",
+    "ready": ["Djeca su već zla i bez tebe", "Šiba je na dnu, a ti u gužvi"]
+  },
+  {
+    "id": "hr-p323",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za klizalište",
+    "ready": ["Stražnjica", "Bez kočnica"]
+  },
+  {
+    "id": "hr-p324",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći na dočeku Nove godine",
+    "ready": ["Idem spavati u deset", "Čestitam staru, bila je bolja"]
+  },
+  {
+    "id": "hr-p325",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loša novogodišnja odluka",
+    "ready": ["Trčat ću kad me ganjaju", "Manje sreće, više krafni"]
+  },
+  {
+    "id": "hr-p326",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekao vatromet da može birati",
+    "ready": ["Jednom bih samo tiho sjao", "Psima se ispričavam"]
+  },
+  {
+    "id": "hr-p327",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš donijeti u prvi razred",
+    "ready": ["Odvjetnika", "Penu za brijanje"]
+  },
+  {
+    "id": "hr-p328",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što ravnateljica kaže kad misli da je razglas isključen",
+    "ready": ["Tko mi je pojeo jogurt?", "Još samo tri mjeseca"]
+  },
+  {
+    "id": "hr-p329",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš naći u školskoj kuhinji",
+    "ready": ["Učenika koji kuha bolje", "Rižoto od prošlog mandata"]
+  },
+  {
+    "id": "hr-p330",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekao zadnji red u autobusu na ekskurziji",
+    "ready": ["Tu je sve legalno do Slovenije", "Vozač ništa ne čuje, i mi se trudimo"]
+  },
+  {
+    "id": "hr-p331",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za ekskurziju",
+    "ready": ["Povijest i mučnina", "Svi u Beč, nitko natrag"]
+  },
+  {
+    "id": "hr-p332",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći vozaču autobusa",
+    "ready": ["Zar niste skrenuli na krivo?", "Stanite, imam još jedan burek"]
+  },
+  {
+    "id": "hr-p333",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekla karta za vlak koji ne dolazi",
+    "ready": ["Držiš me za uspomenu", "Dobro da ne piše godina"]
+  },
+  {
+    "id": "hr-p334",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš moto za željeznicu",
+    "ready": ["Tračnice postoje", "Važno je putovati, a ne stići"]
+  },
+  {
+    "id": "hr-p335",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš naći u kupeu",
+    "ready": ["Čovjeka s cijelom kokoši", "Mirnog čovjeka koji te gleda"]
+  },
+  {
+    "id": "hr-p336",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekao vlak na vrućini",
+    "ready": ["Otvorite prozor, ne može se otvoriti", "Topim se, ali kasnim"]
+  },
+  {
+    "id": "hr-p337",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za internetsku stranicu za upoznavanje",
+    "ready": ["Zadnja prilika hr", "Tko god dođe"]
+  },
+  {
+    "id": "hr-p338",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš napisati u opisu na aplikaciji za spojeve",
+    "ready": ["Mama kaže da sam super", "Tražim auto, a možda i ljubav"]
+  },
+  {
+    "id": "hr-p339",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekla palma u Splitu zimi",
+    "ready": ["Lagali ste me", "Bura mi kosi kosu"]
+  },
+  {
+    "id": "hr-p340",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za frizersko natjecanje",
+    "ready": ["Tko preživi", "Rez preko duše"]
+  },
+  {
+    "id": "hr-p341",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš naći u kišnici",
+    "ready": ["Ribu koja se izgubila", "Susjedovu periku"]
+  },
+  {
+    "id": "hr-p342",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekla baba roda kad donese krivo dijete",
+    "ready": ["Bez računa nema zamjene", "Isto je, samo glasnije"]
+  },
+  {
+    "id": "hr-p343",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loša ideja za osobnu iskaznicu",
+    "ready": ["Slika iz teretane", "Potpis u obliku ribe"]
+  },
+  {
+    "id": "hr-p344",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći službenici na šalteru",
+    "ready": ["Ja imam samo jedno kratko pitanje", "Kolegica je rekla suprotno"]
+  },
+  {
+    "id": "hr-p345",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekao pečat da može govoriti",
+    "ready": ["Mene se svi boje", "Uvijek me lupe, a ja samo odobravam"]
+  },
+  {
+    "id": "hr-p346",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za obrazac",
+    "ready": ["Obrazac za obrazac", "Tri kopije tuge"]
+  },
+  {
+    "id": "hr-p347",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš naći u čekaonici",
+    "ready": ["Časopis iz 1994.", "Broj 4, a ti imaš 87"]
+  },
+  {
+    "id": "hr-p348",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekla čekaonica kad se napokon isprazni",
+    "ready": ["Napokon se čuje i moj kašalj", "Vratite se, dosadno mi je"]
+  },
+  {
+    "id": "hr-p349",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš razlog za bolovanje",
+    "ready": ["Boli me ponedjeljak", "Mačka spava na meni"]
+  },
+  {
+    "id": "hr-p350",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš glasno pitati u ljekarni",
+    "ready": ["Je li to za svrbež?", "Imate li veće?"]
+  },
+  {
+    "id": "hr-p351",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekao termometar kad ti je 37,1",
+    "ready": ["Umirem i ja s tobom", "Muškarac? Zovem obitelj"]
+  },
+  {
+    "id": "hr-p352",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za lijek protiv prehlade",
+    "ready": ["Rakija, ali skuplja", "Šmrc"]
+  },
+  {
+    "id": "hr-p353",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći bolesnom muškarcu",
+    "ready": ["To je samo prehlada", "Možeš iznijeti smeće"]
+  },
+  {
+    "id": "hr-p354",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekao luk na ormariću bolesnika",
+    "ready": ["Plačem zajedno s tobom", "Ja liječim, samo nitko ne priča sa mnom"]
+  },
+  {
+    "id": "hr-p355",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za bolnički obrok",
+    "ready": ["Bijelo na bijelom", "Žele od nade"]
+  },
+  {
+    "id": "hr-p356",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš naći u vrtu nakon kiše",
+    "ready": ["Susjedovog puža s torbom", "Puno vode i manje vrta"]
+  },
+  {
+    "id": "hr-p357",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekla rajčica koju zoveš paradajz",
+    "ready": ["Oba imena, ista krv", "Nek' bude, samo bez kečapa"]
+  },
+  {
+    "id": "hr-p358",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za vrtnog patuljka",
+    "ready": ["Direktor", "Tko Gleda"]
+  },
+  {
+    "id": "hr-p359",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš posaditi",
+    "ready": ["Čips", "Punicu"]
+  },
+  {
+    "id": "hr-p360",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekao korov vrtlaru",
+    "ready": ["Ja sam ovdje prije tebe", "Vidimo se za tri dana"]
+  },
+  {
+    "id": "hr-p361",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš savjet o cvijeću za ženu",
+    "ready": ["Uzmi s groblja, tamo je uređeno", "Plastično traje dulje od braka"]
+  },
+  {
+    "id": "hr-p362",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći na groblju",
+    "ready": ["Ima li tko živ?", "Lijepa parcela, koliko dođe?"]
+  },
+  {
+    "id": "hr-p363",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekao grobar na zabavi",
+    "ready": ["Svi mi dođete prije ili kasnije", "Danas ne kopam, danas plešem"]
+  },
+  {
+    "id": "hr-p364",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za tvornicu čarapa",
+    "ready": ["Samo Lijeve", "Rupa do rupe"]
+  },
+  {
+    "id": "hr-p365",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što rade čarape koje nestanu u perilici",
+    "ready": ["Žive na otoku, bez para", "Šalju razglednice drugoj"]
+  },
+  {
+    "id": "hr-p366",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš naći u perilici",
+    "ready": ["Mačku, ljutitu", "Džemper za lutku, jučer tvoj"]
+  },
+  {
+    "id": "hr-p367",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš slogan za kemijsku čistionicu",
+    "ready": ["Bilo je mrlja, bilo je košulje", "Donesite prljavo, vraćamo manje"]
+  },
+  {
+    "id": "hr-p368",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekla vješalica u ormaru",
+    "ready": ["Držim ti leđa, a ti me savijaš", "Jedan kaput i gotova sam"]
+  },
+  {
+    "id": "hr-p369",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš obući na razgovor za posao",
+    "ready": ["Plivačke naočale", "Majicu „šef je magarac“"]
+  },
+  {
+    "id": "hr-p370",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za modnu kuću",
+    "ready": ["Vuna i Kazna", "Svrbi"]
+  },
+  {
+    "id": "hr-p371",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekle visoke potpetice kaldrmi",
+    "ready": ["Nikad više", "Lomimo se, ali s klasom"]
+  },
+  {
+    "id": "hr-p372",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš zagrliti na utakmici",
+    "ready": ["Suca", "Vrata, dok padaju"]
+  },
+  {
+    "id": "hr-p373",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora rečenica sportskog komentatora",
+    "ready": ["Ne znam tko igra, ali lijep je travnjak", "Sudac mi je dužan pedeset eura"]
+  },
+  {
+    "id": "hr-p374",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekao sudac kad ga nitko ne vrijeđa",
+    "ready": ["Je li sve u redu, ljudi?", "Napokon sam nevidljiv"]
+  },
+  {
+    "id": "hr-p375",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za klub seniora u nogometu",
+    "ready": ["Otkazala Koljena", "Stolice Naprijed"]
+  },
+  {
+    "id": "hr-p376",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekao malonogometni teren u petak navečer",
+    "ready": ["Dolaze trbusi", "Tko je ovo zvao, i zašto svi hodaju?"]
+  },
+  {
+    "id": "hr-p377",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći partneru za belu",
+    "ready": ["Ja bacam po osjećaju", "Koja je opet boja adut?"]
+  },
+  {
+    "id": "hr-p378",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za kartaški klub",
+    "ready": ["Zvanje i prokletstvo", "As u gaćama"]
+  },
+  {
+    "id": "hr-p379",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekao stol na kojem se igra bela",
+    "ready": ["Udarate me, a ja bih samo stajao", "Ne lupaj, čuje te i špil"]
+  },
+  {
+    "id": "hr-p380",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš zakopati u dvorištu",
+    "ready": ["Kabel od interneta", "Kocku leda, za ljeto"]
+  },
+  {
+    "id": "hr-p381",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za kamp",
+    "ready": ["Mrav i vlaga", "Zadnji Osigurač"]
+  },
+  {
+    "id": "hr-p382",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekao šator kad počne kiša",
+    "ready": ["Ja sam samo krpa s ambicijom", "Izvana sam suh, iznutra bazen"]
+  },
+  {
+    "id": "hr-p383",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš čuti u šatoru u tri ujutro",
+    "ready": ["Mama, spavaš li?", "Nešto liže moju nogu"]
+  },
+  {
+    "id": "hr-p384",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš savjet za vatru",
+    "ready": ["Dodaj benzina, pa pitaj", "Papir od porezne prvi gori"]
+  },
+  {
+    "id": "hr-p385",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekao mraz pred zoru",
+    "ready": ["Danas brišem automobile", "Dobro jutro, evo ti stopala"]
+  },
+  {
+    "id": "hr-p386",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš čuti od mlijekara",
+    "ready": ["Krava je bila loše volje", "Datum je samo prijedlog"]
+  },
+  { "id": "hr-p387", "kind": "one", "lang": "hr", "text": "Loše ime za sir", "ready": ["Čarapa", "Prolaznik"] },
+  {
+    "id": "hr-p388",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekla krava turistu s telefonom",
+    "ready": ["Još jedna slika i muzem te", "Lijeva strana, molim"]
+  },
+  {
+    "id": "hr-p389",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći pastiru",
+    "ready": ["Ova je bila ukusna", "Kako se koja zove? Prezimenom?"]
+  },
+  { "id": "hr-p390", "kind": "one", "lang": "hr", "text": "Loš naziv za ovčarskog psa", "ready": ["Janje", "Vuk"] },
+  {
+    "id": "hr-p391",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekle ovce o psu",
+    "ready": ["Direktor bez diplome", "Laje, a mi znamo put"]
+  },
+  {
+    "id": "hr-p392",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš naći u magarčevoj torbi",
+    "ready": ["Drugog magarca", "Kartu grada"]
+  },
+  { "id": "hr-p393", "kind": "one", "lang": "hr", "text": "Loše ime za magarca", "ready": ["Turbo", "Porez"] },
+  {
+    "id": "hr-p394",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekao Velebit da ga pitamo za mišljenje",
+    "ready": ["Dosta slikanja, nosite smeće", "Tko mi je ostavio konzervu?"]
+  },
+  {
+    "id": "hr-p395",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći na vrhu planine",
+    "ready": ["Zaboravili smo piće", "Mislim da je auto otključan"]
+  },
+  {
+    "id": "hr-p396",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za planinarski dom",
+    "ready": ["Ima Još", "Klizi"]
+  },
+  {
+    "id": "hr-p397",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekla markacija koju svi promaše",
+    "ready": ["Crveno-bijela, zar to nije dosta?", "Evo ih, idu u provaliju"]
+  },
+  {
+    "id": "hr-p398",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš naći u planini",
+    "ready": ["Pogrešnu stranu karte", "Terasu bez piva"]
+  },
+  {
+    "id": "hr-p399",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš izgovor za neobrane masline",
+    "ready": ["Čekale su nas one, a mi njih", "Ruka mi je alergična na zemlju"]
+  },
+  {
+    "id": "hr-p400",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekla maslina koja pada na glavu",
+    "ready": ["Sorry, Newton", "Beri me, čovječe, umorna sam"]
+  },
+  {
+    "id": "hr-p401",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš naći u bačvi",
+    "ready": ["Ujaka, zadovoljnog", "Bistru vodu"]
+  },
+  {
+    "id": "hr-p402",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za domaće vino",
+    "ready": ["Sutra Boli", "Kiselo, Ali Naše"]
+  },
+  {
+    "id": "hr-p403",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekla čaša na trećoj nazdravici",
+    "ready": ["Još malo pa pjesma", "Netko će grliti zid"]
+  },
+  {
+    "id": "hr-p404",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći uz rakiju",
+    "ready": ["Zar to nije za prozore?", "Ja bih s ledom i slamkom"]
+  },
+  { "id": "hr-p405", "kind": "one", "lang": "hr", "text": "Loše ime za rakiju", "ready": ["Zaborav", "Bez Vida"] },
+  {
+    "id": "hr-p406",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekla boca rakije pod stolom",
+    "ready": ["Tu sam, čekam svatove", "Pričaju glasnije, dakle rade"]
+  },
+  {
+    "id": "hr-p407",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći policajcu nakon ponoći",
+    "ready": ["Vi imate lijep kaput, dajte da probam", "Pije auto, ja samo sjedim"]
+  },
+  {
+    "id": "hr-p408",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš razlog za okret na autocesti",
+    "ready": ["Vidim bolji burek", "Punica je ostala na odmorištu"]
+  },
+  {
+    "id": "hr-p409",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekla rampa na naplatnim kućicama",
+    "ready": ["Još jedan euro i dižem ruku", "Svi mi plaćaju, a nitko ne pozdravi"]
+  },
+  {
+    "id": "hr-p410",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći u koloni na moru",
+    "ready": ["Bar je lijepo vrijeme", "Jesmo li ugasili glačalo?"]
+  },
+  {
+    "id": "hr-p411",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš natpis na autu",
+    "ready": ["Pritisni kočnicu, ja neću", "Punica u prtljažniku"]
+  },
+  {
+    "id": "hr-p412",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekao rezervni kotač",
+    "ready": ["Deset godina čekam, a ti zoveš šlep", "Pusti me barem na izlet"]
+  },
+  {
+    "id": "hr-p413",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što papagaj uvijek ponovi u krivom trenutku",
+    "ready": ["PIN od kartice", "Ono što je baka rekla o svećeniku"]
+  },
+  {
+    "id": "hr-p414",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš naći iza kauča",
+    "ready": ["Vrata", "Prošlog podstanara"]
+  },
+  {
+    "id": "hr-p415",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za dadilju",
+    "ready": ["Teta Grizelda", "Možda Dođem"]
+  },
+  {
+    "id": "hr-p416",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi pračovjek zamjerio današnjem svijetu",
+    "ready": ["Puno gumba, a nigdje mamuta", "Vatra dolazi iz zida"]
+  },
+  {
+    "id": "hr-p417",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš čuti od čovjeka koji ti je složio padobran",
+    "ready": ["Ups, čija je ovo onda plahta?", "Je li to bio moj ručak ili tvoj?"]
+  },
+  {
+    "id": "hr-p418",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš posao za jako visoku osobu",
+    "ready": ["Čistač podmornica", "Špijun"]
+  },
+  {
+    "id": "hr-p419",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što oblak radi kad ga nitko ne gleda",
+    "ready": ["Prestane glumiti zeca", "Ide na zahod"]
+  },
+  {
+    "id": "hr-p420",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći čovjeku s motornom pilom",
+    "ready": ["Krivo to držiš", "Pogodi tko je!"]
+  },
+  {
+    "id": "hr-p421",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za detektiva",
+    "ready": ["Inspektor Pojma", "Kasni Kolumbo"]
+  },
+  {
+    "id": "hr-p422",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što banana kaže kad je ogule",
+    "ready": ["Barem me prvo pozovi na kavu", "A ja bez gaća"]
+  },
+  {
+    "id": "hr-p423",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgore pravilo na obiteljskom ručku",
+    "ready": ["Jede samo pobjednik", "Tko pita, taj pere"]
+  },
+  {
+    "id": "hr-p424",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi krokodil rekao zubaru",
+    "ready": ["Jedan od nas je nervozan", "Prvo ti"]
+  },
+  {
+    "id": "hr-p425",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loša riječ za usred operacije",
+    "ready": ["Joj", "Gdje je sat?"]
+  },
+  {
+    "id": "hr-p426",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što vampir naručuje u avionu",
+    "ready": ["Putnika sa sjedala 14C", "Sok od rajčice, onaj topli"]
+  },
+  {
+    "id": "hr-p427",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći klaunu",
+    "ready": ["Danas bez nosa? Aha.", "Moj sin sad spava uz svjetlo"]
+  },
+  {
+    "id": "hr-p428",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za svemirski brod",
+    "ready": ["Cigla", "Mama, Vidi Me"]
+  },
+  {
+    "id": "hr-p429",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što snjegović misli o proljeću",
+    "ready": ["Gubim glavu", "Bit ću ja opet, u komadima"]
+  },
+  {
+    "id": "hr-p430",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš naći u svemiru",
+    "ready": ["Susjeda s bušilicom", "Parkirnu kaznu"]
+  },
+  {
+    "id": "hr-p431",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loša ideja za kviz na televiziji",
+    "ready": ["Pogodi moju lozinku", "Tko će prvi kihnuti"]
+  },
+  {
+    "id": "hr-p432",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi robot usisavač priznao pod prisegom",
+    "ready": ["Mačka me jaše", "Tražim izlaz, a ne prašinu"]
+  },
+  {
+    "id": "hr-p433",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći na ispitu iz vožnje",
+    "ready": ["Koja papučica je prava?", "Držite se, idemo prečacem"]
+  },
+  { "id": "hr-p434", "kind": "one", "lang": "hr", "text": "Loše ime za tortu", "ready": ["Tri Kile Kasnije", "Žbuka"] },
+  {
+    "id": "hr-p435",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi med rekao o ljudima",
+    "ready": ["Znate li odakle ja to izlazim?", "Ljepljivi ste vi, a ne ja"]
+  },
+  {
+    "id": "hr-p436",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš čuti u podmornici",
+    "ready": ["Tko je otvorio prozor?", "Kucaju"]
+  },
+  {
+    "id": "hr-p437",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš razlog da se popneš na dimnjak",
+    "ready": ["Tamo je signal", "Djed Božićnjak mi duguje bicikl"]
+  },
+  {
+    "id": "hr-p438",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što deva kaže kad se bar zatvara",
+    "ready": ["Ja sam mirna do ožujka", "Još jednu za grbu"]
+  },
+  {
+    "id": "hr-p439",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći učitelju glazbe",
+    "ready": ["Bubanj je već u autu", "To je bila flauta?"]
+  },
+  {
+    "id": "hr-p440",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš natpis na majici za svekrvu",
+    "ready": ["Kod mene je bolje jeo", "Ja samo pitam"]
+  },
+  {
+    "id": "hr-p441",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekao zadnji dinosaur",
+    "ready": ["Lijepa neka zvijezda, a sve veća", "A tko će sad prati suđe?"]
+  },
+  {
+    "id": "hr-p442",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš zagrliti",
+    "ready": ["Kaktus", "Suca, dok sudi"]
+  },
+  {
+    "id": "hr-p443",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš savjet za prvi poljubac",
+    "ready": ["Zatvori oči i zaleti se", "Prvo češnjak, onda hrabrost"]
+  },
+  {
+    "id": "hr-p444",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi pauk napisao u oglasu za ljubav",
+    "ready": ["Imam osam razloga da me nazoveš", "Tražim nekoga tko će se zalijepiti"]
+  },
+  {
+    "id": "hr-p445",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš šapnuti u liftu",
+    "ready": ["Oni znaju", "Mi smo na podu već pet minuta"]
+  },
+  {
+    "id": "hr-p446",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za spavaću sobu u hotelu",
+    "ready": ["Škripa", "Pogled na smeće"]
+  },
+  {
+    "id": "hr-p447",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što vrtni patuljak vidi noću",
+    "ready": ["Tebe, u gaćama, sa smećem", "Drugog patuljka kako se miče"]
+  },
+  {
+    "id": "hr-p448",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći orlu",
+    "ready": ["Ti si velika kokoš", "Pomakni se, slikam galeba"]
+  },
+  {
+    "id": "hr-p449",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za zračnu tvrtku",
+    "ready": ["Skoro Tamo", "Mahanje d.o.o."]
+  },
+  {
+    "id": "hr-p450",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što noj radi s glavom u pijesku",
+    "ready": ["Gleda seriju", "Traži signal"]
+  },
+  {
+    "id": "hr-p451",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš naći u novom stanu",
+    "ready": ["Starog vlasnika", "Zvono s unutarnje strane ormara"]
+  },
+  {
+    "id": "hr-p452",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš početak bajke",
+    "ready": ["Bila jednom jedna porezna uprava", "Kralj je umro, nastavak sutra"]
+  },
+  {
+    "id": "hr-p453",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi Crvenkapica napisala u recenziji bake",
+    "ready": ["Velike uši, slab kolač", "Dlakava, ali srdačna"]
+  },
+  {
+    "id": "hr-p454",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći žabi prije poljupca",
+    "ready": ["Imaš li ti dečka?", "Isplati li se bez dvorca?"]
+  },
+  {
+    "id": "hr-p455",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za princa",
+    "ready": ["Marko od Močvare", "Kasnim"]
+  },
+  {
+    "id": "hr-p456",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi Pepeljuga rekla prodavaču cipela",
+    "ready": ["Samo lijevu, molim", "Imate li nešto što nije od stakla?"]
+  },
+  {
+    "id": "hr-p457",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš donijeti sedmorici patuljaka",
+    "ready": ["Osmog", "Visoki stol"]
+  },
+  {
+    "id": "hr-p458",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš izgovor za neizneseno smeće",
+    "ready": ["Navikli smo se jedni na druge", "Lift ga nije htio"]
+  },
+  {
+    "id": "hr-p459",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekla kanta za smeće vikendom",
+    "ready": ["Pun mi je", "Tko baca ribu u petak?"]
+  },
+  {
+    "id": "hr-p460",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš naći na dnu ruksaka",
+    "ready": ["Bananu od rujna", "Obavijest za roditelje, iz 2009."]
+  },
+  {
+    "id": "hr-p461",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za sendvič",
+    "ready": ["Suhi Slavko", "Iznenađenje od Utorka"]
+  },
+  {
+    "id": "hr-p462",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekao termofor ljeti",
+    "ready": ["I ja imam osjećaje", "Zovi me kad se posvađate"]
+  },
+  {
+    "id": "hr-p463",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš pitati mladence",
+    "ready": ["Tko od vas vraća kredit?", "Je li ovo probni?"]
+  },
+  {
+    "id": "hr-p464",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za svatovski bend",
+    "ready": ["Tri Akorda i Dug", "Bolje da Nismo"]
+  },
+  {
+    "id": "hr-p465",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi harmonika rekla o svirci do zore",
+    "ready": ["Svi me rastežu", "Ostala sam bez zraka u drugoj pjesmi"]
+  },
+  {
+    "id": "hr-p466",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš pokloniti kumu",
+    "ready": ["Još jedno kumstvo", "Račun za prošle svatove"]
+  },
+  {
+    "id": "hr-p467",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš način za buđenje gosta",
+    "ready": ["Trubom", "Pitanjem kad ide doma"]
+  },
+  {
+    "id": "hr-p468",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekla gostinjska papuča",
+    "ready": ["Bila sam na nogama cijelog sela", "Lijeva nas je napustila 2003."]
+  },
+  {
+    "id": "hr-p469",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći gostima u ponoć",
+    "ready": ["Baš ste rano došli", "Ima netko pidžamu viška?"]
+  },
+  {
+    "id": "hr-p470",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za kvartovski dućan",
+    "ready": ["Nemamo", "Dođi Sutra"]
+  },
+  {
+    "id": "hr-p471",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekla prodavačica da smije",
+    "ready": ["Ne, nemam sitno. Nikad.", "Drugi red je brži, uvijek"]
+  },
+  {
+    "id": "hr-p472",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš zaboraviti na blagajni",
+    "ready": ["Pin, novčanik i tetu", "Zašto si ovdje"]
+  },
+  {
+    "id": "hr-p473",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loša nagrada za skupljene bodove",
+    "ready": ["Treći lonac bez poklopca", "Osmijeh, dok traju zalihe"]
+  },
+  {
+    "id": "hr-p474",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekla plastična vrećica u ladici",
+    "ready": ["Nas je četiristo i imamo plan", "Čuvaju me, a ne znaju za što"]
+  },
+  {
+    "id": "hr-p475",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći na sastanku na poslu",
+    "ready": ["Tko nas je opet sve zvao?", "Probudite me za zaključak"]
+  },
+  {
+    "id": "hr-p476",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za tim na poslu",
+    "ready": ["Hitno i Krivo", "Kopija Kopije"]
+  },
+  {
+    "id": "hr-p477",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi printer rekao da ima dušu",
+    "ready": ["Papira ima, volje nema", "Osjećam kad žuriš"]
+  },
+  {
+    "id": "hr-p478",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš poslati svima na poslu",
+    "ready": ["Popis za dućan i ljubavnu pjesmu", "„Odgovori svima“, pa svima odgovor"]
+  },
+  {
+    "id": "hr-p479",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš razlog da zakasniš na posao",
+    "ready": ["Krevet me nije pustio", "Bilo je lijepo vrijeme za spavanje"]
+  },
+  {
+    "id": "hr-p480",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekla uredska biljka",
+    "ready": ["Zalijevaju me kavom, ne spavam mjesecima", "Ja jedina ovdje rastem"]
+  },
+  {
+    "id": "hr-p481",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš naći u uredskom hladnjaku",
+    "ready": ["Ručak s imenom i prijetnjom", "Jogurt s navršenih osamnaest"]
+  },
+  {
+    "id": "hr-p482",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za sok od povrća",
+    "ready": ["Kazna", "Zeleno i Žao Mi Je"]
+  },
+  {
+    "id": "hr-p483",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi rekla špinatna pita na dječjem rođendanu",
+    "ready": ["Vidim ja da nitko ne gleda ovamo", "I ja sam bila nečiji recept"]
+  },
+  {
+    "id": "hr-p484",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš reći mađioničaru",
+    "ready": ["Vidim ga, u rukavu je", "Vrati mi ženu"]
+  },
+  {
+    "id": "hr-p485",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš trik za mađioničara početnika",
+    "ready": ["Nestane novac od karata", "Prepili stol i pobjegne"]
+  },
+  {
+    "id": "hr-p486",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što zec iz šešira misli o svom poslu",
+    "ready": ["Uši nisu ručka", "Mrak, pa pljesak, pa mrak"]
+  },
+  {
+    "id": "hr-p487",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš čuti u ukletoj kući",
+    "ready": ["Izujte se", "Doručak je u tri ujutro, i vi ste na meniju"]
+  },
+  {
+    "id": "hr-p488",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za knjigu ljubavnih savjeta",
+    "ready": ["Uvijek Kriv", "Sam Svoj Kauč"]
+  },
+  {
+    "id": "hr-p489",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Što bi mjesec rekao vukovima",
+    "ready": ["Čujem vas, ne morate svaki put", "Nauči drugu pjesmu"]
+  },
+  {
+    "id": "hr-p490",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgora stvar koju možeš zaželjeti od zlatne ribice",
+    "ready": ["Riblji paprikaš", "Još ribica"]
+  },
+  {
+    "id": "hr-p491",
+    "kind": "one",
+    "lang": "hr",
+    "text": "{name} otvara hotel. Što piše u prvoj lošoj recenziji?",
+    "ready": ["U liftu je bila koza", "Bazen je bio kanta"]
+  },
+  {
+    "id": "hr-p492",
+    "kind": "one",
+    "lang": "hr",
+    "text": "{name} trenira psa. Što pas prvo nauči?",
+    "ready": ["Uzdahnuti", "Otvoriti hladnjak"]
+  },
+  {
+    "id": "hr-p493",
+    "kind": "one",
+    "lang": "hr",
+    "text": "{name} vodi kviz. Koja je glavna nagrada?",
+    "ready": ["Rabljeni toster i zagrljaj", "Jedno mirno popodne"]
+  },
+  {
+    "id": "hr-p494",
+    "kind": "one",
+    "lang": "hr",
+    "text": "{name} otvara muzej. Što je unutra?",
+    "ready": ["Sve čarape koje su ikad nestale", "Jedna stolica. Ne sjedaj."]
+  },
+  {
+    "id": "hr-p495",
+    "kind": "one",
+    "lang": "hr",
+    "text": "{name} osvaja zlatnu medalju. U kojem sportu?",
+    "ready": ["Brzo grickanje", "Izgovori na sto metara"]
+  },
+  {
+    "id": "hr-p496",
+    "kind": "one",
+    "lang": "hr",
+    "text": "{name} piše pismo kralju. Što u njemu piše?",
+    "ready": ["Lijepa kuća. Iznajmljujete li sobe?", "I meni jednog konja, molim"]
+  },
+  {
+    "id": "hr-p497",
+    "kind": "one",
+    "lang": "hr",
+    "text": "{name} postaje duh. Koga prvo plaši?",
+    "ready": ["Banku", "Sve, ali samo nedjeljom"]
+  },
+  {
+    "id": "hr-p498",
+    "kind": "one",
+    "lang": "hr",
+    "text": "{name} dobiva svoju novčanicu. Što je na slici?",
+    "ready": ["Sendvič, s obje strane", "Još veća novčanica"]
+  },
+  {
+    "id": "hr-p499",
+    "kind": "one",
+    "lang": "hr",
+    "text": "{name} vodi teretanu. Koje je prvo pravilo?",
+    "ready": ["Znoj ostaje kod kuće", "Kolač u deset"]
+  },
+  {
+    "id": "hr-p500",
+    "kind": "one",
+    "lang": "hr",
+    "text": "{name} leti na Mjesec. Što ostaje zaboravljeno na Zemlji?",
+    "ready": ["Gorivo za natrag", "Kaciga"]
+  }
+]

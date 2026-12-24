@@ -1,0 +1,232 @@
+.up-hud {
+  position: absolute;
+  inset: 0;
+  color: #fff4dc;
+}
+
+.up-curtain {
+  position: absolute;
+  inset: 0;
+  background: #1c2233;
+  opacity: 0;
+}
+
+.up-board {
+  position: absolute;
+  left: 50%;
+  top: 54px;
+  display: flex;
+  height: 112px;
+  transition: opacity 0.15s;
+  transform: translateX(-50%);
+}
+
+/* Someone is flying behind it. */
+.up-board.clear {
+  opacity: 0.5;
+}
+
+.up-pane {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  width: 268px;
+  background: #1c2233;
+}
+
+.up-pane span {
+  width: 86px;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.up-pane + .up-clock + .up-pane {
+  color: #8d93a8;
+}
+
+.up-pane + .up-clock + .up-pane.known {
+  background: #ffc861;
+  color: #1c2233;
+}
+
+.up-sign {
+  width: 150px;
+  height: 64px;
+}
+
+.up-sign svg {
+  width: 100%;
+  height: 100%;
+}
+
+.up-sign path {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 7.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.up-bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 10px;
+  background: #b4472f;
+  transform-origin: left;
+}
+
+.up-clock {
+  display: grid;
+  place-items: center;
+  width: 208px;
+  background: #fff4dc;
+  color: #1c2233;
+  font-size: 76px;
+  font-weight: 880;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.up-clock.late {
+  background: #d8432c;
+  color: #fff8ec;
+  font-size: 98px;
+}
+
+.up-clock.word {
+  font-size: 52px;
+}
+
+.up-cards {
+  position: absolute;
+  left: 96px;
+  right: 96px;
+  bottom: 54px;
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+}
+
+.up-card {
+  position: relative;
+  display: grid;
+  grid-template: 1fr 18px / 40px minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: 6px;
+  width: 260px;
+  height: 92px;
+  padding: 6px 12px 10px;
+  background: #1c2233;
+  border-top: 7px solid var(--c);
+}
+
+.up-cards:has(> :nth-child(7)) {
+  gap: 8px;
+}
+
+.up-card svg {
+  width: 40px;
+  height: 40px;
+}
+
+.up-card .up-brass {
+  justify-self: center;
+  width: 24px;
+  height: 24px;
+}
+
+.up-name {
+  overflow: hidden;
+  font-size: 28px;
+  font-weight: 650;
+  white-space: nowrap;
+  text-overflow: clip;
+}
+
+.up-points {
+  font-size: 54px;
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.up-cards:has(> :nth-child(7)) .up-points {
+  font-size: 46px;
+}
+
+.up-weight {
+  grid-column: 2 / -1;
+  height: 12px;
+  background: #454d66;
+}
+
+.up-weight i {
+  display: block;
+  height: 100%;
+  background: #f0b43c;
+  transform-origin: left;
+}
+
+.up-card.light .up-weight i {
+  background: #ff6a4d;
+}
+
+.up-card.first {
+  background: #4a3512;
+}
+
+.up-card.out > * {
+  opacity: 0.45;
+}
+
+.up-card.pop {
+  animation: up-pop 0.45s cubic-bezier(0.2, 1.5, 0.4, 1);
+}
+
+.up-call {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 300px;
+  text-align: center;
+  opacity: 0;
+}
+
+.up-call.show {
+  opacity: 1;
+  animation: up-pop 0.35s cubic-bezier(0.2, 1.5, 0.4, 1);
+}
+
+.up-call b {
+  display: block;
+  font-size: 150px;
+  font-weight: 900;
+  font-stretch: 118%;
+  line-height: 1.05;
+  color: var(--c, #fff4dc);
+  -webkit-text-stroke: 22px #1c2233;
+  paint-order: stroke fill;
+}
+
+.up-call span {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 10px 32px 12px;
+  background: #1c2233;
+  font-size: 48px;
+  font-weight: 700;
+}
+
+.up-call span:empty {
+  display: none;
+}
+
+@keyframes up-pop {
+  from {
+    transform: scale(0.6);
+  }
+}

@@ -1,0 +1,510 @@
+.sw {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  /* Nothing in here may lie over the results. */
+  isolation: isolate;
+  background: #1a2238;
+  color: #fff4dc;
+}
+
+.sw-hall,
+.sw-board,
+.sw-trains {
+  position: absolute;
+  inset: 0;
+}
+
+.sw-signal {
+  position: absolute;
+  left: 96px;
+  right: 96px;
+  top: 40px;
+  height: 158px;
+  display: flex;
+  align-items: stretch;
+  gap: 24px;
+  padding-right: 28px;
+  background: #0e1424;
+  border-bottom: 8px solid var(--team);
+}
+
+.sw-semaphore {
+  width: 120px;
+  height: 142px;
+  margin-left: 12px;
+}
+
+.sw-semaphore .arm {
+  transform: rotate(0deg);
+  transform-origin: 30px 58px;
+  transition: transform 0.4s cubic-bezier(0.3, 1.6, 0.5, 1);
+}
+
+.given .sw-semaphore .arm {
+  transform: rotate(-42deg);
+}
+
+.sw-semaphore .green,
+.given .sw-semaphore .red {
+  opacity: 0.16;
+}
+
+.given .sw-semaphore .green {
+  opacity: 1;
+}
+
+.sw-words {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.sw-lead {
+  color: var(--team);
+  font-size: 32px;
+  font-weight: 760;
+}
+
+.sw-line {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.sw-main {
+  font-size: 60px;
+  line-height: 1.12;
+  font-weight: 840;
+  font-stretch: 110%;
+  white-space: pre;
+}
+
+.sw-main.long {
+  font-size: 50px;
+}
+
+.sw-main.clue {
+  font-size: 76px;
+  line-height: 1.12;
+}
+
+.sw-pips {
+  display: flex;
+  gap: 12px;
+}
+
+.sw-pips i {
+  width: 34px;
+  height: 34px;
+  border: 5px solid var(--team);
+  border-radius: 50%;
+}
+
+.sw-pips .extra {
+  border-style: dotted;
+}
+
+.sw-pips .on {
+  background: var(--team);
+}
+
+.sw-time {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.sw-turns {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.sw-clock {
+  min-width: 120px;
+  text-align: right;
+  font-size: 72px;
+  font-weight: 860;
+  font-variant-numeric: tabular-nums;
+}
+
+.sw-clock.low {
+  font-size: 100px;
+  color: #ff8a78;
+}
+
+.sw-bar {
+  position: absolute;
+  left: 96px;
+  right: 96px;
+  top: 198px;
+  height: 10px;
+  background: var(--team);
+  transform-origin: 0 50%;
+}
+
+.sw-grid {
+  position: absolute;
+  left: 96px;
+  right: 96px;
+  top: 222px;
+  height: 584px;
+  display: grid;
+  grid-template-columns: repeat(var(--columns), 1fr);
+  grid-template-rows: repeat(var(--rows), 1fr);
+  gap: 12px;
+}
+
+.sw-flap {
+  position: relative;
+  perspective: 900px;
+}
+
+.sw-front,
+.sw-back {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  backface-visibility: hidden;
+  transition: transform 0.45s cubic-bezier(0.5, 0, 0.4, 1.2);
+  text-transform: uppercase;
+  font-size: 44px;
+  font-weight: 800;
+}
+
+.sw-front {
+  background: linear-gradient(#262e44 49%, #0c101c 49% 51%, #1e2539 51%);
+}
+
+.sw-front span {
+  transform: translateY(-4px);
+}
+
+.sw-back {
+  transform: rotateX(180deg);
+}
+
+.open .sw-front {
+  transform: rotateX(-180deg);
+}
+
+.open .sw-back {
+  transform: rotateX(0deg);
+}
+
+/* The sign takes room beside the word. */
+.sw-back.long {
+  font-size: 36px;
+}
+
+.sw-sign {
+  width: 50px;
+  height: 50px;
+  fill: none;
+  flex: none;
+}
+
+[data-mark="0"] .sw-back {
+  background: #ffab2e;
+  color: #2c1600;
+}
+
+[data-mark="1"] .sw-back {
+  background: #5fb4ff;
+  color: #04203a;
+}
+
+[data-mark="2"] .sw-back {
+  background: #575c69;
+  color: #e6e0d3;
+}
+
+[data-mark="3"] .sw-back {
+  background: #d3291c;
+  color: #fff4dc;
+}
+
+.sw-flap.last {
+  z-index: 2;
+  animation: sw-last 0.6s 0.35s;
+}
+
+@keyframes sw-last {
+  40% {
+    transform: scale(1.14);
+  }
+}
+
+.voted .sw-front {
+  outline: 6px solid var(--team);
+  outline-offset: -6px;
+}
+
+.sw-hold {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 14px;
+  background: var(--team);
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+}
+
+.sw-votes {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  display: flex;
+  gap: 4px;
+}
+
+.sw-votes svg {
+  width: 34px;
+  height: 34px;
+}
+
+.sw-stop {
+  position: absolute;
+  left: 50%;
+  top: 500px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 32px 18px;
+  background: #fff4dc;
+  color: #10162a;
+  font-size: 48px;
+  font-weight: 840;
+  opacity: 0;
+  transform: translate(-50%, -50%) scale(0.8);
+  transition:
+    opacity 0.15s,
+    transform 0.15s;
+}
+
+.sw-stop.show {
+  opacity: 1;
+  transform: translate(-50%, -50%);
+}
+
+.sw-stop svg {
+  width: 48px;
+}
+
+/* The boiler shakes the board, once. */
+.sw-board.bang .sw-grid {
+  animation: sw-shake 0.7s 0.4s;
+}
+
+@keyframes sw-shake {
+  15%,
+  55% {
+    transform: translate(-16px, 7px);
+  }
+  35%,
+  75% {
+    transform: translate(16px, -7px);
+  }
+}
+
+.sw-row {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 834px;
+  height: 104px;
+  opacity: 0.62;
+  transition: opacity 0.3s;
+}
+
+.sw-row + .sw-row {
+  top: 952px;
+}
+
+.sw-row.on {
+  opacity: 1;
+}
+
+.sw-plate {
+  position: absolute;
+  z-index: 2;
+  left: 96px;
+  top: 0;
+  width: 314px;
+  height: 92px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 0 12px;
+  background: #0e1424;
+  border-left: 12px solid var(--team);
+}
+
+.sw-plate .sw-sign {
+  color: var(--team);
+}
+
+.sw-plate h3 {
+  font-size: 32px;
+  font-stretch: 100%;
+}
+
+.sw-count {
+  margin-top: 4px;
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--team);
+}
+
+.sw-end {
+  position: absolute;
+  left: 1806px;
+  top: 34px;
+  width: 18px;
+  height: 58px;
+  background: repeating-linear-gradient(#fff4dc 0 12px, #d3291c 12px 24px);
+}
+
+.sw-train {
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: flex;
+  align-items: flex-end;
+  height: 92px;
+  transition: transform 1.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.sw-carriage {
+  width: 218px;
+  height: 74px;
+  margin: 0 6px 10px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 5px solid var(--team);
+  background: #131a2c;
+}
+
+.sw-carriage span,
+.sw-cab span {
+  overflow: hidden;
+  font-size: 28px;
+  font-weight: 760;
+  white-space: nowrap;
+}
+
+.sw-train .sw-carriage > svg,
+.sw-cab svg {
+  flex: none;
+  width: 34px;
+  height: 34px;
+}
+
+.sw-engine {
+  position: relative;
+  width: 250px;
+  height: 92px;
+}
+
+.sw-engine > svg {
+  width: 250px;
+}
+
+.sw-cab {
+  position: absolute;
+  left: 8px;
+  top: 14px;
+  width: 188px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 6px;
+  background: #131a2c;
+}
+
+.sw-steam {
+  position: absolute;
+  right: 26px;
+  top: -14px;
+}
+
+.sw-steam i {
+  position: absolute;
+  width: 46px;
+  height: 46px;
+  margin: -23px;
+  border-radius: 50%;
+  background: #dfe5f2;
+  opacity: 0;
+}
+
+.sw-row.on .sw-steam i {
+  animation: sw-puff 2.4s linear infinite;
+}
+
+.sw-steam i:nth-child(2) {
+  animation-delay: 0.6s !important;
+}
+
+.sw-steam i:nth-child(3) {
+  animation-delay: 1.2s !important;
+}
+
+.sw-steam i:nth-child(4) {
+  animation-delay: 1.8s !important;
+}
+
+@keyframes sw-puff {
+  0% {
+    opacity: 0.55;
+    transform: scale(0.4);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-90px, -46px) scale(1.7);
+  }
+}
+
+.sw-row.bang {
+  opacity: 1;
+}
+
+.sw-row.bang .sw-steam i {
+  background: #fff4dc;
+  animation: sw-burst 2.6s 0.5s ease-out forwards;
+}
+
+.sw-row.bang .sw-engine {
+  animation: sw-jump 0.8s 0.5s ease-out;
+}
+
+@keyframes sw-burst {
+  0% {
+    opacity: 0.95;
+    transform: scale(0.5);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-60px, -190px) scale(9);
+  }
+}
+
+@keyframes sw-jump {
+  35% {
+    transform: translateY(-50px) rotate(-9deg);
+  }
+}
+
+.still * {
+  animation: none !important;
+  transition: none !important;
+}

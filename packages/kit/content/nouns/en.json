@@ -1,0 +1,4728 @@
+[
+  {
+    "id": "en-river",
+    "lang": "en",
+    "word": "river",
+    "clues": ["water", "flow", "bank", "bridge", "fish"],
+    "kinds": ["nature"]
+  },
+  {
+    "id": "en-lake",
+    "lang": "en",
+    "word": "lake",
+    "clues": ["water", "swim", "boat", "fish", "shore"],
+    "kinds": ["nature"]
+  },
+  {
+    "id": "en-ocean",
+    "lang": "en",
+    "word": "ocean",
+    "clues": ["water", "waves", "salt", "deep", "blue"],
+    "kinds": ["nature"]
+  },
+  {
+    "id": "en-beach",
+    "lang": "en",
+    "word": "beach",
+    "clues": ["sand", "sun", "waves", "summer", "towel"],
+    "kinds": ["nature", "holiday"]
+  },
+  {
+    "id": "en-island",
+    "lang": "en",
+    "word": "island",
+    "clues": ["water", "sand", "palm", "lonely", "pirate"],
+    "kinds": ["nature", "holiday"]
+  },
+  {
+    "id": "en-wave",
+    "lang": "en",
+    "word": "wave",
+    "clues": ["water", "surf", "beach", "hello", "ocean"],
+    "kinds": ["nature"]
+  },
+  {
+    "id": "en-waterfall",
+    "lang": "en",
+    "word": "waterfall",
+    "clues": ["river", "cliff", "loud", "drop", "spray"],
+    "kinds": ["nature"]
+  },
+  {
+    "id": "en-mountain",
+    "lang": "en",
+    "word": "mountain",
+    "clues": ["climb", "snow", "peak", "high", "hike"],
+    "kinds": ["nature", "outdoors"]
+  },
+  {
+    "id": "en-hill",
+    "lang": "en",
+    "word": "hill",
+    "clues": ["small", "climb", "grass", "green", "slope"],
+    "kinds": ["nature", "outdoors"]
+  },
+  {
+    "id": "en-valley",
+    "lang": "en",
+    "word": "valley",
+    "clues": ["mountain", "river", "low", "green", "deep"],
+    "kinds": ["nature", "outdoors"]
+  },
+  {
+    "id": "en-cave",
+    "lang": "en",
+    "word": "cave",
+    "clues": ["dark", "bat", "stone", "deep", "bear"],
+    "kinds": ["nature", "outdoors"]
+  },
+  {
+    "id": "en-desert",
+    "lang": "en",
+    "word": "desert",
+    "clues": ["sand", "dry", "hot", "camel", "sun"],
+    "kinds": ["nature"]
+  },
+  {
+    "id": "en-forest",
+    "lang": "en",
+    "word": "forest",
+    "clues": ["trees", "green", "wood", "wolf", "path"],
+    "kinds": ["nature", "outdoors"]
+  },
+  {
+    "id": "en-jungle",
+    "lang": "en",
+    "word": "jungle",
+    "clues": ["trees", "green", "tiger", "hot", "monkey"],
+    "kinds": ["nature", "outdoors"]
+  },
+  {
+    "id": "en-volcano",
+    "lang": "en",
+    "word": "volcano",
+    "clues": ["fire", "lava", "hot", "mountain", "ash"],
+    "kinds": ["nature", "danger"]
+  },
+  {
+    "id": "en-cliff",
+    "lang": "en",
+    "word": "cliff",
+    "clues": ["edge", "high", "rock", "fall", "steep"],
+    "kinds": ["nature", "outdoors"]
+  },
+  {
+    "id": "en-swamp",
+    "lang": "en",
+    "word": "swamp",
+    "clues": ["mud", "wet", "frog", "green", "crocodile"],
+    "kinds": ["nature", "water"]
+  },
+  {
+    "id": "en-glacier",
+    "lang": "en",
+    "word": "glacier",
+    "clues": ["ice", "cold", "slow", "mountain", "blue"],
+    "kinds": ["nature", "water"]
+  },
+  {
+    "id": "en-canyon",
+    "lang": "en",
+    "word": "canyon",
+    "clues": ["deep", "rock", "river", "narrow", "echo"],
+    "kinds": ["nature", "outdoors"]
+  },
+  {
+    "id": "en-meadow",
+    "lang": "en",
+    "word": "meadow",
+    "clues": ["grass", "flowers", "green", "cow", "bee"],
+    "kinds": ["nature", "outdoors"]
+  },
+  {
+    "id": "en-sun",
+    "lang": "en",
+    "word": "sun",
+    "clues": ["hot", "yellow", "sky", "summer", "light"],
+    "kinds": ["weather"]
+  },
+  {
+    "id": "en-moon",
+    "lang": "en",
+    "word": "moon",
+    "clues": ["night", "sky", "white", "wolf", "tide"],
+    "kinds": ["space"]
+  },
+  {
+    "id": "en-star",
+    "lang": "en",
+    "word": "star",
+    "clues": ["night", "sky", "shine", "famous", "five"],
+    "kinds": ["space"]
+  },
+  {
+    "id": "en-planet",
+    "lang": "en",
+    "word": "planet",
+    "clues": ["space", "round", "orbit", "earth", "sky"],
+    "kinds": []
+  },
+  { "id": "en-comet", "lang": "en", "word": "comet", "clues": ["space", "tail", "sky", "ice", "fast"], "kinds": [] },
+  {
+    "id": "en-rocket",
+    "lang": "en",
+    "word": "rocket",
+    "clues": ["space", "fast", "fire", "moon", "launch"],
+    "kinds": []
+  },
+  {
+    "id": "en-satellite",
+    "lang": "en",
+    "word": "satellite",
+    "clues": ["space", "orbit", "signal", "dish", "sky"],
+    "kinds": []
+  },
+  {
+    "id": "en-astronaut",
+    "lang": "en",
+    "word": "astronaut",
+    "clues": ["space", "moon", "suit", "float", "helmet"],
+    "kinds": []
+  },
+  {
+    "id": "en-telescope",
+    "lang": "en",
+    "word": "telescope",
+    "clues": ["star", "look", "far", "lens", "night"],
+    "kinds": ["space"]
+  },
+  {
+    "id": "en-rain",
+    "lang": "en",
+    "word": "rain",
+    "clues": ["wet", "water", "cloud", "umbrella", "weather"],
+    "kinds": []
+  },
+  {
+    "id": "en-snow",
+    "lang": "en",
+    "word": "snow",
+    "clues": ["cold", "white", "winter", "ball", "flake"],
+    "kinds": ["weather"]
+  },
+  {
+    "id": "en-storm",
+    "lang": "en",
+    "word": "storm",
+    "clues": ["wind", "rain", "loud", "weather", "dark"],
+    "kinds": []
+  },
+  {
+    "id": "en-lightning",
+    "lang": "en",
+    "word": "lightning",
+    "clues": ["storm", "flash", "bright", "fast", "electric"],
+    "kinds": ["weather", "danger"]
+  },
+  {
+    "id": "en-thunder",
+    "lang": "en",
+    "word": "thunder",
+    "clues": ["storm", "loud", "sky", "boom", "rain"],
+    "kinds": ["weather", "danger"]
+  },
+  {
+    "id": "en-rainbow",
+    "lang": "en",
+    "word": "rainbow",
+    "clues": ["colours", "sky", "storm", "bridge", "gold"],
+    "kinds": ["weather"]
+  },
+  {
+    "id": "en-cloud",
+    "lang": "en",
+    "word": "cloud",
+    "clues": ["sky", "white", "rain", "soft", "weather"],
+    "kinds": []
+  },
+  { "id": "en-wind", "lang": "en", "word": "wind", "clues": ["blow", "kite", "weather", "sail", "air"], "kinds": [] },
+  {
+    "id": "en-fog",
+    "lang": "en",
+    "word": "fog",
+    "clues": ["grey", "weather", "blind", "morning", "mist"],
+    "kinds": []
+  },
+  {
+    "id": "en-tornado",
+    "lang": "en",
+    "word": "tornado",
+    "clues": ["wind", "spin", "storm", "danger", "fast"],
+    "kinds": ["weather"]
+  },
+  {
+    "id": "en-ice",
+    "lang": "en",
+    "word": "ice",
+    "clues": ["cold", "frozen", "water", "slippery", "cube"],
+    "kinds": ["winter"]
+  },
+  {
+    "id": "en-fire",
+    "lang": "en",
+    "word": "fire",
+    "clues": ["hot", "burn", "red", "smoke", "camp"],
+    "kinds": ["danger"]
+  },
+  {
+    "id": "en-smoke",
+    "lang": "en",
+    "word": "smoke",
+    "clues": ["fire", "grey", "chimney", "cough", "signal"],
+    "kinds": ["danger"]
+  },
+  {
+    "id": "en-shadow",
+    "lang": "en",
+    "word": "shadow",
+    "clues": ["dark", "sun", "follow", "black", "shape"],
+    "kinds": ["light"]
+  },
+  {
+    "id": "en-earthquake",
+    "lang": "en",
+    "word": "earthquake",
+    "clues": ["shake", "ground", "danger", "crack", "building"],
+    "kinds": ["nature"]
+  },
+  {
+    "id": "en-flood",
+    "lang": "en",
+    "word": "flood",
+    "clues": ["water", "rain", "danger", "house", "river"],
+    "kinds": ["nature"]
+  },
+  {
+    "id": "en-tree",
+    "lang": "en",
+    "word": "tree",
+    "clues": ["green", "leaf", "wood", "tall", "apple"],
+    "kinds": ["plant", "nature"]
+  },
+  {
+    "id": "en-leaf",
+    "lang": "en",
+    "word": "leaf",
+    "clues": ["tree", "green", "autumn", "fall", "salad"],
+    "kinds": ["plant", "nature"]
+  },
+  {
+    "id": "en-root",
+    "lang": "en",
+    "word": "root",
+    "clues": ["plant", "ground", "deep", "tree", "carrot"],
+    "kinds": ["nature"]
+  },
+  {
+    "id": "en-branch",
+    "lang": "en",
+    "word": "branch",
+    "clues": ["tree", "bird", "wood", "arm", "bank"],
+    "kinds": ["plant", "nature"]
+  },
+  {
+    "id": "en-flower",
+    "lang": "en",
+    "word": "flower",
+    "clues": ["garden", "smell", "petal", "bee", "spring"],
+    "kinds": ["plant"]
+  },
+  {
+    "id": "en-rose",
+    "lang": "en",
+    "word": "rose",
+    "clues": ["flower", "red", "thorn", "love", "garden"],
+    "kinds": ["plant"]
+  },
+  {
+    "id": "en-sunflower",
+    "lang": "en",
+    "word": "sunflower",
+    "clues": ["yellow", "tall", "seed", "garden", "field"],
+    "kinds": ["plant"]
+  },
+  {
+    "id": "en-tulip",
+    "lang": "en",
+    "word": "tulip",
+    "clues": ["flower", "spring", "garden", "bulb", "red"],
+    "kinds": ["plant"]
+  },
+  {
+    "id": "en-cactus",
+    "lang": "en",
+    "word": "cactus",
+    "clues": ["desert", "spike", "green", "dry", "plant"],
+    "kinds": []
+  },
+  {
+    "id": "en-mushroom",
+    "lang": "en",
+    "word": "mushroom",
+    "clues": ["forest", "soup", "hat", "poison", "red"],
+    "kinds": ["food", "nature"]
+  },
+  {
+    "id": "en-grass",
+    "lang": "en",
+    "word": "grass",
+    "clues": ["green", "lawn", "garden", "cow", "cut"],
+    "kinds": ["plant"]
+  },
+  { "id": "en-seed", "lang": "en", "word": "seed", "clues": ["plant", "small", "grow", "garden", "bird"], "kinds": [] },
+  {
+    "id": "en-bush",
+    "lang": "en",
+    "word": "bush",
+    "clues": ["green", "garden", "small", "hide", "berry"],
+    "kinds": ["plant"]
+  },
+  {
+    "id": "en-bamboo",
+    "lang": "en",
+    "word": "bamboo",
+    "clues": ["panda", "green", "tall", "fast", "stick"],
+    "kinds": ["plant", "garden"]
+  },
+  {
+    "id": "en-moss",
+    "lang": "en",
+    "word": "moss",
+    "clues": ["green", "soft", "stone", "wet", "forest"],
+    "kinds": ["plant", "garden"]
+  },
+  {
+    "id": "en-dog",
+    "lang": "en",
+    "word": "dog",
+    "clues": ["bark", "pet", "bone", "loyal", "walk"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-cat",
+    "lang": "en",
+    "word": "cat",
+    "clues": ["pet", "mouse", "milk", "whiskers", "purr"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-horse",
+    "lang": "en",
+    "word": "horse",
+    "clues": ["ride", "farm", "fast", "mane", "race"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-cow",
+    "lang": "en",
+    "word": "cow",
+    "clues": ["milk", "farm", "grass", "spots", "beef"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-pig",
+    "lang": "en",
+    "word": "pig",
+    "clues": ["farm", "pink", "mud", "bacon", "oink"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-sheep",
+    "lang": "en",
+    "word": "sheep",
+    "clues": ["wool", "farm", "white", "sleep", "flock"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-goat",
+    "lang": "en",
+    "word": "goat",
+    "clues": ["farm", "cheese", "horn", "beard", "climb"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-chicken",
+    "lang": "en",
+    "word": "chicken",
+    "clues": ["egg", "farm", "bird", "feather", "soup"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-duck",
+    "lang": "en",
+    "word": "duck",
+    "clues": ["bird", "pond", "yellow", "rubber", "quack"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-goose",
+    "lang": "en",
+    "word": "goose",
+    "clues": ["bird", "white", "farm", "feather", "angry"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-rabbit",
+    "lang": "en",
+    "word": "rabbit",
+    "clues": ["ears", "hop", "carrot", "magic", "fluffy"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-mouse",
+    "lang": "en",
+    "word": "mouse",
+    "clues": ["small", "cheese", "cat", "computer", "grey"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-rat",
+    "lang": "en",
+    "word": "rat",
+    "clues": ["tail", "sewer", "grey", "rodent", "plague"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-hamster",
+    "lang": "en",
+    "word": "hamster",
+    "clues": ["pet", "wheel", "small", "cage", "cheeks"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-squirrel",
+    "lang": "en",
+    "word": "squirrel",
+    "clues": ["nut", "tree", "tail", "red", "forest"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-hedgehog",
+    "lang": "en",
+    "word": "hedgehog",
+    "clues": ["spike", "small", "night", "garden", "ball"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-fox",
+    "lang": "en",
+    "word": "fox",
+    "clues": ["red", "clever", "forest", "tail", "sly"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-wolf",
+    "lang": "en",
+    "word": "wolf",
+    "clues": ["forest", "howl", "grey", "pack", "moon"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-bear",
+    "lang": "en",
+    "word": "bear",
+    "clues": ["forest", "honey", "brown", "sleep", "big"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-deer",
+    "lang": "en",
+    "word": "deer",
+    "clues": ["forest", "antlers", "fast", "shy", "brown"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-lion",
+    "lang": "en",
+    "word": "lion",
+    "clues": ["king", "mane", "roar", "cat", "africa"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-tiger",
+    "lang": "en",
+    "word": "tiger",
+    "clues": ["stripes", "jungle", "cat", "orange", "roar"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-leopard",
+    "lang": "en",
+    "word": "leopard",
+    "clues": ["spots", "cat", "fast", "tree", "africa"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-elephant",
+    "lang": "en",
+    "word": "elephant",
+    "clues": ["trunk", "grey", "big", "memory", "africa"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-giraffe",
+    "lang": "en",
+    "word": "giraffe",
+    "clues": ["neck", "tall", "africa", "spots", "yellow"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-zebra",
+    "lang": "en",
+    "word": "zebra",
+    "clues": ["stripes", "black", "white", "africa", "horse"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-monkey",
+    "lang": "en",
+    "word": "monkey",
+    "clues": ["banana", "tree", "jungle", "funny", "tail"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-gorilla",
+    "lang": "en",
+    "word": "gorilla",
+    "clues": ["big", "jungle", "strong", "black", "chest"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-kangaroo",
+    "lang": "en",
+    "word": "kangaroo",
+    "clues": ["hop", "pouch", "australia", "box", "tail"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-koala",
+    "lang": "en",
+    "word": "koala",
+    "clues": ["australia", "tree", "sleep", "grey", "ears"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-panda",
+    "lang": "en",
+    "word": "panda",
+    "clues": ["bamboo", "black", "white", "china", "bear"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-camel",
+    "lang": "en",
+    "word": "camel",
+    "clues": ["desert", "hump", "dry", "ride", "sand"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-hippo",
+    "lang": "en",
+    "word": "hippo",
+    "clues": ["river", "big", "mouth", "africa", "mud"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-rhino",
+    "lang": "en",
+    "word": "rhino",
+    "clues": ["horn", "grey", "big", "africa", "charge"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-crocodile",
+    "lang": "en",
+    "word": "crocodile",
+    "clues": ["teeth", "river", "green", "danger", "swamp"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-snake",
+    "lang": "en",
+    "word": "snake",
+    "clues": ["long", "poison", "skin", "hiss", "desert"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-lizard",
+    "lang": "en",
+    "word": "lizard",
+    "clues": ["tail", "green", "sun", "reptile", "tongue"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-turtle",
+    "lang": "en",
+    "word": "turtle",
+    "clues": ["slow", "shell", "green", "sea", "old"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-frog",
+    "lang": "en",
+    "word": "frog",
+    "clues": ["green", "jump", "pond", "prince", "slimy"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-snail",
+    "lang": "en",
+    "word": "snail",
+    "clues": ["slow", "shell", "slimy", "garden", "house"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-worm",
+    "lang": "en",
+    "word": "worm",
+    "clues": ["ground", "long", "bird", "apple", "bait"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-spider",
+    "lang": "en",
+    "word": "spider",
+    "clues": ["web", "legs", "eight", "scary", "fly"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-bee",
+    "lang": "en",
+    "word": "bee",
+    "clues": ["honey", "yellow", "sting", "flower", "buzz"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-butterfly",
+    "lang": "en",
+    "word": "butterfly",
+    "clues": ["wings", "colours", "flower", "caterpillar", "garden"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-mosquito",
+    "lang": "en",
+    "word": "mosquito",
+    "clues": ["bite", "blood", "night", "buzz", "itch"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-ant",
+    "lang": "en",
+    "word": "ant",
+    "clues": ["small", "work", "hill", "strong", "queen"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-fly",
+    "lang": "en",
+    "word": "fly",
+    "clues": ["buzz", "wings", "soup", "spider", "sky"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-ladybird",
+    "lang": "en",
+    "word": "ladybird",
+    "clues": ["red", "spots", "small", "luck", "insect"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-dragonfly",
+    "lang": "en",
+    "word": "dragonfly",
+    "clues": ["wings", "pond", "insect", "fast", "blue"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-scorpion",
+    "lang": "en",
+    "word": "scorpion",
+    "clues": ["sting", "desert", "tail", "poison", "danger"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-bat",
+    "lang": "en",
+    "word": "bat",
+    "clues": ["night", "cave", "wings", "baseball", "vampire"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-owl",
+    "lang": "en",
+    "word": "owl",
+    "clues": ["night", "wise", "bird", "eyes", "forest"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-eagle",
+    "lang": "en",
+    "word": "eagle",
+    "clues": ["bird", "high", "eyes", "mountain", "wings"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-parrot",
+    "lang": "en",
+    "word": "parrot",
+    "clues": ["bird", "talk", "pirate", "colours", "repeat"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-penguin",
+    "lang": "en",
+    "word": "penguin",
+    "clues": ["ice", "bird", "black", "white", "waddle"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-swan",
+    "lang": "en",
+    "word": "swan",
+    "clues": ["white", "bird", "lake", "neck", "graceful"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-pigeon",
+    "lang": "en",
+    "word": "pigeon",
+    "clues": ["bird", "city", "grey", "message", "bread"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-crow",
+    "lang": "en",
+    "word": "crow",
+    "clues": ["black", "bird", "clever", "loud", "field"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-peacock",
+    "lang": "en",
+    "word": "peacock",
+    "clues": ["bird", "feather", "proud", "blue", "colours"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-flamingo",
+    "lang": "en",
+    "word": "flamingo",
+    "clues": ["pink", "bird", "leg", "water", "zoo"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-ostrich",
+    "lang": "en",
+    "word": "ostrich",
+    "clues": ["bird", "fast", "big", "egg", "sand"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-seagull",
+    "lang": "en",
+    "word": "seagull",
+    "clues": ["bird", "beach", "white", "fish", "noisy"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-stork",
+    "lang": "en",
+    "word": "stork",
+    "clues": ["baby", "bird", "leg", "chimney", "nest"],
+    "kinds": ["animal"]
+  },
+  { "id": "en-nest", "lang": "en", "word": "nest", "clues": ["bird", "egg", "tree", "home", "twig"], "kinds": [] },
+  {
+    "id": "en-feather",
+    "lang": "en",
+    "word": "feather",
+    "clues": ["bird", "light", "soft", "pillow", "tickle"],
+    "kinds": []
+  },
+  {
+    "id": "en-egg",
+    "lang": "en",
+    "word": "egg",
+    "clues": ["chicken", "breakfast", "round", "white", "shell"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-fish",
+    "lang": "en",
+    "word": "fish",
+    "clues": ["water", "swim", "scales", "hook", "sea"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-shark",
+    "lang": "en",
+    "word": "shark",
+    "clues": ["teeth", "sea", "danger", "fin", "fish"],
+    "kinds": ["animal", "water"]
+  },
+  {
+    "id": "en-whale",
+    "lang": "en",
+    "word": "whale",
+    "clues": ["big", "sea", "song", "blue", "mammal"],
+    "kinds": ["animal", "water"]
+  },
+  {
+    "id": "en-dolphin",
+    "lang": "en",
+    "word": "dolphin",
+    "clues": ["clever", "sea", "jump", "friendly", "mammal"],
+    "kinds": ["animal", "water"]
+  },
+  {
+    "id": "en-octopus",
+    "lang": "en",
+    "word": "octopus",
+    "clues": ["eight", "arms", "sea", "ink", "suckers"],
+    "kinds": ["animal", "water"]
+  },
+  {
+    "id": "en-crab",
+    "lang": "en",
+    "word": "crab",
+    "clues": ["beach", "claws", "red", "sideways", "sea"],
+    "kinds": ["animal", "water"]
+  },
+  {
+    "id": "en-lobster",
+    "lang": "en",
+    "word": "lobster",
+    "clues": ["red", "sea", "claws", "expensive", "dinner"],
+    "kinds": ["animal", "water"]
+  },
+  {
+    "id": "en-jellyfish",
+    "lang": "en",
+    "word": "jellyfish",
+    "clues": ["sting", "sea", "soft", "float", "transparent"],
+    "kinds": ["animal", "water"]
+  },
+  {
+    "id": "en-starfish",
+    "lang": "en",
+    "word": "starfish",
+    "clues": ["five", "sea", "sand", "arms", "beach"],
+    "kinds": ["animal", "water"]
+  },
+  {
+    "id": "en-seal",
+    "lang": "en",
+    "word": "seal",
+    "clues": ["ice", "ball", "fish", "envelope", "beach"],
+    "kinds": ["animal", "water"]
+  },
+  { "id": "en-shell", "lang": "en", "word": "shell", "clues": ["beach", "turtle", "egg", "snail", "sea"], "kinds": [] },
+  {
+    "id": "en-coral",
+    "lang": "en",
+    "word": "coral",
+    "clues": ["sea", "reef", "colours", "fish", "pink"],
+    "kinds": ["beach"]
+  },
+  {
+    "id": "en-bread",
+    "lang": "en",
+    "word": "bread",
+    "clues": ["bakery", "butter", "flour", "slice", "toast"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-butter",
+    "lang": "en",
+    "word": "butter",
+    "clues": ["bread", "yellow", "milk", "melt", "soft"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-cheese",
+    "lang": "en",
+    "word": "cheese",
+    "clues": ["mouse", "milk", "holes", "yellow", "pizza"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-milk",
+    "lang": "en",
+    "word": "milk",
+    "clues": ["cow", "white", "drink", "breakfast", "baby"],
+    "kinds": []
+  },
+  {
+    "id": "en-yogurt",
+    "lang": "en",
+    "word": "yogurt",
+    "clues": ["milk", "spoon", "white", "breakfast", "fruit"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-pizza",
+    "lang": "en",
+    "word": "pizza",
+    "clues": ["cheese", "italy", "round", "slice", "oven"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-pasta",
+    "lang": "en",
+    "word": "pasta",
+    "clues": ["italy", "sauce", "boil", "fork", "tomato"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-soup",
+    "lang": "en",
+    "word": "soup",
+    "clues": ["hot", "spoon", "bowl", "vegetables", "dinner"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-salad",
+    "lang": "en",
+    "word": "salad",
+    "clues": ["green", "healthy", "bowl", "leaf", "tomato"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-sandwich",
+    "lang": "en",
+    "word": "sandwich",
+    "clues": ["bread", "lunch", "cheese", "ham", "picnic"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-burger",
+    "lang": "en",
+    "word": "burger",
+    "clues": ["meat", "bun", "fast", "ketchup", "fries"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-sausage",
+    "lang": "en",
+    "word": "sausage",
+    "clues": ["meat", "grill", "dog", "mustard", "long"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-steak",
+    "lang": "en",
+    "word": "steak",
+    "clues": ["meat", "grill", "beef", "knife", "rare"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-bacon",
+    "lang": "en",
+    "word": "bacon",
+    "clues": ["meat", "pig", "breakfast", "crispy", "fry"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-rice",
+    "lang": "en",
+    "word": "rice",
+    "clues": ["white", "asia", "grain", "bowl", "boil"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-potato",
+    "lang": "en",
+    "word": "potato",
+    "clues": ["fries", "mash", "ground", "vegetable", "brown"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-tomato",
+    "lang": "en",
+    "word": "tomato",
+    "clues": ["red", "sauce", "salad", "vegetable", "ketchup"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-carrot",
+    "lang": "en",
+    "word": "carrot",
+    "clues": ["orange", "rabbit", "vegetable", "ground", "eyes"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-onion",
+    "lang": "en",
+    "word": "onion",
+    "clues": ["cry", "layers", "vegetable", "smell", "ring"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-garlic",
+    "lang": "en",
+    "word": "garlic",
+    "clues": ["vampire", "smell", "vegetable", "white", "breath"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-pepper",
+    "lang": "en",
+    "word": "pepper",
+    "clues": ["salt", "spicy", "red", "vegetable", "sneeze"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-cucumber",
+    "lang": "en",
+    "word": "cucumber",
+    "clues": ["green", "long", "salad", "vegetable", "eyes"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-corn",
+    "lang": "en",
+    "word": "corn",
+    "clues": ["yellow", "field", "farm", "vegetable", "butter"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-pea",
+    "lang": "en",
+    "word": "pea",
+    "clues": ["green", "small", "round", "vegetable", "princess"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-cabbage",
+    "lang": "en",
+    "word": "cabbage",
+    "clues": ["green", "vegetable", "leaf", "baby", "soup"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-pumpkin",
+    "lang": "en",
+    "word": "pumpkin",
+    "clues": ["orange", "halloween", "carriage", "soup", "autumn"],
+    "kinds": ["vegetable", "food"]
+  },
+  {
+    "id": "en-beans",
+    "lang": "en",
+    "word": "beans",
+    "clues": ["green", "chilli", "toast", "vegetable", "stalk"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-apple",
+    "lang": "en",
+    "word": "apple",
+    "clues": ["red", "fruit", "tree", "pie", "doctor"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-banana",
+    "lang": "en",
+    "word": "banana",
+    "clues": ["yellow", "fruit", "monkey", "slip", "peel"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-orange",
+    "lang": "en",
+    "word": "orange",
+    "clues": ["fruit", "juice", "round", "colour", "peel"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-lemon",
+    "lang": "en",
+    "word": "lemon",
+    "clues": ["yellow", "sour", "fruit", "juice", "tea"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-grape",
+    "lang": "en",
+    "word": "grape",
+    "clues": ["wine", "fruit", "purple", "bunch", "green"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-strawberry",
+    "lang": "en",
+    "word": "strawberry",
+    "clues": ["red", "fruit", "cream", "summer", "sweet"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-cherry",
+    "lang": "en",
+    "word": "cherry",
+    "clues": ["red", "fruit", "cake", "pair", "tree"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-peach",
+    "lang": "en",
+    "word": "peach",
+    "clues": ["fruit", "fuzzy", "soft", "summer", "orange"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-pear",
+    "lang": "en",
+    "word": "pear",
+    "clues": ["green", "fruit", "tree", "juice", "shape"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-pineapple",
+    "lang": "en",
+    "word": "pineapple",
+    "clues": ["spike", "fruit", "yellow", "pizza", "tropical"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-melon",
+    "lang": "en",
+    "word": "melon",
+    "clues": ["fruit", "summer", "big", "round", "juicy"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-watermelon",
+    "lang": "en",
+    "word": "watermelon",
+    "clues": ["red", "summer", "fruit", "seed", "big"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-coconut",
+    "lang": "en",
+    "word": "coconut",
+    "clues": ["palm", "milk", "hard", "brown", "island"],
+    "kinds": ["fruit", "food"]
+  },
+  {
+    "id": "en-kiwi",
+    "lang": "en",
+    "word": "kiwi",
+    "clues": ["green", "fruit", "fuzzy", "bird", "brown"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-raspberry",
+    "lang": "en",
+    "word": "raspberry",
+    "clues": ["red", "fruit", "jam", "small", "bush"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-fig",
+    "lang": "en",
+    "word": "fig",
+    "clues": ["fruit", "tree", "purple", "sweet", "dried"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-olive",
+    "lang": "en",
+    "word": "olive",
+    "clues": ["oil", "green", "pizza", "tree", "small"],
+    "kinds": ["fruit", "food"]
+  },
+  {
+    "id": "en-nut",
+    "lang": "en",
+    "word": "nut",
+    "clues": ["squirrel", "hard", "bolt", "shell", "snack"],
+    "kinds": ["fruit", "food"]
+  },
+  {
+    "id": "en-almond",
+    "lang": "en",
+    "word": "almond",
+    "clues": ["nut", "brown", "milk", "cake", "snack"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-honey",
+    "lang": "en",
+    "word": "honey",
+    "clues": ["bee", "sweet", "yellow", "bear", "tea"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-jam",
+    "lang": "en",
+    "word": "jam",
+    "clues": ["strawberry", "toast", "sweet", "traffic", "jar"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-sugar",
+    "lang": "en",
+    "word": "sugar",
+    "clues": ["sweet", "white", "tea", "cube", "cake"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-salt",
+    "lang": "en",
+    "word": "salt",
+    "clues": ["sea", "white", "pepper", "food", "taste"],
+    "kinds": ["kitchen"]
+  },
+  {
+    "id": "en-chocolate",
+    "lang": "en",
+    "word": "chocolate",
+    "clues": ["sweet", "brown", "milk", "bar", "love"],
+    "kinds": ["dessert", "food"]
+  },
+  {
+    "id": "en-cake",
+    "lang": "en",
+    "word": "cake",
+    "clues": ["birthday", "sweet", "candle", "party", "slice"],
+    "kinds": ["dessert", "food"]
+  },
+  {
+    "id": "en-cookie",
+    "lang": "en",
+    "word": "cookie",
+    "clues": ["sweet", "jar", "crumbs", "milk", "bake"],
+    "kinds": ["dessert", "food"]
+  },
+  {
+    "id": "en-pancake",
+    "lang": "en",
+    "word": "pancake",
+    "clues": ["flat", "breakfast", "flip", "syrup", "round"],
+    "kinds": ["dessert", "food"]
+  },
+  {
+    "id": "en-waffle",
+    "lang": "en",
+    "word": "waffle",
+    "clues": ["breakfast", "squares", "syrup", "sweet", "belgium"],
+    "kinds": ["dessert", "food"]
+  },
+  {
+    "id": "en-doughnut",
+    "lang": "en",
+    "word": "doughnut",
+    "clues": ["hole", "sweet", "round", "police", "sugar"],
+    "kinds": ["dessert", "food"]
+  },
+  {
+    "id": "en-candy",
+    "lang": "en",
+    "word": "candy",
+    "clues": ["sweet", "sugar", "kids", "colours", "teeth"],
+    "kinds": ["dessert", "food"]
+  },
+  {
+    "id": "en-gum",
+    "lang": "en",
+    "word": "gum",
+    "clues": ["chew", "sticky", "bubble", "shoe", "mint"],
+    "kinds": ["snack"]
+  },
+  {
+    "id": "en-popcorn",
+    "lang": "en",
+    "word": "popcorn",
+    "clues": ["cinema", "salt", "butter", "film", "snack"],
+    "kinds": []
+  },
+  {
+    "id": "en-coffee",
+    "lang": "en",
+    "word": "coffee",
+    "clues": ["morning", "black", "hot", "cup", "awake"],
+    "kinds": ["drink"]
+  },
+  {
+    "id": "en-tea",
+    "lang": "en",
+    "word": "tea",
+    "clues": ["hot", "cup", "leaf", "lemon", "england"],
+    "kinds": ["drink"]
+  },
+  {
+    "id": "en-juice",
+    "lang": "en",
+    "word": "juice",
+    "clues": ["orange", "fruit", "drink", "glass", "breakfast"],
+    "kinds": []
+  },
+  {
+    "id": "en-wine",
+    "lang": "en",
+    "word": "wine",
+    "clues": ["red", "grape", "glass", "bottle", "france"],
+    "kinds": ["drink"]
+  },
+  { "id": "en-beer", "lang": "en", "word": "beer", "clues": ["glass", "foam", "pub", "cold", "drink"], "kinds": [] },
+  {
+    "id": "en-flour",
+    "lang": "en",
+    "word": "flour",
+    "clues": ["white", "bread", "bake", "mill", "powder"],
+    "kinds": ["kitchen"]
+  },
+  {
+    "id": "en-oil",
+    "lang": "en",
+    "word": "oil",
+    "clues": ["olive", "car", "fry", "slippery", "black"],
+    "kinds": ["kitchen"]
+  },
+  {
+    "id": "en-vinegar",
+    "lang": "en",
+    "word": "vinegar",
+    "clues": ["sour", "salad", "clean", "smell", "bottle"],
+    "kinds": ["kitchen"]
+  },
+  {
+    "id": "en-mustard",
+    "lang": "en",
+    "word": "mustard",
+    "clues": ["yellow", "sausage", "spicy", "sauce", "hot"],
+    "kinds": ["kitchen"]
+  },
+  {
+    "id": "en-picnic",
+    "lang": "en",
+    "word": "picnic",
+    "clues": ["blanket", "basket", "grass", "ants", "sandwich"],
+    "kinds": ["food", "outdoors"]
+  },
+  {
+    "id": "en-breakfast",
+    "lang": "en",
+    "word": "breakfast",
+    "clues": ["morning", "egg", "coffee", "bread", "cereal"],
+    "kinds": ["food"]
+  },
+  {
+    "id": "en-menu",
+    "lang": "en",
+    "word": "menu",
+    "clues": ["restaurant", "food", "list", "choose", "computer"],
+    "kinds": []
+  },
+  {
+    "id": "en-kitchen",
+    "lang": "en",
+    "word": "kitchen",
+    "clues": ["cook", "room", "oven", "food", "knife"],
+    "kinds": ["home"]
+  },
+  { "id": "en-oven", "lang": "en", "word": "oven", "clues": ["hot", "bake", "kitchen", "pizza", "cake"], "kinds": [] },
+  {
+    "id": "en-fridge",
+    "lang": "en",
+    "word": "fridge",
+    "clues": ["cold", "kitchen", "food", "milk", "magnet"],
+    "kinds": []
+  },
+  {
+    "id": "en-freezer",
+    "lang": "en",
+    "word": "freezer",
+    "clues": ["ice", "cold", "kitchen", "peas", "frost"],
+    "kinds": []
+  },
+  {
+    "id": "en-toaster",
+    "lang": "en",
+    "word": "toaster",
+    "clues": ["bread", "kitchen", "hot", "jump", "breakfast"],
+    "kinds": []
+  },
+  {
+    "id": "en-kettle",
+    "lang": "en",
+    "word": "kettle",
+    "clues": ["water", "boil", "tea", "kitchen", "steam"],
+    "kinds": []
+  },
+  { "id": "en-pan", "lang": "en", "word": "pan", "clues": ["fry", "kitchen", "hot", "egg", "handle"], "kinds": [] },
+  { "id": "en-pot", "lang": "en", "word": "pot", "clues": ["kitchen", "soup", "plant", "lid", "gold"], "kinds": [] },
+  {
+    "id": "en-lid",
+    "lang": "en",
+    "word": "lid",
+    "clues": ["pot", "cover", "jar", "close", "top"],
+    "kinds": ["kitchen"]
+  },
+  {
+    "id": "en-spoon",
+    "lang": "en",
+    "word": "spoon",
+    "clues": ["soup", "eat", "stir", "metal", "sugar"],
+    "kinds": ["kitchen"]
+  },
+  {
+    "id": "en-fork",
+    "lang": "en",
+    "word": "fork",
+    "clues": ["eat", "metal", "pasta", "road", "knife"],
+    "kinds": ["kitchen"]
+  },
+  {
+    "id": "en-knife",
+    "lang": "en",
+    "word": "knife",
+    "clues": ["sharp", "cut", "kitchen", "metal", "fork"],
+    "kinds": []
+  },
+  {
+    "id": "en-plate",
+    "lang": "en",
+    "word": "plate",
+    "clues": ["food", "round", "dinner", "wash", "break"],
+    "kinds": ["kitchen"]
+  },
+  {
+    "id": "en-bowl",
+    "lang": "en",
+    "word": "bowl",
+    "clues": ["soup", "round", "salad", "cereal", "deep"],
+    "kinds": ["kitchen"]
+  },
+  {
+    "id": "en-cup",
+    "lang": "en",
+    "word": "cup",
+    "clues": ["tea", "coffee", "handle", "trophy", "drink"],
+    "kinds": ["kitchen"]
+  },
+  {
+    "id": "en-glass",
+    "lang": "en",
+    "word": "glass",
+    "clues": ["drink", "window", "wine", "break", "transparent"],
+    "kinds": ["kitchen"]
+  },
+  {
+    "id": "en-bottle",
+    "lang": "en",
+    "word": "bottle",
+    "clues": ["water", "wine", "baby", "message", "glass"],
+    "kinds": ["kitchen"]
+  },
+  {
+    "id": "en-straw",
+    "lang": "en",
+    "word": "straw",
+    "clues": ["drink", "hat", "farm", "hay", "thin"],
+    "kinds": ["kitchen"]
+  },
+  {
+    "id": "en-napkin",
+    "lang": "en",
+    "word": "napkin",
+    "clues": ["mouth", "table", "paper", "dinner", "fold"],
+    "kinds": ["kitchen"]
+  },
+  {
+    "id": "en-apron",
+    "lang": "en",
+    "word": "apron",
+    "clues": ["cook", "kitchen", "clean", "tie", "clothes"],
+    "kinds": []
+  },
+  {
+    "id": "en-barrel",
+    "lang": "en",
+    "word": "barrel",
+    "clues": ["round", "wood", "monkey", "roll", "wine"],
+    "kinds": ["container"]
+  },
+  {
+    "id": "en-basket",
+    "lang": "en",
+    "word": "basket",
+    "clues": ["picnic", "ball", "bread", "shopping", "weave"],
+    "kinds": ["container"]
+  },
+  {
+    "id": "en-house",
+    "lang": "en",
+    "word": "house",
+    "clues": ["home", "roof", "door", "family", "live"],
+    "kinds": ["building"]
+  },
+  {
+    "id": "en-castle",
+    "lang": "en",
+    "word": "castle",
+    "clues": ["king", "stone", "tower", "knight", "sand"],
+    "kinds": ["building"]
+  },
+  {
+    "id": "en-palace",
+    "lang": "en",
+    "word": "palace",
+    "clues": ["king", "rich", "big", "gold", "queen"],
+    "kinds": ["building"]
+  },
+  {
+    "id": "en-tower",
+    "lang": "en",
+    "word": "tower",
+    "clues": ["tall", "castle", "clock", "high", "princess"],
+    "kinds": ["building"]
+  },
+  {
+    "id": "en-bridge",
+    "lang": "en",
+    "word": "bridge",
+    "clues": ["river", "cross", "road", "nose", "cards"],
+    "kinds": ["city"]
+  },
+  {
+    "id": "en-church",
+    "lang": "en",
+    "word": "church",
+    "clues": ["bell", "pray", "wedding", "tower", "quiet"],
+    "kinds": ["building"]
+  },
+  {
+    "id": "en-temple",
+    "lang": "en",
+    "word": "temple",
+    "clues": ["old", "pray", "stone", "gods", "columns"],
+    "kinds": ["building"]
+  },
+  {
+    "id": "en-pyramid",
+    "lang": "en",
+    "word": "pyramid",
+    "clues": ["egypt", "triangle", "desert", "old", "mummy"],
+    "kinds": ["building"]
+  },
+  {
+    "id": "en-lighthouse",
+    "lang": "en",
+    "word": "lighthouse",
+    "clues": ["sea", "ship", "tall", "rocks", "lamp"],
+    "kinds": ["building"]
+  },
+  {
+    "id": "en-windmill",
+    "lang": "en",
+    "word": "windmill",
+    "clues": ["flour", "turn", "holland", "farm", "sail"],
+    "kinds": ["building"]
+  },
+  {
+    "id": "en-barn",
+    "lang": "en",
+    "word": "barn",
+    "clues": ["farm", "hay", "cow", "red", "animals"],
+    "kinds": ["building"]
+  },
+  {
+    "id": "en-farm",
+    "lang": "en",
+    "word": "farm",
+    "clues": ["animals", "tractor", "cow", "field", "barn"],
+    "kinds": ["building"]
+  },
+  {
+    "id": "en-hotel",
+    "lang": "en",
+    "word": "hotel",
+    "clues": ["bed", "holiday", "room", "key", "night"],
+    "kinds": ["building"]
+  },
+  {
+    "id": "en-hospital",
+    "lang": "en",
+    "word": "hospital",
+    "clues": ["doctor", "sick", "nurse", "bed", "white"],
+    "kinds": ["building", "health"]
+  },
+  {
+    "id": "en-school",
+    "lang": "en",
+    "word": "school",
+    "clues": ["teacher", "learn", "children", "bell", "lesson"],
+    "kinds": ["building"]
+  },
+  {
+    "id": "en-library",
+    "lang": "en",
+    "word": "library",
+    "clues": ["book", "quiet", "shelf", "read", "borrow"],
+    "kinds": ["building", "city"]
+  },
+  {
+    "id": "en-museum",
+    "lang": "en",
+    "word": "museum",
+    "clues": ["old", "art", "dinosaur", "quiet", "ticket"],
+    "kinds": ["building", "city"]
+  },
+  {
+    "id": "en-theatre",
+    "lang": "en",
+    "word": "theatre",
+    "clues": ["stage", "actor", "curtain", "play", "ticket"],
+    "kinds": ["building", "city"]
+  },
+  {
+    "id": "en-cinema",
+    "lang": "en",
+    "word": "cinema",
+    "clues": ["film", "dark", "popcorn", "screen", "ticket"],
+    "kinds": ["building", "city"]
+  },
+  {
+    "id": "en-restaurant",
+    "lang": "en",
+    "word": "restaurant",
+    "clues": ["food", "waiter", "menu", "dinner", "tip"],
+    "kinds": ["building", "city"]
+  },
+  {
+    "id": "en-bakery",
+    "lang": "en",
+    "word": "bakery",
+    "clues": ["bread", "flour", "morning", "cake", "smell"],
+    "kinds": ["shop"]
+  },
+  {
+    "id": "en-shop",
+    "lang": "en",
+    "word": "shop",
+    "clues": ["buy", "money", "sell", "window", "bag"],
+    "kinds": ["city"]
+  },
+  {
+    "id": "en-market",
+    "lang": "en",
+    "word": "market",
+    "clues": ["buy", "stall", "fruit", "crowd", "sell"],
+    "kinds": ["city"]
+  },
+  {
+    "id": "en-bank",
+    "lang": "en",
+    "word": "bank",
+    "clues": ["money", "river", "robber", "safe", "card"],
+    "kinds": ["city"]
+  },
+  {
+    "id": "en-prison",
+    "lang": "en",
+    "word": "prison",
+    "clues": ["bars", "thief", "guard", "lock", "cell"],
+    "kinds": ["building"]
+  },
+  {
+    "id": "en-stadium",
+    "lang": "en",
+    "word": "stadium",
+    "clues": ["football", "crowd", "loud", "sport", "seats"],
+    "kinds": ["building"]
+  },
+  {
+    "id": "en-gym",
+    "lang": "en",
+    "word": "gym",
+    "clues": ["sport", "muscles", "sweat", "weights", "run"],
+    "kinds": ["building"]
+  },
+  {
+    "id": "en-pool",
+    "lang": "en",
+    "word": "pool",
+    "clues": ["swim", "water", "blue", "ball", "holiday"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "en-playground",
+    "lang": "en",
+    "word": "playground",
+    "clues": ["children", "slide", "swing", "sand", "fun"],
+    "kinds": ["outdoors"]
+  },
+  {
+    "id": "en-park",
+    "lang": "en",
+    "word": "park",
+    "clues": ["bench", "green", "dog", "trees", "car"],
+    "kinds": ["outdoors", "children"]
+  },
+  {
+    "id": "en-garden",
+    "lang": "en",
+    "word": "garden",
+    "clues": ["flower", "green", "dig", "vegetables", "fence"],
+    "kinds": ["outdoors", "home"]
+  },
+  {
+    "id": "en-zoo",
+    "lang": "en",
+    "word": "zoo",
+    "clues": ["animals", "cage", "lion", "tickets", "children"],
+    "kinds": []
+  },
+  {
+    "id": "en-circus",
+    "lang": "en",
+    "word": "circus",
+    "clues": ["clown", "tent", "elephant", "acrobat", "fun"],
+    "kinds": ["show"]
+  },
+  {
+    "id": "en-airport",
+    "lang": "en",
+    "word": "airport",
+    "clues": ["plane", "luggage", "passport", "fly", "wait"],
+    "kinds": ["travel"]
+  },
+  {
+    "id": "en-station",
+    "lang": "en",
+    "word": "station",
+    "clues": ["train", "wait", "platform", "ticket", "police"],
+    "kinds": ["travel"]
+  },
+  {
+    "id": "en-harbour",
+    "lang": "en",
+    "word": "harbour",
+    "clues": ["ship", "boat", "sea", "anchor", "safe"],
+    "kinds": ["travel"]
+  },
+  {
+    "id": "en-factory",
+    "lang": "en",
+    "word": "factory",
+    "clues": ["machine", "work", "smoke", "chimney", "build"],
+    "kinds": []
+  },
+  {
+    "id": "en-office",
+    "lang": "en",
+    "word": "office",
+    "clues": ["work", "desk", "computer", "boss", "paper"],
+    "kinds": ["room"]
+  },
+  {
+    "id": "en-city",
+    "lang": "en",
+    "word": "city",
+    "clues": ["big", "buildings", "traffic", "people", "noise"],
+    "kinds": ["place"]
+  },
+  {
+    "id": "en-village",
+    "lang": "en",
+    "word": "village",
+    "clues": ["small", "quiet", "houses", "farm", "people"],
+    "kinds": ["place"]
+  },
+  {
+    "id": "en-street",
+    "lang": "en",
+    "word": "street",
+    "clues": ["cars", "city", "lamp", "walk", "houses"],
+    "kinds": ["place"]
+  },
+  {
+    "id": "en-tunnel",
+    "lang": "en",
+    "word": "tunnel",
+    "clues": ["dark", "train", "mountain", "light", "long"],
+    "kinds": ["travel"]
+  },
+  {
+    "id": "en-fountain",
+    "lang": "en",
+    "word": "fountain",
+    "clues": ["water", "coins", "park", "square", "pen"],
+    "kinds": ["city"]
+  },
+  {
+    "id": "en-statue",
+    "lang": "en",
+    "word": "statue",
+    "clues": ["stone", "still", "park", "pigeon", "hero"],
+    "kinds": ["city"]
+  },
+  {
+    "id": "en-well",
+    "lang": "en",
+    "word": "well",
+    "clues": ["water", "deep", "bucket", "wish", "hole"],
+    "kinds": ["village"]
+  },
+  {
+    "id": "en-fence",
+    "lang": "en",
+    "word": "fence",
+    "clues": ["garden", "wood", "neighbour", "paint", "jump"],
+    "kinds": []
+  },
+  {
+    "id": "en-wall",
+    "lang": "en",
+    "word": "wall",
+    "clues": ["brick", "picture", "paint", "room", "climb"],
+    "kinds": ["home"]
+  },
+  {
+    "id": "en-door",
+    "lang": "en",
+    "word": "door",
+    "clues": ["open", "knock", "key", "house", "handle"],
+    "kinds": ["home"]
+  },
+  {
+    "id": "en-window",
+    "lang": "en",
+    "word": "window",
+    "clues": ["glass", "open", "view", "house", "curtain"],
+    "kinds": ["home"]
+  },
+  {
+    "id": "en-roof",
+    "lang": "en",
+    "word": "roof",
+    "clues": ["house", "top", "chimney", "tiles", "cat"],
+    "kinds": ["home"]
+  },
+  {
+    "id": "en-chimney",
+    "lang": "en",
+    "word": "chimney",
+    "clues": ["smoke", "roof", "santa", "brick", "stork"],
+    "kinds": ["home"]
+  },
+  {
+    "id": "en-stairs",
+    "lang": "en",
+    "word": "stairs",
+    "clues": ["up", "steps", "climb", "house", "fall"],
+    "kinds": ["home"]
+  },
+  {
+    "id": "en-lift",
+    "lang": "en",
+    "word": "lift",
+    "clues": ["up", "button", "building", "stuck", "floor"],
+    "kinds": ["home"]
+  },
+  {
+    "id": "en-floor",
+    "lang": "en",
+    "word": "floor",
+    "clues": ["carpet", "down", "wood", "clean", "dance"],
+    "kinds": ["home"]
+  },
+  { "id": "en-ceiling", "lang": "en", "word": "ceiling", "clues": ["up", "lamp", "room", "white", "fan"], "kinds": [] },
+  {
+    "id": "en-attic",
+    "lang": "en",
+    "word": "attic",
+    "clues": ["roof", "dust", "old", "boxes", "spider"],
+    "kinds": ["room", "home"]
+  },
+  {
+    "id": "en-cellar",
+    "lang": "en",
+    "word": "cellar",
+    "clues": ["dark", "wine", "under", "cold", "stairs"],
+    "kinds": ["room", "home"]
+  },
+  {
+    "id": "en-balcony",
+    "lang": "en",
+    "word": "balcony",
+    "clues": ["view", "flowers", "high", "romeo", "sun"],
+    "kinds": ["room", "home"]
+  },
+  {
+    "id": "en-bathroom",
+    "lang": "en",
+    "word": "bathroom",
+    "clues": ["shower", "toilet", "mirror", "wash", "towel"],
+    "kinds": ["home"]
+  },
+  {
+    "id": "en-toilet",
+    "lang": "en",
+    "word": "toilet",
+    "clues": ["bathroom", "paper", "flush", "sit", "private"],
+    "kinds": []
+  },
+  {
+    "id": "en-shower",
+    "lang": "en",
+    "word": "shower",
+    "clues": ["water", "wet", "bathroom", "sing", "soap"],
+    "kinds": []
+  },
+  { "id": "en-bath", "lang": "en", "word": "bath", "clues": ["water", "foam", "duck", "warm", "relax"], "kinds": [] },
+  {
+    "id": "en-bed",
+    "lang": "en",
+    "word": "bed",
+    "clues": ["sleep", "pillow", "night", "soft", "dream"],
+    "kinds": ["furniture"]
+  },
+  {
+    "id": "en-pillow",
+    "lang": "en",
+    "word": "pillow",
+    "clues": ["soft", "sleep", "head", "fight", "feather"],
+    "kinds": ["bedroom"]
+  },
+  {
+    "id": "en-blanket",
+    "lang": "en",
+    "word": "blanket",
+    "clues": ["warm", "bed", "soft", "picnic", "winter"],
+    "kinds": ["bedroom"]
+  },
+  {
+    "id": "en-mattress",
+    "lang": "en",
+    "word": "mattress",
+    "clues": ["bed", "soft", "jump", "springs", "princess"],
+    "kinds": ["bedroom"]
+  },
+  {
+    "id": "en-sofa",
+    "lang": "en",
+    "word": "sofa",
+    "clues": ["sit", "soft", "television", "cushion", "lazy"],
+    "kinds": ["furniture", "home"]
+  },
+  {
+    "id": "en-chair",
+    "lang": "en",
+    "word": "chair",
+    "clues": ["sit", "legs", "table", "wood", "four"],
+    "kinds": ["furniture", "home"]
+  },
+  {
+    "id": "en-table",
+    "lang": "en",
+    "word": "table",
+    "clues": ["dinner", "legs", "wood", "four", "chair"],
+    "kinds": ["furniture", "home"]
+  },
+  {
+    "id": "en-desk",
+    "lang": "en",
+    "word": "desk",
+    "clues": ["work", "school", "lamp", "paper", "computer"],
+    "kinds": ["furniture", "home"]
+  },
+  {
+    "id": "en-shelf",
+    "lang": "en",
+    "word": "shelf",
+    "clues": ["books", "wall", "wood", "dust", "high"],
+    "kinds": ["furniture", "home"]
+  },
+  {
+    "id": "en-wardrobe",
+    "lang": "en",
+    "word": "wardrobe",
+    "clues": ["clothes", "door", "hang", "bedroom", "wood"],
+    "kinds": ["furniture", "home"]
+  },
+  {
+    "id": "en-drawer",
+    "lang": "en",
+    "word": "drawer",
+    "clues": ["socks", "open", "desk", "pull", "messy"],
+    "kinds": ["furniture", "home"]
+  },
+  {
+    "id": "en-carpet",
+    "lang": "en",
+    "word": "carpet",
+    "clues": ["floor", "soft", "fly", "red", "dust"],
+    "kinds": ["home"]
+  },
+  {
+    "id": "en-curtain",
+    "lang": "en",
+    "word": "curtain",
+    "clues": ["window", "theatre", "fabric", "close", "sun"],
+    "kinds": ["home"]
+  },
+  {
+    "id": "en-mirror",
+    "lang": "en",
+    "word": "mirror",
+    "clues": ["glass", "reflection", "bathroom", "face", "vanity"],
+    "kinds": ["home"]
+  },
+  {
+    "id": "en-lamp",
+    "lang": "en",
+    "word": "lamp",
+    "clues": ["light", "desk", "genie", "bulb", "bright"],
+    "kinds": ["home"]
+  },
+  {
+    "id": "en-candle",
+    "lang": "en",
+    "word": "candle",
+    "clues": ["wax", "fire", "birthday", "light", "romantic"],
+    "kinds": ["home"]
+  },
+  {
+    "id": "en-clock",
+    "lang": "en",
+    "word": "clock",
+    "clues": ["time", "tick", "wall", "hands", "alarm"],
+    "kinds": ["home"]
+  },
+  {
+    "id": "en-alarm",
+    "lang": "en",
+    "word": "alarm",
+    "clues": ["loud", "morning", "wake", "clock", "fire"],
+    "kinds": ["time", "home"]
+  },
+  {
+    "id": "en-key",
+    "lang": "en",
+    "word": "key",
+    "clues": ["lock", "door", "open", "metal", "piano"],
+    "kinds": ["home"]
+  },
+  {
+    "id": "en-lock",
+    "lang": "en",
+    "word": "lock",
+    "clues": ["key", "door", "safe", "closed", "bike"],
+    "kinds": ["home"]
+  },
+  {
+    "id": "en-vase",
+    "lang": "en",
+    "word": "vase",
+    "clues": ["flowers", "glass", "break", "china", "table"],
+    "kinds": ["home"]
+  },
+  {
+    "id": "en-broom",
+    "lang": "en",
+    "word": "broom",
+    "clues": ["sweep", "witch", "clean", "stick", "fly"],
+    "kinds": ["cleaning"]
+  },
+  {
+    "id": "en-bucket",
+    "lang": "en",
+    "word": "bucket",
+    "clues": ["water", "sand", "mop", "handle", "well"],
+    "kinds": ["cleaning"]
+  },
+  {
+    "id": "en-soap",
+    "lang": "en",
+    "word": "soap",
+    "clues": ["wash", "clean", "bubbles", "hands", "slippery"],
+    "kinds": ["cleaning"]
+  },
+  {
+    "id": "en-sponge",
+    "lang": "en",
+    "word": "sponge",
+    "clues": ["wash", "soft", "holes", "yellow", "absorb"],
+    "kinds": ["cleaning"]
+  },
+  {
+    "id": "en-towel",
+    "lang": "en",
+    "word": "towel",
+    "clues": ["dry", "beach", "bathroom", "wet", "soft"],
+    "kinds": []
+  },
+  {
+    "id": "en-toothbrush",
+    "lang": "en",
+    "word": "toothbrush",
+    "clues": ["teeth", "mouth", "bathroom", "morning", "clean"],
+    "kinds": []
+  },
+  {
+    "id": "en-comb",
+    "lang": "en",
+    "word": "comb",
+    "clues": ["hair", "teeth", "straight", "bathroom", "honey"],
+    "kinds": []
+  },
+  {
+    "id": "en-razor",
+    "lang": "en",
+    "word": "razor",
+    "clues": ["beard", "sharp", "shave", "bathroom", "blade"],
+    "kinds": []
+  },
+  {
+    "id": "en-scissors",
+    "lang": "en",
+    "word": "scissors",
+    "clues": ["cut", "paper", "sharp", "hair", "rock"],
+    "kinds": ["tool"]
+  },
+  {
+    "id": "en-needle",
+    "lang": "en",
+    "word": "needle",
+    "clues": ["thread", "sharp", "sew", "haystack", "injection"],
+    "kinds": ["sewing"]
+  },
+  {
+    "id": "en-thread",
+    "lang": "en",
+    "word": "thread",
+    "clues": ["needle", "sew", "thin", "long", "spider"],
+    "kinds": ["sewing"]
+  },
+  {
+    "id": "en-button",
+    "lang": "en",
+    "word": "button",
+    "clues": ["shirt", "press", "round", "lift", "sew"],
+    "kinds": ["sewing"]
+  },
+  {
+    "id": "en-zip",
+    "lang": "en",
+    "word": "zip",
+    "clues": ["jacket", "trousers", "close", "teeth", "stuck"],
+    "kinds": ["clothes"]
+  },
+  { "id": "en-hammer", "lang": "en", "word": "hammer", "clues": ["nail", "hit", "tool", "heavy", "thor"], "kinds": [] },
+  {
+    "id": "en-nail",
+    "lang": "en",
+    "word": "nail",
+    "clues": ["hammer", "finger", "metal", "polish", "sharp"],
+    "kinds": ["tool"]
+  },
+  {
+    "id": "en-screw",
+    "lang": "en",
+    "word": "screw",
+    "clues": ["turn", "tool", "metal", "tight", "spiral"],
+    "kinds": []
+  },
+  { "id": "en-saw", "lang": "en", "word": "saw", "clues": ["cut", "wood", "tool", "teeth", "sharp"], "kinds": [] },
+  {
+    "id": "en-drill",
+    "lang": "en",
+    "word": "drill",
+    "clues": ["hole", "loud", "tool", "wall", "dentist"],
+    "kinds": []
+  },
+  { "id": "en-axe", "lang": "en", "word": "axe", "clues": ["wood", "sharp", "chop", "viking", "tool"], "kinds": [] },
+  {
+    "id": "en-ladder",
+    "lang": "en",
+    "word": "ladder",
+    "clues": ["climb", "steps", "high", "luck", "fireman"],
+    "kinds": ["tool"]
+  },
+  {
+    "id": "en-shovel",
+    "lang": "en",
+    "word": "shovel",
+    "clues": ["dig", "snow", "hole", "ground", "garden"],
+    "kinds": ["tool"]
+  },
+  {
+    "id": "en-rake",
+    "lang": "en",
+    "word": "rake",
+    "clues": ["leaves", "garden", "teeth", "autumn", "hay"],
+    "kinds": ["tool"]
+  },
+  {
+    "id": "en-rope",
+    "lang": "en",
+    "word": "rope",
+    "clues": ["tie", "climb", "long", "knot", "pull"],
+    "kinds": ["tool"]
+  },
+  {
+    "id": "en-chain",
+    "lang": "en",
+    "word": "chain",
+    "clues": ["metal", "bike", "links", "lock", "strong"],
+    "kinds": []
+  },
+  {
+    "id": "en-hook",
+    "lang": "en",
+    "word": "hook",
+    "clues": ["fish", "pirate", "hang", "curved", "coat"],
+    "kinds": ["metal"]
+  },
+  {
+    "id": "en-wheel",
+    "lang": "en",
+    "word": "wheel",
+    "clues": ["round", "car", "turn", "spin", "bike"],
+    "kinds": ["vehicle"]
+  },
+  {
+    "id": "en-brick",
+    "lang": "en",
+    "word": "brick",
+    "clues": ["wall", "red", "house", "build", "heavy"],
+    "kinds": ["building"]
+  },
+  {
+    "id": "en-glue",
+    "lang": "en",
+    "word": "glue",
+    "clues": ["sticky", "paper", "stick", "fix", "white"],
+    "kinds": ["school"]
+  },
+  {
+    "id": "en-tape",
+    "lang": "en",
+    "word": "tape",
+    "clues": ["sticky", "measure", "roll", "stick", "record"],
+    "kinds": ["school"]
+  },
+  { "id": "en-paint", "lang": "en", "word": "paint", "clues": ["brush", "colours", "wall", "art", "wet"], "kinds": [] },
+  { "id": "en-brush", "lang": "en", "word": "brush", "clues": ["paint", "hair", "teeth", "clean", "art"], "kinds": [] },
+  {
+    "id": "en-battery",
+    "lang": "en",
+    "word": "battery",
+    "clues": ["energy", "charge", "phone", "empty", "electric"],
+    "kinds": []
+  },
+  {
+    "id": "en-magnet",
+    "lang": "en",
+    "word": "magnet",
+    "clues": ["metal", "fridge", "attract", "pole", "horseshoe"],
+    "kinds": ["energy"]
+  },
+  {
+    "id": "en-umbrella",
+    "lang": "en",
+    "word": "umbrella",
+    "clues": ["rain", "wet", "open", "handle", "black"],
+    "kinds": ["weather"]
+  },
+  {
+    "id": "en-suitcase",
+    "lang": "en",
+    "word": "suitcase",
+    "clues": ["travel", "clothes", "holiday", "wheels", "heavy"],
+    "kinds": []
+  },
+  {
+    "id": "en-backpack",
+    "lang": "en",
+    "word": "backpack",
+    "clues": ["school", "hike", "carry", "shoulders", "travel"],
+    "kinds": []
+  },
+  {
+    "id": "en-wallet",
+    "lang": "en",
+    "word": "wallet",
+    "clues": ["money", "leather", "pocket", "cards", "thief"],
+    "kinds": ["shopping"]
+  },
+  {
+    "id": "en-purse",
+    "lang": "en",
+    "word": "purse",
+    "clues": ["money", "bag", "coins", "lady", "small"],
+    "kinds": ["shopping"]
+  },
+  { "id": "en-bag", "lang": "en", "word": "bag", "clues": ["carry", "shopping", "paper", "hand", "tea"], "kinds": [] },
+  {
+    "id": "en-box",
+    "lang": "en",
+    "word": "box",
+    "clues": ["cardboard", "present", "square", "fight", "gift"],
+    "kinds": ["container"]
+  },
+  {
+    "id": "en-present",
+    "lang": "en",
+    "word": "present",
+    "clues": ["birthday", "box", "surprise", "ribbon", "now"],
+    "kinds": []
+  },
+  {
+    "id": "en-ribbon",
+    "lang": "en",
+    "word": "ribbon",
+    "clues": ["hair", "present", "tie", "gymnast", "colourful"],
+    "kinds": ["birthday"]
+  },
+  {
+    "id": "en-balloon",
+    "lang": "en",
+    "word": "balloon",
+    "clues": ["air", "party", "pop", "birthday", "float"],
+    "kinds": ["toy"]
+  },
+  {
+    "id": "en-kite",
+    "lang": "en",
+    "word": "kite",
+    "clues": ["wind", "string", "sky", "fly", "beach"],
+    "kinds": ["toy"]
+  },
+  { "id": "en-doll", "lang": "en", "word": "doll", "clues": ["toy", "girl", "house", "dress", "eyes"], "kinds": [] },
+  {
+    "id": "en-puppet",
+    "lang": "en",
+    "word": "puppet",
+    "clues": ["strings", "theatre", "hand", "wood", "toy"],
+    "kinds": []
+  },
+  {
+    "id": "en-robot",
+    "lang": "en",
+    "word": "robot",
+    "clues": ["metal", "machine", "future", "beep", "toy"],
+    "kinds": []
+  },
+  { "id": "en-toy", "lang": "en", "word": "toy", "clues": ["play", "child", "box", "bear", "fun"], "kinds": [] },
+  {
+    "id": "en-puzzle",
+    "lang": "en",
+    "word": "puzzle",
+    "clues": ["pieces", "think", "picture", "solve", "patience"],
+    "kinds": ["game"]
+  },
+  { "id": "en-dice", "lang": "en", "word": "dice", "clues": ["six", "roll", "game", "luck", "cube"], "kinds": [] },
+  {
+    "id": "en-cards",
+    "lang": "en",
+    "word": "cards",
+    "clues": ["game", "play", "poker", "birthday", "magic"],
+    "kinds": []
+  },
+  {
+    "id": "en-chess",
+    "lang": "en",
+    "word": "chess",
+    "clues": ["king", "board", "think", "queen", "black"],
+    "kinds": ["game"]
+  },
+  {
+    "id": "en-domino",
+    "lang": "en",
+    "word": "domino",
+    "clues": ["fall", "black", "dots", "game", "chain"],
+    "kinds": []
+  },
+  {
+    "id": "en-marble",
+    "lang": "en",
+    "word": "marble",
+    "clues": ["round", "glass", "roll", "statue", "kitchen"],
+    "kinds": ["toy"]
+  },
+  {
+    "id": "en-ball",
+    "lang": "en",
+    "word": "ball",
+    "clues": ["round", "kick", "game", "bounce", "throw"],
+    "kinds": ["toy", "sport"]
+  },
+  {
+    "id": "en-football",
+    "lang": "en",
+    "word": "football",
+    "clues": ["goal", "kick", "sport", "grass", "team"],
+    "kinds": ["game"]
+  },
+  {
+    "id": "en-basketball",
+    "lang": "en",
+    "word": "basketball",
+    "clues": ["hoop", "tall", "bounce", "orange", "sport"],
+    "kinds": ["game"]
+  },
+  {
+    "id": "en-tennis",
+    "lang": "en",
+    "word": "tennis",
+    "clues": ["racket", "net", "yellow", "sport", "court"],
+    "kinds": ["game"]
+  },
+  {
+    "id": "en-golf",
+    "lang": "en",
+    "word": "golf",
+    "clues": ["hole", "grass", "club", "ball", "small"],
+    "kinds": ["sport", "game"]
+  },
+  {
+    "id": "en-bowling",
+    "lang": "en",
+    "word": "bowling",
+    "clues": ["pins", "ball", "shoes", "strike", "heavy"],
+    "kinds": ["sport", "game"]
+  },
+  {
+    "id": "en-hockey",
+    "lang": "en",
+    "word": "hockey",
+    "clues": ["ice", "stick", "goal", "puck", "sport"],
+    "kinds": ["game"]
+  },
+  {
+    "id": "en-boxing",
+    "lang": "en",
+    "word": "boxing",
+    "clues": ["gloves", "ring", "punch", "sport", "fight"],
+    "kinds": ["game"]
+  },
+  {
+    "id": "en-karate",
+    "lang": "en",
+    "word": "karate",
+    "clues": ["kick", "belt", "japan", "fight", "sport"],
+    "kinds": ["game"]
+  },
+  {
+    "id": "en-judo",
+    "lang": "en",
+    "word": "judo",
+    "clues": ["belt", "throw", "mat", "japan", "sport"],
+    "kinds": ["game"]
+  },
+  {
+    "id": "en-yoga",
+    "lang": "en",
+    "word": "yoga",
+    "clues": ["stretch", "calm", "mat", "breathe", "bend"],
+    "kinds": ["sport", "game"]
+  },
+  {
+    "id": "en-ski",
+    "lang": "en",
+    "word": "ski",
+    "clues": ["snow", "winter", "mountain", "fast", "cold"],
+    "kinds": ["sport", "game"]
+  },
+  {
+    "id": "en-sledge",
+    "lang": "en",
+    "word": "sledge",
+    "clues": ["snow", "winter", "hill", "santa", "children"],
+    "kinds": ["sport", "game"]
+  },
+  {
+    "id": "en-skate",
+    "lang": "en",
+    "word": "skate",
+    "clues": ["ice", "wheels", "board", "slide", "boots"],
+    "kinds": ["sport", "game"]
+  },
+  {
+    "id": "en-surfing",
+    "lang": "en",
+    "word": "surfing",
+    "clues": ["wave", "board", "beach", "ocean", "balance"],
+    "kinds": ["sport", "water"]
+  },
+  {
+    "id": "en-swimming",
+    "lang": "en",
+    "word": "swimming",
+    "clues": ["water", "pool", "wet", "sport", "summer"],
+    "kinds": []
+  },
+  {
+    "id": "en-diving",
+    "lang": "en",
+    "word": "diving",
+    "clues": ["water", "deep", "board", "fish", "mask"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "en-fishing",
+    "lang": "en",
+    "word": "fishing",
+    "clues": ["hook", "boat", "lake", "patience", "worm"],
+    "kinds": ["sport", "water"]
+  },
+  {
+    "id": "en-hiking",
+    "lang": "en",
+    "word": "hiking",
+    "clues": ["mountain", "boots", "walk", "backpack", "trail"],
+    "kinds": ["outdoors", "sport"]
+  },
+  {
+    "id": "en-camping",
+    "lang": "en",
+    "word": "camping",
+    "clues": ["tent", "fire", "forest", "sleep", "summer"],
+    "kinds": ["outdoors", "sport"]
+  },
+  {
+    "id": "en-race",
+    "lang": "en",
+    "word": "race",
+    "clues": ["fast", "finish", "run", "car", "win"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "en-medal",
+    "lang": "en",
+    "word": "medal",
+    "clues": ["gold", "win", "neck", "bronze", "olympics"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "en-trophy",
+    "lang": "en",
+    "word": "trophy",
+    "clues": ["win", "gold", "cup", "champion", "shelf"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "en-goal",
+    "lang": "en",
+    "word": "goal",
+    "clues": ["football", "score", "net", "aim", "keeper"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "en-referee",
+    "lang": "en",
+    "word": "referee",
+    "clues": ["whistle", "football", "card", "yellow", "judge"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "en-whistle",
+    "lang": "en",
+    "word": "whistle",
+    "clues": ["referee", "loud", "blow", "kettle", "mouth"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "en-team",
+    "lang": "en",
+    "word": "team",
+    "clues": ["together", "football", "players", "win", "shirt"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "en-target",
+    "lang": "en",
+    "word": "target",
+    "clues": ["arrow", "aim", "round", "hit", "shop"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "en-arrow",
+    "lang": "en",
+    "word": "arrow",
+    "clues": ["bow", "target", "direction", "sharp", "cupid"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "en-sword",
+    "lang": "en",
+    "word": "sword",
+    "clues": ["knight", "sharp", "fight", "metal", "duel"],
+    "kinds": ["weapon", "history"]
+  },
+  {
+    "id": "en-shield",
+    "lang": "en",
+    "word": "shield",
+    "clues": ["knight", "protect", "sword", "metal", "round"],
+    "kinds": ["weapon", "history"]
+  },
+  {
+    "id": "en-armour",
+    "lang": "en",
+    "word": "armour",
+    "clues": ["knight", "metal", "protect", "heavy", "war"],
+    "kinds": ["weapon", "history"]
+  },
+  {
+    "id": "en-cannon",
+    "lang": "en",
+    "word": "cannon",
+    "clues": ["ball", "loud", "pirate", "war", "boom"],
+    "kinds": ["weapon", "history"]
+  },
+  {
+    "id": "en-helmet",
+    "lang": "en",
+    "word": "helmet",
+    "clues": ["head", "protect", "bike", "knight", "hard"],
+    "kinds": ["clothes"]
+  },
+  {
+    "id": "en-crown",
+    "lang": "en",
+    "word": "crown",
+    "clues": ["king", "gold", "head", "queen", "jewels"],
+    "kinds": ["royal"]
+  },
+  {
+    "id": "en-throne",
+    "lang": "en",
+    "word": "throne",
+    "clues": ["king", "chair", "sit", "castle", "gold"],
+    "kinds": ["royal"]
+  },
+  {
+    "id": "en-flag",
+    "lang": "en",
+    "word": "flag",
+    "clues": ["country", "wave", "pole", "colours", "wind"],
+    "kinds": []
+  },
+  {
+    "id": "en-map",
+    "lang": "en",
+    "word": "map",
+    "clues": ["treasure", "find", "paper", "world", "lost"],
+    "kinds": ["travel"]
+  },
+  {
+    "id": "en-compass",
+    "lang": "en",
+    "word": "compass",
+    "clues": ["north", "direction", "needle", "lost", "circle"],
+    "kinds": ["travel"]
+  },
+  {
+    "id": "en-treasure",
+    "lang": "en",
+    "word": "treasure",
+    "clues": ["gold", "pirate", "map", "chest", "island"],
+    "kinds": []
+  },
+  { "id": "en-coin", "lang": "en", "word": "coin", "clues": ["money", "round", "metal", "toss", "lucky"], "kinds": [] },
+  {
+    "id": "en-gold",
+    "lang": "en",
+    "word": "gold",
+    "clues": ["yellow", "expensive", "medal", "ring", "treasure"],
+    "kinds": ["metal"]
+  },
+  {
+    "id": "en-silver",
+    "lang": "en",
+    "word": "silver",
+    "clues": ["metal", "second", "spoon", "grey", "ring"],
+    "kinds": []
+  },
+  {
+    "id": "en-diamond",
+    "lang": "en",
+    "word": "diamond",
+    "clues": ["expensive", "ring", "hard", "shine", "cards"],
+    "kinds": ["jewellery"]
+  },
+  {
+    "id": "en-pearl",
+    "lang": "en",
+    "word": "pearl",
+    "clues": ["necklace", "shell", "white", "sea", "round"],
+    "kinds": ["jewellery"]
+  },
+  {
+    "id": "en-ring",
+    "lang": "en",
+    "word": "ring",
+    "clues": ["finger", "gold", "wedding", "round", "phone"],
+    "kinds": ["jewellery"]
+  },
+  {
+    "id": "en-necklace",
+    "lang": "en",
+    "word": "necklace",
+    "clues": ["jewels", "gold", "pearl", "gift", "throat"],
+    "kinds": ["jewellery"]
+  },
+  {
+    "id": "en-earring",
+    "lang": "en",
+    "word": "earring",
+    "clues": ["jewel", "pair", "hang", "gold", "pirate"],
+    "kinds": ["jewellery"]
+  },
+  { "id": "en-watch", "lang": "en", "word": "watch", "clues": ["time", "wrist", "look", "clock", "gold"], "kinds": [] },
+  {
+    "id": "en-glasses",
+    "lang": "en",
+    "word": "glasses",
+    "clues": ["eyes", "see", "nose", "lens", "read"],
+    "kinds": ["face"]
+  },
+  {
+    "id": "en-hat",
+    "lang": "en",
+    "word": "hat",
+    "clues": ["head", "sun", "rabbit", "cowboy", "black"],
+    "kinds": ["clothes"]
+  },
+  {
+    "id": "en-cap",
+    "lang": "en",
+    "word": "cap",
+    "clues": ["head", "baseball", "sun", "bottle", "sport"],
+    "kinds": ["clothes"]
+  },
+  {
+    "id": "en-scarf",
+    "lang": "en",
+    "word": "scarf",
+    "clues": ["neck", "winter", "warm", "wool", "knit"],
+    "kinds": ["clothes"]
+  },
+  {
+    "id": "en-glove",
+    "lang": "en",
+    "word": "glove",
+    "clues": ["hand", "winter", "warm", "finger", "pair"],
+    "kinds": ["clothes"]
+  },
+  {
+    "id": "en-sock",
+    "lang": "en",
+    "word": "sock",
+    "clues": ["foot", "pair", "wool", "hole", "smell"],
+    "kinds": ["clothes"]
+  },
+  {
+    "id": "en-shoe",
+    "lang": "en",
+    "word": "shoe",
+    "clues": ["foot", "pair", "walk", "lace", "leather"],
+    "kinds": ["clothes"]
+  },
+  {
+    "id": "en-boot",
+    "lang": "en",
+    "word": "boot",
+    "clues": ["foot", "winter", "leather", "cowboy", "italy"],
+    "kinds": ["clothes"]
+  },
+  {
+    "id": "en-slipper",
+    "lang": "en",
+    "word": "slipper",
+    "clues": ["foot", "home", "soft", "warm", "cinderella"],
+    "kinds": ["clothes"]
+  },
+  {
+    "id": "en-sandal",
+    "lang": "en",
+    "word": "sandal",
+    "clues": ["foot", "summer", "beach", "roman", "open"],
+    "kinds": ["clothes"]
+  },
+  {
+    "id": "en-heel",
+    "lang": "en",
+    "word": "heel",
+    "clues": ["foot", "shoe", "high", "achilles", "pain"],
+    "kinds": ["clothes"]
+  },
+  {
+    "id": "en-shirt",
+    "lang": "en",
+    "word": "shirt",
+    "clues": ["button", "clothes", "white", "collar", "tie"],
+    "kinds": []
+  },
+  {
+    "id": "en-trousers",
+    "lang": "en",
+    "word": "trousers",
+    "clues": ["legs", "clothes", "pockets", "belt", "zip"],
+    "kinds": []
+  },
+  {
+    "id": "en-jeans",
+    "lang": "en",
+    "word": "jeans",
+    "clues": ["blue", "trousers", "pockets", "denim", "clothes"],
+    "kinds": []
+  },
+  {
+    "id": "en-skirt",
+    "lang": "en",
+    "word": "skirt",
+    "clues": ["clothes", "legs", "short", "scottish", "ballet"],
+    "kinds": []
+  },
+  {
+    "id": "en-dress",
+    "lang": "en",
+    "word": "dress",
+    "clues": ["clothes", "wedding", "woman", "party", "long"],
+    "kinds": []
+  },
+  {
+    "id": "en-suit",
+    "lang": "en",
+    "word": "suit",
+    "clues": ["tie", "wedding", "office", "clothes", "cards"],
+    "kinds": []
+  },
+  {
+    "id": "en-tie",
+    "lang": "en",
+    "word": "tie",
+    "clues": ["neck", "suit", "knot", "office", "equal"],
+    "kinds": ["clothes"]
+  },
+  {
+    "id": "en-jacket",
+    "lang": "en",
+    "word": "jacket",
+    "clues": ["warm", "clothes", "zip", "leather", "autumn"],
+    "kinds": []
+  },
+  {
+    "id": "en-coat",
+    "lang": "en",
+    "word": "coat",
+    "clues": ["winter", "warm", "clothes", "long", "button"],
+    "kinds": []
+  },
+  {
+    "id": "en-jumper",
+    "lang": "en",
+    "word": "jumper",
+    "clues": ["wool", "warm", "winter", "clothes", "knit"],
+    "kinds": []
+  },
+  {
+    "id": "en-pyjamas",
+    "lang": "en",
+    "word": "pyjamas",
+    "clues": ["sleep", "bed", "clothes", "night", "stripes"],
+    "kinds": []
+  },
+  {
+    "id": "en-bikini",
+    "lang": "en",
+    "word": "bikini",
+    "clues": ["beach", "summer", "swim", "small", "two"],
+    "kinds": ["clothes"]
+  },
+  {
+    "id": "en-belt",
+    "lang": "en",
+    "word": "belt",
+    "clues": ["trousers", "leather", "karate", "waist", "black"],
+    "kinds": ["clothes"]
+  },
+  {
+    "id": "en-pocket",
+    "lang": "en",
+    "word": "pocket",
+    "clues": ["trousers", "hand", "money", "coins", "watch"],
+    "kinds": ["clothes"]
+  },
+  {
+    "id": "en-wool",
+    "lang": "en",
+    "word": "wool",
+    "clues": ["sheep", "warm", "knit", "soft", "jumper"],
+    "kinds": ["clothes"]
+  },
+  {
+    "id": "en-silk",
+    "lang": "en",
+    "word": "silk",
+    "clues": ["soft", "worm", "smooth", "expensive", "china"],
+    "kinds": ["clothes"]
+  },
+  {
+    "id": "en-leather",
+    "lang": "en",
+    "word": "leather",
+    "clues": ["cow", "jacket", "shoes", "skin", "boots"],
+    "kinds": ["clothes"]
+  },
+  {
+    "id": "en-head",
+    "lang": "en",
+    "word": "head",
+    "clues": ["hat", "hair", "brain", "top", "neck"],
+    "kinds": ["body"]
+  },
+  {
+    "id": "en-hair",
+    "lang": "en",
+    "word": "hair",
+    "clues": ["head", "comb", "long", "cut", "shampoo"],
+    "kinds": ["body"]
+  },
+  {
+    "id": "en-beard",
+    "lang": "en",
+    "word": "beard",
+    "clues": ["man", "face", "hair", "santa", "long"],
+    "kinds": ["body"]
+  },
+  {
+    "id": "en-moustache",
+    "lang": "en",
+    "word": "moustache",
+    "clues": ["man", "face", "hair", "lip", "funny"],
+    "kinds": ["body"]
+  },
+  {
+    "id": "en-face",
+    "lang": "en",
+    "word": "face",
+    "clues": ["eyes", "nose", "mouth", "mirror", "clock"],
+    "kinds": ["body"]
+  },
+  {
+    "id": "en-eye",
+    "lang": "en",
+    "word": "eye",
+    "clues": ["see", "blue", "face", "blink", "needle"],
+    "kinds": ["body"]
+  },
+  {
+    "id": "en-ear",
+    "lang": "en",
+    "word": "ear",
+    "clues": ["listen", "music", "face", "ring", "big"],
+    "kinds": ["body"]
+  },
+  {
+    "id": "en-nose",
+    "lang": "en",
+    "word": "nose",
+    "clues": ["smell", "face", "cold", "big", "pinocchio"],
+    "kinds": ["body"]
+  },
+  {
+    "id": "en-mouth",
+    "lang": "en",
+    "word": "mouth",
+    "clues": ["teeth", "kiss", "talk", "eat", "lips"],
+    "kinds": ["body"]
+  },
+  {
+    "id": "en-tooth",
+    "lang": "en",
+    "word": "tooth",
+    "clues": ["dentist", "bite", "white", "fairy", "mouth"],
+    "kinds": ["body"]
+  },
+  {
+    "id": "en-tongue",
+    "lang": "en",
+    "word": "tongue",
+    "clues": ["taste", "mouth", "lick", "pink", "language"],
+    "kinds": ["body"]
+  },
+  {
+    "id": "en-lips",
+    "lang": "en",
+    "word": "lips",
+    "clues": ["kiss", "red", "mouth", "smile", "balm"],
+    "kinds": ["body"]
+  },
+  {
+    "id": "en-neck",
+    "lang": "en",
+    "word": "neck",
+    "clues": ["giraffe", "scarf", "head", "tie", "vampire"],
+    "kinds": ["body"]
+  },
+  {
+    "id": "en-shoulder",
+    "lang": "en",
+    "word": "shoulder",
+    "clues": ["arm", "bag", "cry", "cold", "shrug"],
+    "kinds": ["body"]
+  },
+  {
+    "id": "en-arm",
+    "lang": "en",
+    "word": "arm",
+    "clues": ["hand", "elbow", "muscle", "strong", "hug"],
+    "kinds": ["body"]
+  },
+  {
+    "id": "en-elbow",
+    "lang": "en",
+    "word": "elbow",
+    "clues": ["arm", "bend", "table", "joint", "funny"],
+    "kinds": ["body"]
+  },
+  {
+    "id": "en-hand",
+    "lang": "en",
+    "word": "hand",
+    "clues": ["five", "fingers", "glove", "wave", "clap"],
+    "kinds": ["body"]
+  },
+  {
+    "id": "en-finger",
+    "lang": "en",
+    "word": "finger",
+    "clues": ["hand", "ring", "five", "point", "nail"],
+    "kinds": ["body"]
+  },
+  {
+    "id": "en-thumb",
+    "lang": "en",
+    "word": "thumb",
+    "clues": ["hand", "up", "finger", "hitchhike", "like"],
+    "kinds": ["body"]
+  },
+  {
+    "id": "en-back",
+    "lang": "en",
+    "word": "back",
+    "clues": ["spine", "carry", "behind", "bag", "pain"],
+    "kinds": ["body"]
+  },
+  {
+    "id": "en-belly",
+    "lang": "en",
+    "word": "belly",
+    "clues": ["food", "fat", "hungry", "button", "laugh"],
+    "kinds": ["body"]
+  },
+  {
+    "id": "en-knee",
+    "lang": "en",
+    "word": "knee",
+    "clues": ["leg", "bend", "joint", "fall", "proposal"],
+    "kinds": ["body"]
+  },
+  { "id": "en-leg", "lang": "en", "word": "leg", "clues": ["walk", "foot", "chair", "long", "run"], "kinds": ["body"] },
+  {
+    "id": "en-foot",
+    "lang": "en",
+    "word": "foot",
+    "clues": ["shoe", "toe", "walk", "sock", "ball"],
+    "kinds": ["body"]
+  },
+  {
+    "id": "en-toe",
+    "lang": "en",
+    "word": "toe",
+    "clues": ["foot", "five", "nail", "ballet", "stub"],
+    "kinds": ["body"]
+  },
+  {
+    "id": "en-bone",
+    "lang": "en",
+    "word": "bone",
+    "clues": ["dog", "skeleton", "white", "hard", "break"],
+    "kinds": ["body"]
+  },
+  {
+    "id": "en-skeleton",
+    "lang": "en",
+    "word": "skeleton",
+    "clues": ["bones", "halloween", "white", "scary", "closet"],
+    "kinds": ["body"]
+  },
+  {
+    "id": "en-skull",
+    "lang": "en",
+    "word": "skull",
+    "clues": ["head", "pirate", "bone", "poison", "hamlet"],
+    "kinds": ["body"]
+  },
+  {
+    "id": "en-heart",
+    "lang": "en",
+    "word": "heart",
+    "clues": ["love", "beat", "red", "blood", "cards"],
+    "kinds": ["body"]
+  },
+  {
+    "id": "en-brain",
+    "lang": "en",
+    "word": "brain",
+    "clues": ["think", "head", "clever", "zombie", "grey"],
+    "kinds": ["body"]
+  },
+  {
+    "id": "en-blood",
+    "lang": "en",
+    "word": "blood",
+    "clues": ["red", "vampire", "vein", "heart", "donate"],
+    "kinds": ["body"]
+  },
+  {
+    "id": "en-muscle",
+    "lang": "en",
+    "word": "muscle",
+    "clues": ["strong", "gym", "arm", "mussel", "pain"],
+    "kinds": ["body"]
+  },
+  { "id": "en-skin", "lang": "en", "word": "skin", "clues": ["soft", "body", "sun", "tattoo", "cover"], "kinds": [] },
+  {
+    "id": "en-tattoo",
+    "lang": "en",
+    "word": "tattoo",
+    "clues": ["ink", "skin", "needle", "arm", "sailor"],
+    "kinds": ["art"]
+  },
+  {
+    "id": "en-tear",
+    "lang": "en",
+    "word": "tear",
+    "clues": ["cry", "eye", "sad", "salt", "onion"],
+    "kinds": ["sadness"]
+  },
+  {
+    "id": "en-smile",
+    "lang": "en",
+    "word": "smile",
+    "clues": ["happy", "teeth", "face", "mouth", "photo"],
+    "kinds": ["happiness"]
+  },
+  {
+    "id": "en-kiss",
+    "lang": "en",
+    "word": "kiss",
+    "clues": ["lips", "love", "frog", "cheek", "mistletoe"],
+    "kinds": ["happiness"]
+  },
+  {
+    "id": "en-baby",
+    "lang": "en",
+    "word": "baby",
+    "clues": ["small", "cry", "milk", "stork", "diaper"],
+    "kinds": ["family"]
+  },
+  {
+    "id": "en-child",
+    "lang": "en",
+    "word": "child",
+    "clues": ["small", "play", "school", "parent", "young"],
+    "kinds": ["family"]
+  },
+  {
+    "id": "en-twin",
+    "lang": "en",
+    "word": "twin",
+    "clues": ["two", "same", "brother", "double", "mirror"],
+    "kinds": ["family"]
+  },
+  {
+    "id": "en-grandmother",
+    "lang": "en",
+    "word": "grandmother",
+    "clues": ["old", "cookies", "knit", "wolf", "family"],
+    "kinds": []
+  },
+  {
+    "id": "en-grandfather",
+    "lang": "en",
+    "word": "grandfather",
+    "clues": ["old", "beard", "clock", "stories", "family"],
+    "kinds": []
+  },
+  {
+    "id": "en-uncle",
+    "lang": "en",
+    "word": "uncle",
+    "clues": ["family", "aunt", "brother", "cousin", "father"],
+    "kinds": []
+  },
+  {
+    "id": "en-bride",
+    "lang": "en",
+    "word": "bride",
+    "clues": ["wedding", "white", "dress", "ring", "veil"],
+    "kinds": ["love"]
+  },
+  {
+    "id": "en-wedding",
+    "lang": "en",
+    "word": "wedding",
+    "clues": ["bride", "ring", "cake", "white", "church"],
+    "kinds": ["love"]
+  },
+  {
+    "id": "en-doctor",
+    "lang": "en",
+    "word": "doctor",
+    "clues": ["hospital", "sick", "apple", "white", "medicine"],
+    "kinds": ["job"]
+  },
+  {
+    "id": "en-nurse",
+    "lang": "en",
+    "word": "nurse",
+    "clues": ["hospital", "sick", "white", "injection", "care"],
+    "kinds": ["job"]
+  },
+  {
+    "id": "en-dentist",
+    "lang": "en",
+    "word": "dentist",
+    "clues": ["teeth", "drill", "chair", "pain", "mouth"],
+    "kinds": ["job"]
+  },
+  {
+    "id": "en-teacher",
+    "lang": "en",
+    "word": "teacher",
+    "clues": ["school", "learn", "board", "apple", "lesson"],
+    "kinds": ["job"]
+  },
+  {
+    "id": "en-student",
+    "lang": "en",
+    "word": "student",
+    "clues": ["school", "learn", "young", "exam", "university"],
+    "kinds": ["job"]
+  },
+  {
+    "id": "en-policeman",
+    "lang": "en",
+    "word": "policeman",
+    "clues": ["thief", "uniform", "car", "law", "station"],
+    "kinds": ["job"]
+  },
+  {
+    "id": "en-firefighter",
+    "lang": "en",
+    "word": "firefighter",
+    "clues": ["hose", "ladder", "red", "brave", "smoke"],
+    "kinds": ["job"]
+  },
+  {
+    "id": "en-soldier",
+    "lang": "en",
+    "word": "soldier",
+    "clues": ["war", "uniform", "march", "army", "brave"],
+    "kinds": ["job"]
+  },
+  {
+    "id": "en-farmer",
+    "lang": "en",
+    "word": "farmer",
+    "clues": ["tractor", "field", "cow", "animals", "barn"],
+    "kinds": ["job"]
+  },
+  {
+    "id": "en-cook",
+    "lang": "en",
+    "word": "cook",
+    "clues": ["kitchen", "food", "hat", "pan", "recipe"],
+    "kinds": ["job"]
+  },
+  {
+    "id": "en-waiter",
+    "lang": "en",
+    "word": "waiter",
+    "clues": ["restaurant", "tray", "tip", "menu", "food"],
+    "kinds": ["job"]
+  },
+  {
+    "id": "en-barber",
+    "lang": "en",
+    "word": "barber",
+    "clues": ["hair", "cut", "beard", "scissors", "chair"],
+    "kinds": ["job"]
+  },
+  {
+    "id": "en-butcher",
+    "lang": "en",
+    "word": "butcher",
+    "clues": ["meat", "knife", "sausage", "apron", "red"],
+    "kinds": ["job"]
+  },
+  {
+    "id": "en-baker",
+    "lang": "en",
+    "word": "baker",
+    "clues": ["bread", "flour", "early", "hat", "oven"],
+    "kinds": ["job"]
+  },
+  {
+    "id": "en-gardener",
+    "lang": "en",
+    "word": "gardener",
+    "clues": ["flowers", "plants", "dig", "green", "rake"],
+    "kinds": ["job"]
+  },
+  {
+    "id": "en-fisherman",
+    "lang": "en",
+    "word": "fisherman",
+    "clues": ["boat", "net", "sea", "patience", "hook"],
+    "kinds": ["job"]
+  },
+  {
+    "id": "en-sailor",
+    "lang": "en",
+    "word": "sailor",
+    "clues": ["ship", "sea", "knot", "navy", "popeye"],
+    "kinds": ["job"]
+  },
+  {
+    "id": "en-captain",
+    "lang": "en",
+    "word": "captain",
+    "clues": ["ship", "team", "hook", "leader", "hat"],
+    "kinds": ["job"]
+  },
+  {
+    "id": "en-pilot",
+    "lang": "en",
+    "word": "pilot",
+    "clues": ["plane", "sky", "fly", "uniform", "cap"],
+    "kinds": ["job"]
+  },
+  {
+    "id": "en-driver",
+    "lang": "en",
+    "word": "driver",
+    "clues": ["car", "road", "wheel", "bus", "fast"],
+    "kinds": ["job"]
+  },
+  {
+    "id": "en-postman",
+    "lang": "en",
+    "word": "postman",
+    "clues": ["letter", "dog", "bike", "uniform", "door"],
+    "kinds": ["job"]
+  },
+  {
+    "id": "en-judge",
+    "lang": "en",
+    "word": "judge",
+    "clues": ["court", "law", "hammer", "wig", "decide"],
+    "kinds": ["job"]
+  },
+  {
+    "id": "en-lawyer",
+    "lang": "en",
+    "word": "lawyer",
+    "clues": ["court", "suit", "judge", "argue", "expensive"],
+    "kinds": ["job"]
+  },
+  {
+    "id": "en-thief",
+    "lang": "en",
+    "word": "thief",
+    "clues": ["steal", "night", "mask", "police", "money"],
+    "kinds": ["job"]
+  },
+  {
+    "id": "en-spy",
+    "lang": "en",
+    "word": "spy",
+    "clues": ["secret", "mask", "bond", "watch", "code"],
+    "kinds": ["job"]
+  },
+  {
+    "id": "en-detective",
+    "lang": "en",
+    "word": "detective",
+    "clues": ["clue", "murder", "pipe", "hat", "search"],
+    "kinds": ["job"]
+  },
+  {
+    "id": "en-painter",
+    "lang": "en",
+    "word": "painter",
+    "clues": ["brush", "art", "wall", "colours", "beret"],
+    "kinds": ["job"]
+  },
+  {
+    "id": "en-actor",
+    "lang": "en",
+    "word": "actor",
+    "clues": ["film", "stage", "famous", "mask", "role"],
+    "kinds": ["job"]
+  },
+  {
+    "id": "en-singer",
+    "lang": "en",
+    "word": "singer",
+    "clues": ["song", "voice", "stage", "microphone", "famous"],
+    "kinds": ["job"]
+  },
+  {
+    "id": "en-dancer",
+    "lang": "en",
+    "word": "dancer",
+    "clues": ["music", "shoes", "ballet", "move", "stage"],
+    "kinds": ["job"]
+  },
+  {
+    "id": "en-clown",
+    "lang": "en",
+    "word": "clown",
+    "clues": ["circus", "nose", "red", "funny", "shoes"],
+    "kinds": ["job"]
+  },
+  {
+    "id": "en-magician",
+    "lang": "en",
+    "word": "magician",
+    "clues": ["rabbit", "hat", "wand", "trick", "cards"],
+    "kinds": ["job"]
+  },
+  {
+    "id": "en-acrobat",
+    "lang": "en",
+    "word": "acrobat",
+    "clues": ["circus", "jump", "balance", "rope", "tent"],
+    "kinds": ["job"]
+  },
+  {
+    "id": "en-model",
+    "lang": "en",
+    "word": "model",
+    "clues": ["fashion", "photo", "dress", "plane", "pose"],
+    "kinds": ["job"]
+  },
+  {
+    "id": "en-cowboy",
+    "lang": "en",
+    "word": "cowboy",
+    "clues": ["hat", "horse", "boots", "west", "rope"],
+    "kinds": ["job"]
+  },
+  {
+    "id": "en-pirate",
+    "lang": "en",
+    "word": "pirate",
+    "clues": ["ship", "treasure", "hook", "parrot", "sea"],
+    "kinds": ["job"]
+  },
+  {
+    "id": "en-knight",
+    "lang": "en",
+    "word": "knight",
+    "clues": ["armour", "horse", "castle", "sword", "brave"],
+    "kinds": ["history", "job"]
+  },
+  {
+    "id": "en-king",
+    "lang": "en",
+    "word": "king",
+    "clues": ["crown", "castle", "queen", "chess", "throne"],
+    "kinds": ["royal"]
+  },
+  {
+    "id": "en-queen",
+    "lang": "en",
+    "word": "queen",
+    "clues": ["crown", "bee", "king", "chess", "castle"],
+    "kinds": ["royal"]
+  },
+  {
+    "id": "en-prince",
+    "lang": "en",
+    "word": "prince",
+    "clues": ["frog", "king", "castle", "kiss", "charming"],
+    "kinds": ["royal"]
+  },
+  {
+    "id": "en-princess",
+    "lang": "en",
+    "word": "princess",
+    "clues": ["castle", "dress", "pea", "crown", "frog"],
+    "kinds": ["royal"]
+  },
+  {
+    "id": "en-witch",
+    "lang": "en",
+    "word": "witch",
+    "clues": ["broom", "black", "cat", "magic", "spell"],
+    "kinds": ["fairytale"]
+  },
+  {
+    "id": "en-wizard",
+    "lang": "en",
+    "word": "wizard",
+    "clues": ["magic", "wand", "beard", "hat", "spell"],
+    "kinds": ["fairytale"]
+  },
+  {
+    "id": "en-ghost",
+    "lang": "en",
+    "word": "ghost",
+    "clues": ["white", "scary", "sheet", "invisible", "house"],
+    "kinds": ["halloween"]
+  },
+  {
+    "id": "en-vampire",
+    "lang": "en",
+    "word": "vampire",
+    "clues": ["blood", "night", "teeth", "garlic", "bat"],
+    "kinds": ["halloween"]
+  },
+  {
+    "id": "en-zombie",
+    "lang": "en",
+    "word": "zombie",
+    "clues": ["brain", "dead", "slow", "scary", "grave"],
+    "kinds": ["halloween"]
+  },
+  {
+    "id": "en-mummy",
+    "lang": "en",
+    "word": "mummy",
+    "clues": ["egypt", "pyramid", "bandage", "mother", "old"],
+    "kinds": ["halloween"]
+  },
+  {
+    "id": "en-monster",
+    "lang": "en",
+    "word": "monster",
+    "clues": ["scary", "bed", "big", "ugly", "closet"],
+    "kinds": ["halloween"]
+  },
+  {
+    "id": "en-dragon",
+    "lang": "en",
+    "word": "dragon",
+    "clues": ["fire", "wings", "big", "knight", "cave"],
+    "kinds": ["fairytale"]
+  },
+  {
+    "id": "en-unicorn",
+    "lang": "en",
+    "word": "unicorn",
+    "clues": ["horn", "horse", "rainbow", "magic", "white"],
+    "kinds": ["fairytale"]
+  },
+  {
+    "id": "en-mermaid",
+    "lang": "en",
+    "word": "mermaid",
+    "clues": ["sea", "tail", "fish", "hair", "song"],
+    "kinds": ["fairytale"]
+  },
+  {
+    "id": "en-giant",
+    "lang": "en",
+    "word": "giant",
+    "clues": ["big", "tall", "beanstalk", "foot", "fairytale"],
+    "kinds": []
+  },
+  {
+    "id": "en-dwarf",
+    "lang": "en",
+    "word": "dwarf",
+    "clues": ["small", "beard", "seven", "mine", "garden"],
+    "kinds": ["fairytale"]
+  },
+  {
+    "id": "en-fairy",
+    "lang": "en",
+    "word": "fairy",
+    "clues": ["wings", "magic", "tooth", "small", "godmother"],
+    "kinds": []
+  },
+  {
+    "id": "en-angel",
+    "lang": "en",
+    "word": "angel",
+    "clues": ["wings", "white", "halo", "heaven", "christmas"],
+    "kinds": ["fairytale"]
+  },
+  {
+    "id": "en-devil",
+    "lang": "en",
+    "word": "devil",
+    "clues": ["red", "hell", "horns", "fire", "hot"],
+    "kinds": ["fairytale"]
+  },
+  {
+    "id": "en-viking",
+    "lang": "en",
+    "word": "viking",
+    "clues": ["ship", "beard", "horns", "axe", "north"],
+    "kinds": ["fairytale"]
+  },
+  {
+    "id": "en-mask",
+    "lang": "en",
+    "word": "mask",
+    "clues": ["face", "carnival", "hide", "thief", "superhero"],
+    "kinds": ["costume"]
+  },
+  {
+    "id": "en-wand",
+    "lang": "en",
+    "word": "wand",
+    "clues": ["magic", "wizard", "stick", "fairy", "wave"],
+    "kinds": []
+  },
+  {
+    "id": "en-potion",
+    "lang": "en",
+    "word": "potion",
+    "clues": ["magic", "witch", "drink", "bottle", "love"],
+    "kinds": []
+  },
+  { "id": "en-curse", "lang": "en", "word": "curse", "clues": ["magic", "bad", "witch", "luck", "mummy"], "kinds": [] },
+  {
+    "id": "en-book",
+    "lang": "en",
+    "word": "book",
+    "clues": ["read", "pages", "library", "story", "paper"],
+    "kinds": ["reading"]
+  },
+  {
+    "id": "en-newspaper",
+    "lang": "en",
+    "word": "newspaper",
+    "clues": ["read", "morning", "black", "page", "kiosk"],
+    "kinds": ["reading"]
+  },
+  {
+    "id": "en-magazine",
+    "lang": "en",
+    "word": "magazine",
+    "clues": ["read", "fashion", "shiny", "pages", "paper"],
+    "kinds": ["reading"]
+  },
+  {
+    "id": "en-page",
+    "lang": "en",
+    "word": "page",
+    "clues": ["book", "paper", "turn", "number", "white"],
+    "kinds": ["reading"]
+  },
+  {
+    "id": "en-letter",
+    "lang": "en",
+    "word": "letter",
+    "clues": ["post", "alphabet", "envelope", "write", "stamp"],
+    "kinds": ["mail"]
+  },
+  {
+    "id": "en-envelope",
+    "lang": "en",
+    "word": "envelope",
+    "clues": ["letter", "white", "lick", "stamp", "post"],
+    "kinds": ["mail"]
+  },
+  {
+    "id": "en-stamp",
+    "lang": "en",
+    "word": "stamp",
+    "clues": ["letter", "lick", "post", "collect", "small"],
+    "kinds": ["mail"]
+  },
+  {
+    "id": "en-postcard",
+    "lang": "en",
+    "word": "postcard",
+    "clues": ["holiday", "picture", "stamp", "send", "greetings"],
+    "kinds": ["mail"]
+  },
+  { "id": "en-pen", "lang": "en", "word": "pen", "clues": ["write", "ink", "blue", "paper", "school"], "kinds": [] },
+  {
+    "id": "en-pencil",
+    "lang": "en",
+    "word": "pencil",
+    "clues": ["write", "wood", "grey", "school", "rubber"],
+    "kinds": []
+  },
+  {
+    "id": "en-ink",
+    "lang": "en",
+    "word": "ink",
+    "clues": ["pen", "black", "octopus", "tattoo", "printer"],
+    "kinds": ["school"]
+  },
+  {
+    "id": "en-paper",
+    "lang": "en",
+    "word": "paper",
+    "clues": ["white", "write", "tree", "fold", "scissors"],
+    "kinds": ["school"]
+  },
+  {
+    "id": "en-notebook",
+    "lang": "en",
+    "word": "notebook",
+    "clues": ["write", "school", "lines", "paper", "secret"],
+    "kinds": []
+  },
+  {
+    "id": "en-calendar",
+    "lang": "en",
+    "word": "calendar",
+    "clues": ["days", "month", "year", "wall", "date"],
+    "kinds": ["time"]
+  },
+  {
+    "id": "en-dictionary",
+    "lang": "en",
+    "word": "dictionary",
+    "clues": ["words", "book", "language", "thick", "meaning"],
+    "kinds": []
+  },
+  {
+    "id": "en-poem",
+    "lang": "en",
+    "word": "poem",
+    "clues": ["rhyme", "words", "love", "short", "romantic"],
+    "kinds": ["book"]
+  },
+  {
+    "id": "en-secret",
+    "lang": "en",
+    "word": "secret",
+    "clues": ["whisper", "hidden", "agent", "tell", "diary"],
+    "kinds": ["mystery"]
+  },
+  {
+    "id": "en-diary",
+    "lang": "en",
+    "word": "diary",
+    "clues": ["secret", "write", "book", "daily", "lock"],
+    "kinds": ["mystery"]
+  },
+  {
+    "id": "en-globe",
+    "lang": "en",
+    "word": "globe",
+    "clues": ["round", "world", "earth", "spin", "map"],
+    "kinds": ["school"]
+  },
+  {
+    "id": "en-ruler",
+    "lang": "en",
+    "word": "ruler",
+    "clues": ["straight", "measure", "school", "king", "line"],
+    "kinds": []
+  },
+  {
+    "id": "en-blackboard",
+    "lang": "en",
+    "word": "blackboard",
+    "clues": ["chalk", "school", "teacher", "write", "green"],
+    "kinds": []
+  },
+  {
+    "id": "en-exam",
+    "lang": "en",
+    "word": "exam",
+    "clues": ["school", "nervous", "test", "student", "pass"],
+    "kinds": []
+  },
+  {
+    "id": "en-homework",
+    "lang": "en",
+    "word": "homework",
+    "clues": ["school", "evening", "dog", "boring", "write"],
+    "kinds": []
+  },
+  {
+    "id": "en-lesson",
+    "lang": "en",
+    "word": "lesson",
+    "clues": ["school", "teacher", "learn", "bell", "hour"],
+    "kinds": []
+  },
+  {
+    "id": "en-music",
+    "lang": "en",
+    "word": "music",
+    "clues": ["ear", "dance", "song", "notes", "radio"],
+    "kinds": ["art"]
+  },
+  {
+    "id": "en-song",
+    "lang": "en",
+    "word": "song",
+    "clues": ["sing", "music", "voice", "radio", "melody"],
+    "kinds": ["art"]
+  },
+  {
+    "id": "en-piano",
+    "lang": "en",
+    "word": "piano",
+    "clues": ["keys", "black", "white", "music", "heavy"],
+    "kinds": ["instrument"]
+  },
+  {
+    "id": "en-guitar",
+    "lang": "en",
+    "word": "guitar",
+    "clues": ["strings", "music", "rock", "camp", "hands"],
+    "kinds": ["instrument"]
+  },
+  {
+    "id": "en-violin",
+    "lang": "en",
+    "word": "violin",
+    "clues": ["strings", "bow", "music", "classical", "small"],
+    "kinds": ["instrument"]
+  },
+  {
+    "id": "en-drum",
+    "lang": "en",
+    "word": "drum",
+    "clues": ["loud", "hit", "music", "sticks", "beat"],
+    "kinds": ["instrument"]
+  },
+  {
+    "id": "en-trumpet",
+    "lang": "en",
+    "word": "trumpet",
+    "clues": ["blow", "loud", "music", "jazz", "gold"],
+    "kinds": ["instrument"]
+  },
+  {
+    "id": "en-flute",
+    "lang": "en",
+    "word": "flute",
+    "clues": ["blow", "music", "wood", "snake", "thin"],
+    "kinds": ["instrument"]
+  },
+  {
+    "id": "en-harp",
+    "lang": "en",
+    "word": "harp",
+    "clues": ["strings", "angel", "music", "big", "gold"],
+    "kinds": ["instrument"]
+  },
+  {
+    "id": "en-bell",
+    "lang": "en",
+    "word": "bell",
+    "clues": ["ring", "loud", "church", "school", "neck"],
+    "kinds": ["instrument"]
+  },
+  {
+    "id": "en-microphone",
+    "lang": "en",
+    "word": "microphone",
+    "clues": ["singer", "loud", "voice", "stage", "karaoke"],
+    "kinds": ["music"]
+  },
+  {
+    "id": "en-radio",
+    "lang": "en",
+    "word": "radio",
+    "clues": ["music", "listen", "waves", "car", "news"],
+    "kinds": []
+  },
+  {
+    "id": "en-headphones",
+    "lang": "en",
+    "word": "headphones",
+    "clues": ["music", "listen", "loud", "radio", "podcast"],
+    "kinds": []
+  },
+  {
+    "id": "en-concert",
+    "lang": "en",
+    "word": "concert",
+    "clues": ["music", "crowd", "loud", "ticket", "stage"],
+    "kinds": []
+  },
+  {
+    "id": "en-orchestra",
+    "lang": "en",
+    "word": "orchestra",
+    "clues": ["music", "conductor", "violin", "many", "classical"],
+    "kinds": []
+  },
+  {
+    "id": "en-dance",
+    "lang": "en",
+    "word": "dance",
+    "clues": ["music", "move", "shoes", "party", "wedding"],
+    "kinds": ["art"]
+  },
+  {
+    "id": "en-ballet",
+    "lang": "en",
+    "word": "ballet",
+    "clues": ["dance", "toes", "swan", "pink", "skirt"],
+    "kinds": ["art"]
+  },
+  {
+    "id": "en-opera",
+    "lang": "en",
+    "word": "opera",
+    "clues": ["loud", "sing", "stage", "dress", "italy"],
+    "kinds": ["art"]
+  },
+  {
+    "id": "en-stage",
+    "lang": "en",
+    "word": "stage",
+    "clues": ["theatre", "actor", "curtain", "light", "singer"],
+    "kinds": []
+  },
+  {
+    "id": "en-film",
+    "lang": "en",
+    "word": "film",
+    "clues": ["cinema", "popcorn", "actor", "camera", "long"],
+    "kinds": ["art"]
+  },
+  {
+    "id": "en-camera",
+    "lang": "en",
+    "word": "camera",
+    "clues": ["photo", "picture", "lens", "smile", "film"],
+    "kinds": ["art"]
+  },
+  {
+    "id": "en-photo",
+    "lang": "en",
+    "word": "photo",
+    "clues": ["camera", "picture", "smile", "album", "memory"],
+    "kinds": ["art"]
+  },
+  {
+    "id": "en-television",
+    "lang": "en",
+    "word": "television",
+    "clues": ["watch", "screen", "remote", "sofa", "news"],
+    "kinds": ["technology"]
+  },
+  {
+    "id": "en-computer",
+    "lang": "en",
+    "word": "computer",
+    "clues": ["keyboard", "mouse", "work", "screen", "internet"],
+    "kinds": ["technology"]
+  },
+  {
+    "id": "en-keyboard",
+    "lang": "en",
+    "word": "keyboard",
+    "clues": ["letters", "type", "computer", "piano", "press"],
+    "kinds": ["technology"]
+  },
+  {
+    "id": "en-screen",
+    "lang": "en",
+    "word": "screen",
+    "clues": ["television", "look", "computer", "touch", "flat"],
+    "kinds": ["technology"]
+  },
+  {
+    "id": "en-printer",
+    "lang": "en",
+    "word": "printer",
+    "clues": ["paper", "ink", "office", "computer", "stuck"],
+    "kinds": ["technology"]
+  },
+  {
+    "id": "en-phone",
+    "lang": "en",
+    "word": "phone",
+    "clues": ["call", "ring", "talk", "screen", "pocket"],
+    "kinds": ["technology"]
+  },
+  {
+    "id": "en-internet",
+    "lang": "en",
+    "word": "internet",
+    "clues": ["web", "computer", "online", "fast", "search"],
+    "kinds": ["technology"]
+  },
+  {
+    "id": "en-password",
+    "lang": "en",
+    "word": "password",
+    "clues": ["secret", "computer", "forget", "login", "star"],
+    "kinds": ["technology"]
+  },
+  {
+    "id": "en-virus",
+    "lang": "en",
+    "word": "virus",
+    "clues": ["sick", "computer", "spread", "small", "mask"],
+    "kinds": ["technology"]
+  },
+  {
+    "id": "en-car",
+    "lang": "en",
+    "word": "car",
+    "clues": ["drive", "wheels", "road", "garage", "fast"],
+    "kinds": ["vehicle"]
+  },
+  {
+    "id": "en-bus",
+    "lang": "en",
+    "word": "bus",
+    "clues": ["driver", "stop", "big", "school", "passengers"],
+    "kinds": ["vehicle"]
+  },
+  {
+    "id": "en-taxi",
+    "lang": "en",
+    "word": "taxi",
+    "clues": ["yellow", "driver", "city", "money", "meter"],
+    "kinds": ["vehicle"]
+  },
+  {
+    "id": "en-truck",
+    "lang": "en",
+    "word": "truck",
+    "clues": ["big", "road", "heavy", "driver", "load"],
+    "kinds": ["vehicle"]
+  },
+  {
+    "id": "en-tractor",
+    "lang": "en",
+    "word": "tractor",
+    "clues": ["farm", "field", "slow", "big", "green"],
+    "kinds": ["vehicle"]
+  },
+  {
+    "id": "en-ambulance",
+    "lang": "en",
+    "word": "ambulance",
+    "clues": ["hospital", "siren", "fast", "white", "sick"],
+    "kinds": ["vehicle"]
+  },
+  {
+    "id": "en-motorbike",
+    "lang": "en",
+    "word": "motorbike",
+    "clues": ["fast", "loud", "helmet", "two", "wheels"],
+    "kinds": ["vehicle"]
+  },
+  {
+    "id": "en-bicycle",
+    "lang": "en",
+    "word": "bicycle",
+    "clues": ["two", "wheels", "pedal", "chain", "helmet"],
+    "kinds": ["vehicle"]
+  },
+  {
+    "id": "en-scooter",
+    "lang": "en",
+    "word": "scooter",
+    "clues": ["two", "wheels", "city", "kick", "electric"],
+    "kinds": ["vehicle"]
+  },
+  {
+    "id": "en-train",
+    "lang": "en",
+    "word": "train",
+    "clues": ["rails", "station", "long", "tunnel", "whistle"],
+    "kinds": ["vehicle"]
+  },
+  {
+    "id": "en-tram",
+    "lang": "en",
+    "word": "tram",
+    "clues": ["rails", "city", "electric", "ticket", "stop"],
+    "kinds": ["vehicle"]
+  },
+  {
+    "id": "en-metro",
+    "lang": "en",
+    "word": "metro",
+    "clues": ["underground", "city", "train", "fast", "crowded"],
+    "kinds": ["vehicle"]
+  },
+  {
+    "id": "en-plane",
+    "lang": "en",
+    "word": "plane",
+    "clues": ["fly", "sky", "wings", "airport", "pilot"],
+    "kinds": ["vehicle"]
+  },
+  {
+    "id": "en-helicopter",
+    "lang": "en",
+    "word": "helicopter",
+    "clues": ["fly", "sky", "loud", "rotor", "rescue"],
+    "kinds": ["vehicle"]
+  },
+  {
+    "id": "en-parachute",
+    "lang": "en",
+    "word": "parachute",
+    "clues": ["sky", "jump", "fall", "float", "open"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "en-ship",
+    "lang": "en",
+    "word": "ship",
+    "clues": ["sea", "captain", "big", "anchor", "sail"],
+    "kinds": ["vehicle"]
+  },
+  {
+    "id": "en-boat",
+    "lang": "en",
+    "word": "boat",
+    "clues": ["water", "row", "small", "sail", "lake"],
+    "kinds": ["vehicle"]
+  },
+  {
+    "id": "en-submarine",
+    "lang": "en",
+    "word": "submarine",
+    "clues": ["underwater", "yellow", "deep", "sea", "periscope"],
+    "kinds": ["vehicle"]
+  },
+  {
+    "id": "en-canoe",
+    "lang": "en",
+    "word": "canoe",
+    "clues": ["paddle", "river", "narrow", "boat", "two"],
+    "kinds": ["vehicle"]
+  },
+  {
+    "id": "en-ferry",
+    "lang": "en",
+    "word": "ferry",
+    "clues": ["island", "cars", "sea", "boat", "queue"],
+    "kinds": ["vehicle"]
+  },
+  {
+    "id": "en-anchor",
+    "lang": "en",
+    "word": "anchor",
+    "clues": ["ship", "heavy", "sea", "chain", "iron"],
+    "kinds": ["metal"]
+  },
+  { "id": "en-sail", "lang": "en", "word": "sail", "clues": ["wind", "boat", "white", "sea", "mast"], "kinds": [] },
+  {
+    "id": "en-engine",
+    "lang": "en",
+    "word": "engine",
+    "clues": ["car", "loud", "oil", "power", "motor"],
+    "kinds": ["machine"]
+  },
+  {
+    "id": "en-petrol",
+    "lang": "en",
+    "word": "petrol",
+    "clues": ["car", "expensive", "smell", "station", "fuel"],
+    "kinds": ["travel"]
+  },
+  {
+    "id": "en-traffic",
+    "lang": "en",
+    "word": "traffic",
+    "clues": ["cars", "jam", "city", "light", "wait"],
+    "kinds": []
+  },
+  {
+    "id": "en-road",
+    "lang": "en",
+    "word": "road",
+    "clues": ["cars", "long", "drive", "asphalt", "map"],
+    "kinds": ["travel"]
+  },
+  {
+    "id": "en-crossroads",
+    "lang": "en",
+    "word": "crossroads",
+    "clues": ["choice", "four", "signs", "traffic", "turn"],
+    "kinds": ["travel"]
+  },
+  {
+    "id": "en-passport",
+    "lang": "en",
+    "word": "passport",
+    "clues": ["travel", "border", "photo", "country", "stamp"],
+    "kinds": []
+  },
+  {
+    "id": "en-ticket",
+    "lang": "en",
+    "word": "ticket",
+    "clues": ["train", "cinema", "pay", "paper", "entrance"],
+    "kinds": ["travel"]
+  },
+  {
+    "id": "en-luggage",
+    "lang": "en",
+    "word": "luggage",
+    "clues": ["travel", "heavy", "airport", "wheels", "clothes"],
+    "kinds": []
+  },
+  {
+    "id": "en-tent",
+    "lang": "en",
+    "word": "tent",
+    "clues": ["camping", "sleep", "circus", "rain", "poles"],
+    "kinds": ["outdoors"]
+  },
+  {
+    "id": "en-torch",
+    "lang": "en",
+    "word": "torch",
+    "clues": ["light", "dark", "battery", "olympic", "camping"],
+    "kinds": ["outdoors"]
+  },
+  {
+    "id": "en-holiday",
+    "lang": "en",
+    "word": "holiday",
+    "clues": ["sun", "beach", "travel", "relax", "summer"],
+    "kinds": []
+  },
+  {
+    "id": "en-christmas",
+    "lang": "en",
+    "word": "christmas",
+    "clues": ["tree", "santa", "snow", "presents", "december"],
+    "kinds": ["holiday"]
+  },
+  {
+    "id": "en-easter",
+    "lang": "en",
+    "word": "easter",
+    "clues": ["egg", "rabbit", "spring", "chocolate", "church"],
+    "kinds": ["holiday"]
+  },
+  {
+    "id": "en-birthday",
+    "lang": "en",
+    "word": "birthday",
+    "clues": ["cake", "candle", "party", "present", "age"],
+    "kinds": ["holiday"]
+  },
+  {
+    "id": "en-party",
+    "lang": "en",
+    "word": "party",
+    "clues": ["music", "dance", "balloon", "birthday", "loud"],
+    "kinds": ["holiday"]
+  },
+  {
+    "id": "en-carnival",
+    "lang": "en",
+    "word": "carnival",
+    "clues": ["mask", "costume", "parade", "colours", "venice"],
+    "kinds": ["holiday"]
+  },
+  {
+    "id": "en-fireworks",
+    "lang": "en",
+    "word": "fireworks",
+    "clues": ["sky", "loud", "colours", "night", "boom"],
+    "kinds": ["holiday"]
+  },
+  {
+    "id": "en-summer",
+    "lang": "en",
+    "word": "summer",
+    "clues": ["hot", "sun", "beach", "holiday", "ice"],
+    "kinds": ["season"]
+  },
+  {
+    "id": "en-winter",
+    "lang": "en",
+    "word": "winter",
+    "clues": ["cold", "snow", "white", "coat", "ice"],
+    "kinds": ["season"]
+  },
+  {
+    "id": "en-spring",
+    "lang": "en",
+    "word": "spring",
+    "clues": ["flowers", "green", "warm", "jump", "season"],
+    "kinds": []
+  },
+  {
+    "id": "en-autumn",
+    "lang": "en",
+    "word": "autumn",
+    "clues": ["leaves", "brown", "rain", "mushroom", "orange"],
+    "kinds": ["season"]
+  },
+  {
+    "id": "en-morning",
+    "lang": "en",
+    "word": "morning",
+    "clues": ["early", "coffee", "sun", "wake", "alarm"],
+    "kinds": ["time"]
+  },
+  {
+    "id": "en-midnight",
+    "lang": "en",
+    "word": "midnight",
+    "clues": ["twelve", "dark", "cinderella", "clock", "late"],
+    "kinds": ["time"]
+  },
+  {
+    "id": "en-dream",
+    "lang": "en",
+    "word": "dream",
+    "clues": ["sleep", "night", "bed", "cloud", "flying"],
+    "kinds": []
+  },
+  {
+    "id": "en-nightmare",
+    "lang": "en",
+    "word": "nightmare",
+    "clues": ["scary", "sleep", "dark", "sweat", "monster"],
+    "kinds": []
+  },
+  {
+    "id": "en-sleep",
+    "lang": "en",
+    "word": "sleep",
+    "clues": ["bed", "night", "tired", "snore", "dream"],
+    "kinds": []
+  },
+  {
+    "id": "en-snoring",
+    "lang": "en",
+    "word": "snoring",
+    "clues": ["loud", "sleep", "night", "nose", "annoying"],
+    "kinds": ["bedroom"]
+  },
+  {
+    "id": "en-money",
+    "lang": "en",
+    "word": "money",
+    "clues": ["bank", "coins", "rich", "green", "pay"],
+    "kinds": ["shopping"]
+  },
+  {
+    "id": "en-bill",
+    "lang": "en",
+    "word": "bill",
+    "clues": ["pay", "restaurant", "paper", "duck", "expensive"],
+    "kinds": ["shopping"]
+  },
+  {
+    "id": "en-lottery",
+    "lang": "en",
+    "word": "lottery",
+    "clues": ["numbers", "luck", "money", "win", "ticket"],
+    "kinds": ["shopping"]
+  },
+  {
+    "id": "en-casino",
+    "lang": "en",
+    "word": "casino",
+    "clues": ["money", "roulette", "luck", "cards", "vegas"],
+    "kinds": ["shopping"]
+  },
+  {
+    "id": "en-job",
+    "lang": "en",
+    "word": "job",
+    "clues": ["work", "money", "boss", "office", "interview"],
+    "kinds": ["career"]
+  },
+  {
+    "id": "en-boss",
+    "lang": "en",
+    "word": "boss",
+    "clues": ["office", "work", "angry", "chief", "suit"],
+    "kinds": ["career"]
+  },
+  {
+    "id": "en-strike",
+    "lang": "en",
+    "word": "strike",
+    "clues": ["work", "bowling", "angry", "stop", "protest"],
+    "kinds": ["career"]
+  },
+  {
+    "id": "en-meeting",
+    "lang": "en",
+    "word": "meeting",
+    "clues": ["office", "talk", "boring", "table", "people"],
+    "kinds": ["career"]
+  },
+  {
+    "id": "en-newborn",
+    "lang": "en",
+    "word": "newborn",
+    "clues": ["baby", "small", "cry", "hospital", "sleepy"],
+    "kinds": ["family"]
+  },
+  {
+    "id": "en-medicine",
+    "lang": "en",
+    "word": "medicine",
+    "clues": ["sick", "doctor", "pill", "bitter", "bottle"],
+    "kinds": ["health"]
+  },
+  {
+    "id": "en-pill",
+    "lang": "en",
+    "word": "pill",
+    "clues": ["small", "doctor", "swallow", "round", "medicine"],
+    "kinds": ["health"]
+  },
+  {
+    "id": "en-injection",
+    "lang": "en",
+    "word": "injection",
+    "clues": ["needle", "doctor", "arm", "pain", "nurse"],
+    "kinds": ["health"]
+  },
+  {
+    "id": "en-bandage",
+    "lang": "en",
+    "word": "bandage",
+    "clues": ["wound", "white", "mummy", "wrap", "nurse"],
+    "kinds": ["health"]
+  },
+  {
+    "id": "en-plaster",
+    "lang": "en",
+    "word": "plaster",
+    "clues": ["wound", "sticky", "finger", "small", "knee"],
+    "kinds": ["health"]
+  },
+  {
+    "id": "en-fever",
+    "lang": "en",
+    "word": "fever",
+    "clues": ["hot", "sick", "thermometer", "bed", "sweat"],
+    "kinds": ["health"]
+  },
+  {
+    "id": "en-thermometer",
+    "lang": "en",
+    "word": "thermometer",
+    "clues": ["temperature", "fever", "mercury", "hot", "glass"],
+    "kinds": ["health"]
+  },
+  {
+    "id": "en-sneeze",
+    "lang": "en",
+    "word": "sneeze",
+    "clues": ["nose", "loud", "bless", "cold", "dust"],
+    "kinds": ["health"]
+  },
+  {
+    "id": "en-cough",
+    "lang": "en",
+    "word": "cough",
+    "clues": ["sick", "throat", "loud", "cold", "syrup"],
+    "kinds": ["health"]
+  },
+  {
+    "id": "en-allergy",
+    "lang": "en",
+    "word": "allergy",
+    "clues": ["sneeze", "nose", "cat", "pollen", "spring"],
+    "kinds": ["health"]
+  },
+  {
+    "id": "en-scale",
+    "lang": "en",
+    "word": "scale",
+    "clues": ["weight", "fish", "kitchen", "music", "balance"],
+    "kinds": ["health"]
+  },
+  {
+    "id": "en-diet",
+    "lang": "en",
+    "word": "diet",
+    "clues": ["food", "salad", "thin", "healthy", "weight"],
+    "kinds": ["health"]
+  },
+  {
+    "id": "en-bubble",
+    "lang": "en",
+    "word": "bubble",
+    "clues": ["soap", "round", "pop", "air", "float"],
+    "kinds": ["bathroom"]
+  },
+  {
+    "id": "en-foam",
+    "lang": "en",
+    "word": "foam",
+    "clues": ["beer", "bath", "white", "soap", "coffee"],
+    "kinds": ["bathroom"]
+  },
+  {
+    "id": "en-dust",
+    "lang": "en",
+    "word": "dust",
+    "clues": ["old", "clean", "sneeze", "shelf", "grey"],
+    "kinds": ["cleaning"]
+  },
+  {
+    "id": "en-mud",
+    "lang": "en",
+    "word": "mud",
+    "clues": ["dirty", "wet", "pig", "brown", "boots"],
+    "kinds": ["cleaning"]
+  },
+  {
+    "id": "en-stone",
+    "lang": "en",
+    "word": "stone",
+    "clues": ["hard", "grey", "heavy", "throw", "age"],
+    "kinds": ["nature"]
+  },
+  {
+    "id": "en-sand",
+    "lang": "en",
+    "word": "sand",
+    "clues": ["beach", "desert", "castle", "yellow", "clock"],
+    "kinds": ["nature"]
+  },
+  {
+    "id": "en-hourglass",
+    "lang": "en",
+    "word": "hourglass",
+    "clues": ["time", "sand", "turn", "waist", "old"],
+    "kinds": []
+  },
+  { "id": "en-bomb", "lang": "en", "word": "bomb", "clues": ["explode", "boom", "danger", "war", "tick"], "kinds": [] },
+  {
+    "id": "en-trap",
+    "lang": "en",
+    "word": "trap",
+    "clues": ["mouse", "catch", "cheese", "danger", "hidden"],
+    "kinds": []
+  },
+  {
+    "id": "en-cage",
+    "lang": "en",
+    "word": "cage",
+    "clues": ["bird", "bars", "zoo", "lion", "closed"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-net",
+    "lang": "en",
+    "word": "net",
+    "clues": ["fish", "catch", "tennis", "spider", "goal"],
+    "kinds": ["animal"]
+  },
+  {
+    "id": "en-labyrinth",
+    "lang": "en",
+    "word": "labyrinth",
+    "clues": ["lost", "walls", "minotaur", "garden", "exit"],
+    "kinds": ["game"]
+  },
+  {
+    "id": "en-exit",
+    "lang": "en",
+    "word": "exit",
+    "clues": ["door", "out", "green", "leave", "end"],
+    "kinds": ["building"]
+  },
+  {
+    "id": "en-sign",
+    "lang": "en",
+    "word": "sign",
+    "clues": ["road", "arrow", "stop", "read", "symbol"],
+    "kinds": ["building"]
+  },
+  {
+    "id": "en-siren",
+    "lang": "en",
+    "word": "siren",
+    "clues": ["loud", "police", "ambulance", "mermaid", "alarm"],
+    "kinds": ["danger"]
+  },
+  {
+    "id": "en-echo",
+    "lang": "en",
+    "word": "echo",
+    "clues": ["repeat", "mountain", "sound", "canyon", "shout"],
+    "kinds": []
+  },
+  {
+    "id": "en-silence",
+    "lang": "en",
+    "word": "silence",
+    "clues": ["quiet", "library", "golden", "night", "word"],
+    "kinds": ["sound"]
+  },
+  {
+    "id": "en-scarecrow",
+    "lang": "en",
+    "word": "scarecrow",
+    "clues": ["field", "straw", "bird", "hat", "scary"],
+    "kinds": ["farm"]
+  },
+  {
+    "id": "en-snowman",
+    "lang": "en",
+    "word": "snowman",
+    "clues": ["carrot", "cold", "winter", "white", "melt"],
+    "kinds": []
+  },
+  { "id": "en-gnome", "lang": "en", "word": "gnome", "clues": ["garden", "hat", "red", "beard", "small"], "kinds": [] },
+  {
+    "id": "en-horseshoe",
+    "lang": "en",
+    "word": "horseshoe",
+    "clues": ["luck", "iron", "door", "blacksmith", "pony"],
+    "kinds": []
+  },
+  {
+    "id": "en-clover",
+    "lang": "en",
+    "word": "clover",
+    "clues": ["four", "luck", "green", "ireland", "field"],
+    "kinds": ["plant"]
+  },
+  {
+    "id": "en-dinosaur",
+    "lang": "en",
+    "word": "dinosaur",
+    "clues": ["extinct", "big", "bones", "old", "egg"],
+    "kinds": ["history"]
+  },
+  {
+    "id": "en-fossil",
+    "lang": "en",
+    "word": "fossil",
+    "clues": ["old", "stone", "bone", "museum", "shell"],
+    "kinds": ["history"]
+  }
+]

@@ -1,0 +1,163 @@
+.goat-hud {
+  position: absolute;
+  inset: 0;
+  color: #fbf0d9;
+}
+
+.goat-top {
+  position: absolute;
+  left: 50%;
+  top: 54px;
+  display: flex;
+  align-items: center;
+  height: 104px;
+  background: #2a2433;
+  border: 6px solid #fbf0d9;
+  transform: translateX(-50%);
+}
+
+.goat-bells {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  width: 246px;
+  font-size: 50px;
+  font-weight: 850;
+  font-variant-numeric: tabular-nums;
+}
+
+.goat-bells svg {
+  width: 50px;
+  height: 50px;
+}
+
+.goat-bells.pop {
+  animation: goat-pop 0.4s cubic-bezier(0.2, 1.6, 0.4, 1);
+}
+
+.goat-clock {
+  display: grid;
+  place-items: center;
+  align-self: stretch;
+  width: 232px;
+  background: #fbf0d9;
+  color: #2a2433;
+  font-size: 80px;
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.goat-clock.late {
+  background: #d8432c;
+  color: #fff8ec;
+  font-size: 98px;
+}
+
+.goat-trail {
+  position: relative;
+  width: 430px;
+  height: 100%;
+}
+
+.goat-trail svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.goat-herd {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 26px;
+  height: 26px;
+  margin: -13px;
+  background: #ffcb45;
+  border: 5px solid #2a2433;
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px #ffcb45;
+}
+
+.goat-name {
+  position: absolute;
+  left: 0;
+  top: 0;
+  padding: 2px 14px 4px;
+  background: #2a2433;
+  border-bottom: 6px solid var(--c);
+  font-size: 30px;
+  font-weight: 750;
+  line-height: 1.2;
+  white-space: nowrap;
+  transition: opacity 0.4s;
+}
+
+.goat-call {
+  position: absolute;
+  left: 50%;
+  top: 192px;
+  display: grid;
+  grid-template-columns: auto auto;
+  align-items: center;
+  justify-content: center;
+  gap: 0 26px;
+  padding: 18px 54px 22px;
+  background: #fbf0d9;
+  border: 8px solid #2a2433;
+  color: #2a2433;
+  text-align: center;
+  opacity: 0;
+  transform: translateX(-50%);
+}
+
+.goat-call.show {
+  animation: goat-in 0.35s cubic-bezier(0.2, 1.5, 0.4, 1) forwards;
+}
+
+.goat-call.guilty {
+  background: #d8432c;
+  color: #fff8ec;
+}
+
+.goat-call svg {
+  width: 96px;
+  height: 96px;
+}
+
+.goat-call b {
+  font-size: 88px;
+  font-weight: 900;
+  font-stretch: 115%;
+  line-height: 1.05;
+  white-space: nowrap;
+}
+
+.goat-call span {
+  grid-column: 1 / -1;
+  font-size: 40px;
+  font-weight: 650;
+}
+
+.goat-call span:empty {
+  display: none;
+}
+
+@keyframes goat-pop {
+  40% {
+    transform: scale(1.25);
+  }
+}
+
+@keyframes goat-in {
+  from {
+    opacity: 0;
+    transform: translateX(-50%) scale(0.7) rotate(-3deg);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(-50%) rotate(-1.5deg);
+  }
+}
