@@ -2194,7 +2194,7 @@
       "wrong": ["Po prugama", "Po grbi", "Po rogovima"]
     },
     "cs": {
-      "text": "Podle čeho na první pohled poznáte dospělého lvího samce?",
+      "text": "Podle čeho na první pohled poznáš dospělého lvího samce?",
       "right": "Podle hřívy",
       "wrong": ["Podle pruhů", "Podle hrbu", "Podle rohů"]
     }
@@ -3250,7 +3250,7 @@
       "wrong": ["Po bijeloj bradi", "Po crvenom nosu", "Po prugama na rukama"]
     },
     "cs": {
-      "text": "Podle čeho poznáte plně dospělého gorilího samce?",
+      "text": "Podle čeho poznáš plně dospělého gorilího samce?",
       "right": "Podle stříbrné srsti na zádech",
       "wrong": ["Podle bílých vousů", "Podle červeného nosu", "Podle pruhů na pažích"]
     }
@@ -3866,7 +3866,7 @@
       "wrong": ["Ima pruge na nogama", "Ima grivu oko vrata", "Ima bijela leđa"]
     },
     "cs": {
-      "text": "Podle čeho na srsti rozeznáte jaguára od levharta?",
+      "text": "Podle čeho na srsti rozeznáš jaguára od levharta?",
       "right": "Podle teček uvnitř rozet",
       "wrong": ["Podle pruhů na nohou", "Podle hřívy kolem krku", "Podle bílých zad"]
     }
@@ -5142,7 +5142,7 @@
       "wrong": ["Vrh klobuka", "Usta", "Oči"]
     },
     "cs": {
-      "text": "Která část medúzy vás obvykle požahá?",
+      "text": "Která část medúzy tě obvykle požahá?",
       "right": "Chapadla",
       "wrong": ["Vršek zvonu", "Ústa", "Oči"]
     }
@@ -5692,7 +5692,7 @@
       "wrong": ["Nema brkove", "Ima dulji nos", "Ima škrge"]
     },
     "cs": {
-      "text": "Podle čeho rozeznáte lachtana od pravého tuleně?",
+      "text": "Podle čeho rozeznáš lachtana od pravého tuleně?",
       "right": "Má malé ušní boltce",
       "wrong": ["Nemá vousy", "Má delší nos", "Má žábry"]
     }
@@ -5758,7 +5758,7 @@
       "wrong": ["Na deblima", "Na ptičjim kljunovima", "Na pastrvama"]
     },
     "cs": {
-      "text": "Kde často najdete pevně přichycené svijonožce?",
+      "text": "Kde často najdeš pevně přichycené svijonožce?",
       "right": "Na trupech lodí",
       "wrong": ["Na kmenech stromů", "Na ptačích zobácích", "Na říčních pstruzích"]
     }
@@ -6418,9 +6418,9 @@
       "wrong": ["Tvoja sjena", "Tvoja frizura", "Tvoj glas"]
     },
     "cs": {
-      "text": "Podle čeho vás komáři najdou i potmě?",
-      "right": "Podle vašeho dechu",
-      "wrong": ["Podle vašeho stínu", "Podle vašeho účesu", "Podle vašeho hlasu"]
+      "text": "Podle čeho tě komáři najdou i potmě?",
+      "right": "Podle tvého dechu",
+      "wrong": ["Podle tvého stínu", "Podle tvého účesu", "Podle tvého hlasu"]
     }
   },
   {
@@ -7562,7 +7562,7 @@
       "wrong": ["Na vrhu Sljemena", "Na Plitvicama", "U osječkoj Tvrđi"]
     },
     "cs": {
-      "text": "Kde v Chorvatsku můžete porovnat svou stopu se stopami dinosaurů?",
+      "text": "Kde v Chorvatsku můžeš porovnat svou stopu se stopami dinosaurů?",
       "right": "Na ostrovech Brijuni",
       "wrong": ["Na vrcholu Sljeme", "Na Plitvických jezerech", "V pevnosti v Osijeku"]
     }
@@ -8002,9 +8002,9 @@
       "wrong": ["Izvažeš list", "Pomirišeš koru", "Prebrojiš korijenje"]
     },
     "cs": {
-      "text": "Jak zjistíte stáří pokáceného stromu?",
-      "right": "Spočítáte letokruhy",
-      "wrong": ["Zvážíte list", "Přivoníte ke kůře", "Spočítáte kořeny"]
+      "text": "Jak zjistíš stáří pokáceného stromu?",
+      "right": "Spočítáš letokruhy",
+      "wrong": ["Zvážíš list", "Přivoníš ke kůře", "Spočítáš kořeny"]
     }
   },
   {

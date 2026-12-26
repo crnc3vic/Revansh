@@ -15,7 +15,7 @@ export const cs: Text = {
     driftRoyalty: "Královský smyk",
     bestTailgater: "Pořád v závěsu",
     tookTheScenicRoute: "Vyhlídková jízda",
-    mostRescued: "Stálý zákazník odtahovky",
+    mostRescued: "Odtahovka na telefonu",
     cleanDriver: "Čistá jízda",
   },
   tracks: { clayBay: "Hliněná zátoka", pineLoop: "Borový okruh", nightShift: "Noční směna" },

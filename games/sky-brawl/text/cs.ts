@@ -13,17 +13,17 @@ export const cs: Text = {
   },
   awards: {
     mostSwatsLanded: "Nejvíc tref",
-    crownThief: "Zloděj koruny",
+    crownThief: "Krade korunu",
     longestUnderTheUmbrella: "Nejdéle pod deštníkem",
-    bestFencer: "Mistr šermu",
-    mostFrequentFlyer: "Častý letec",
-    bouncer: "Vyhazovač",
+    bestFencer: "Šerm jako z filmu",
+    mostFrequentFlyer: "Pořád ve vzduchu",
+    bouncer: "Vyhazuje ze střechy",
     feetOnTheRoof: "Nohama na střeše",
   },
   roofs: { bakeryRow: "U pekárny", theGap: "Průrva", clockTower: "Hodinová věž" },
 
   // Phone
-  watching: "Přihlížíš",
+  watching: "Sleduješ hru",
   stormCall: "Bouřka!",
   stormWait: "O vítězství se utkají hráči se stejným skóre.",
   points,

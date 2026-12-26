@@ -44,7 +44,7 @@ export const cs: Text = {
     empty: "Tohle se nedá přečíst. Zkus písmena.",
   },
   whichIsTrue: "Co je pravda?",
-  lookAtTv: "Mrkni na televizi",
+  lookAtTv: "Sleduj televizi",
   foundTruth: "Trefa! To je pravda.",
   // About as long as `whoWrote`, so that a glance from the side gives nothing away.
   blameSomeone: "Tvoje! Sval to na někoho",
@@ -77,7 +77,7 @@ export const cs: Text = {
   // TV
   questionOf: (n: number, of: number) => `Otázka ${n} z ${of}`,
   tieAtTheTop: "Remíza na špici",
-  doublePoints: "Dvojité body",
+  doublePoints: "Dvojnásobné body",
   writeALie: "Napiš lež, která zní jako pravda",
   lastDouble: "Naposledy! Body se násobí dvěma",
   isTrue: "Pravda",

@@ -114,7 +114,7 @@ export const cs: Text = {
   },
   youWereFirst: "Tvoje slovo bylo první!",
   wasFirst: (name) => `Rozstřel vyhrává ${name}`,
-  lookAtTv: "Mrkni na TV",
+  lookAtTv: "Sleduj televizi",
   round: (n, of) => `${n}. kolo z ${of}`,
   double: "Poslední kolo za dvojnásobek",
   choosing: "Každý si vybírá tajnou past",

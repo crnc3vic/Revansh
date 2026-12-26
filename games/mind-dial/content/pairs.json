@@ -3902,7 +3902,7 @@
   {
     "id": "cs-sam-doma-plny-stadion",
     "lang": "cs",
-    "ends": ["Sám doma", "Plný stadion"],
+    "ends": ["Doma o samotě", "Plný stadion"],
     "at": ["opuštěná chata", "vlastní pokoj", "rodinný oběd", "nákupní centrum", "fotbalové finále"]
   },
   {
@@ -4772,7 +4772,7 @@
   {
     "id": "cs-chci-to-v-rozvrhu-nejradsi-bych-utekl",
     "lang": "cs",
-    "ends": ["Chci to v rozvrhu", "Nejradši bych utekl"],
+    "ends": ["Chci to v rozvrhu", "Pryč ze třídy!"],
     "at": ["volná hodina", "tělocvik", "dějepis", "diktát", "písemka bez ohlášení"]
   },
   {
@@ -5258,7 +5258,7 @@
   {
     "id": "cs-rad-se-podelim-nikomu-nedam",
     "lang": "cs",
-    "ends": ["Rád se podělím", "Nikomu nedám"],
+    "ends": ["Klidně se podělím", "Nikomu nedám"],
     "at": ["letáky", "bonbony", "pizza", "poslední sušenka", "zubní kartáček"]
   },
   {
@@ -5324,7 +5324,7 @@
   {
     "id": "cs-potrebuju-pomoc-zvladnu-sam",
     "lang": "cs",
-    "ends": ["Potřebuju pomoc", "Zvládnu sám"],
+    "ends": ["Potřebuju pomoc", "Zvládnu to bez pomoci"],
     "at": ["stěhování skříně", "stavění stanu", "pečení", "oblékání", "mrknutí"]
   },
   {

@@ -37,7 +37,7 @@ export const cs: Text = {
   farAway: (points: number, off: number) => `${points} b. za rozdíl přes ${off}`,
   points: (n: number) => `${grouped("cs", n)} ${points(n)}`,
   youSay: "Tvůj tip",
-  lookAtTv: "Mrkni na televizi",
+  lookAtTv: "Sleduj televizi",
   noPoints: "Bez bodů",
   off: (n: number) => (n === 0 ? "Přesně!" : `Vedle o ${n}.`),
   total: (n: number) => `Celkem ${grouped("cs", n)} ${points(n)}`,

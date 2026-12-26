@@ -7094,7 +7094,7 @@
     "id": "cs-p014",
     "kind": "one",
     "lang": "cs",
-    "text": "Co bys našel v kabelce čarodějnice?",
+    "text": "Co najdeš v kabelce čarodějnice?",
     "ready": ["Technický průkaz od koštěte", "Žábu s visačkou Ex"]
   },
   {
@@ -7459,7 +7459,7 @@
     "kind": "one",
     "lang": "cs",
     "text": "Nejhorší výmluva pro pozdní příchod do práce",
-    "ready": ["Výtah měl víkend.", "Pondělí jsem nečekal tak brzo."]
+    "ready": ["Výtah měl víkend.", "To pondělí přišlo nějak brzo."]
   },
   {
     "id": "cs-p067",
@@ -7486,7 +7486,7 @@
     "id": "cs-p070",
     "kind": "one",
     "lang": "cs",
-    "text": "Co bys nejméně čekal v truhle s pokladem?",
+    "text": "Co v truhle s pokladem čekáš ze všeho nejmíň?",
     "ready": ["Návod k truhle", "Další mapu"]
   },
   {
@@ -7640,7 +7640,7 @@
     "id": "cs-p092",
     "kind": "one",
     "lang": "cs",
-    "text": "Co bys nikdy neměl říkat navigaci?",
+    "text": "Co se navigaci nikdy neříká?",
     "ready": ["Já znám zkratku.", "Přepočítávej si, jak chceš."]
   },
   {

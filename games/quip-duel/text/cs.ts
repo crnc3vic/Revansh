@@ -14,7 +14,7 @@ export const cs: Text = {
   awards: {
     wholeBag: "Celý pytlík pro sebe",
     biggestPile: "Největší hromada hranolků",
-    audienceDarling: "Miláček publika",
+    audienceDarling: "Publikum jásá",
     greatMinds: "Stejná vlnová délka",
     leftovers: "Ohřívá staré fóry",
     quickBeak: "Nejrychlejší zobák",
@@ -42,7 +42,7 @@ export const cs: Text = {
   othersWrite: "Ostatní ještě píšou.",
   youVoteSoon: "Za chvíli hlasuješ",
   theyWrite: "Hráči píšou.",
-  lookAtTv: "Mrkni na TV",
+  lookAtTv: "Sleduj televizi",
   yoursIsUp: "Na obrazovce je tvoje odpověď",
   sayNothing: "Hlavně se neprozraď smíchem.",
   whichIsFunnier: "Co je vtipnější?",

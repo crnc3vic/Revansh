@@ -40,7 +40,7 @@ export const cs: Text = {
   canWin: (n: number) => `výhra ${chips(n)}`,
   betsAreIn: "Sázky přijaty",
   placed: (n: number, field: string) => `${chips(n)} na „${field}“.`,
-  lookAtTv: "Mrkni na televizi",
+  lookAtTv: "Sleduj televizi",
   nothingWon: "Bez výhry",
   yourGuessWon: "Tvůj tip byl nejlepší!",
   yourBetWon: "Sázka vyšla!",

@@ -31,7 +31,7 @@ export const cs: Text = {
   whoIsIt: "Koho podezíráš?",
   youAreNext: "Teď jsi na řadě ty!",
   lineDone: "Tvoje čára je na dveřích",
-  look: "Mrkni na televizi",
+  look: "Sleduj televizi",
   readyToVote: "Chci hlasovat",
   waitForVote: "Podezření ještě můžeš změnit.",
   voteFor: "Kdo nezná slovo?",

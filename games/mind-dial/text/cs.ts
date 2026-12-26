@@ -3,10 +3,10 @@ import type { Text } from "./en.ts";
 
 export const cs: Text = {
   title: "Na stejné vlně",
-  tagline: "Jeden ví, kde je signál. Ostatní ladí rádio.",
+  tagline: "Jen jeden člověk ví, kde je signál. Ostatní ladí rádio.",
   how: {
     goal: "Nalaďte ručičku na skrytou značku. Čím blíž se trefíte, tím víc bodů získáte.",
-    play: "Jeden vidí značku a napíše nápovědu. Zbytek týmu posouvá ručičku.",
+    play: "Vidíš značku? Napiš nápovědu. Zbytek týmu posouvá ručičku.",
     tip: "Poraďte se a klepněte na „Potvrdit“. Stačí souhlas víc než poloviny týmu.",
   },
   awards: {
@@ -39,11 +39,11 @@ export const cs: Text = {
   left: "Vlevo",
   right: "Vpravo",
   points: (n) => (n === 0 ? "Jen šum" : plural("cs", n, { one: "1 bod!", few: `${n} body!`, other: `${n} bodů!` })),
-  noBet: "Neshodli jste se",
+  noBet: "Bez shody",
   goodBet: "Správný tip! Bod pro vás",
   badBet: "Za tenhle tip bod nebude",
   noClue: "Bez nápovědy nejsou body",
-  lookAtTv: "Mrkni na TV",
+  lookAtTv: "Sleduj televizi",
   weWin: "Vaše vlna vítězí!",
   theyWin: "Soupeři měli čistší signál",
   begins: (team) => `Vysílání zahajují ${team}`,

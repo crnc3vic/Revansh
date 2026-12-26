@@ -17,7 +17,7 @@ export const cs: Text = {
     whistle: "Přísná porota",
     foul: "Vlastní pravidla",
     picky: "Vybírá si role",
-    poet: "Dvorní dramatik",
+    poet: "Zlaté pero",
     extra: "Nejlepší vedlejší role",
   },
   options: {
@@ -50,7 +50,7 @@ export const cs: Text = {
   foul: "Faul!",
   whistled: "Odpískáno",
   inTurn: (n) => `Na kontě máš ${n} ${plural("cs", n, { one: "kartičku", few: "kartičky", other: "kartiček" })}`,
-  lookAtTv: "Mrkni na TV",
+  lookAtTv: "Sleduj televizi",
   weWin: "Potlesk patří vám!",
   theyWin: "Soupeři sklidili větší potlesk",
   writing: "Napište svoje kartičky",

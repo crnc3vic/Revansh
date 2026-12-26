@@ -11,7 +11,7 @@ export const cs: Text = {
   },
   awards: {
     firstThrough: "První v brance",
-    scarfThief: "Zloděj šál",
+    scarfThief: "Krade šály",
     hangerOn: "Pořád v závěsu",
     faceInTheWind: "Vítr ve tváři",
     jumpingFlea: "Skáče jako blecha",

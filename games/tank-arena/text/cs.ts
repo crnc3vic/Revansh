@@ -9,13 +9,13 @@ export const cs: Text = {
     tip: "Při míření nemůžeš jet. Nejdřív se schovej do krytu.",
   },
   awards: {
-    bankManager: "Mistr odrazů",
+    bankManager: "Odrazy na jedničku",
     straightShooter: "Přímá trefa",
-    crownThief: "Zloděj koruny",
-    ownWorstEnemy: "Sám sobě nepřítelem",
-    shellStopper: "Lapač střel",
-    crateCollector: "Sběratel beden",
-    bestScrapSupplier: "Král šrotiště",
+    crownThief: "Krade korunu",
+    ownWorstEnemy: "Vlastní palba",
+    shellStopper: "Magnet na střely",
+    crateCollector: "Sbírka beden",
+    bestScrapSupplier: "Šrotiště vzkvétá",
     keptThePaintClean: "Ani škrábanec",
   },
   yards: {
@@ -27,7 +27,7 @@ export const cs: Text = {
   },
 
   // Phone
-  watching: "Přihlížíš",
+  watching: "Sleduješ hru",
   fire: "Pal",
   points: (n: number) => `${n} ${plural("cs", n, { one: "bod", few: "body", other: "bodů" })}`,
   nextYard: "Čeká tě další bojiště.",

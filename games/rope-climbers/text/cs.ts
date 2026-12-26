@@ -5,13 +5,13 @@ export const cs: Text = {
   tagline: "Jedno lano, stádo koz a poslední lanovka. Kdo to zase zvoral?",
   how: {
     goal: "Dostaňte všechny kozy k lanovce, než vyprší čas.",
-    play: "Všechny vás váže jedno lano. Choďte páčkou a skákejte společně.",
+    play: "Spojuje vás jedno lano. Pohybuj se páčkou a skákej spolu s ostatními.",
     tip: "Někdo padá? Podrž Zapřít se a vytáhni ho nahoru.",
   },
   awards: {
     scapegoat: "Obětní kozel",
     anchor: "Opora stáda",
-    bellRinger: "Zvoník",
+    bellRinger: "Zvoní ostošest",
     alarmClock: "Budíček",
     yoyo: "Živé jojo",
     seesStars: "Hvězdičky před očima",
@@ -20,7 +20,7 @@ export const cs: Text = {
   },
   outcomes: {
     missed: "Poslední lanovka vám ujela",
-    caught: "Všichni jste stihli poslední lanovku",
+    caught: "Celé stádo stíhá poslední lanovku!",
     perfect: "Celé stádo nahoře i se zvonky!",
   },
 

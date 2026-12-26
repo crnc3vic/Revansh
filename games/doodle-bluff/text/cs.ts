@@ -36,7 +36,7 @@ export const cs: Text = {
   enough: "Stačí!",
   weWrite: "Teď lžeme za tebe.",
   vote: "Který název je pravý?",
-  look: "Mrkni na televizi",
+  look: "Sleduj televizi",
   yourSecret: "Poznali, co kreslíš!",
   nobodyFound: "Nikdo to nepoznal!",
   foundIt: "Trefa!",
@@ -51,7 +51,7 @@ export const cs: Text = {
   tieVote: "Rychle! Co to je?",
   out: "Vedle!",
   outText: "V rozstřelu končíš.",
-  youWin: "Vítězství je tvoje!",
+  youWin: "Vyhráváš!",
   gotIt: (name: string) => `${name} vyhrává rozstřel!`,
   nobody: "Nikdo se netrefil",
 

@@ -10,11 +10,11 @@ export const cs: Text = {
   },
   awards: {
     sharpestEye: "Ostříží zrak",
-    crowdFavourite: "Miláček publika",
+    crowdFavourite: "Publikum jásá",
     boldestGuesser: "Nejodvážnější tipy",
-    fineArtExpert: "Znalec umění",
+    fineArtExpert: "Oko pro umění",
     fastestThinker: "Nejrychlejší úsudek",
-    misunderstoodGenius: "Nepochopený génius",
+    misunderstoodGenius: "Nepochopené dílo",
   },
 
   // Phone

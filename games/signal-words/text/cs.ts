@@ -47,7 +47,7 @@ export const cs: Text = {
   theyGuess: (team) => `Hádá tým ${team}. Zatím si označ slova.`,
   youWatch: "Tvůj tým hádá. Ani muk!",
   yoursNext: "Promysli si další nápovědu.",
-  lookAtTv: "Mrkni na TV",
+  lookAtTv: "Sleduj televizi",
   weWin: "Váš vlak je v cíli!",
   theyWin: "Druhý vlak byl rychlejší",
   signaller: "Napovídá",

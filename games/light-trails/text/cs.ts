@@ -11,7 +11,7 @@ export const cs: Text = {
   },
   awards: {
     bestTrap: "Nejlepší past",
-    lightThief: "Zloděj světla",
+    lightThief: "Krade světlo",
     scariestGhost: "Nejděsivější duch",
     unsinkable: "Pořád na hladině",
     fullSteam: "Plnou parou",

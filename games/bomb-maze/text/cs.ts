@@ -11,9 +11,9 @@ export const cs: Text = {
   },
   awards: {
     sharpestSpark: "Jiskra jako břitva",
-    fuseThief: "Zloděj zápalnic",
-    ownWorstEnemy: "Sám sobě soupeřem",
-    boxBreaker: "Drtič beden",
+    fuseThief: "Krade zápalnice",
+    ownWorstEnemy: "Vlastní gól",
+    boxBreaker: "Třísky létají",
     parcelHoarder: "Balíčková mánie",
     fireproof: "Ani chlup ožehlý",
     longestWalk: "Nejdelší procházka",

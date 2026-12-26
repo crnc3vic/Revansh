@@ -3294,7 +3294,7 @@
       "wrong": ["Točke", "Glavni lik", "Brojevi stranica"]
     },
     "cs": {
-      "text": "Co v celém francouzském románu La Disparition od Georgese Pereca nenajdete?",
+      "text": "Co v celém francouzském románu La Disparition od Georgese Pereca nenajdeš?",
       "right": "Písmeno e",
       "wrong": ["Tečky", "Hlavní postavu", "Čísla stránek"]
     }
@@ -4395,7 +4395,7 @@
     },
     "cs": {
       "text": "Co dělá japonská kočka pro štěstí zdviženou tlapkou?",
-      "right": "Přivolává vás",
+      "right": "Kyne ti, ať přijdeš blíž",
       "wrong": ["Chytá mouchu", "Dává znamení k zastavení", "Mává na rozloučenou"]
     }
   },
@@ -5560,7 +5560,7 @@
       "wrong": ["Dug odmor", "Brz odlazak", "Novu ulogu"]
     },
     "cs": {
-      "text": "Co přejete herci, když mu řeknete „Zlom vaz“?",
+      "text": "Co přeješ herci, když mu řekneš „Zlom vaz“?",
       "right": "Hodně štěstí",
       "wrong": ["Dlouhý odpočinek", "Rychlý odchod", "Novou roli"]
     }
@@ -6902,9 +6902,9 @@
       "wrong": ["Pokrećeš posao", "Izvodiš psinu", "Gradiš kuću"]
     },
     "cs": {
-      "text": "Co uděláte, když s někým „zakopete válečnou sekeru“?",
-      "right": "Usmíříte se",
-      "wrong": ["Začnete spolu podnikat", "Napálíte ho", "Postavíte dům"]
+      "text": "Co uděláš, když s někým „zakopeš válečnou sekeru“?",
+      "right": "Usmíříš se s ním",
+      "wrong": ["Začneš s ním podnikat", "Napálíš ho", "Postavíš dům"]
     }
   },
   {
@@ -9850,7 +9850,7 @@
       "wrong": ["Na Kreti", "Na sjeveru Norveške", "U delti Dunava"]
     },
     "cs": {
-      "text": "Kde byste mohli slyšet rozhovor v rétorománštině?",
+      "text": "Kde můžeš slyšet rozhovor v rétorománštině?",
       "right": "Ve švýcarských Alpách",
       "wrong": ["Na Krétě", "Na severu Norska", "V deltě Dunaje"]
     }
@@ -10180,9 +10180,9 @@
       "wrong": ["Izbaciš samoglasnike", "Čitaš unatrag", "Udvostručiš riječi"]
     },
     "cs": {
-      "text": "Jak vytvoříte přesmyčku?",
-      "right": "Přeházíte písmena",
-      "wrong": ["Vynecháte samohlásky", "Čtete pozpátku", "Zdvojíte každé slovo"]
+      "text": "Jak vytvoříš přesmyčku?",
+      "right": "Přeházíš písmena",
+      "wrong": ["Vynecháš samohlásky", "Čteš pozpátku", "Zdvojíš každé slovo"]
     }
   },
   {
@@ -10246,7 +10246,7 @@
       "wrong": ["Cipela", "Kišobrana", "Šalica"]
     },
     "cs": {
-      "text": "Co se vám doma hromadí bez užitku, když propadnete japonskému „cundoku“?",
+      "text": "Co se ti doma hromadí bez užitku, když propadneš japonskému „cundoku“?",
       "right": "Knihy",
       "wrong": ["Boty", "Deštníky", "Čajové šálky"]
     }
@@ -10488,9 +10488,9 @@
       "wrong": ["Platiš premalo", "Kupuješ od prijatelja", "Kupuješ previše"]
     },
     "cs": {
-      "text": "Co děláte, když kupujete zajíce v pytli?",
-      "right": "Kupujete něco bez prohlídky",
-      "wrong": ["Platíte příliš málo", "Nakupujete od přítele", "Kupujete víc, než potřebujete"]
+      "text": "Co znamená, že kupuješ zajíce v pytli?",
+      "right": "Koupíš něco bez prohlídky",
+      "wrong": ["Platíš příliš málo", "Nakupuješ od přítele", "Kupuješ víc, než potřebuješ"]
     }
   },
   {
@@ -10532,7 +10532,7 @@
       "wrong": ["Čistu savjest", "Praznu torbu", "Loš glas"]
     },
     "cs": {
-      "text": "Co získáte, když vám někdo dá „carte blanche“?",
+      "text": "Co získáš, když ti někdo dá „carte blanche“?",
       "right": "Volnou ruku",
       "wrong": ["Čistý štít", "Prázdnou peněženku", "Špatnou pověst"]
     }
@@ -11742,7 +11742,7 @@
       "wrong": ["Imaju dvije glave", "Od stakla su", "Hodaju na sve četiri"]
     },
     "cs": {
-      "text": "Jak poznáte kráčející postavy sochaře Alberta Giacomettiho?",
+      "text": "Jak poznáš kráčející postavy sochaře Alberta Giacomettiho?",
       "right": "Jsou nesmírně hubené",
       "wrong": ["Mají dvě hlavy", "Jsou ze skla", "Chodí po čtyřech"]
     }
@@ -11852,7 +11852,7 @@
       "wrong": ["U ružu", "U brod", "U mačku"]
     },
     "cs": {
-      "text": "Co spatříte ve šmouze na Holbeinově obraze Vyslanci při pohledu ze strany?",
+      "text": "Co spatříš ve šmouze na Holbeinově obraze Vyslanci při pohledu ze strany?",
       "right": "Lebku",
       "wrong": ["Růži", "Loď", "Kočku"]
     }
@@ -12160,7 +12160,7 @@
       "wrong": ["Na staklene zahode", "Na sobe naopačke", "Na sobe bez vrata"]
     },
     "cs": {
-      "text": "Na co si musíte zvykat ve vídeňském Hundertwasserově domě?",
+      "text": "Na co si musíš zvykat ve vídeňském Hundertwasserově domě?",
       "right": "Na zvlněné podlahy",
       "wrong": ["Na skleněné toalety", "Na pokoje vzhůru nohama", "Na chybějící dveře"]
     }
@@ -12556,7 +12556,7 @@
       "wrong": ["Ploviti čamcem", "Ući u vlak", "Skijati"]
     },
     "cs": {
-      "text": "Co můžete dělat přímo uprostřed amsterdamského Rijksmusea?",
+      "text": "Co můžeš dělat přímo uprostřed amsterdamského Rijksmusea?",
       "right": "Projet se na kole",
       "wrong": ["Plout lodí", "Nastoupit do vlaku", "Lyžovat"]
     }
@@ -12864,7 +12864,7 @@
       "wrong": ["Po nosovima", "Po cipelama", "Po glasovima"]
     },
     "cs": {
-      "text": "Podle čeho od sebe rozeznáte dva detektivy v buřinkách z Tintinových dobrodružství?",
+      "text": "Podle čeho od sebe rozeznáš dva detektivy v buřinkách z Tintinových dobrodružství?",
       "right": "Podle knírů",
       "wrong": ["Podle nosů", "Podle bot", "Podle hlasů"]
     }
@@ -13436,7 +13436,7 @@
       "wrong": ["Žutu", "Crnu", "Plavu"]
     },
     "cs": {
-      "text": "Kterou barvu přimícháte do červené, aby vznikla růžová?",
+      "text": "Kterou barvu přimícháš do červené, aby vznikla růžová?",
       "right": "Bílou",
       "wrong": ["Žlutou", "Černou", "Modrou"]
     }
@@ -13832,7 +13832,7 @@
       "wrong": ["Život roditelja", "Život sveca", "Život vozača"]
     },
     "cs": {
-      "text": "Čí život líčíte v autobiografii?",
+      "text": "Čí život líčíš v autobiografii?",
       "right": "Svůj vlastní",
       "wrong": ["Svých rodičů", "Nějakého světce", "Řidiče"]
     }
@@ -13920,7 +13920,7 @@
       "wrong": ["Usnulo dijete", "Mirno more", "Bitka"]
     },
     "cs": {
-      "text": "Co byste nejspíš viděli na obraze se zátiším?",
+      "text": "Co nejspíš uvidíš na zátiší?",
       "right": "Ovoce v míse",
       "wrong": ["Spící dítě", "Klidné moře", "Bitvu"]
     }
@@ -14360,7 +14360,7 @@
       "wrong": ["Muža", "Mjesto u školi", "Zlatnik"]
     },
     "cs": {
-      "text": "Co vám japonská tradice slibuje, když složíte tisíc papírových jeřábů?",
+      "text": "Co ti japonská tradice slibuje, když složíš tisíc papírových jeřábů?",
       "right": "Splnění přání",
       "wrong": ["Manžela", "Místo ve škole", "Zlatou minci"]
     }

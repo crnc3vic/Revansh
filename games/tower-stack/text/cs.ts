@@ -9,7 +9,7 @@ export const cs: Text = {
     tip: "Vlaky věží otřesou. Co se udrží až do konce, boduje ještě jednou.",
   },
 
-  watching: "Přihlížíš",
+  watching: "Sleduješ hru",
   turn: "Otočit",
   drop: "Pustit",
   next: (piece: string) => `Na řadě: ${piece}`,
@@ -40,11 +40,11 @@ export const cs: Text = {
   gone: "Všechno je pryč!",
 
   awards: {
-    bells: "Zvoník",
+    bells: "Zvoní ostošest",
     highest: "Nejvyšší náklad",
     wrecked: "Demoliční jeřáb",
     steady: "Pevná ruka",
-    busy: "Nosič měsíce",
+    busy: "Nejvíc nákladu",
     lost: "Ztráty a nálezy",
     solid: "Pevné základy",
     other: "Cestuje nalehko",

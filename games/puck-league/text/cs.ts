@@ -12,11 +12,11 @@ export const cs: Text = {
     topScorer: "Nejvíc gólů",
     brickWall: "Betonová zeď",
     bestPasser: "Zlatá přihrávka",
-    pickpocket: "Kapsář",
+    pickpocket: "Šikovné prsty",
     scoredForTheWrongSide: "Gól do špatné branky",
     neverSharesThePuck: "Puk nikomu nepůjčí",
     lungesAtEverything: "Výpad za výpadem",
-    goodCompany: "Bezva parťák",
+    goodCompany: "Opora týmu",
   },
   teams: { owls: "Sovy", roosters: "Kohouti" },
 

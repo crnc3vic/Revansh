@@ -742,7 +742,7 @@
       "wrong": ["Magnezij", "Titanij", "Nikal"]
     },
     "cs": {
-      "text": "Který kov vám může roztát v dlani?",
+      "text": "Který kov ti může roztát v dlani?",
       "right": "Gallium",
       "wrong": ["Hořčík", "Titan", "Nikl"]
     }
@@ -1776,7 +1776,7 @@
       "wrong": ["Kost", "Mišić", "Tetivu"]
     },
     "cs": {
-      "text": "Do čeho se ve skutečnosti uhodíte, když se bouchnete do brňavky?",
+      "text": "Do čeho se ve skutečnosti uhodíš, když se bouchneš do brňavky?",
       "right": "Do nervu",
       "wrong": ["Do kosti", "Do svalu", "Do šlachy"]
     }
@@ -3624,9 +3624,9 @@
       "wrong": ["Ogladniš", "Počneš štucati", "Pocrvene ti uši"]
     },
     "cs": {
-      "text": "Co se často stane, když vidíte někoho zívat?",
-      "right": "Také zívnete",
-      "wrong": ["Dostanete hlad", "Začnete škytat", "Zrudnou vám uši"]
+      "text": "Co se často stane, když vidíš někoho zívat?",
+      "right": "Taky zívneš",
+      "wrong": ["Dostaneš hlad", "Začneš škytat", "Zrudnou ti uši"]
     }
   },
   {
@@ -3646,7 +3646,7 @@
       "wrong": ["Vlastite su ruke pretople", "Prsti su premekani", "Koža prepoznaje svoj miris"]
     },
     "cs": {
-      "text": "Proč se sami jen těžko polechtáte?",
+      "text": "Proč se člověk jen těžko polechtá vlastní rukou?",
       "right": "Mozek dotyk očekává",
       "wrong": ["Vlastní ruce jsou moc teplé", "Prsty jsou příliš měkké", "Kůže pozná vlastní vůni"]
     }
@@ -5076,7 +5076,7 @@
       "wrong": ["Postane viši", "Na trenutak stane", "Pretvori se u melodiju"]
     },
     "cs": {
-      "text": "Jak se změní zvuk sirény sanitky, když kolem vás projede?",
+      "text": "Jak se změní zvuk sirény sanitky, když kolem tebe projede?",
       "right": "Tón se sníží",
       "wrong": ["Tón se zvýší", "Na vteřinu ztichne", "Změní se v melodii"]
     }
@@ -5780,7 +5780,7 @@
       "wrong": ["Zalijepe se", "Rastope se", "Zasvijetle"]
     },
     "cs": {
-      "text": "Co se stane, když k sobě přiblížíte severní póly dvou magnetů?",
+      "text": "Co se stane, když k sobě přiblížíš severní póly dvou magnetů?",
       "right": "Odpuzují se",
       "wrong": ["Přitáhnou se", "Roztají", "Rozsvítí se"]
     }
@@ -5890,7 +5890,7 @@
       "wrong": ["Smrzne se", "Pocrni", "Postane ljepilo"]
     },
     "cs": {
-      "text": "Co se stane, když na jedlou sodu nalijete ocet?",
+      "text": "Co se stane, když na jedlou sodu naliješ ocet?",
       "right": "Zašumí",
       "wrong": ["Zmrzne", "Zčerná", "Změní se v lepidlo"]
     }
@@ -6572,7 +6572,7 @@
       "wrong": ["Sićušna baterija", "Žaruljica", "Vrećica soli"]
     },
     "cs": {
-      "text": "Co praskne uvnitř svíticí tyčinky, když ji ohnete?",
+      "text": "Co praskne uvnitř svíticí tyčinky, když ji ohneš?",
       "right": "Skleněná trubička",
       "wrong": ["Drobná baterie", "Žárovka", "Sáček soli"]
     }
@@ -6616,9 +6616,9 @@
       "wrong": ["Papir se zamrzne", "Papir se savije", "Papir se pospe brašnom"]
     },
     "cs": {
-      "text": "Jak zviditelníte vzkaz napsaný citronovou šťávou?",
-      "right": "Zahřejete papír",
-      "wrong": ["Zmrazíte papír", "Zazpíváte mu", "Poprášíte ho moukou"]
+      "text": "Jak zviditelníš vzkaz napsaný citronovou šťávou?",
+      "right": "Zahřeješ papír",
+      "wrong": ["Zmrazíš papír", "Zazpíváš mu", "Poprášíš ho moukou"]
     }
   },
   {
@@ -6638,7 +6638,7 @@
       "wrong": ["Dvije šibice", "Staklo i plastiku", "Dva drvena štapića"]
     },
     "cs": {
-      "text": "Co zapíchnete do citronu, aby vznikla jednoduchá baterie?",
+      "text": "Co zapíchneš do citronu, aby vznikla jednoduchá baterie?",
       "right": "Zinek a měď",
       "wrong": ["Dvě zápalky", "Sklo a plast", "Dvě dřívka"]
     }
@@ -6682,7 +6682,7 @@
       "wrong": ["Pretvori se u staklo", "Naraste", "Postane magnetičan"]
     },
     "cs": {
-      "text": "Co se stane s diamantem, když ho dostatečně zahřejete v čistém kyslíku?",
+      "text": "Co se stane s diamantem, když ho dostatečně zahřeješ v čistém kyslíku?",
       "right": "Shoří",
       "wrong": ["Změní se ve sklo", "Vyroste", "Získá magnetické vlastnosti"]
     }
@@ -7850,7 +7850,7 @@
     "cs": {
       "text": "Co znamená na webu chyba 404?",
       "right": "Stránka nebyla nalezena",
-      "wrong": ["Píšete příliš rychle", "Máte malý displej", "Baterie je vybitá"]
+      "wrong": ["Píšeš moc rychle", "Máš malý displej", "Baterie je vybitá"]
     }
   },
   {
@@ -7870,9 +7870,9 @@
       "wrong": ["Da znaš voziti", "Da dobro vidiš", "Da voliš gradove"]
     },
     "cs": {
-      "text": "Co web ověřuje, když vás požádá o označení všech semaforů?",
-      "right": "Že nejste robot",
-      "wrong": ["Že umíte řídit", "Že máte zdravé oči", "Že máte rádi města"]
+      "text": "Co web ověřuje, když tě požádá o označení všech semaforů?",
+      "right": "Že nejsi robot",
+      "wrong": ["Že umíš řídit", "Že máš zdravé oči", "Že se ti líbí města"]
     }
   },
   {
@@ -7893,7 +7893,7 @@
     },
     "cs": {
       "text": "Co je na internetu cookie?",
-      "right": "Malý soubor s údaji o vás",
+      "right": "Malý soubor s údaji o tobě",
       "wrong": ["Hra zdarma", "Druh viru", "Nefunkční odkaz"]
     }
   },
@@ -8222,9 +8222,9 @@
       "wrong": ["Slike s odmora", "Recepte za ribu", "Mišljenje"]
     },
     "cs": {
-      "text": "Co se z vás snaží vylákat phishingový e-mail?",
-      "right": "Vaše hesla",
-      "wrong": ["Fotky z dovolené", "Recepty na ryby", "Váš názor"]
+      "text": "Co se z tebe snaží vylákat phishingový e-mail?",
+      "right": "Tvoje hesla",
+      "wrong": ["Fotky z dovolené", "Recepty na ryby", "Tvůj názor"]
     }
   },
   {
@@ -8244,7 +8244,7 @@
       "wrong": ["A i L", "Q i P", "X i M"]
     },
     "cs": {
-      "text": "Které dvě klávesy mívají výstupky, abyste je našli po hmatu?",
+      "text": "Které dvě klávesy poznáš po hmatu podle výstupků?",
       "right": "F a J",
       "wrong": ["A a L", "Q a P", "X a M"]
     }

@@ -12,9 +12,9 @@ export const cs: Text = {
   awards: {
     wayHome: "Pozor za tebou!",
     cooker: "Postrach kuchyně",
-    swimmer: "Vášnivá plavkyně",
-    ownWorst: "Sama sobě soupeřkou",
-    rude: "Drzá sousedka",
+    swimmer: "Pořád ve vodě",
+    ownWorst: "Vlastní pantofel bolí",
+    rude: "Drzost nade vše",
     bestPot: "Nejlepší květináč",
     earlyNight: "Brzy na kutě",
     heavyHand: "Pádná ruka",
@@ -24,7 +24,7 @@ export const cs: Text = {
     airMail: "Pantoflová letecká pošta",
     steps: "Deset tisíc kroků",
     lastLight: "Odchází poslední",
-    coffee: "Přišla jen na kafe",
+    coffee: "Jen na kafe",
   },
   teams: { sun: "Sluníčka", shade: "Stíny" },
   modes: {
@@ -36,10 +36,11 @@ export const cs: Text = {
   },
 
   rules: {
-    last: (n: number) => `Kdo dřív vyhraje ${n} ${n === 2 ? "kola" : "kol"}?`,
-    hits: (n: number) => `Kdo dá první ${n} zásahů?`,
-    teams: (n: number) => `Který tým dřív vyhraje ${n} ${n === 2 ? "kola" : "kol"}?`,
-    gold: (n: number) => `Udrž ho ${n} sekund`,
+    last: (n: number) => `Kdo dřív vyhraje ${n} ${plural("cs", n, { one: "kolo", few: "kola", other: "kol" })}?`,
+    hits: (n: number) =>
+      `Kdo jako první získá ${n} ${plural("cs", n, { one: "zásah", few: "zásahy", other: "zásahů" })}?`,
+    teams: (n: number) => `Který tým dřív vyhraje ${n} ${plural("cs", n, { one: "kolo", few: "kola", other: "kol" })}?`,
+    gold: (n: number) => `Udrž ho ${n} ${plural("cs", n, { one: "sekundu", few: "sekundy", other: "sekund" })}`,
     hide: () => "Buď květináčem. Nebo nějaký najdi.",
   },
   powers: {
@@ -96,7 +97,7 @@ export const cs: Text = {
   },
 
   // Phone
-  watching: "Přihlížíš",
+  watching: "Sleduješ hru",
   throw: "Hod",
   call: "Zpět",
   jump: "Přiskočit",

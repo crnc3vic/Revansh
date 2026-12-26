@@ -6000,7 +6000,7 @@
       "wrong": ["Jedinicu", "Trojku", "Peticu"]
     },
     "cs": {
-      "text": "Co obvykle musíš hodit, abys ve hře Člověče, nezlob se nasadil první figurku?",
+      "text": "Co ve hře Člověče, nezlob se obvykle musíš hodit pro nasazení první figurky?",
       "right": "Šestku",
       "wrong": ["Jedničku", "Trojku", "Pětku"]
     }
@@ -6748,7 +6748,7 @@
       "wrong": ["Pet različitih brojeva", "Same neparne brojeve", "Ukupno deset"]
     },
     "cs": {
-      "text": "Co musí padnout na kostkách, abys získal yahtzee?",
+      "text": "Která kombinace kostek se počítá jako yahtzee?",
       "right": "Pět stejných čísel",
       "wrong": ["Pět různých čísel", "Jen lichá čísla", "Součet deset"]
     }
@@ -7320,7 +7320,7 @@
       "wrong": ["Crtaš ih", "Pjevaš mobitelu", "Rješavaš račune"]
     },
     "cs": {
-      "text": "Co musíš dělat, abys ve hře Pokémon Go objevil nové tvory?",
+      "text": "Co musíš dělat při hledání nových tvorů ve hře Pokémon Go?",
       "right": "Chodit venku",
       "wrong": ["Nakreslit je", "Zpívat do telefonu", "Počítat příklady"]
     }
@@ -7936,7 +7936,7 @@
       "wrong": ["Damu", "Topa", "Skakača"]
     },
     "cs": {
-      "text": "Kterou figuru musíš zmatovat, abys vyhrál šachovou partii?",
+      "text": "Kterou soupeřovu figuru musíš v šachu zmatovat?",
       "right": "Krále",
       "wrong": ["Dámu", "Věž", "Jezdce"]
     }

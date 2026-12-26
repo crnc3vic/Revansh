@@ -13,9 +13,9 @@ export const cs: Text = {
   },
   awards: {
     mostFrogsPushed: "Uhni z kamene!",
-    loneJumper: "Sólo skokan",
+    loneJumper: "Sólo skoky",
     lovesToShare: "Rozdělí se o všechno",
-    lamplighter: "Lovec luceren",
+    lamplighter: "Hon na lucerny",
     cardsharp: "Eso v rukávu",
     mostOftenPushed: "Pořád v letu",
     goodSport: "Fér hra",

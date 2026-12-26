@@ -41,11 +41,11 @@ export const cs: Text = {
     tip: "Nastraž pasti, které překonáš jen ty. Boduješ za každého, kdo se chytí.",
   },
   awards: {
-    trapper: "Mistr pastí",
+    trapper: "Past za pastí",
     ownGoal: "Ve vlastní pasti",
     slider: "Nejlepší skluz",
-    tailor: "Sběratel knoflíků",
-    climber: "Lezec po stěnách",
+    tailor: "Sbírka knoflíků",
+    climber: "Leze po stěnách",
     diver: "Nejhlubší ponor",
     homebody: "První doma",
     lonely: "Pořád do páru",
@@ -60,7 +60,7 @@ export const cs: Text = {
   things,
 
   // Phone
-  watching: "Přihlížíš",
+  watching: "Sleduješ hru",
   take: "Vzít",
   putDown: "Položit",
   turn: "Otočit",

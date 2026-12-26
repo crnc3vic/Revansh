@@ -12,7 +12,7 @@ export const cs: Text = {
   awards: {
     holeInOne: "Na první dobrou",
     firstIn: "První v jamce",
-    crownRobber: "Zloděj korun",
+    crownRobber: "Krade koruny",
     goldDigger: "Zlatá horečka",
     teaBather: "Čajová koupel",
     bumperBall: "Kulečník na greenu",

@@ -12292,7 +12292,7 @@
       "wrong": ["Brkove", "Krunu", "Svoje ime"]
     },
     "cs": {
-      "text": "Co namalujete japonské panence daruma, když si vytyčíte cíl?",
+      "text": "Co namaluješ japonské panence daruma, když si vytyčíš cíl?",
       "right": "Jedno oko",
       "wrong": ["Knír", "Korunu", "Své jméno"]
     }
@@ -13238,9 +13238,9 @@
       "wrong": ["Ispričati mu vic", "Nahraniti ga ribom", "Triput pljesnuti"]
     },
     "cs": {
-      "text": "Japonský kappa nosí vodu v prohlubni na hlavě. Jak ho přemůžete?",
-      "right": "Přimějete ho k úkloně",
-      "wrong": ["Řeknete mu vtip", "Nakrmíte ho rybami", "Třikrát zatleskáte"]
+      "text": "Japonský kappa nosí vodu v prohlubni na hlavě. Jak ho přemůžeš?",
+      "right": "Přiměješ ho k úkloně",
+      "wrong": ["Řekneš mu vtip", "Nakrmíš ho rybami", "Třikrát zatleskáš"]
     }
   },
   {
@@ -14690,7 +14690,7 @@
       "wrong": ["Mrežom od užeta", "Ledenjakom", "Brodskim jarbolom"]
     },
     "cs": {
-      "text": "Co musíte zdolat, vydáte-li se z centra Rijeky na Trsat tradiční cestou?",
+      "text": "Co musíš zdolat, když se vydáš z centra Rijeky na Trsat tradiční cestou?",
       "right": "Stovky schodů",
       "wrong": ["Provazovou síť", "Ledovec", "Lodní stěžeň"]
     }
@@ -15328,7 +15328,7 @@
       "wrong": ["O malom vrtu", "O autiću", "O pravoj zlatnoj ribici"]
     },
     "cs": {
-      "text": "O co jste se v 90. letech starali v tamagoči?",
+      "text": "O co se v 90. letech lidé starali v tamagoči?",
       "right": "O virtuálního mazlíčka",
       "wrong": ["O malou zahrádku", "O autíčko", "O živou zlatou rybku"]
     }
@@ -17308,7 +17308,7 @@
       "wrong": ["Mjehurići", "Dimni prsteni", "Tinta"]
     },
     "cs": {
-      "text": "Co vznikne, když křísnete pazourkem o ocel?",
+      "text": "Co odlétne, když škrtneš pazourkem o ocel?",
       "right": "Jiskry",
       "wrong": ["Bubliny", "Kroužky kouře", "Inkoust"]
     }
@@ -17550,7 +17550,7 @@
       "wrong": ["Glina", "Staklo", "Uže"]
     },
     "cs": {
-      "text": "Co potřebujete k tradičnímu japonskému umění origami?",
+      "text": "Co potřebuješ k tradičnímu japonskému umění origami?",
       "right": "Papír",
       "wrong": ["Hlínu", "Sklo", "Provaz"]
     }
