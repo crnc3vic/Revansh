@@ -44,6 +44,21 @@
         "manje rakove",
         "ukradene udice"
       ]
+    },
+    "cs": {
+      "text": "Drobný krab boxer se brání tím, že v klepetech drží ____.",
+      "right": "sasanky",
+      "also": ["mořské sasanky", "sasanka", "sasanku"],
+      "lies": [
+        "ostré kamínky",
+        "prázdné mušle",
+        "mořské ježky",
+        "rybí kosti",
+        "žraločí zuby",
+        "malé medúzy",
+        "menší kraby",
+        "rybářské háčky"
+      ]
     }
   },
   {
@@ -72,6 +87,12 @@
         "plavi sir",
         "ruže"
       ]
+    },
+    "cs": {
+      "text": "V době páření voní mořský pták alkounek chocholatý po ____.",
+      "right": "mandarinkách",
+      "also": ["mandarinky", "mandarince"],
+      "lies": ["česneku", "karamelu", "mokré hlíně", "skořici", "fialkách", "čerstvé kávě", "medu", "banánech"]
     }
   },
   {
@@ -108,6 +129,21 @@
         "kišobrane",
         "kompase",
         "džepna ogledala"
+      ]
+    },
+    "cs": {
+      "text": "Od roku 1907 vypouštěl německý lékárník holuby s miniaturními ____.",
+      "right": "fotoaparáty",
+      "also": ["foťáky", "fotoaparát"],
+      "lies": [
+        "zvonky",
+        "hodinkami",
+        "padáky",
+        "vysílačkami",
+        "lahvičkami na léky",
+        "deštníky",
+        "batůžky s jídlem",
+        "kompasy"
       ]
     }
   },
@@ -155,6 +191,21 @@
         "šešire od lišća",
         "drvene zviždaljke",
         "snježne anđele"
+      ]
+    },
+    "cs": {
+      "text": "Makakové japonští si jen tak pro zábavu vyrábějí ____.",
+      "right": "sněhové koule",
+      "also": ["koule ze sněhu", "sněhovou kouli"],
+      "lies": [
+        "bahenní masky",
+        "píšťalky",
+        "čepice z listí",
+        "houpačky",
+        "malé vory",
+        "pískové hrady",
+        "korálky",
+        "papírové draky"
       ]
     }
   },
@@ -207,6 +258,21 @@
         "poslužitelj čaja",
         "nadzornik pruge"
       ]
+    },
+    "cs": {
+      "text": "V roce 2007 dostala v Japonsku kočka Tama místo ____.",
+      "right": "přednostky stanice",
+      "also": ["přednosty stanice", "přednosty", "šéfky nádraží"],
+      "lies": [
+        "průvodčí",
+        "školní inspektorky",
+        "starostky",
+        "ředitelky banky",
+        "hlídačky v muzeu",
+        "pošťačky",
+        "recepční",
+        "knihovnice"
+      ]
     }
   },
   {
@@ -237,6 +303,12 @@
         "bale"
       ],
       "lies": ["ljuske", "jajašca", "svila", "mrtva koža", "morska trava", "vosak", "izmet", "stari zubi"]
+    },
+    "cs": {
+      "text": "Některé papouščí ryby spí v noci v obalu z vlastního ____.",
+      "right": "slizu",
+      "also": ["hlen", "hlenu"],
+      "lies": ["potu", "tuku", "peří", "vosku", "písku", "inkoustu", "oleje", "trusu"]
     }
   },
   {
@@ -274,6 +346,12 @@
         "komad krede",
         "vrećicu pijeska"
       ]
+    },
+    "cs": {
+      "text": "Pro případ, že kráva spolkne hřebík nebo drát, jí farmáři někdy dají spolknout ____.",
+      "right": "magnet",
+      "also": ["malý magnet"],
+      "lies": ["míček", "kousek korku", "sáček písku", "gumovou hadičku", "křídu", "kuličku vosku", "sítko", "houbičku"]
     }
   },
   {
@@ -326,6 +404,21 @@
         "cvjetove kaktusa",
         "riblje glave"
       ]
+    },
+    "cs": {
+      "text": "Co sýček králičí nejčastěji nechává kolem vchodu do nory? ____.",
+      "right": "zvířecí trus",
+      "also": ["trus", "hnůj", "výkaly"],
+      "lies": [
+        "bílé oblázky",
+        "vaječné skořápky",
+        "trní",
+        "čerstvou trávu",
+        "kousky kůry",
+        "myší ocásky",
+        "houby",
+        "barevná pírka"
+      ]
     }
   },
   {
@@ -373,6 +466,21 @@
         "akvarije",
         "tipkovnice"
       ]
+    },
+    "cs": {
+      "text": "V 70. letech čistila fretka Felicia v americké fyzikální laboratoři ____.",
+      "right": "úzké trubky",
+      "also": ["trubky", "potrubí", "roury"],
+      "lies": [
+        "ochranné brýle",
+        "čočky mikroskopů",
+        "klávesnice",
+        "ventilátory",
+        "zkumavky",
+        "zásuvky",
+        "komíny",
+        "skleněné tabule"
+      ]
     }
   },
   {
@@ -406,6 +514,21 @@
         "dvopek"
       ],
       "lies": ["zobenu kašu", "listiće čaja", "koprive", "umak od pečenja", "repu", "latice ruža", "žireve", "puding"]
+    },
+    "cs": {
+      "text": "Anglická kuchařka z roku 1861 obsahuje recept na sendvič plněný ____.",
+      "right": "topinkou",
+      "also": ["toustem", "toastem", "opečeným chlebem"],
+      "lies": [
+        "zmrzlinou",
+        "pomerančovou kůrou",
+        "levandulí",
+        "vařeným sněhem",
+        "karamelem",
+        "drceným ledem",
+        "perníkem",
+        "růžovými lístky"
+      ]
     }
   },
   {
@@ -456,6 +579,21 @@
         "srebrne žlice",
         "stabljike poriluka",
         "grisini"
+      ]
+    },
+    "cs": {
+      "text": "Z kůrky tradičního koláče stargazy pie z Cornwallu trčí ____.",
+      "right": "rybí hlavy",
+      "also": ["hlavy ryb", "hlavy sardinek"],
+      "lies": [
+        "slepičí pařáty",
+        "žabí stehýnka",
+        "králičí uši",
+        "krabí klepeta",
+        "lžičky",
+        "pštrosí pera",
+        "prasečí ocásky",
+        "kůrky chleba"
       ]
     }
   },
@@ -509,6 +647,21 @@
         "operne kostime",
         "aparate za kavu"
       ]
+    },
+    "cs": {
+      "text": "Od roku 1953 přijímá jedna italská banka jako zástavu za půjčky ____.",
+      "right": "bochníky parmazánu",
+      "also": ["parmazán", "parmezán", "sýr"],
+      "lies": [
+        "sudy olivového oleje",
+        "závodní holuby",
+        "balíky špaget",
+        "olivové pecky",
+        "operní kostýmy",
+        "gondoly",
+        "recepty na pizzu",
+        "starožitné kávovary"
+      ]
     }
   },
   {
@@ -528,6 +681,12 @@
       "right": "grinje",
       "also": ["grinja", "žive grinje", "sirne grinje", "sitne grinje", "male grinje", "bube", "kukci", "insekti"],
       "lies": ["crvi", "puževi", "mravi", "pčele", "pauci", "kornjaši", "cvrčci", "žabe"]
+    },
+    "cs": {
+      "text": "Německý sýr Milbenkäse zraje za pomoci živých ____.",
+      "right": "roztočů",
+      "also": ["roztoči"],
+      "lies": ["žížal", "mravenců", "cvrčků", "šneků", "včel", "pavouků", "termitů", "motýlů"]
     }
   },
   {
@@ -564,6 +723,21 @@
         "piletina",
         "pekmez od jagoda"
       ]
+    },
+    "cs": {
+      "text": "V roce 1965 propašoval astronaut na palubu Gemini 3 sendvič s ____.",
+      "right": "nakládaným hovězím",
+      "also": ["hovězím masem", "hovězím", "konzervovaným hovězím"],
+      "lies": [
+        "tuňákem",
+        "arašídovým máslem",
+        "uzeným lososem",
+        "vejcem",
+        "krůtím masem",
+        "jahodovým džemem",
+        "banánem",
+        "okurkou"
+      ]
     }
   },
   {
@@ -583,6 +757,12 @@
       "right": "orhideje",
       "also": ["orhideja", "divlje orhideje", "divlja orhideja", "kaćuna", "kaćun", "salep", "salepa"],
       "lies": ["sladića", "maslačka", "tulipana", "đumbira", "lotosa", "suncokreta", "mrkve", "ruže"]
+    },
+    "cs": {
+      "text": "Tradiční turecká zmrzlina se zahušťuje moukou z kořenů ____.",
+      "right": "orchidejí",
+      "also": ["orchideje", "vstavačů"],
+      "lies": ["růží", "slunečnic", "tulipánů", "leknínů", "kopřiv", "kaktusů", "jírovců", "sedmikrásek"]
     }
   },
   {
@@ -602,6 +782,12 @@
       "right": "riba",
       "also": ["ribe", "ribica", "sušena riba", "suha riba", "pržena riba", "riblje jelo", "vrsta ribe"],
       "lies": ["guska", "grah", "sir", "gljiva", "krumpir", "palačinka", "dinja", "leća"]
+    },
+    "cs": {
+      "text": "Takzvaná bombajská kachna je ve skutečnosti druh ____.",
+      "right": "ryby",
+      "also": ["ryba"],
+      "lies": ["houby", "koření", "rýže", "nudlí", "placky", "korýše", "ořechu", "manga"]
     }
   },
   {
@@ -640,6 +826,12 @@
         "svinjska mast"
       ],
       "lies": ["bjelanjke", "med", "losovo mlijeko", "alge", "borovu smolu", "kozji sir", "javorov sirup", "kestene"]
+    },
+    "cs": {
+      "text": "Aljašská pochoutka akutaq se připravuje z bobulí a našlehaného ____.",
+      "right": "živočišného tuku",
+      "also": ["tuku", "sádla"],
+      "lies": ["sněhu", "medu", "tvarohu", "vejce", "mléka", "javorového sirupu", "piva", "mořského mechu"]
     }
   },
   {
@@ -748,6 +940,12 @@
       "right": "sira",
       "also": ["sir", "sireva", "sirevi", "sirom", "rupa u siru", "komadića sira", "komada sira", "sirne grude"],
       "lies": ["luka", "paukove mreže", "juhe", "brade", "starih cipela", "krušnih mrvica", "ptičjih tragova", "gumba"]
+    },
+    "cs": {
+      "text": "Tyromancie je věštění budoucnosti pomocí ____.",
+      "right": "sýra",
+      "also": ["sýru", "sýr"],
+      "lies": ["čaje", "kočičích vousů", "stínů", "rozbitého skla", "nehtů", "písmen", "šupin", "kostek"]
     }
   },
   {
@@ -849,6 +1047,21 @@
         "pete i cipele",
         "kapka i obrve"
       ]
+    },
+    "cs": {
+      "text": "Anglické slovo purlicue označuje prostor mezi ____.",
+      "right": "palcem a ukazovákem",
+      "also": ["ukazovákem a palcem"],
+      "lies": [
+        "nosem a ústy",
+        "lopatkami",
+        "očima",
+        "žebry",
+        "koleny",
+        "obočím",
+        "dvěma předními zuby",
+        "malíčkem a prsteníčkem"
+      ]
     }
   },
   {
@@ -878,6 +1091,12 @@
         "kaladont"
       ],
       "lies": ["kečapa", "sladoleda", "šampona", "senfa", "pjene za brijanje", "majoneze", "tučenog vrhnja", "ljepila"]
+    },
+    "cs": {
+      "text": "Úhledné vlnce ____ známé z reklam se v angličtině říká nurdle.",
+      "right": "zubní pasty",
+      "also": ["pasty na zuby", "zubní pasta"],
+      "lies": ["šlehačky", "kečupu", "šamponu", "čokolády", "majonézy", "pěny na holení", "másla", "hořčice"]
     }
   },
   {
@@ -950,6 +1169,12 @@
         "četkicu za zube",
         "iglu za šešir"
       ]
+    },
+    "cs": {
+      "text": "Zarf je zdobený držák na ____.",
+      "right": "šálek kávy",
+      "also": ["šálek na kávu", "šálek", "kávu"],
+      "lies": ["svíčku", "husí brk", "hodinky", "dýmku", "meč", "klobouk", "slunečník", "portrét"]
     }
   },
   {
@@ -1018,6 +1243,21 @@
         "stare ključeve",
         "vrtne patuljke"
       ]
+    },
+    "cs": {
+      "text": "Tegestologie je záliba ve sbírání ____.",
+      "right": "pivních tácků",
+      "also": ["podtácků", "pivní tácky"],
+      "lies": [
+        "vstupenek",
+        "účtenek",
+        "starých klíčů",
+        "čajových sáčků",
+        "záložek",
+        "map metra",
+        "knoflíků",
+        "hotelových mýdel"
+      ]
     }
   },
   {
@@ -1051,6 +1291,12 @@
         "kravlja dlaka"
       ],
       "lies": ["piljevinu", "pijesak", "mahovinu", "suhi grašak", "pluto", "zob", "krpe", "orahove ljuske"]
+    },
+    "cs": {
+      "text": "První golfové míčky tvořily kožené váčky vycpané ____.",
+      "right": "peřím",
+      "also": ["peří", "pírky"],
+      "lies": ["pískem", "obilím", "řasami", "vlasy", "mechem", "listím", "pilinami", "koňskými žíněmi"]
     }
   },
   {
@@ -1103,6 +1349,21 @@
         "bakreni čajnik",
         "vrtnog patuljka",
         "baršunasti plašt"
+      ]
+    },
+    "cs": {
+      "text": "Od roku 1977 dostává vítěz cyklistického závodu Paříž–Roubaix ____.",
+      "right": "dlažební kostku",
+      "also": ["kostku", "kočičí hlavu", "dlažební kostka"],
+      "lies": [
+        "železniční pražec",
+        "zlatou pumpičku",
+        "čerstvou bagetu",
+        "kohouta",
+        "náhradní duši",
+        "kbelík bláta",
+        "starý zvon",
+        "hromadu štěrku"
       ]
     }
   },
@@ -1165,6 +1426,12 @@
       "right": "patku",
       "also": ["patka", "patke", "patak", "pače"],
       "lies": ["košaru", "sedlo", "grom", "dršku", "bundevu", "kokoš", "magarca", "rukavicu"]
+    },
+    "cs": {
+      "text": "Argentinský národní sport pato má jméno podle španělského výrazu pro ____.",
+      "right": "kachnu",
+      "also": ["kachna", "kachničku"],
+      "lies": ["koně", "kůži", "vítr", "ruku", "bramboru", "lano", "klobouk", "míč"]
     }
   },
   {
@@ -1184,6 +1451,12 @@
       "right": "slamu",
       "also": ["slama", "slame", "suhu slamu", "suha slama", "sijeno", "sijena"],
       "lies": ["novine", "jastuke", "vunu", "spužve", "perje", "karton", "kruh", "lišće"]
+    },
+    "cs": {
+      "text": "Při soutěžích v kopání do holení si dnes soupeři vycpávají nohavice ____.",
+      "right": "slámou",
+      "also": ["sláma"],
+      "lies": ["papírem", "vlnou", "molitanem", "mechem", "hadry", "peřím", "listy zelí", "kůrou"]
     }
   },
   {
@@ -1203,6 +1476,12 @@
       "right": "maslinovo ulje",
       "also": ["ulje", "ulja", "uljem", "maslinovim uljem", "ulje od maslina", "jestivo ulje", "ulje za kuhanje"],
       "lies": ["ružinu vodicu", "med", "kozji maslac", "prah krede", "limunov sok", "sapunicu", "jogurt", "mokru glinu"]
+    },
+    "cs": {
+      "text": "V jednom tradičním tureckém sportu se zápasníci navzájem potírají ____.",
+      "right": "olivovým olejem",
+      "also": ["olejem", "olivový olej"],
+      "lies": ["medem", "máslem", "jogurtem", "blátem", "kávovou sedlinou", "mýdlem", "vínem", "včelím voskem"]
     }
   },
   {
@@ -1239,6 +1518,21 @@
         "banane",
         "drvene žlice",
         "glavice kupusa"
+      ]
+    },
+    "cs": {
+      "text": "Hokejoví fanoušci v Detroitu tradičně házejí na led ____.",
+      "right": "chobotnice",
+      "also": ["chobotnici"],
+      "lies": [
+        "kuřecí křídla",
+        "plyšové žraloky",
+        "mraženou pizzu",
+        "gumové kachničky",
+        "levé boty",
+        "červené růže",
+        "zelné hlávky",
+        "sluneční brýle"
       ]
     }
   },
@@ -1290,6 +1584,21 @@
         "brzo tipkanje",
         "čitanje karata"
       ]
+    },
+    "cs": {
+      "text": "Na olympiádě v roce 1928 se poprvé udělovaly medaile za ____.",
+      "right": "urbanismus",
+      "also": ["plánování měst", "územní plánování"],
+      "lies": [
+        "fotografování",
+        "vaření",
+        "hru na housle",
+        "zahradničení",
+        "krasopis",
+        "pletení",
+        "vyprávění vtipů",
+        "výrobu nábytku"
+      ]
     }
   },
   {
@@ -1327,6 +1636,12 @@
         "tanjuriće",
         "daske za kruh"
       ]
+    },
+    "cs": {
+      "text": "V jedné rané podobě stolního tenisu hráči odpalovali míček ____.",
+      "right": "knihami",
+      "also": ["knížkami", "knihou", "knihy"],
+      "lies": ["talíři", "lopatkami", "botami", "pánvemi", "klobouky", "lžícemi", "pravítky", "vějíři"]
     }
   },
   {
@@ -1409,6 +1724,12 @@
         "voštani redovnici",
         "automati za piće"
       ]
+    },
+    "cs": {
+      "text": "V japonské vesnici Nagoro bylo v roce 2019 mnohem víc ____ než lidí.",
+      "right": "panenek",
+      "also": ["loutek", "panenky"],
+      "lies": ["semaforů", "pošt", "kostelů", "nákupních center", "pekáren", "taxíků", "mlýnů", "knihoven"]
     }
   },
   {
@@ -1458,6 +1779,21 @@
         "snježni topovi",
         "kristalne kugle",
         "vjetrenjače"
+      ]
+    },
+    "cs": {
+      "text": "Na náměstí norského města Rjukan přivádějí v zimě sluneční světlo obří ____.",
+      "right": "zrcadla",
+      "also": ["zrcadlo"],
+      "lies": [
+        "čočky",
+        "světlovody",
+        "solární panely",
+        "ledové hranoly",
+        "balóny",
+        "bílé plachty",
+        "skleněné koule",
+        "krystaly soli"
       ]
     }
   },
@@ -1528,6 +1864,21 @@
       "right": "mazga",
       "also": ["mazge", "mazgi", "mazgu", "mazgama", "mula", "mule", "karavana mazgi", "magarac", "magarci", "magarca"],
       "lies": ["kanu", "balon na vrući zrak", "ljama", "zipline", "parni vlak", "deva", "žičara", "pseća zaprega"]
+    },
+    "cs": {
+      "text": "Poštu v arizonské vesnici Supai ještě v roce 2026 roznášely ____.",
+      "right": "muly",
+      "also": ["mula", "mezci"],
+      "lies": [
+        "cvičené kočky",
+        "velbloudice",
+        "robotické hračky",
+        "lamy",
+        "dětské hlídky",
+        "kozy",
+        "poštovní holubice",
+        "drony"
+      ]
     }
   },
   {
@@ -1566,6 +1917,12 @@
         "signala zastavama",
         "lupkanja nogama"
       ]
+    },
+    "cs": {
+      "text": "Na španělském ostrově La Gomera se povinně vyučuje jazyk založený na ____.",
+      "right": "pískání",
+      "also": ["hvízdání", "pískotu"],
+      "lies": ["tleskání", "bubnování", "mrkání", "zpěvu", "luskaní prsty", "vyšívání", "dupání", "pohybech uší"]
     }
   },
   {
@@ -1613,6 +1970,12 @@
         "papirnati zmaj",
         "lonac za fondue"
       ]
+    },
+    "cs": {
+      "text": "V Curychu předpovídají léto podle toho, jak dlouho trvá, než vybuchne ____.",
+      "right": "sněhulák",
+      "also": ["figurína sněhuláka"],
+      "lies": ["dýně", "soudek piva", "vejce", "balón", "pytel mouky", "obří klobása", "budík", "láhev sektu"]
     }
   },
   {
@@ -1660,6 +2023,12 @@
         "koncertni klavir",
         "pisaći stroj"
       ]
+    },
+    "cs": {
+      "text": "Sedmipatrová kancelářská budova v Newarku v Ohiu má tvar ____.",
+      "right": "košíku",
+      "also": ["koše", "košík", "piknikového koše"],
+      "lies": ["boty", "kávovaru", "psacího stroje", "chlebníku", "kytary", "dortu", "žárovky", "peněženky"]
     }
   },
   {
@@ -1729,6 +2098,21 @@
         "sunčane naočale",
         "roza čarape"
       ]
+    },
+    "cs": {
+      "text": "V roce 1922 se v New Yorku strhly nepokoje kvůli mužům, kteří i po půlce září nosili ____.",
+      "right": "slaměné klobouky",
+      "also": ["slamáky", "slamák"],
+      "lies": [
+        "bílé ponožky",
+        "sandály",
+        "plavky",
+        "krátké kalhoty",
+        "červené kravaty",
+        "sluneční brýle",
+        "květiny za uchem",
+        "dřeváky"
+      ]
     }
   },
   {
@@ -1778,6 +2162,12 @@
         "kuglicama od kruha",
         "kockama šećera"
       ]
+    },
+    "cs": {
+      "text": "V Londýně 30. let budila Mary Smithová zákazníky tak, že jim do oken střílela ____.",
+      "right": "sušený hrách",
+      "also": ["hrách", "hrášek"],
+      "lies": ["rýži", "kaštany", "špunty", "papírové kuličky", "zrnka kávy", "pecky", "vodní proud", "oříšky"]
     }
   },
   {
@@ -1847,6 +2237,12 @@
         "lišća čaja"
       ],
       "lies": ["sapuna", "sira", "duhana", "maslaca", "voska", "jantara", "čokolade", "smrznute ribe"]
+    },
+    "cs": {
+      "text": "Až do druhé světové války lidé na Sibiři platili cihlami z ____.",
+      "right": "čaje",
+      "also": ["čajových lístků", "lisovaného čaje"],
+      "lies": ["ledu", "mýdla", "másla", "čokolády", "vosku", "mechu", "tabáku", "březové kůry"]
     }
   },
   {
@@ -1866,6 +2262,12 @@
       "right": "deve",
       "also": ["deva", "devu", "devama", "kamile", "kamila", "dromedare", "dromedari", "dromedar"],
       "lies": ["ljame", "nojeve", "bizone", "zebre", "jakove", "sobove", "koze", "goleme kornjače"]
+    },
+    "cs": {
+      "text": "V polovině 19. století zkoušela americká armáda na jihozápadě USA vozit náklad na ____.",
+      "right": "velbloudech",
+      "also": ["velbloudích hřbetech", "velbloudi"],
+      "lies": ["pštrosech", "losech", "slonech", "zebrách", "antilopách", "medvědech", "bizonech", "sobech"]
     }
   },
   {
@@ -1964,6 +2366,12 @@
         "kuhana jaja",
         "breskve"
       ]
+    },
+    "cs": {
+      "text": "V Evropě 18. století se na hostinách ____ spíš vystavovaly, než jedly.",
+      "right": "ananasy",
+      "also": ["ananas"],
+      "lies": ["brambory", "okurky", "ředkvičky", "olivy", "třešně", "ústřice", "švestky", "řepy"]
     }
   },
   {
@@ -1983,6 +2391,12 @@
       "right": "pijavica",
       "also": ["pijavice", "pijavicama", "živih pijavica", "žive pijavice"],
       "lies": ["zlatnih ribica", "puževa", "pauka", "žaba", "cvrčaka", "kornjaša", "vodenjaka", "noćnih leptira"]
+    },
+    "cs": {
+      "text": "Jeden přístroj na předpovídání bouří z 19. století využíval dvanáct ____ v lahvičkách.",
+      "right": "pijavic",
+      "also": ["pijavice"],
+      "lies": ["much", "pavouků", "mravenců", "žab", "berušek", "housenek", "motýlů", "žížal"]
     }
   },
   {
@@ -2021,6 +2435,12 @@
         "fitilje za lampe",
         "amajlije"
       ]
+    },
+    "cs": {
+      "text": "Nejstarší známý prodejní automat v římském Egyptě vydával víno nebo ____.",
+      "right": "svěcenou vodu",
+      "also": ["svatá voda", "svěcená voda"],
+      "lies": ["ocet", "olej", "chléb", "datle", "mléko", "písek", "sůl", "parfém"]
     }
   },
   {
@@ -2068,6 +2488,21 @@
         "pjevao operu",
         "palio svijeće",
         "izvodio kartaške trikove"
+      ]
+    },
+    "cs": {
+      "text": "Vynálezce kolečkových bruslí na nich na večírku havaroval, když ____.",
+      "right": "hrál na housle",
+      "also": ["hrál na housličky"],
+      "lies": [
+        "nesl dort",
+        "tančil valčík",
+        "žongloval",
+        "hrál šachy",
+        "krájel šunku",
+        "četl báseň",
+        "troubil na trubku",
+        "otvíral šampaňské"
       ]
     }
   },
@@ -2121,6 +2556,21 @@
         "pokvareni sat",
         "fikus"
       ]
+    },
+    "cs": {
+      "text": "První webkamera na světě mířila v roce 1991 v Cambridgi na ____.",
+      "right": "kávovar",
+      "also": ["konvici s kávou", "konvici kávy", "kafe"],
+      "lies": [
+        "kancelářské dveře",
+        "kočku",
+        "pivní pípu",
+        "frontu na oběd",
+        "akvárium",
+        "tiskárnu",
+        "budík",
+        "parkoviště"
+      ]
     }
   },
   {
@@ -2140,6 +2590,12 @@
       "right": "patka",
       "also": ["patku", "patke", "patak", "pače", "mehanička patka"],
       "lies": ["konj", "pijetao", "magarac", "svinja", "vjeverica", "deva", "miš", "labud"]
+    },
+    "cs": {
+      "text": "Jacques de Vaucanson sestrojil mechanickou ____, která zdánlivě jedla zrní.",
+      "right": "kachnu",
+      "also": ["kachničku", "kachna"],
+      "lies": ["slepici", "myš", "veverku", "vránu", "husu", "opici", "kozu", "andulku"]
     }
   },
   {
@@ -2315,6 +2771,12 @@
         "ornitologija"
       ],
       "lies": ["golfu", "šahu", "leptirima", "jedrenju", "vrtlarstvu", "morskim psima", "kartaškim igrama", "vlakovima"]
+    },
+    "cs": {
+      "text": "Ian Fleming převzal jméno James Bond od autora knihy o ____.",
+      "right": "ptácích",
+      "also": ["ptactvu", "ornitologii"],
+      "lies": ["špionech", "rybaření", "autech", "kartách", "koktejlech", "houbách", "hodinkách", "hadech"]
     }
   },
   {
@@ -2355,6 +2817,12 @@
         "krupne krumpire",
         "kocke leda"
       ]
+    },
+    "cs": {
+      "text": "Každého 23. prosince soutěží umělci v mexické Oaxace ve vyřezávání obřích ____.",
+      "right": "ředkviček",
+      "also": ["ředkví", "ředkvičky"],
+      "lies": ["dýní", "kaktusů", "melounů", "brambor", "avokád", "svíček", "sýrů", "kostek ledu"]
     }
   },
   {
@@ -2392,6 +2860,12 @@
         "čamca na vesla",
         "kosilice"
       ]
+    },
+    "cs": {
+      "text": "Jeden Stockhausenův smyčcový kvartet se nedá zahrát bez čtyř ____.",
+      "right": "vrtulníků",
+      "also": ["helikoptér", "vrtulníky"],
+      "lies": ["slonů", "potápěčů", "akvárií", "traktorů", "majáků", "tunelů", "výtahů", "sopranistek"]
     }
   },
   {
@@ -2493,6 +2967,21 @@
         "u spremištu za metle",
         "pokraj krivotvorine"
       ]
+    },
+    "cs": {
+      "text": "V roce 1961 vystavovalo muzeum v New Yorku jeden Matissův obraz 47 dní ____.",
+      "right": "vzhůru nohama",
+      "also": ["obráceně", "naopak"],
+      "lies": [
+        "za závěsem",
+        "po tmě",
+        "pod vodou",
+        "na stropě",
+        "na záchodě",
+        "v trezoru",
+        "v kufru",
+        "výtvarníkovi za zády"
+      ]
     }
   },
   {
@@ -2534,6 +3023,12 @@
         "koturaljke",
         "šibice"
       ]
+    },
+    "cs": {
+      "text": "V roce 1969 navrhl Salvador Dalí logo pro značku ____.",
+      "right": "lízátek",
+      "also": ["lízátka"],
+      "lies": ["zubních kartáčků", "hodinek", "špaget", "rtěnek", "brýlí", "pneumatik", "sardinek", "deštníků"]
     }
   },
   {
@@ -2582,6 +3077,21 @@
         "ribeža za sir",
         "teniskog reketa"
       ]
+    },
+    "cs": {
+      "text": "Řev Godzilly vznikl třením struny kontrabasu ____.",
+      "right": "koženou rukavicí",
+      "also": ["rukavicí", "kožená rukavice"],
+      "lies": [
+        "rybí kůží",
+        "žínkou",
+        "kusem korku",
+        "zubním kartáčkem",
+        "skleněnou lahví",
+        "banánovou slupkou",
+        "drátěnkou",
+        "gumovou podrážkou"
+      ]
     }
   },
   {
@@ -2619,6 +3129,12 @@
         "božićne čestitke",
         "jastuke"
       ]
+    },
+    "cs": {
+      "text": "Islandský vánoční skřítek Bjúgnakrækir se schovává v trámech a krade ____.",
+      "right": "klobásy",
+      "also": ["párky", "uzeniny"],
+      "lies": ["ponožky", "svíčky", "čepice", "prsteny", "sušenky", "boty", "kalhoty", "ozdoby"]
     }
   },
   {
@@ -2680,6 +3196,12 @@
         "kompleta odjeće"
       ],
       "lies": ["klavira", "kanarinaca", "satova", "čajnika", "bicikala", "naslonjača", "pudlica", "kreveta"]
+    },
+    "cs": {
+      "text": "Skladatel Erik Satie utratil malé dědictví za sedm stejných ____.",
+      "right": "obleků",
+      "also": ["obleky"],
+      "lies": ["klavírů", "dalekohledů", "koček", "obrazů", "hodin", "váz", "křesel", "jízdních kol"]
     }
   },
   {
@@ -2794,6 +3316,12 @@
       "right": "kocke",
       "also": ["kocka", "kockice", "kvadrata"],
       "lies": ["krafne", "piramide", "zvijezde", "palačinke", "spirale", "kobasice", "novčića", "suze"]
+    },
+    "cs": {
+      "text": "Trus vombata má tvar ____.",
+      "right": "krychle",
+      "also": ["kostky", "kostka", "krychličky"],
+      "lies": ["hvězdy", "šroubovice", "kroužku", "pyramidy", "válečku", "srdce", "kapky", "vrtule"]
     }
   },
   {
@@ -2831,6 +3359,12 @@
         "dugodlaka krava",
         "kit ubojica"
       ]
+    },
+    "cs": {
+      "text": "Skotským národním zvířetem je ____.",
+      "right": "jednorožec",
+      "also": ["jednorožce"],
+      "lies": ["jelen", "ovce", "losos", "drak", "orel", "liška", "jezevec", "poník"]
     }
   },
   {
@@ -2867,6 +3401,21 @@
         "biser",
         "prazan puž",
         "tuđi novčić"
+      ]
+    },
+    "cs": {
+      "text": "Vydra mořská má pod přední nohou kožní kapsu, v níž si může schovávat ____.",
+      "right": "kámen",
+      "also": ["kamínek", "oblázek"],
+      "lies": [
+        "kousek ledu",
+        "perlu",
+        "vlastní vousy",
+        "korál",
+        "suchou trávu",
+        "dřevěnou třísku",
+        "zub žraloka",
+        "ptačí pero"
       ]
     }
   },
@@ -2905,6 +3454,12 @@
         "kiselo mlijeko",
         "mirisno ulje"
       ]
+    },
+    "cs": {
+      "text": "Někteří ropušníci v nebezpečí vystřikují z očí ____.",
+      "right": "krev",
+      "also": ["vlastní krev"],
+      "lies": ["jed", "inkoust", "olej", "lepidlo", "žluč", "mléko", "pěnu", "sliny"]
     }
   },
   {
@@ -2979,6 +3534,12 @@
         "staklene",
         "jestive"
       ]
+    },
+    "cs": {
+      "text": "Sameček lemčíka hedvábného zdobí svůj altánek věcmi, které mají ____ barvu.",
+      "right": "modrou",
+      "also": ["modrá"],
+      "lies": ["červenou", "zelenou", "žlutou", "bílou", "zlatou", "oranžovou", "černou", "růžovou"]
     }
   },
   {
@@ -3016,6 +3577,21 @@
         "sjene drveća",
         "rogove drugih kukaca"
       ]
+    },
+    "cs": {
+      "text": "Za bezměsíčných nocí se někteří vrubouni orientují podle ____.",
+      "right": "Mléčné dráhy",
+      "also": ["Mléčná dráha"],
+      "lies": [
+        "Venuše",
+        "Polárky",
+        "zvuku cvrčků",
+        "letu netopýrů",
+        "pohybu mravenců",
+        "polární záře",
+        "rosy",
+        "blesků"
+      ]
     }
   },
   {
@@ -3035,6 +3611,12 @@
       "right": "plavu",
       "also": ["plava", "plavo", "modru"],
       "lies": ["crvenu", "bijelu", "srebrnu", "crnu", "ružičastu", "zelenu", "prugastu", "prozirnu"]
+    },
+    "cs": {
+      "text": "Část oka arktického soba mění v zimě barvu ze zlaté na ____.",
+      "right": "modrou",
+      "also": ["modrá"],
+      "lies": ["černou", "červenou", "oranžovou", "bílou", "zelenou", "stříbrnou", "hnědou", "růžovou"]
     }
   },
   {
@@ -3063,6 +3645,12 @@
       "right": "pingvin",
       "also": ["kraljevski pingvin"],
       "lies": ["sob", "šestogodišnji dječak", "polarni medvjed", "konj", "snjegović", "los", "voštana figura", "tuljan"]
+    },
+    "cs": {
+      "text": "Nils Olav, čestný velitel norské královské gardy, je ____.",
+      "right": "tučňák",
+      "also": ["tučňák královský"],
+      "lies": ["sob", "tuleň", "dítě", "pes", "lední medvěd", "robot", "los", "mluvící papoušek"]
     }
   },
   {
@@ -3100,6 +3688,21 @@
         "rezervne čizme",
         "radiostanicu"
       ]
+    },
+    "cs": {
+      "text": "Medvěd Wojtek pomáhal polským vojákům za druhé světové války nosit ____.",
+      "right": "dělostřelecké granáty",
+      "also": ["granáty", "munici"],
+      "lies": [
+        "poštovní pytle",
+        "polní kuchyně",
+        "stanové tyče",
+        "vysílačky",
+        "pytle brambor",
+        "přilby",
+        "nosítka",
+        "polní telefony"
+      ]
     }
   },
   {
@@ -3128,6 +3731,12 @@
         "knjižničar",
         "porezni inspektor"
       ]
+    },
+    "cs": {
+      "text": "Kocour Stubbs byl v aljašské obci Talkeetna čestným ____.",
+      "right": "starostou",
+      "also": ["starosta"],
+      "lies": ["šerifem", "hasičem", "učitelem", "soudcem", "knihovníkem", "lékařem", "pošťákem", "výčepním"]
     }
   },
   {
@@ -3156,6 +3765,12 @@
       "right": "glave",
       "also": ["glava"],
       "lies": ["perja", "nogu", "sna", "hrane", "kljuna", "krila", "glasa", "vode"]
+    },
+    "cs": {
+      "text": "Ve 40. letech žil americký kohout Mike osmnáct měsíců bez ____.",
+      "right": "hlavy",
+      "also": ["hlava"],
+      "lies": ["spánku", "vody", "peří", "jídla", "slunce", "vzduchu", "obou nohou", "srdce"]
     }
   },
   {
@@ -3193,6 +3808,21 @@
         "gatati",
         "pjevati operu"
       ]
+    },
+    "cs": {
+      "text": "Kůň zvaný Chytrý Hans ohromil Německo tím, že zdánlivě uměl ____.",
+      "right": "počítat",
+      "also": ["sčítat", "řešit příklady"],
+      "lies": [
+        "řídit auto",
+        "hrát na klavír",
+        "vařit čaj",
+        "jezdit na kole",
+        "plést",
+        "mluvit francouzsky",
+        "kreslit portréty",
+        "hrát tenis"
+      ]
     }
   },
   {
@@ -3212,6 +3842,12 @@
       "right": "emua",
       "also": ["emu", "emui", "ptica", "ptica emu"],
       "lies": ["zečeva", "klokana", "muha", "koala", "maslačaka", "krokodila", "kradljivaca ovaca", "skakavaca"]
+    },
+    "cs": {
+      "text": "V roce 1932 vedli vojáci v Západní Austrálii „válku“ proti ____.",
+      "right": "ptákům emu",
+      "also": ["emu", "emuům"],
+      "lies": ["klokanům", "králíkům", "krokodýlům", "holubům", "žábám", "papouškům", "velbloudům", "krysám"]
     }
   },
   {
@@ -3249,6 +3885,12 @@
         "pudlica",
         "kišobrana"
       ]
+    },
+    "cs": {
+      "text": "V 60. letech chtěla CIA špehovat Sověty pomocí ____ s mikrofony.",
+      "right": "koček",
+      "also": ["kočky", "kocourů"],
+      "lies": ["včel", "želv", "krav", "kohoutů", "veverek", "krtků", "ještěrek", "pavouků"]
     }
   },
   {
@@ -3293,6 +3935,21 @@
         "izbora",
         "pomrčina Sunca",
         "pobjednika Eurosonga"
+      ]
+    },
+    "cs": {
+      "text": "Chobotnice Paul se proslavila předpovídáním ____.",
+      "right": "výsledků fotbalu",
+      "also": ["fotbalových výsledků", "fotbalu"],
+      "lies": [
+        "počasí",
+        "zemětřesení",
+        "výsledků voleb",
+        "cen ropy",
+        "sopečných erupcí",
+        "výsledků loterie",
+        "přílivu",
+        "vítězů Eurovize"
       ]
     }
   },
@@ -3350,6 +4007,12 @@
         "prženi luk",
         "nove cipele"
       ]
+    },
+    "cs": {
+      "text": "Asijská šelma binturong voní jako ____.",
+      "right": "máslový popcorn",
+      "also": ["popcorn", "popkorn"],
+      "lies": ["čerstvý chléb", "čokoláda", "spálená guma", "česnek", "vanilka", "máta", "mokré seno", "borůvky"]
     }
   },
   {
@@ -3369,6 +4032,12 @@
       "right": "slonovi",
       "also": ["slon"],
       "lies": ["redovnici", "divovski puževi", "majmuni", "papige", "pande", "kornjače", "jarci", "tapiri"]
+    },
+    "cs": {
+      "text": "Káva Black Ivory se připravuje ze zrn, která prošla trávicím traktem ____.",
+      "right": "slonů",
+      "also": ["slona", "sloni"],
+      "lies": ["opic", "cibetek", "papoušků", "krav", "koz", "velbloudů", "prasat", "pštrosů"]
     }
   },
   {
@@ -3388,6 +4057,12 @@
       "right": "sline",
       "also": ["slina", "ptičje sline", "pljuvačke"],
       "lies": ["rižine slame", "algi", "paučine", "rezanaca", "perja", "meda", "mahovine", "gline"]
+    },
+    "cs": {
+      "text": "Ptačí hnízda používaná na čínskou polévku tvoří převážně ____.",
+      "right": "sliny",
+      "also": ["ptačí sliny"],
+      "lies": ["stébla trávy", "řasy", "mech", "bambusové výhonky", "květy", "peříčka", "jehličí", "pavučiny"]
     }
   },
   {
@@ -3407,6 +4082,12 @@
       "right": "ličinkama",
       "also": ["ličinke", "crvima", "crvi", "ličinkama muhe", "larvama", "ličinke muhe"],
       "lies": ["puževima", "mravima", "pčelama", "račićima", "uholažama", "punoglavcima", "škampima", "paukovima"]
+    },
+    "cs": {
+      "text": "Sardinský sýr casu martzu se podává s živými ____ uvnitř.",
+      "right": "larvami much",
+      "also": ["larvami", "červy", "červíky"],
+      "lies": ["mravenci", "cvrčky", "hlemýždi", "pavouky", "včelami", "motýly", "brouky", "rybičkami"]
     }
   },
   {
@@ -3463,6 +4144,12 @@
       "right": "Kanadi",
       "also": ["Kanada", "Ontariju"],
       "lies": ["Napulju", "New Yorku", "Grčkoj", "Japanu", "Meksiku", "Australiji", "Honoluluu", "Islandu"]
+    },
+    "cs": {
+      "text": "Pizza Hawaii vznikla v ____.",
+      "right": "Kanadě",
+      "also": ["Kanada"],
+      "lies": ["Itálii", "Austrálii", "Německu", "Japonsku", "Mexiku", "Brazílii", "Británii", "Americe na Havaji"]
     }
   },
   {
@@ -3491,6 +4178,12 @@
         "rimskom zatvoru",
         "vojnoj kantini"
       ]
+    },
+    "cs": {
+      "text": "Salát Caesar se poprvé podával v ____.",
+      "right": "Mexiku",
+      "also": ["Mexiko"],
+      "lies": ["Itálii", "Řecku", "Kanadě", "Turecku", "Egyptě", "Kalifornii", "Rakousku", "Paříži"]
     }
   },
   {
@@ -3510,6 +4203,12 @@
       "right": "paprenu metvicu",
       "also": ["metvicu", "mentu", "mint", "paprena metvica", "pepermint", "menta"],
       "lies": ["džep", "sreću", "upaljač", "ciglicu", "pačji kljun", "šećer", "nedjelju", "kihanje"]
+    },
+    "cs": {
+      "text": "Značka bonbonů PEZ získala název z německého výrazu pro ____.",
+      "right": "mátu peprnou",
+      "also": ["mátu", "máta"],
+      "lies": ["cukr", "zub", "sladkost", "rybu", "citrón", "hračku", "dech", "kapsu"]
     }
   },
   {
@@ -3529,6 +4228,12 @@
       "right": "zubar",
       "also": ["stomatolog", "dentist"],
       "lies": ["svećenik", "frizer", "vodoinstalater", "cirkuski klaun", "pčelar", "klobučar", "vatrogasac", "pastir"]
+    },
+    "cs": {
+      "text": "Jeden ze dvou vynálezců moderního stroje na cukrovou vatu byl ____.",
+      "right": "zubař",
+      "also": ["zubní lékař", "dentista"],
+      "lies": ["kadeřník", "krejčí", "pilot", "včelař", "švec", "hasič", "řezník", "učitel"]
     }
   },
   {
@@ -3557,6 +4262,12 @@
         "kupusom",
         "balom sijena"
       ]
+    },
+    "cs": {
+      "text": "Na anglickém Cooper’s Hill se lidé každý rok řítí ze svahu za kutálejícím se ____.",
+      "right": "sýrem",
+      "also": ["bochníkem sýra", "sýr"],
+      "lies": ["sudem", "melounem", "kamenem", "kolem", "pivem", "chlebem", "míčem", "kloboukem"]
     }
   },
   {
@@ -3576,6 +4287,12 @@
       "right": "pivu",
       "also": ["pivo", "piva"],
       "lies": ["krumpirima", "čokoladi", "kovanicama", "siru", "čarapama", "drvima za ogrjev", "pitama", "ružama"]
+    },
+    "cs": {
+      "text": "Vítězové britského závodu v nošení manželek dostali v roce 2009 svou váhu v ____.",
+      "right": "pivu",
+      "also": ["pivě", "pivo"],
+      "lies": ["čokoládě", "bramborách", "medu", "zlatě", "šunce", "másle", "sýru", "cibuli"]
     }
   },
   {
@@ -3604,6 +4321,12 @@
         "jastucima",
         "rajčicama"
       ]
+    },
+    "cs": {
+      "text": "Při karnevalu v italském městě Ivrea po sobě týmy házejí ____.",
+      "right": "pomeranče",
+      "also": ["pomeranči"],
+      "lies": ["rajčata", "vajíčka", "olivy", "jablka", "květiny", "kaštany", "špagety", "mořské houby"]
     }
   },
   {
@@ -3623,6 +4346,12 @@
       "right": "beba",
       "also": ["bebe", "djece", "dojenčadi", "novorođenčadi"],
       "lies": ["bikova", "svećenika", "svijeća", "usnulih pasa", "vinskih bačava", "kaktusa", "punica", "kada"]
+    },
+    "cs": {
+      "text": "Při španělské slavnosti s tradicí od roku 1620 skáčou muži přes řady ____.",
+      "right": "miminek",
+      "also": ["dětí", "kojenců", "nemluvňat"],
+      "lies": ["svíček", "spících psů", "kaktusů", "lahví vína", "bubeníků", "vajec", "ohnivých obručí", "soudků"]
     }
   },
   {
@@ -3688,6 +4417,21 @@
         "tihih cipela",
         "balona"
       ]
+    },
+    "cs": {
+      "text": "Bublinková fólie vznikla při nezdařeném pokusu vyrobit ____.",
+      "right": "tapetu",
+      "also": ["tapety"],
+      "lies": [
+        "pláštěnku",
+        "matraci",
+        "plavky",
+        "záclonu",
+        "nafukovací člun",
+        "sprchový závěs",
+        "výplň do bundy",
+        "obal na vejce"
+      ]
     }
   },
   {
@@ -3707,6 +4451,12 @@
       "right": "tapeta",
       "also": ["tapete", "zidnih tapeta", "zidova"],
       "lies": ["pisaćih strojeva", "ušiju", "konja", "klavira", "srebrnih žlica", "umjetnog zubala", "tepiha", "cipela"]
+    },
+    "cs": {
+      "text": "Než se z ní stala hračka, prodávala se hmota Play-Doh na čištění ____.",
+      "right": "tapet",
+      "also": ["tapety"],
+      "lies": ["zubů", "bot", "koberců", "oken", "mincí", "sporáků", "šperků", "gramofonových desek"]
     }
   },
   {
@@ -3744,6 +4494,12 @@
         "keksa za pse",
         "šibica"
       ]
+    },
+    "cs": {
+      "text": "Prvním zbožím, jehož čárový kód v obchodě načetli, byl balíček ____.",
+      "right": "žvýkaček",
+      "also": ["žvýkaček Wrigley", "žvýkačky"],
+      "lies": ["párků", "cigaret", "karet", "kávy", "čaje", "špaget", "žiletek", "sušenek"]
     }
   },
   {
@@ -3809,6 +4565,21 @@
         "sapun",
         "čarape"
       ]
+    },
+    "cs": {
+      "text": "Když v roce 1889 vzniklo Nintendo, vyrábělo ____.",
+      "right": "hrací karty",
+      "also": ["karty", "kartičky"],
+      "lies": [
+        "jízdní kola",
+        "hodinky",
+        "harmoniky",
+        "dřevěné vláčky",
+        "šicí stroje",
+        "rýžové sušenky",
+        "brýle",
+        "psací stroje"
+      ]
     }
   },
   {
@@ -3865,6 +4636,12 @@
         "vrtne stolice",
         "tramvaje"
       ]
+    },
+    "cs": {
+      "text": "Před sportovními auty vyráběl Ferruccio Lamborghini ____.",
+      "right": "traktory",
+      "also": ["traktor"],
+      "lies": ["jízdní kola", "parníky", "kávovary", "kočárky", "klavíry", "tramvaje", "šicí stroje", "kolotoče"]
     }
   },
   {
@@ -3958,6 +4735,12 @@
       "right": "školjke",
       "also": ["skoljka", "morske školjke", "školjki"],
       "lies": ["jaja", "puževe", "orahe", "oklope", "čamce", "juhu", "gumbe", "kornjače"]
+    },
+    "cs": {
+      "text": "Firma Shell vděčí za jméno tomu, že rodinný podnik kdysi prodával ____.",
+      "right": "mořské mušle",
+      "also": ["mušle", "lastury"],
+      "lies": ["vajíčka", "zbraně", "ořechy", "kraby", "želvy", "lodě", "ořechové skořápky", "sluchátka"]
     }
   },
   {
@@ -3986,6 +4769,21 @@
         "mišolovke",
         "koturaljke"
       ]
+    },
+    "cs": {
+      "text": "Dávno před prvním autem vyráběl Peugeot ____.",
+      "right": "mlýnky na kávu",
+      "also": ["kávomlýnky", "mlýnky"],
+      "lies": [
+        "žárovky",
+        "vrtulníky",
+        "dalekohledy",
+        "hrací karty",
+        "prací prášek",
+        "pohlednice",
+        "lyže",
+        "kolečkové brusle"
+      ]
     }
   },
   {
@@ -4005,6 +4803,21 @@
       "right": "Eiffelov toranj",
       "also": ["ajfelov toranj", "eiffelov", "toranj"],
       "lies": ["Mona Lisu", "Mjesec", "Titanic", "Koloseum", "Big Ben", "Kip slobode", "Louvre", "Sueski kanal"]
+    },
+    "cs": {
+      "text": "Podvodník Victor Lustig se proslavil tím, že dvakrát prodal ____.",
+      "right": "Eiffelovu věž",
+      "also": ["Eiffelovku", "Eiffelova věž"],
+      "lies": [
+        "Karlův most",
+        "Big Ben",
+        "Sochu svobody",
+        "Mount Everest",
+        "Měsíc",
+        "Bílý dům",
+        "Panamský průplav",
+        "Buckinghamský palác"
+      ]
     }
   },
   {
@@ -4024,6 +4837,12 @@
       "right": "obrve",
       "also": ["obrva", "trepavice", "obrve i trepavice"],
       "lies": ["uši", "palčeve", "zube", "nosnice", "sjene", "nokte", "ruke", "naušnice"]
+    },
+    "cs": {
+      "text": "Na portrétu Mony Lisy není jasně vidět ____.",
+      "right": "obočí",
+      "also": [],
+      "lies": ["brada", "nos", "ruka", "krajina", "krk", "úsměv", "čelo", "levé oko"]
     }
   },
   {
@@ -4099,6 +4918,12 @@
       "right": "medvjeda",
       "also": ["medvjed", "medu"],
       "lies": ["lisca", "pauna", "vuka", "krokodila", "majmuna", "labuda", "dabra", "magarca"]
+    },
+    "cs": {
+      "text": "Básník lord Byron choval při studiích v Cambridgi ochočeného ____.",
+      "right": "medvěda",
+      "also": ["medvěd"],
+      "lies": ["tygra", "jezevce", "krokodýla", "hrocha", "netopýra", "krtka", "vlka", "lva"]
     }
   },
   {
@@ -4118,6 +4943,12 @@
       "right": "nos",
       "also": ["nosovi"],
       "lies": ["brk", "palac", "zub", "jezik", "obraz", "lakat", "nožni prst", "repić"]
+    },
+    "cs": {
+      "text": "Astronom Tycho Brahe přišel v souboji o část těla a pak nosil umělý ____.",
+      "right": "nos",
+      "also": ["část nosu"],
+      "lies": ["palec", "zub", "prst", "jazyk", "vous", "loket", "malíček", "knír"]
     }
   },
   {
@@ -4146,6 +4977,12 @@
         "ulja za svjetiljke",
         "hladnog mlijeka"
       ]
+    },
+    "cs": {
+      "text": "Podle vyprávění zemřel ochočený los Tychona Braha, protože vypil příliš mnoho ____.",
+      "right": "piva",
+      "also": ["pivo"],
+      "lies": ["vína", "kávy", "octa", "medoviny", "rumu", "mléka", "čaje", "slané vody"]
     }
   },
   {
@@ -4165,6 +5002,12 @@
       "right": "konja",
       "also": ["konj", "pastuha"],
       "lies": ["brijača", "kuhara", "mačka", "psa", "papagaja", "pauna", "vrtlara", "kipara"]
+    },
+    "cs": {
+      "text": "Podle legendy chtěl císař Caligula jmenovat konzulem svého ____.",
+      "right": "koně",
+      "also": ["koni", "kůň"],
+      "lies": ["psa", "otroka", "kuchaře", "šaška", "lva", "papouška", "lazebníka", "zahradníka"]
     }
   },
   {
@@ -4184,6 +5027,12 @@
       "right": "stakla",
       "also": ["staklo"],
       "lies": ["maslaca", "zlata", "voska", "sira", "papira", "leda", "kamena", "perja"]
+    },
+    "cs": {
+      "text": "Francouzský král Karel VI. věřil, že jeho tělo je vlastně ____.",
+      "right": "sklo",
+      "also": ["skla"],
+      "lies": ["led", "papír", "vosk", "hlína", "diamant", "máslo", "kámen", "porcelán"]
     }
   },
   {
@@ -4203,6 +5052,12 @@
       "right": "brade",
       "also": ["bradu", "brada"],
       "lies": ["snjegoviće", "zijevanje", "šešire", "votku", "ples", "ljevake", "medvjede", "zvončiće"]
+    },
+    "cs": {
+      "text": "V roce 1698 zavedl ruský car Petr Veliký daň z ____.",
+      "right": "vousů",
+      "also": ["vousu", "plnovousů"],
+      "lies": ["bot", "klobouků", "úsměvů", "oken", "koček", "deštníků", "rukavic", "knoflíků"]
     }
   },
   {
@@ -4222,6 +5077,12 @@
       "right": "prozori",
       "also": ["prozor", "prozore"],
       "lies": ["dimnjaci", "ulazi", "zahodi", "podrumi", "balkoni", "bunari", "hodnici", "kamini"]
+    },
+    "cs": {
+      "text": "Aby se majitelé vyhnuli dani, mají některé staré anglické domy zazděná ____.",
+      "right": "okna",
+      "also": ["oken"],
+      "lies": ["zrcadla", "kamna", "schodiště", "křesla", "kola", "světla", "piána", "umyvadla"]
     }
   },
   {
@@ -4296,6 +5157,12 @@
         "praćki",
         "jo-joa"
       ]
+    },
+    "cs": {
+      "text": "Od roku 1992 nesmějí obchody v Singapuru prodávat běžné ____.",
+      "right": "žvýkačky",
+      "also": ["žvýkací gumy"],
+      "lies": ["papírové kapesníky", "zápalky", "párky", "zubní pasty", "slamky", "pohlednice", "bonbony", "tužky"]
     }
   },
   {
@@ -4324,6 +5191,21 @@
       "right": "samog",
       "also": ["sam", "samoga", "bez društva", "bez prijatelja", "bez para"],
       "lies": ["u stanu", "preko noći", "bez imena", "u kadi", "nedjeljom", "bez putovnice", "pored sira", "u šeširu"]
+    },
+    "cs": {
+      "text": "Ve Švýcarsku je protizákonné chovat morče ____.",
+      "right": "o samotě",
+      "also": ["samotné", "samo", "bez kamaráda"],
+      "lies": [
+        "na zahradě",
+        "v přízemí",
+        "během zimy",
+        "v blízkosti školy",
+        "bez jména",
+        "na balkoně",
+        "bez očkování",
+        "v ložnici"
+      ]
     }
   },
   {
@@ -4399,6 +5281,12 @@
       "right": "kunića",
       "also": ["kunici", "zečeva", "zečići", "kunići"],
       "lies": ["robota", "vrtnih patuljaka", "lisica", "majmuna", "pingvina", "ježeva", "koza", "sumo hrvača"]
+    },
+    "cs": {
+      "text": "Japonský ostrov Ókunošima je domovem tisíců ____.",
+      "right": "králíků",
+      "also": ["králíčků", "králíci"],
+      "lies": ["pávů", "psů", "ještěrek", "koček", "vombatů", "lam", "oslů", "tučňáků"]
     }
   },
   {
@@ -4418,6 +5306,12 @@
       "right": "svinjama",
       "also": ["svinje", "divljim svinjama", "prasićima"],
       "lies": ["slonovima", "kozama", "sirenama", "flamingosima", "pingvinima", "magarcima", "vidrama", "kravama"]
+    },
+    "cs": {
+      "text": "Na bahamský ostrov Big Major Cay se jezdí plavat s ____.",
+      "right": "prasaty",
+      "also": ["prasátky", "divokými prasaty"],
+      "lies": ["velbloudy", "kočkami", "tučňáky", "želvami", "králíky", "lamami", "poníky", "pštrosy"]
     }
   },
   {
@@ -4446,6 +5340,12 @@
         "ljubičasta",
         "svijetlozelena"
       ]
+    },
+    "cs": {
+      "text": "Voda v australském jezeře Hillier je ____.",
+      "right": "růžová",
+      "also": ["růžové barvy"],
+      "lies": ["sladká", "černá", "fialová", "zlatá", "vroucí", "zelená", "pitná", "oranžová"]
     }
   },
   {
@@ -4465,6 +5365,12 @@
       "right": "psima",
       "also": ["pas", "psi", "psu"],
       "lies": ["kanarincima", "topovima", "šećernoj trsci", "kraljici", "svijećama", "gusaru", "kanuima", "špiljama"]
+    },
+    "cs": {
+      "text": "Kanárské ostrovy pravděpodobně dostaly jméno podle ____.",
+      "right": "psů",
+      "also": ["psa", "psi"],
+      "lies": ["kanárků", "sopek", "palem", "kanálů", "banánů", "mořeplavce", "žlutého písku", "větru"]
     }
   },
   {
@@ -4740,6 +5646,21 @@
         "zaključavati vrata",
         "pomicati sat"
       ]
+    },
+    "cs": {
+      "text": "Od 3. září 1967 museli ve Švédsku všichni začít ____.",
+      "right": "jezdit vpravo",
+      "also": ["jezdit napravo", "řídit vpravo"],
+      "lies": [
+        "platit kartou",
+        "třídit odpad",
+        "nosit čepice",
+        "svítit ve dne",
+        "zamykat auta",
+        "používat eura",
+        "pít mléko",
+        "šetřit vodou"
+      ]
     }
   },
   {
@@ -4776,6 +5697,21 @@
         "zlatnu rižu",
         "hrenovke",
         "purana bez kostiju"
+      ]
+    },
+    "cs": {
+      "text": "V Japonsku si mnoho lidí na Vánoce objednává měsíce předem ____.",
+      "right": "smažené kuře",
+      "also": ["kuře", "kuře z KFC", "KFC"],
+      "lies": [
+        "uzeného kapra",
+        "krocaní pečeni",
+        "zmrzlinu",
+        "vaječný koňak",
+        "bramborový salát",
+        "horkou čokoládu",
+        "kaviár",
+        "pizzu"
       ]
     }
   },
@@ -4841,6 +5777,12 @@
       "right": "žabu",
       "also": ["zaba", "žabicu"],
       "lies": ["kokoš", "mačku", "zlatnu ribicu", "kornjaču", "hobotnicu", "guštericu", "patku", "osu"]
+    },
+    "cs": {
+      "text": "V roce 2000 získal vědec žertovnou Nobelovu cenu za to, že nechal levitovat ____.",
+      "right": "žábu",
+      "also": ["žabka", "žabičku"],
+      "lies": ["kočku", "čajník", "kapra", "mobil", "pomeranč", "krávu", "sýr", "želvu"]
     }
   },
   {
@@ -4860,6 +5802,21 @@
       "right": "ime",
       "also": ["imena", "svoje ime", "vlastito ime"],
       "lies": ["zavjese", "glazbu", "čiste uši", "pogled na more", "toplu kapu", "ogledalo", "zvono", "televizor"]
+    },
+    "cs": {
+      "text": "Podle výzkumu oceněného žertovnou Nobelovou cenou dávají krávy víc mléka, když mají ____.",
+      "right": "jména",
+      "also": ["jméno", "vlastní jména"],
+      "lies": [
+        "výhled na moře",
+        "zrcadla",
+        "zvonky",
+        "červené stáje",
+        "vlastní polštáře",
+        "čistá kopýtka",
+        "paruky",
+        "známky"
+      ]
     }
   },
   {
@@ -5119,6 +6076,12 @@
         "divovske pizze",
         "ljutog šefa"
       ]
+    },
+    "cs": {
+      "text": "Na prvním videu na YouTube stojí muž před ____.",
+      "right": "slony",
+      "also": ["výběhem slonů"],
+      "lies": ["vlakem", "opicemi", "školou", "Eiffelovou věží", "svým domem", "vodopádem", "garáží", "autem"]
     }
   },
   {
@@ -5194,6 +6157,12 @@
         "svijeće za siromašne",
         "hrana za kraljeve"
       ]
+    },
+    "cs": {
+      "text": "Před tisíci lety měla mrkev v Evropě ____ barvu.",
+      "right": "fialovou",
+      "also": ["purpurovou", "fialová"],
+      "lies": ["modrou", "červenou", "zelenou", "černou", "oranžovou", "růžovou", "zlatou", "hnědou"]
     }
   },
   {
@@ -5306,6 +6275,12 @@
       "right": "psu",
       "also": ["pas", "psa", "kućnom psu"],
       "lies": ["ujaku", "rodnom gradu", "šeširu", "autu", "konju", "učitelju zemljopisa", "stanodavcu", "brodu"]
+    },
+    "cs": {
+      "text": "Indiana Jones dostal jméno podle ____ George Lucase.",
+      "right": "psa",
+      "also": ["pejska"],
+      "lies": ["dědečka", "učitele", "souseda", "kuchaře", "auta", "syna", "zubaře", "koně"]
     }
   },
   {

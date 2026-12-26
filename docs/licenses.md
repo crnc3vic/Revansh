@@ -19,7 +19,7 @@ The pairs of `games/mind-dial/content` and their examples were written for it, i
 
 The cards of `games/three-turns/content` were chosen for it, in each language on its own. They are ours, CC BY 4.0.
 
-The word lists in `packages/kit/content/nouns` were chosen for Gamerr, in English and in Croatian. The clues beside each word are ours too, CC BY 4.0.
+The word lists in `packages/kit/content/nouns` were chosen for Gamerr, in English, Croatian and Czech. The clues beside each word are ours too, CC BY 4.0.
 
 The categories of `games/word-traps/content` and their words were chosen for it. They are ours, CC BY 4.0.
 

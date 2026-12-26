@@ -14,6 +14,11 @@
       "text": "Koji je glavni sastojak guacamolea?",
       "right": "Avokado",
       "wrong": ["Krastavac", "Tikvica", "Zelena paprika"]
+    },
+    "cs": {
+      "text": "Co je hlavní surovinou pro přípravu guacamole?",
+      "right": "Avokádo",
+      "wrong": ["Okurka", "Cuketa", "Zelená paprika"]
     }
   },
   {
@@ -31,6 +36,11 @@
       "text": "Od čega se uglavnom radi humus?",
       "right": "Od slanutka",
       "wrong": ["Od krumpira", "Od cvjetače", "Od kikirikija"]
+    },
+    "cs": {
+      "text": "Z čeho se připravuje hummus?",
+      "right": "Z cizrny",
+      "wrong": ["Z brambor", "Z květáku", "Z arašídů"]
     }
   },
   {
@@ -48,6 +58,11 @@
       "text": "Koje se mlijeko zgruša i preša da bi nastao tofu?",
       "right": "Sojino",
       "wrong": ["Kozje", "Kokosovo", "Bademovo"]
+    },
+    "cs": {
+      "text": "Ze kterého mléka se vyrábí tofu?",
+      "right": "Ze sójového",
+      "wrong": ["Z kozího", "Z kokosového", "Z mandlového"]
     }
   },
   {
@@ -65,6 +80,11 @@
       "text": "Koje se voće suši da bi se dobile rozine?",
       "right": "Grožđe",
       "wrong": ["Šljive", "Trešnje", "Datulje"]
+    },
+    "cs": {
+      "text": "Sušením kterého ovoce vznikají rozinky?",
+      "right": "Hroznů",
+      "wrong": ["Švestek", "Třešní", "Datlí"]
     }
   },
   {
@@ -82,6 +102,11 @@
       "text": "Od čega je tamni omot oko rolice sushija?",
       "right": "Od alge",
       "wrong": ["Od špinata", "Od patlidžana", "Od kupusa"]
+    },
+    "cs": {
+      "text": "Do čeho se balí tmavé rolky sushi maki?",
+      "right": "Do mořské řasy",
+      "wrong": ["Do špenátu", "Do lilku", "Do zelí"]
     }
   },
   {
@@ -99,6 +124,11 @@
       "text": "Što se topi u loncu za klasični švicarski fondue?",
       "right": "Sir",
       "wrong": ["Maslac", "Karamela", "Med"]
+    },
+    "cs": {
+      "text": "Co se rozpouští v hrnci při přípravě klasického švýcarského fondue?",
+      "right": "Sýr",
+      "wrong": ["Máslo", "Karamel", "Med"]
     }
   },
   {
@@ -116,7 +146,8 @@
       "text": "Iz koje zemlje dolazi sir feta?",
       "right": "Iz Grčke",
       "wrong": ["Iz Norveške", "Iz Portugala", "Iz Irske"]
-    }
+    },
+    "cs": { "text": "Odkud pochází sýr feta?", "right": "Z Řecka", "wrong": ["Z Norska", "Z Portugalska", "Z Irska"] }
   },
   {
     "id": "lei-008",
@@ -133,6 +164,11 @@
       "text": "Odakle dolazi kimchi, ljuto i hrskavo fermentirano povrće?",
       "right": "Iz Koreje",
       "wrong": ["Iz Mongolije", "S Tajlanda", "Iz Vijetnama"]
+    },
+    "cs": {
+      "text": "Odkud pochází pikantní kvašená zelenina kimči?",
+      "right": "Z Koreje",
+      "wrong": ["Z Mongolska", "Z Thajska", "Z Vietnamu"]
     }
   },
   {
@@ -150,6 +186,11 @@
       "text": "Od zrna koje se biljke rade kokice?",
       "right": "Od kukuruza",
       "wrong": ["Od pšenice", "Od riže", "Od ječma"]
+    },
+    "cs": {
+      "text": "Z jakých zrn se vyrábí popcorn?",
+      "right": "Z kukuřičných",
+      "wrong": ["Z pšeničných", "Z rýžových", "Z ječných"]
     }
   },
   {
@@ -388,6 +429,11 @@
       "text": "S kojeg se cvijeta bere začin šafran?",
       "right": "S krokusa",
       "wrong": ["S tulipana", "Sa suncokreta", "S maka"]
+    },
+    "cs": {
+      "text": "Ze které květiny se získává šafrán?",
+      "right": "Z krokusu",
+      "wrong": ["Z tulipánu", "Ze slunečnice", "Z máku"]
     }
   },
   {
@@ -711,6 +757,11 @@
       "text": "Koji je začin zapravo osušeni cvjetni pupoljak?",
       "right": "Klinčić",
       "wrong": ["Muškatni oraščić", "Kurkuma", "Đumbir"]
+    },
+    "cs": {
+      "text": "Které koření tvoří sušená poupata?",
+      "right": "Hřebíček",
+      "wrong": ["Muškátový oříšek", "Kurkuma", "Zázvor"]
     }
   },
   {
@@ -941,7 +992,12 @@
     "source": "https://en.wikipedia.org/wiki/Paella",
     "checked": "2026-12-24",
     "en": { "text": "Which grain is the base of a paella?", "right": "Rice", "wrong": ["Barley", "Couscous", "Oats"] },
-    "hr": { "text": "Što je osnova svake paelje?", "right": "Riža", "wrong": ["Ječam", "Kuskus", "Zob"] }
+    "hr": { "text": "Što je osnova svake paelje?", "right": "Riža", "wrong": ["Ječam", "Kuskus", "Zob"] },
+    "cs": {
+      "text": "Která surovina tvoří základ tradiční paelly?",
+      "right": "Rýže",
+      "wrong": ["Ječmen", "Kuskus", "Oves"]
+    }
   },
   {
     "id": "foo-07",
@@ -1770,6 +1826,11 @@
       "text": "Koji dio tijela znači „sum“ u nazivu dim sum?",
       "right": "Srce",
       "wrong": ["Ruka", "Oko", "Želudac"]
+    },
+    "cs": {
+      "text": "Kterou část těla označuje „sum“ v názvu dim sum?",
+      "right": "Srdce",
+      "wrong": ["Ruku", "Oko", "Žaludek"]
     }
   },
   {
@@ -2038,6 +2099,11 @@
       "text": "Što znači „garam“ u nazivu garam masala?",
       "right": "Vruće",
       "wrong": ["Zlatno", "Kraljevsko", "Tajno"]
+    },
+    "cs": {
+      "text": "Co znamená slovo garam v názvu směsi koření garam masala?",
+      "right": "Horký",
+      "wrong": ["Zlatý", "Královský", "Tajný"]
     }
   },
   {
@@ -2480,6 +2546,11 @@
       "text": "Po čemu je nazvano brazilsko varivo feijoada?",
       "right": "Po grahu",
       "wrong": ["Po vatri", "Po petku", "Po svinjetini"]
+    },
+    "cs": {
+      "text": "Podle čeho se jmenuje brazilské jídlo feijoada?",
+      "right": "Podle fazolí",
+      "wrong": ["Podle ohně", "Podle pátku", "Podle vepřového"]
     }
   },
   {
@@ -2587,7 +2658,8 @@
     "source": "https://en.wikipedia.org/wiki/Tomato",
     "checked": "2026-12-24",
     "en": { "text": "To a botanist, what is a tomato?", "right": "A berry", "wrong": ["A root", "A seed", "A leaf"] },
-    "hr": { "text": "Što je rajčica za botaničara?", "right": "Bobica", "wrong": ["Korijen", "Sjemenka", "List"] }
+    "hr": { "text": "Što je rajčica za botaničara?", "right": "Bobica", "wrong": ["Korijen", "Sjemenka", "List"] },
+    "cs": { "text": "Co je z botanického hlediska rajče?", "right": "Bobule", "wrong": ["Kořen", "Semeno", "List"] }
   },
   {
     "id": "foo-105",
@@ -2978,6 +3050,11 @@
       "text": "Što je bananina biljka za botaničara?",
       "right": "Golema zeljasta biljka",
       "wrong": ["Pravo stablo", "Kaktus", "Paprat"]
+    },
+    "cs": {
+      "text": "Čím je podle botaniků banánovník?",
+      "right": "Obří bylinou",
+      "wrong": ["Stromem", "Kaktusem", "Kapradinou"]
     }
   },
   {
@@ -2991,7 +3068,8 @@
       "text": "Od kojeg plina banane dozrijevaju?",
       "right": "Od etilena",
       "wrong": ["Od helija", "Od kisika", "Od neona"]
-    }
+    },
+    "cs": { "text": "Který plyn urychluje zrání banánů?", "right": "Ethylen", "wrong": ["Helium", "Kyslík", "Neon"] }
   },
   {
     "id": "foo-129",
@@ -4322,7 +4400,8 @@
       "text": "U kojoj je zemlji nastala Cezar salata?",
       "right": "U Meksiku",
       "wrong": ["U Italiji", "U Francuskoj", "U Grčkoj"]
-    }
+    },
+    "cs": { "text": "Kde vznikl salát Caesar?", "right": "V Mexiku", "wrong": ["V Itálii", "Ve Francii", "V Řecku"] }
   },
   {
     "id": "foo-208",
@@ -4646,6 +4725,11 @@
       "text": "Od koje se žitarice radi tamni njemački pumpernickel?",
       "right": "Od raži",
       "wrong": ["Od zobi", "Od kukuruza", "Od riže"]
+    },
+    "cs": {
+      "text": "Z čeho se peče tmavý německý chléb pumpernikl?",
+      "right": "Ze žita",
+      "wrong": ["Z ovsa", "Z kukuřice", "Z rýže"]
     }
   },
   {
@@ -5114,7 +5198,8 @@
       "text": "Od čega se prede šećerna vata?",
       "right": "Od šećera",
       "wrong": ["Od bjelanjka", "Od pamuka", "Od mlijeka"]
-    }
+    },
+    "cs": { "text": "Z čeho se vyrábí cukrová vata?", "right": "Z cukru", "wrong": ["Z bílků", "Z bavlny", "Z mléka"] }
   },
   {
     "id": "foo-256",
@@ -6262,6 +6347,11 @@
       "text": "Od čega su bile neke od prvih vrećica za čaj?",
       "right": "Od svile",
       "wrong": ["Od kože", "Od kositra", "Od algi"]
+    },
+    "cs": {
+      "text": "Z čeho byly některé z prvních čajových sáčků?",
+      "right": "Z hedvábí",
+      "wrong": ["Z kůže", "Z cínu", "Z mořských řas"]
     }
   },
   {
@@ -6832,6 +6922,11 @@
       "text": "Od čega se rade ćevapi?",
       "right": "Od mljevenog mesa",
       "wrong": ["Od krumpira", "Od ribe", "Od tijesta"]
+    },
+    "cs": {
+      "text": "Z čeho se připravuje čevapčiči?",
+      "right": "Z mletého masa",
+      "wrong": ["Z brambor", "Z ryb", "Z těsta"]
     }
   },
   {
@@ -9161,6 +9256,11 @@
       "text": "Što je bulgur?",
       "right": "Lomljena pšenica",
       "wrong": ["Sušeni grašak", "Sitna tjestenina", "Zdrobljeni kukuruz"]
+    },
+    "cs": {
+      "text": "Co je bulgur?",
+      "right": "Lámaná pšenice",
+      "wrong": ["Sušený hrách", "Drobné těstoviny", "Drcená kukuřice"]
     }
   },
   {
@@ -9484,7 +9584,8 @@
       "text": "Na što nalikuju zreli, otvoreni plodovi guarane?",
       "right": "Na oči",
       "wrong": ["Na uši", "Na zvijezde", "Na miševe"]
-    }
+    },
+    "cs": { "text": "Co připomínají zralé otevřené plody guarany?", "right": "Oči", "wrong": ["Uši", "Hvězdy", "Myši"] }
   },
   {
     "id": "foo-514",
@@ -9769,7 +9870,12 @@
       "right": "Cod",
       "wrong": ["Sardine", "Tuna", "Eel"]
     },
-    "hr": { "text": "Koju ribu Portugalci zovu bacalhau?", "right": "Bakalar", "wrong": ["Srdelu", "Tunu", "Jegulju"] }
+    "hr": { "text": "Koju ribu Portugalci zovu bacalhau?", "right": "Bakalar", "wrong": ["Srdelu", "Tunu", "Jegulju"] },
+    "cs": {
+      "text": "Které rybě říkají Portugalci bacalhau?",
+      "right": "Tresce",
+      "wrong": ["Sardince", "Tuňákovi", "Úhoři"]
+    }
   },
   {
     "id": "foo-531",
@@ -10428,6 +10534,11 @@
       "text": "Što znači grčka riječ od koje je nastalo ime bosiljka?",
       "right": "Kraljevski",
       "wrong": ["Zeleni", "Mirisni", "Sveti"]
+    },
+    "cs": {
+      "text": "Co znamená řecké slovo, z něhož pochází název bazalky?",
+      "right": "Královský",
+      "wrong": ["Zelený", "Voňavý", "Svatý"]
     }
   },
   {
@@ -11070,6 +11181,11 @@
       "text": "Po čemu su kole dobile ime?",
       "right": "Po oraščiću",
       "wrong": ["Po plesu", "Po rijeci", "Po medvjedu"]
+    },
+    "cs": {
+      "text": "Podle čeho dostaly kolové nápoje své jméno?",
+      "right": "Podle ořechu",
+      "wrong": ["Podle tance", "Podle řeky", "Podle medvěda"]
     }
   },
   {
@@ -11657,6 +11773,11 @@
       "text": "Od čega su krvavice tamne?",
       "right": "Od krvi",
       "wrong": ["Od ugljena", "Od čokolade", "Od sipina crnila"]
+    },
+    "cs": {
+      "text": "Co dodává britskému jelitu „black pudding“ tmavou barvu?",
+      "right": "Krev",
+      "wrong": ["Uhlí", "Čokoláda", "Sépiový inkoust"]
     }
   },
   {
@@ -11806,7 +11927,8 @@
       "text": "Pita banoffee u imenu spaja bananu i što?",
       "right": "Karamelu (toffee)",
       "wrong": ["Čaj (tea)", "Kavu (coffee)", "Tartuf (truffle)"]
-    }
+    },
+    "cs": { "text": "Co se v koláči banoffee snoubí s banánem?", "right": "Karamel", "wrong": ["Čaj", "Káva", "Lanýž"] }
   },
   {
     "id": "foo-652",

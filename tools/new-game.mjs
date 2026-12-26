@@ -26,7 +26,7 @@ const title =
 cpSync(join(root, "games/_template"), folder, { recursive: true });
 edit("package.json", (s) => s.replace("@gamerr/template", `@gamerr/${id}`));
 edit("index.ts", (s) => s.replace('id: "template"', `id: "${id}"`));
-for (const lang of ["en", "hr"])
+for (const lang of ["en", "hr", "cs"])
   edit(`text/${lang}.ts`, (s) => s.replace(/title: ".*"/, () => `title: ${JSON.stringify(title)}`));
 edit("SPEC.md", (s) => s.replace("# Title", `# ${title}`));
 console.log(`Made games/${id}.

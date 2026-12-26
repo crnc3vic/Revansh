@@ -407,6 +407,15 @@ describe("guesses", () => {
     ["mačevi", "cat"],
   ])("refuse %s for %s, across languages too", (guess, word) => expect(isRight(guess, find(word))).toBe(false));
 
+  it("distinguishes Czech kočka from Croatian kocka before folding accents", () => {
+    expect(isRight("KOČKA", find("cat"))).toBe(true);
+    expect(isRight("KOČKA", find("dice"))).toBe(false);
+    expect(isRight("kocka", find("dice"))).toBe(true);
+    expect(isRight("kocka", find("cat"))).toBe(false);
+    expect(isRight("zmrzlina", find("ice cream"))).toBe(true);
+    expect(isRight("zirafa", find("giraffe"))).toBe(true);
+  });
+
   it("never take the name of one thing for another, unless one language uses the same word for both", () => {
     const wrong: string[] = [];
     for (const lang of LANGS)

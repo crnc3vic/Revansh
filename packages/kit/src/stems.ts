@@ -5,6 +5,7 @@ import { plainText } from "./matching.ts";
 export const bare = (text: string): string => plainText(text).replace(/[^\p{L}\p{N}]+/gu, "");
 
 /** The longest come first. */
+const CS_ENDINGS = "atech atum ami emi ovi ove ech ach ich eho emu ych ymi ou um em im am mi a e i o u y".split(" ");
 const HR_ENDINGS = "ovima evima ama ima ovi evi ova eva ove eve om em og oj ih im ju a e i o u".split(" ");
 
 /**
@@ -30,7 +31,13 @@ const MOST_FOUND = 10_000;
 function findStems(word: string, lang: Lang): string[] {
   const w = bare(word);
   const all = new Set([w]);
-  if (lang === "hr") {
+  if (lang === "cs") {
+    // Drop the mobile e in words like "domek" and "domku".
+    if (w.length >= 5 && w.endsWith("ek")) all.add(`${w.slice(0, -2)}k`);
+    for (const ending of CS_ENDINGS) {
+      if (w.endsWith(ending) && w.length - ending.length >= 3) all.add(w.slice(0, -ending.length));
+    }
+  } else if (lang === "hr") {
     // "Posao" and "poslovi", "orao" and "orlovi".
     if (/[^aeiou]?ao$/.test(w) && w.length > 3) all.add(`${w.slice(0, -2)}l`);
     // "Pas" and "psi", "lonac" and "lonci". Never after two consonants, or "vrat" would be "vrt".

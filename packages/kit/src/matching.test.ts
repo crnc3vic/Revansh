@@ -45,3 +45,8 @@ it("puts a mark between thousands", () => {
   expect(grouped("hr", 12500)).toBe("12.500");
   expect(grouped("en", 999)).toBe("999");
 });
+
+it("accepts Czech answers without accents while keeping distinct words apart", () => {
+  expect(sameText("Červený deštník", "cerveny destnik", "cs")).toBe(true);
+  expect(sameText("voda", "vody", "cs")).toBe(false);
+});

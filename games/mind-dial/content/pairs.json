@@ -3670,5 +3670,1805 @@
     "lang": "hr",
     "ends": ["Loš prilog uz ribu", "Dobar prilog uz ribu"],
     "at": ["šlag", "kiseli kupus", "riža", "krumpir", "blitva"]
+  },
+  {
+    "id": "cs-ticha-mista-hlucna-mista",
+    "lang": "cs",
+    "ends": ["Tichá místa", "Hlučná místa"],
+    "at": ["čítárna", "kaple", "školní chodba", "nádraží", "rockový koncert"]
+  },
+  {
+    "id": "cs-lehke-jako-pirko-tezke-jako-kamen",
+    "lang": "cs",
+    "ends": ["Lehké jako pírko", "Těžké jako kámen"],
+    "at": ["chmýří", "piškot", "hrnek", "cihla", "kovadlina"]
+  },
+  {
+    "id": "cs-ledove-horke",
+    "lang": "cs",
+    "ends": ["Ledové", "Horké"],
+    "at": ["rampouch", "limonáda", "chleba", "čaj", "láva"]
+  },
+  {
+    "id": "cs-roste-pomalu-roste-rychle",
+    "lang": "cs",
+    "ends": ["Roste pomalu", "Roste rychle"],
+    "at": ["krápník", "dub", "pšenice", "řeřicha", "bambus"]
+  },
+  {
+    "id": "cs-sladke-kysele",
+    "lang": "cs",
+    "ends": ["Sladké", "Kyselé"],
+    "at": ["med", "broskev", "jablko", "rybíz", "citron"]
+  },
+  {
+    "id": "cs-za-par-korun-za-cele-jmeni",
+    "lang": "cs",
+    "ends": ["Za pár korun", "Za celé jmění"],
+    "at": ["žvýkačka", "oběd", "kolo", "auto", "zámek"]
+  },
+  {
+    "id": "cs-krehke-odolne",
+    "lang": "cs",
+    "ends": ["Křehké", "Odolné"],
+    "at": ["mýdlová bublina", "váza", "talíř", "dřevěná židle", "ocelový nosník"]
+  },
+  {
+    "id": "cs-mala-zvirata-velka-zvirata",
+    "lang": "cs",
+    "ends": ["Malá zvířata", "Velká zvířata"],
+    "at": ["mravenec", "myš", "pes", "kráva", "slon"]
+  },
+  {
+    "id": "cs-domaci-mazlicek-divoka-selma",
+    "lang": "cs",
+    "ends": ["Domácí mazlíček", "Divoká šelma"],
+    "at": ["morče", "kočka", "liška", "rys", "tygr"]
+  },
+  {
+    "id": "cs-zije-ve-vode-zije-na-sousi",
+    "lang": "cs",
+    "ends": ["Žije ve vodě", "Žije na souši"],
+    "at": ["žralok", "tuleň", "žába", "kachna", "koza"]
+  },
+  {
+    "id": "cs-pomala-doprava-rychla-doprava",
+    "lang": "cs",
+    "ends": ["Pomalá doprava", "Rychlá doprava"],
+    "at": ["chůze", "koloběžka", "autobus", "rychlík", "letadlo"]
+  },
+  {
+    "id": "cs-vidim-kazdy-den-vidim-jednou-za-zivot",
+    "lang": "cs",
+    "ends": ["Vidím každý den", "Vidím jednou za život"],
+    "at": ["zrcadlo", "tramvaj", "duha", "kometa", "úplné zatmění Slunce"]
+  },
+  {
+    "id": "cs-bez-sance-uplna-jistota",
+    "lang": "cs",
+    "ends": ["Bez šance", "Úplná jistota"],
+    "at": ["výhra v loterii", "trefa do černého", "panna při hodu mincí", "sníh v lednu", "východ slunce"]
+  },
+  {
+    "id": "cs-kulate-hranate",
+    "lang": "cs",
+    "ends": ["Kulaté", "Hranaté"],
+    "at": ["míč", "vejce", "polštář", "stůl", "kostka"]
+  },
+  {
+    "id": "cs-mekke-tvrde",
+    "lang": "cs",
+    "ends": ["Měkké", "Tvrdé"],
+    "at": ["vatový tampon", "houba na nádobí", "guma", "dřevo", "diamant"]
+  },
+  {
+    "id": "cs-hladke-drsne",
+    "lang": "cs",
+    "ends": ["Hladké", "Drsné"],
+    "at": ["sklo", "hedvábí", "papír", "kůra stromu", "smirkový papír"]
+  },
+  {
+    "id": "cs-suche-mokre",
+    "lang": "cs",
+    "ends": ["Suché", "Mokré"],
+    "at": ["poušť", "sušenka", "tráva", "vyždímaný ručník", "bazén"]
+  },
+  {
+    "id": "cs-nutnost-zbytecny-luxus",
+    "lang": "cs",
+    "ends": ["Nutnost", "Zbytečný luxus"],
+    "at": ["pitná voda", "boty", "telefon", "vířivka", "zlatý kohoutek"]
+  },
+  {
+    "id": "cs-nuda-dobrodruzstvi",
+    "lang": "cs",
+    "ends": ["Nuda", "Dobrodružství"],
+    "at": ["čekání na poště", "úklid", "výlet vlakem", "plavba na voru", "let do vesmíru"]
+  },
+  {
+    "id": "cs-darek-pro-radost-darek-za-trest",
+    "lang": "cs",
+    "ends": ["Dárek pro radost", "Dárek za trest"],
+    "at": ["štěně", "vstupenka do kina", "ponožky", "učebnice", "koště"]
+  },
+  {
+    "id": "cs-pred-skolou-po-skole",
+    "lang": "cs",
+    "ends": ["Před školou", "Po škole"],
+    "at": ["vstávání", "snídaně", "svačina", "trénink", "večerníček"]
+  },
+  {
+    "id": "cs-na-leto-na-zimu",
+    "lang": "cs",
+    "ends": ["Na léto", "Na zimu"],
+    "at": ["plavky", "sandály", "mikina", "čepice", "sáně"]
+  },
+  {
+    "id": "cs-ranni-ptace-nocni-sova",
+    "lang": "cs",
+    "ends": ["Ranní ptáče", "Noční sova"],
+    "at": ["pekař", "pošťák", "učitel", "číšník", "strážný v muzeu"]
+  },
+  {
+    "id": "cs-jidlo-na-cestu-jidlo-k-prostrenemu-stolu",
+    "lang": "cs",
+    "ends": ["Jídlo na cestu", "Jídlo k prostřenému stolu"],
+    "at": ["tyčinka", "řízek v chlebu", "pizza", "svíčková", "slavnostní pečeně"]
+  },
+  {
+    "id": "cs-do-ruky-na-pribor",
+    "lang": "cs",
+    "ends": ["Do ruky", "Na příbor"],
+    "at": ["rohlík", "hamburger", "hranolky", "knedlíky", "polévka"]
+  },
+  {
+    "id": "cs-bez-chuti-vyrazna-chut",
+    "lang": "cs",
+    "ends": ["Bez chuti", "Výrazná chuť"],
+    "at": ["voda", "vařená rýže", "jablko", "česnek", "křen"]
+  },
+  {
+    "id": "cs-ani-trochu-nepali-hori-mi-pusa",
+    "lang": "cs",
+    "ends": ["Ani trochu nepálí", "Hoří mi pusa"],
+    "at": ["jogurt", "sladká paprika", "hořčice", "pepř", "chilli paprička"]
+  },
+  {
+    "id": "cs-snidane-vecere",
+    "lang": "cs",
+    "ends": ["Snídaně", "Večeře"],
+    "at": ["cereálie", "jogurt", "míchaná vejce", "těstoviny", "pečená kachna"]
+  },
+  {
+    "id": "cs-rychlovka-v-kuchyni-vareni-na-cely-den",
+    "lang": "cs",
+    "ends": ["Rychlovka v kuchyni", "Vaření na celý den"],
+    "at": ["krajíc chleba", "párek", "palačinky", "guláš", "svatební dort"]
+  },
+  {
+    "id": "cs-slusi-tomu-kecup-kecup-to-zkazi",
+    "lang": "cs",
+    "ends": ["Sluší tomu kečup", "Kečup to zkazí"],
+    "at": ["hranolky", "párek", "špagety", "rýže", "zmrzlina"]
+  },
+  {
+    "id": "cs-slusi-tomu-slehacka-slehacka-to-zkazi",
+    "lang": "cs",
+    "ends": ["Sluší tomu šlehačka", "Šlehačka to zkazí"],
+    "at": ["jahody", "kakao", "jogurt", "topinka", "utopenec"]
+  },
+  {
+    "id": "cs-babiccina-klasika-novinka-z-ciziny",
+    "lang": "cs",
+    "ends": ["Babiččina klasika", "Novinka z ciziny"],
+    "at": ["buchty", "koprovka", "řízek", "sushi", "bublinkový čaj"]
+  },
+  {
+    "id": "cs-nejlepsi-cerstve-lepsi-ulezele",
+    "lang": "cs",
+    "ends": ["Nejlepší čerstvé", "Lepší uleželé"],
+    "at": ["pečivo", "salát", "polévka", "guláš", "niva"]
+  },
+  {
+    "id": "cs-vejde-se-do-kapsy-nevejde-se-do-garaze",
+    "lang": "cs",
+    "ends": ["Vejde se do kapsy", "Nevejde se do garáže"],
+    "at": ["mince", "telefon", "batoh", "dodávka", "lokomotiva"]
+  },
+  {
+    "id": "cs-na-hrani-na-praci",
+    "lang": "cs",
+    "ends": ["Na hraní", "Na práci"],
+    "at": ["panenka", "míč", "počítač", "tužka", "sbíječka"]
+  },
+  {
+    "id": "cs-nemusim-se-hybat-poradna-drina",
+    "lang": "cs",
+    "ends": ["Nemusím se hýbat", "Pořádná dřina"],
+    "at": ["šlofík", "čtení", "procházka", "běh", "výstup na Everest"]
+  },
+  {
+    "id": "cs-jen-pro-jednoho-pro-celou-partu",
+    "lang": "cs",
+    "ends": ["Jen pro jednoho", "Pro celou partu"],
+    "at": ["kartáček na zuby", "jízdní kolo", "lavička", "pikniková deka", "autobus"]
+  },
+  {
+    "id": "cs-bezpecna-zabava-o-krk",
+    "lang": "cs",
+    "ends": ["Bezpečná zábava", "O krk"],
+    "at": ["puzzle", "šipky", "kolečkové brusle", "horolezectví", "chůze po laně nad propastí"]
+  },
+  {
+    "id": "cs-sam-doma-plny-stadion",
+    "lang": "cs",
+    "ends": ["Sám doma", "Plný stadion"],
+    "at": ["opuštěná chata", "vlastní pokoj", "rodinný oběd", "nákupní centrum", "fotbalové finále"]
+  },
+  {
+    "id": "cs-krasne-voni-hrozne-pachne",
+    "lang": "cs",
+    "ends": ["Krásně voní", "Hrozně páchne"],
+    "at": ["růže", "mýdlo", "papír", "cibule", "zkažené vejce"]
+  },
+  {
+    "id": "cs-prijemny-zvuk-na-zacpani-usi",
+    "lang": "cs",
+    "ends": ["Příjemný zvuk", "Na zacpání uší"],
+    "at": ["kočičí předení", "déšť", "tikot hodin", "budík", "skřípání křídy"]
+  },
+  {
+    "id": "cs-usnu-hned-ani-oka-nezamhourim",
+    "lang": "cs",
+    "ends": ["Usnu hned", "Ani oka nezamhouřím"],
+    "at": ["ukolébavka", "pohádka", "rádio", "komár", "požární poplach"]
+  },
+  {
+    "id": "cs-vydrzi-chvilku-vydrzi-vecnost",
+    "lang": "cs",
+    "ends": ["Vydrží chvilku", "Vydrží věčnost"],
+    "at": ["blesk", "písnička", "film", "prázdniny", "pyramida"]
+  },
+  {
+    "id": "cs-bez-elektriny-porad-v-zasuvce",
+    "lang": "cs",
+    "ends": ["Bez elektřiny", "Pořád v zásuvce"],
+    "at": ["svíčka", "kalkulačka", "mobil", "televize", "lednice"]
+  },
+  {
+    "id": "cs-jde-to-bez-uceni-roky-treninku",
+    "lang": "cs",
+    "ends": ["Jde to bez učení", "Roky tréninku"],
+    "at": ["zívání", "pískání", "jízda na kole", "žonglování", "hra na housle"]
+  },
+  {
+    "id": "cs-snadny-uklid-pohroma-pro-koberec",
+    "lang": "cs",
+    "ends": ["Snadný úklid", "Pohroma pro koberec"],
+    "at": ["papírová koule", "drobky", "voda", "kakao", "rozlitý inkoust"]
+  },
+  {
+    "id": "cs-snadno-se-schova-kazdy-si-vsimne",
+    "lang": "cs",
+    "ends": ["Snadno se schová", "Každý si všimne"],
+    "at": ["špendlík", "prsten", "deštník", "jízdní kolo", "růžový autobus"]
+  },
+  {
+    "id": "cs-u-zeme-v-oblacich",
+    "lang": "cs",
+    "ends": ["U země", "V oblacích"],
+    "at": ["žížala", "hříbek", "žirafa", "rozhledna", "letadlo"]
+  },
+  {
+    "id": "cs-potrebuju-tmu-potrebuju-svetlo",
+    "lang": "cs",
+    "ends": ["Potřebuju tmu", "Potřebuju světlo"],
+    "at": ["pozorování hvězd", "spaní", "tanec", "čtení", "malování portrétu"]
+  },
+  {
+    "id": "cs-na-samotu-do-spolecnosti",
+    "lang": "cs",
+    "ends": ["Na samotu", "Do společnosti"],
+    "at": ["deník", "kniha", "film", "desková hra", "ples"]
+  },
+  {
+    "id": "cs-dopadne-to-dobre-prusvih-na-obzoru",
+    "lang": "cs",
+    "ends": ["Dopadne to dobře", "Průšvih na obzoru"],
+    "at": ["vysvědčení se samými jedničkami", "výlet za slunce", "zkoušení", "výlet bez mapy", "kočka u akvária"]
+  },
+  {
+    "id": "cs-nic-me-to-nestoji-setrim-na-to-roky",
+    "lang": "cs",
+    "ends": ["Nic mě to nestojí", "Šetřím na to roky"],
+    "at": ["procházka lesem", "kopeček zmrzliny", "nové boty", "dovolená u moře", "vlastní dům"]
+  },
+  {
+    "id": "cs-hodi-se-na-svatbu-patri-na-maskarni",
+    "lang": "cs",
+    "ends": ["Hodí se na svatbu", "Patří na maškarní"],
+    "at": ["oblek", "motýlek", "cylindr", "plášť superhrdiny", "maska gorily"]
+  },
+  {
+    "id": "cs-vezmu-si-na-vylet-necham-doma",
+    "lang": "cs",
+    "ends": ["Vezmu si na výlet", "Nechám doma"],
+    "at": ["láhev vody", "mapa", "knížka", "polštář", "pračka"]
+  },
+  {
+    "id": "cs-leto-v-cesku-zima-v-cesku",
+    "lang": "cs",
+    "ends": ["Léto v Česku", "Zima v Česku"],
+    "at": ["koupaliště", "táborák", "houby", "vánoční trhy", "zasněžená sjezdovka"]
+  },
+  {
+    "id": "cs-klidna-dovolena-vylet-pro-odvazne",
+    "lang": "cs",
+    "ends": ["Klidná dovolená", "Výlet pro odvážné"],
+    "at": ["houpací síť", "lázně", "procházka lesem", "sjezd řeky", "potápění se žraloky"]
+  },
+  {
+    "id": "cs-bez-naradi-potrebuju-dilnu",
+    "lang": "cs",
+    "ends": ["Bez nářadí", "Potřebuju dílnu"],
+    "at": ["skládání papíru", "balení dárku", "šití knoflíku", "oprava kola", "výroba skříně"]
+  },
+  {
+    "id": "cs-pohadka-skutecnost",
+    "lang": "cs",
+    "ends": ["Pohádka", "Skutečnost"],
+    "at": ["létající koberec", "poklad na ostrově", "rytíř", "královna", "pošťák"]
+  },
+  {
+    "id": "cs-pobavi-deti-pobavi-dospele",
+    "lang": "cs",
+    "ends": ["Pobaví děti", "Pobaví dospělé"],
+    "at": ["bublifuk", "pískoviště", "kolotoč", "kvíz", "vtipy o práci"]
+  },
+  {
+    "id": "cs-priroda-mesto",
+    "lang": "cs",
+    "ends": ["Příroda", "Město"],
+    "at": ["prales", "louka", "zahrada", "náměstí", "křižovatka"]
+  },
+  {
+    "id": "cs-blede-barevne",
+    "lang": "cs",
+    "ends": ["Bledé", "Barevné"],
+    "at": ["mlha", "vápno", "trávník", "záhon", "duha"]
+  },
+  {
+    "id": "cs-svetle-tmave",
+    "lang": "cs",
+    "ends": ["Světlé", "Tmavé"],
+    "at": ["sníh", "písek", "hlína", "kůra", "uhlí"]
+  },
+  {
+    "id": "cs-leskle-matne",
+    "lang": "cs",
+    "ends": ["Lesklé", "Matné"],
+    "at": ["zrcadlo", "mince", "kůže", "dřevo", "křída"]
+  },
+  {
+    "id": "cs-pruhledne-nepruhledne",
+    "lang": "cs",
+    "ends": ["Průhledné", "Neprůhledné"],
+    "at": ["okno", "voda", "záclona", "papír", "zeď"]
+  },
+  {
+    "id": "cs-uzke-siroke",
+    "lang": "cs",
+    "ends": ["Úzké", "Široké"],
+    "at": ["nit", "stuha", "chodník", "silnice", "dálnice"]
+  },
+  {
+    "id": "cs-tenke-tluste",
+    "lang": "cs",
+    "ends": ["Tenké", "Tlusté"],
+    "at": ["vlas", "papír", "sešit", "slovník", "kmen"]
+  },
+  {
+    "id": "cs-kratke-dlouhe",
+    "lang": "cs",
+    "ends": ["Krátké", "Dlouhé"],
+    "at": ["mrknutí", "reklama", "pohádka", "opera", "seriál"]
+  },
+  {
+    "id": "cs-rovne-klikate",
+    "lang": "cs",
+    "ends": ["Rovné", "Klikaté"],
+    "at": ["pravítko", "dálnice", "potok", "horská cesta", "bludiště"]
+  },
+  {
+    "id": "cs-ploche-spicate",
+    "lang": "cs",
+    "ends": ["Ploché", "Špičaté"],
+    "at": ["talíř", "bochník", "stan", "pyramida", "jehla"]
+  },
+  {
+    "id": "cs-nizke-vysoke",
+    "lang": "cs",
+    "ends": ["Nízké", "Vysoké"],
+    "at": ["tráva", "keř", "domek", "věž", "mrakodrap"]
+  },
+  {
+    "id": "cs-bezna-barva-auta-vystredni-barva-auta",
+    "lang": "cs",
+    "ends": ["Běžná barva auta", "Výstřední barva auta"],
+    "at": ["bílá", "modrá", "červená", "fialová", "zlatá"]
+  },
+  {
+    "id": "cs-prasne-ciste",
+    "lang": "cs",
+    "ends": ["Prašné", "Čisté"],
+    "at": ["půda", "stavba", "chodník", "kuchyň", "operační sál"]
+  },
+  {
+    "id": "cs-prijemne-pohlazeni-picha-to",
+    "lang": "cs",
+    "ends": ["Příjemné pohlazení", "Píchá to"],
+    "at": ["samet", "peří", "vousy", "ježek", "kaktus"]
+  },
+  {
+    "id": "cs-ohebne-pevne",
+    "lang": "cs",
+    "ends": ["Ohebné", "Pevné"],
+    "at": ["provázek", "guma", "větev", "prkno", "kolejnice"]
+  },
+  {
+    "id": "cs-lepi-se-klouze-to",
+    "lang": "cs",
+    "ends": ["Lepí se", "Klouže to"],
+    "at": ["lepidlo", "med", "papír", "mýdlo", "led"]
+  },
+  {
+    "id": "cs-ostre-tupe",
+    "lang": "cs",
+    "ends": ["Ostré", "Tupé"],
+    "at": ["břitva", "nůž", "nůžky", "lžíce", "kladivo"]
+  },
+  {
+    "id": "cs-dute-plne",
+    "lang": "cs",
+    "ends": ["Duté", "Plné"],
+    "at": ["píšťala", "váza", "meloun", "jablko", "cihla"]
+  },
+  {
+    "id": "cs-krive-presne",
+    "lang": "cs",
+    "ends": ["Křivé", "Přesné"],
+    "at": ["klikyháky", "náčrtek", "mapa", "výkres", "laser"]
+  },
+  {
+    "id": "cs-slabe-svetlo-oslniva-zare",
+    "lang": "cs",
+    "ends": ["Slabé světlo", "Oslnivá záře"],
+    "at": ["světluška", "svíčka", "lampa", "reflektor", "slunce"]
+  },
+  {
+    "id": "cs-jednoduchy-tvar-slozity-tvar",
+    "lang": "cs",
+    "ends": ["Jednoduchý tvar", "Složitý tvar"],
+    "at": ["kruh", "trojúhelník", "hvězda", "vločka", "korál"]
+  },
+  {
+    "id": "cs-plave-jde-ke-dnu",
+    "lang": "cs",
+    "ends": ["Plave", "Jde ke dnu"],
+    "at": ["korek", "dřevo", "led", "jablko s mincí", "kotva"]
+  },
+  {
+    "id": "cs-malo-pruzne-hodne-pruzne",
+    "lang": "cs",
+    "ends": ["Málo pružné", "Hodně pružné"],
+    "at": ["sklo", "dřevo", "drátek", "pružina", "gumička"]
+  },
+  {
+    "id": "cs-pomale-tani-rychle-tani",
+    "lang": "cs",
+    "ends": ["Pomalé tání", "Rychlé tání"],
+    "at": ["ledovec", "sněhulák", "rampouch", "kostka ledu", "vločka na dlani"]
+  },
+  {
+    "id": "cs-bez-zapachu-citim-pres-ulici",
+    "lang": "cs",
+    "ends": ["Bez zápachu", "Cítím přes ulici"],
+    "at": ["sklenice", "papír", "jablko", "gril", "skunk"]
+  },
+  {
+    "id": "cs-snadno-se-rozbije-temer-neznicitelne",
+    "lang": "cs",
+    "ends": ["Snadno se rozbije", "Téměř nezničitelné"],
+    "at": ["skořápka", "sklenička", "mobil", "hrnec", "balvan"]
+  },
+  {
+    "id": "cs-lehce-se-ztrati-tezko-se-prehledne",
+    "lang": "cs",
+    "ends": ["Lehce se ztratí", "Těžko se přehlédne"],
+    "at": ["náušnice", "klíč", "batoh", "kufr", "traktor"]
+  },
+  {
+    "id": "cs-hranate-jidlo-kulata-dobrota",
+    "lang": "cs",
+    "ends": ["Hranaté jídlo", "Kulatá dobrota"],
+    "at": ["oplatka", "toast", "rohlík", "palačinka", "kulička pepře"]
+  },
+  {
+    "id": "cs-staci-kapka-plny-kbelik",
+    "lang": "cs",
+    "ends": ["Stačí kapka", "Plný kbelík"],
+    "at": ["parfém", "sirup", "mléko", "polévka", "voda na mytí"]
+  },
+  {
+    "id": "cs-vsechno-nasaje-vsechno-odpudi",
+    "lang": "cs",
+    "ends": ["Všechno nasaje", "Všechno odpudí"],
+    "at": ["houba", "ručník", "papír", "kožená bunda", "pláštěnka"]
+  },
+  {
+    "id": "cs-leti-nizko-leti-vysoko",
+    "lang": "cs",
+    "ends": ["Letí nízko", "Letí vysoko"],
+    "at": ["slepice", "vrabec", "orel", "letadlo", "raketa"]
+  },
+  {
+    "id": "cs-vetsinou-bile-vetsinou-zelene",
+    "lang": "cs",
+    "ends": ["Většinou bílé", "Většinou zelené"],
+    "at": ["mléko", "zelí", "pórek", "okurka", "špenát"]
+  },
+  {
+    "id": "cs-vzacny-nalez-na-kazdem-rohu",
+    "lang": "cs",
+    "ends": ["Vzácný nález", "Na každém rohu"],
+    "at": ["diamant", "čtyřlístek", "kaštan", "kámen", "prach"]
+  },
+  {
+    "id": "cs-voni-po-lete-voni-po-zime",
+    "lang": "cs",
+    "ends": ["Voní po létě", "Voní po zimě"],
+    "at": ["opalovací krém", "posečená tráva", "houby", "skořice", "cukroví"]
+  },
+  {
+    "id": "cs-patri-do-lesa-patri-do-pouste",
+    "lang": "cs",
+    "ends": ["Patří do lesa", "Patří do pouště"],
+    "at": ["kapradí", "veverka", "had", "velbloud", "duna"]
+  },
+  {
+    "id": "cs-mala-kvetina-vysoka-rostlina",
+    "lang": "cs",
+    "ends": ["Malá květina", "Vysoká rostlina"],
+    "at": ["pomněnka", "tulipán", "kopřiva", "slunečnice", "bambus"]
+  },
+  {
+    "id": "cs-snadny-domaci-chov-nemozny-spolubydlici",
+    "lang": "cs",
+    "ends": ["Snadný domácí chov", "Nemožný spolubydlící"],
+    "at": ["rybička", "morče", "koza", "tygr", "velryba"]
+  },
+  {
+    "id": "cs-zvire-k-pomazleni-radsi-za-plotem",
+    "lang": "cs",
+    "ends": ["Zvíře k pomazlení", "Radši za plotem"],
+    "at": ["králík", "pes", "ovce", "býk", "nosorožec"]
+  },
+  {
+    "id": "cs-liny-tvor-nezastavi-se",
+    "lang": "cs",
+    "ends": ["Líný tvor", "Nezastaví se"],
+    "at": ["lenochod", "kočka", "pes", "veverka", "kolibřík"]
+  },
+  {
+    "id": "cs-drobne-sousto-obri-hostina",
+    "lang": "cs",
+    "ends": ["Drobné sousto", "Obří hostina"],
+    "at": ["drobeček", "piškot", "sendvič", "nedělní oběd", "svatební tabule"]
+  },
+  {
+    "id": "cs-chlupate-hole",
+    "lang": "cs",
+    "ends": ["Chlupaté", "Holé"],
+    "at": ["ovce", "medvěd", "kůň", "slon", "žába"]
+  },
+  {
+    "id": "cs-tenky-hlasek-hluboky-hlas",
+    "lang": "cs",
+    "ends": ["Tenký hlásek", "Hluboký hlas"],
+    "at": ["myš", "kanárek", "dítě", "pes", "medvěd"]
+  },
+  {
+    "id": "cs-ranni-zvuky-vecerni-zvuky",
+    "lang": "cs",
+    "ends": ["Ranní zvuky", "Večerní zvuky"],
+    "at": ["kokrhání", "budík", "auta", "cvrčci", "houkání sovy"]
+  },
+  {
+    "id": "cs-drzi-se-u-domu-toula-se-daleko",
+    "lang": "cs",
+    "ends": ["Drží se u domu", "Toulá se daleko"],
+    "at": ["slepice", "pes", "kočka", "liška", "stěhovavý pták"]
+  },
+  {
+    "id": "cs-o-samote-ve-velke-skupine",
+    "lang": "cs",
+    "ends": ["O samotě", "Ve velké skupině"],
+    "at": ["tygr", "medvěd", "lev", "zebra", "mravenec"]
+  },
+  {
+    "id": "cs-nenapadne-zvire-napadne-zvire",
+    "lang": "cs",
+    "ends": ["Nenápadné zvíře", "Nápadné zvíře"],
+    "at": ["pakobylka", "zajíc", "sýkorka", "papoušek", "páv"]
+  },
+  {
+    "id": "cs-tichy-lovec-dela-ramus",
+    "lang": "cs",
+    "ends": ["Tichý lovec", "Dělá rámus"],
+    "at": ["sova", "kočka", "pes", "kachna", "opice"]
+  },
+  {
+    "id": "cs-drobne-ovoce-obrovske-ovoce",
+    "lang": "cs",
+    "ends": ["Drobné ovoce", "Obrovské ovoce"],
+    "at": ["rybíz", "švestka", "jablko", "ananas", "meloun"]
+  },
+  {
+    "id": "cs-studene-pocasi-teple-pocasi",
+    "lang": "cs",
+    "ends": ["Studené počasí", "Teplé počasí"],
+    "at": ["vánice", "jinovatka", "mrholení", "slunečno", "vedra"]
+  },
+  {
+    "id": "cs-ideal-na-piknik-utikam-pod-strechu",
+    "lang": "cs",
+    "ends": ["Ideál na piknik", "Utíkám pod střechu"],
+    "at": ["sluníčko", "mráčky", "vítr", "déšť", "krupobití"]
+  },
+  {
+    "id": "cs-pekny-vyhled-neni-videt-nic",
+    "lang": "cs",
+    "ends": ["Pěkný výhled", "Není vidět nic"],
+    "at": ["rozhledna", "kopec", "les", "mlha", "noc v jeskyni"]
+  },
+  {
+    "id": "cs-roztomile-mlade-straslivy-netvor",
+    "lang": "cs",
+    "ends": ["Roztomilé mládě", "Strašlivý netvor"],
+    "at": ["kotě", "štěně", "divočák", "krokodýl", "drak"]
+  },
+  {
+    "id": "cs-dlouhy-zivot-kratky-zivot",
+    "lang": "cs",
+    "ends": ["Dlouhý život", "Krátký život"],
+    "at": ["dub", "želva", "kočka", "motýl", "jepice"]
+  },
+  {
+    "id": "cs-roste-u-nas-potrebuje-tropy",
+    "lang": "cs",
+    "ends": ["Roste u nás", "Potřebuje tropy"],
+    "at": ["smrk", "jabloň", "meruňka", "citronovník", "banánovník"]
+  },
+  {
+    "id": "cs-zname-ze-zahrady-zname-ze-zoo",
+    "lang": "cs",
+    "ends": ["Známé ze zahrady", "Známé ze zoo"],
+    "at": ["žížala", "kos", "sova", "lama", "žirafa"]
+  },
+  {
+    "id": "cs-chci-potkat-na-vylete-beru-nohy-na-ramena",
+    "lang": "cs",
+    "ends": ["Chci potkat na výletě", "Beru nohy na ramena"],
+    "at": ["srnka", "ještěrka", "čmelák", "divočák", "medvěd"]
+  },
+  {
+    "id": "cs-hodne-nohou-zadne-nohy",
+    "lang": "cs",
+    "ends": ["Hodně nohou", "Žádné nohy"],
+    "at": ["stonožka", "pavouk", "pes", "čáp", "had"]
+  },
+  {
+    "id": "cs-obycejny-kamen-vzacny-drahokam",
+    "lang": "cs",
+    "ends": ["Obyčejný kámen", "Vzácný drahokam"],
+    "at": ["štěrk", "žula", "křišťál", "ametyst", "rubín"]
+  },
+  {
+    "id": "cs-jemny-vanek-niciva-vichrice",
+    "lang": "cs",
+    "ends": ["Jemný vánek", "Ničivá vichřice"],
+    "at": ["pohyb záclony", "šustění listí", "vlající vlajka", "zlomená větev", "stržená střecha"]
+  },
+  {
+    "id": "cs-poust-prales",
+    "lang": "cs",
+    "ends": ["Poušť", "Prales"],
+    "at": ["písek", "kaktus", "tráva", "palma", "liána"]
+  },
+  {
+    "id": "cs-pod-nohama-nad-hlavou",
+    "lang": "cs",
+    "ends": ["Pod nohama", "Nad hlavou"],
+    "at": ["hlína", "boty", "pásek", "čepice", "mraky"]
+  },
+  {
+    "id": "cs-slane-sladke",
+    "lang": "cs",
+    "ends": ["Slané", "Sladké"],
+    "at": ["brambůrky", "sýr", "chléb", "ovoce", "cukrová vata"]
+  },
+  {
+    "id": "cs-mlsani-poradne-jidlo",
+    "lang": "cs",
+    "ends": ["Mlsání", "Pořádné jídlo"],
+    "at": ["bonbon", "sušenka", "toast", "rizoto", "kachna se zelím"]
+  },
+  {
+    "id": "cs-krupave-kremove",
+    "lang": "cs",
+    "ends": ["Křupavé", "Krémové"],
+    "at": ["suchar", "topinka", "banán", "pudink", "šlehačka"]
+  },
+  {
+    "id": "cs-stavnate-vysusene",
+    "lang": "cs",
+    "ends": ["Šťavnaté", "Vysušené"],
+    "at": ["meloun", "broskev", "jablko", "rozinka", "suchar"]
+  },
+  {
+    "id": "cs-priloha-hlavni-chod",
+    "lang": "cs",
+    "ends": ["Příloha", "Hlavní chod"],
+    "at": ["okurka", "rýže", "bramborák", "řízek", "pečené kuře"]
+  },
+  {
+    "id": "cs-z-lednice-z-trouby",
+    "lang": "cs",
+    "ends": ["Z lednice", "Z trouby"],
+    "at": ["jogurt", "pomazánka", "sendvič", "koláč", "pečeně"]
+  },
+  {
+    "id": "cs-pece-se-kratce-pece-se-dlouho",
+    "lang": "cs",
+    "ends": ["Peče se krátce", "Peče se dlouho"],
+    "at": ["pizza", "sušenky", "buchty", "kuře", "husa"]
+  },
+  {
+    "id": "cs-bez-cukru-samy-cukr",
+    "lang": "cs",
+    "ends": ["Bez cukru", "Samý cukr"],
+    "at": ["okurka", "mrkev", "banán", "dort", "lízátko"]
+  },
+  {
+    "id": "cs-uzobavani-jidlo-pro-obra",
+    "lang": "cs",
+    "ends": ["Uzobávání", "Jídlo pro obra"],
+    "at": ["oříšky", "ovoce", "svačina", "guláš", "celé sele"]
+  },
+  {
+    "id": "cs-da-se-jist-syrove-musi-se-uvarit",
+    "lang": "cs",
+    "ends": ["Dá se jíst syrové", "Musí se uvařit"],
+    "at": ["jablko", "mrkev", "houby", "brambora", "fazole"]
+  },
+  {
+    "id": "cs-jemna-vune-silne-aroma",
+    "lang": "cs",
+    "ends": ["Jemná vůně", "Silné aroma"],
+    "at": ["voda", "rýže", "rohlík", "káva", "česnek"]
+  },
+  {
+    "id": "cs-na-chleba-do-dezertu",
+    "lang": "cs",
+    "ends": ["Na chleba", "Do dezertu"],
+    "at": ["salám", "sýr", "máslo", "marmeláda", "šlehačka"]
+  },
+  {
+    "id": "cs-vhodne-k-filmu-v-kine-neprakticke",
+    "lang": "cs",
+    "ends": ["Vhodné k filmu", "V kině nepraktické"],
+    "at": ["popcorn", "bonbony", "sendvič", "hamburger", "vývar"]
+  },
+  {
+    "id": "cs-na-taborak-do-cukrarny",
+    "lang": "cs",
+    "ends": ["Na táborák", "Do cukrárny"],
+    "at": ["špekáček", "chleba", "jablko", "buchta", "větrník"]
+  },
+  {
+    "id": "cs-zvladnu-uvarit-potrebuju-sefkuchare",
+    "lang": "cs",
+    "ends": ["Zvládnu uvařit", "Potřebuju šéfkuchaře"],
+    "at": ["čaj", "vajíčko", "guláš", "svíčková", "patrový dort"]
+  },
+  {
+    "id": "cs-zdrava-svacina-tajny-mls",
+    "lang": "cs",
+    "ends": ["Zdravá svačina", "Tajný mls"],
+    "at": ["mrkev", "jablko", "jogurt", "oplatka", "čokoláda"]
+  },
+  {
+    "id": "cs-snadno-se-kouse-zkouska-pro-zuby",
+    "lang": "cs",
+    "ends": ["Snadno se kouše", "Zkouška pro zuby"],
+    "at": ["kaše", "banán", "jablko", "sušenka", "tvrdý karamel"]
+  },
+  {
+    "id": "cs-patri-na-pizzu-zlocin-proti-italii",
+    "lang": "cs",
+    "ends": ["Patří na pizzu", "Zločin proti Itálii"],
+    "at": ["mozzarella", "žampiony", "kukuřice", "ananas", "čokoláda"]
+  },
+  {
+    "id": "cs-bez-slupek-spousta-loupani",
+    "lang": "cs",
+    "ends": ["Bez slupek", "Spousta loupání"],
+    "at": ["jahoda", "jablko", "mandarinka", "ananas", "granátové jablko"]
+  },
+  {
+    "id": "cs-mala-porce-nesnedlo-by-to-ani-muzstvo",
+    "lang": "cs",
+    "ends": ["Malá porce", "Nesnědlo by to ani mužstvo"],
+    "at": ["jednohubka", "svačina", "oběd", "hrnec polévky", "kotel guláše"]
+  },
+  {
+    "id": "cs-hodi-se-k-caji-hodi-se-k-bramboram",
+    "lang": "cs",
+    "ends": ["Hodí se k čaji", "Hodí se k bramborám"],
+    "at": ["sušenka", "vánočka", "máslo", "sýr", "řízek"]
+  },
+  {
+    "id": "cs-klasicka-polevka-prekvapeni-v-misce",
+    "lang": "cs",
+    "ends": ["Klasická polévka", "Překvapení v misce"],
+    "at": ["vývar", "česnečka", "dýňový krém", "studená okurková", "čokoládová s chilli"]
+  },
+  {
+    "id": "cs-na-kazdy-den-jen-pri-oslave",
+    "lang": "cs",
+    "ends": ["Na každý den", "Jen při oslavě"],
+    "at": ["pečivo", "jogurt", "řízek", "chlebíčky", "svatební dort"]
+  },
+  {
+    "id": "cs-zahradni-uroda-ulovek-z-more",
+    "lang": "cs",
+    "ends": ["Zahradní úroda", "Úlovek z moře"],
+    "at": ["mrkev", "bylinky", "sůl", "řasa", "tuňák"]
+  },
+  {
+    "id": "cs-mam-po-tom-zizen-skvele-me-osvezi",
+    "lang": "cs",
+    "ends": ["Mám po tom žízeň", "Skvěle mě osvěží"],
+    "at": ["slané tyčinky", "chipsy", "jablko", "meloun", "citronáda"]
+  },
+  {
+    "id": "cs-piti-pro-deti-dospelacka-chut",
+    "lang": "cs",
+    "ends": ["Pití pro děti", "Dospělácká chuť"],
+    "at": ["kakao", "džus", "čaj", "tonik", "espresso"]
+  },
+  {
+    "id": "cs-lzickou-brckem",
+    "lang": "cs",
+    "ends": ["Lžičkou", "Brčkem"],
+    "at": ["zmrzlina", "pudink", "smoothie", "džus", "limonáda"]
+  },
+  {
+    "id": "cs-sezonni-pochoutka-celorocne-v-obchode",
+    "lang": "cs",
+    "ends": ["Sezonní pochoutka", "Celoročně v obchodě"],
+    "at": ["čerstvé třešně", "chřest", "dýně", "rajče", "rohlík"]
+  },
+  {
+    "id": "cs-neni-potreba-nadobi-plny-drez",
+    "lang": "cs",
+    "ends": ["Není potřeba nádobí", "Plný dřez"],
+    "at": ["banán", "sendvič", "míchaná vejce", "omáčka", "sváteční oběd"]
+  },
+  {
+    "id": "cs-jidlo-bez-skvrn-tricko-do-pracky",
+    "lang": "cs",
+    "ends": ["Jídlo bez skvrn", "Tričko do pračky"],
+    "at": ["suchar", "rohlík", "jogurt", "borůvky", "špagety s rajčaty"]
+  },
+  {
+    "id": "cs-pesky-za-rohem-cely-den-na-ceste",
+    "lang": "cs",
+    "ends": ["Pěšky za rohem", "Celý den na cestě"],
+    "at": ["schránka", "pekárna", "koupaliště", "hory", "Jadran"]
+  },
+  {
+    "id": "cs-pohodlna-jizda-poradne-to-drnca",
+    "lang": "cs",
+    "ends": ["Pohodlná jízda", "Pořádně to drncá"],
+    "at": ["limuzína", "vlak", "autobus", "traktor", "vozík po dlažbě"]
+  },
+  {
+    "id": "cs-potrebuje-koleje-zvladne-jakykoli-teren",
+    "lang": "cs",
+    "ends": ["Potřebuje koleje", "Zvládne jakýkoli terén"],
+    "at": ["tramvaj", "autobus", "auto", "čtyřkolka", "pásový bagr"]
+  },
+  {
+    "id": "cs-setri-misto-zabere-cele-parkoviste",
+    "lang": "cs",
+    "ends": ["Šetří místo", "Zabere celé parkoviště"],
+    "at": ["skládací koloběžka", "kolo", "auto", "karavan", "kamion"]
+  },
+  {
+    "id": "cs-cestovani-nalehko-stehovani-narodu",
+    "lang": "cs",
+    "ends": ["Cestování nalehko", "Stěhování národů"],
+    "at": ["ledvinka", "batoh", "kufr", "plný přívěs", "nákladní loď"]
+  },
+  {
+    "id": "cs-s-mapou-podle-nosu",
+    "lang": "cs",
+    "ends": ["S mapou", "Podle nosu"],
+    "at": ["hledání pokladu", "výšlap", "prohlídka města", "venčení psa", "cesta do pekárny"]
+  },
+  {
+    "id": "cs-cil-pro-rodinny-vylet-cil-pro-dobrodruhy",
+    "lang": "cs",
+    "ends": ["Cíl pro rodinný výlet", "Cíl pro dobrodruhy"],
+    "at": ["zoo", "hrad", "jeskyně", "sopka", "jižní pól"]
+  },
+  {
+    "id": "cs-misto-pro-odpocinek-misto-pro-pohyb",
+    "lang": "cs",
+    "ends": ["Místo pro odpočinek", "Místo pro pohyb"],
+    "at": ["ložnice", "lavička", "park", "hřiště", "tělocvična"]
+  },
+  {
+    "id": "cs-hodi-se-do-batohu-radeji-na-prives",
+    "lang": "cs",
+    "ends": ["Hodí se do batohu", "Raději na přívěs"],
+    "at": ["svačina", "ručník", "spacák", "jízdní kolo", "loď"]
+  },
+  {
+    "id": "cs-dovolena-u-vody-dovolena-v-horach",
+    "lang": "cs",
+    "ends": ["Dovolená u vody", "Dovolená v horách"],
+    "at": ["šnorchlování", "koupání", "kempování", "výšlap", "lyžování"]
+  },
+  {
+    "id": "cs-zna-to-kazdy-turista-skryte-misto",
+    "lang": "cs",
+    "ends": ["Zná to každý turista", "Skryté místo"],
+    "at": ["Karlův most", "Karlštejn", "místní zámek", "lesní studánka", "tajná skrýš"]
+  },
+  {
+    "id": "cs-staci-tenisky-chce-to-pohorky",
+    "lang": "cs",
+    "ends": ["Stačí tenisky", "Chce to pohorky"],
+    "at": ["náměstí", "park", "lesní pěšina", "kamenitý svah", "horský hřeben"]
+  },
+  {
+    "id": "cs-prijemna-postel-noc-plna-otlaku",
+    "lang": "cs",
+    "ends": ["Příjemná postel", "Noc plná otlaků"],
+    "at": ["hotelová matrace", "pohovka", "karimatka", "lavička", "štěrk"]
+  },
+  {
+    "id": "cs-vsechno-s-sebou-vsechno-na-miste",
+    "lang": "cs",
+    "ends": ["Všechno s sebou", "Všechno na místě"],
+    "at": ["pustý ostrov", "louka", "kemp", "penzion", "luxusní hotel"]
+  },
+  {
+    "id": "cs-pomala-reka-divoke-pereje",
+    "lang": "cs",
+    "ends": ["Pomalá řeka", "Divoké peřeje"],
+    "at": ["slepé rameno", "klidný meandr", "potok", "jez", "vodopád"]
+  },
+  {
+    "id": "cs-romanticky-vylet-skolni-exkurze",
+    "lang": "cs",
+    "ends": ["Romantický výlet", "Školní exkurze"],
+    "at": ["plavba gondolou", "zámecká zahrada", "rozhledna", "muzeum", "čistička odpadních vod"]
+  },
+  {
+    "id": "cs-zvladnu-bez-pripravy-potrebuju-vycvik",
+    "lang": "cs",
+    "ends": ["Zvládnu bez přípravy", "Potřebuju výcvik"],
+    "at": ["procházka", "jízda vlakem", "plavba na kánoi", "potápění", "pilotování letadla"]
+  },
+  {
+    "id": "cs-staci-mala-zahrada-potrebuju-stadion",
+    "lang": "cs",
+    "ends": ["Stačí malá zahrada", "Potřebuju stadion"],
+    "at": ["kuličky", "šipky", "badminton", "volejbal", "fotbal"]
+  },
+  {
+    "id": "cs-sport-vsede-porad-na-nohou",
+    "lang": "cs",
+    "ends": ["Sport vsedě", "Pořád na nohou"],
+    "at": ["šachy", "veslování", "cyklistika", "tenis", "maraton"]
+  },
+  {
+    "id": "cs-zabava-bez-vybaveni-nutna-draha-vystroj",
+    "lang": "cs",
+    "ends": ["Zábava bez vybavení", "Nutná drahá výstroj"],
+    "at": ["honěná", "běh", "tenis", "hokej", "motoristické závody"]
+  },
+  {
+    "id": "cs-letni-radovanky-zimni-radovanky",
+    "lang": "cs",
+    "ends": ["Letní radovánky", "Zimní radovánky"],
+    "at": ["opalování", "koupání", "turistika", "bruslení", "sáňkování"]
+  },
+  {
+    "id": "cs-sport-na-suchu-sport-ve-vode",
+    "lang": "cs",
+    "ends": ["Sport na suchu", "Sport ve vodě"],
+    "at": ["běh", "skok daleký", "veslování", "plavání", "potápění"]
+  },
+  {
+    "id": "cs-jednotlivec-velky-tym",
+    "lang": "cs",
+    "ends": ["Jednotlivec", "Velký tým"],
+    "at": ["lukostřelba", "čtyřhra", "plážový volejbal", "basketbal", "fotbal"]
+  },
+  {
+    "id": "cs-dulezita-sila-dulezita-presnost",
+    "lang": "cs",
+    "ends": ["Důležitá síla", "Důležitá přesnost"],
+    "at": ["vzpírání", "zápas", "tenis", "golf", "šipky"]
+  },
+  {
+    "id": "cs-pomala-hra-bleskovy-postreh",
+    "lang": "cs",
+    "ends": ["Pomalá hra", "Bleskový postřeh"],
+    "at": ["šachy", "golf", "fotbal", "badminton", "stolní tenis"]
+  },
+  {
+    "id": "cs-pohodovy-trenink-na-pokraji-sil",
+    "lang": "cs",
+    "ends": ["Pohodový trénink", "Na pokraji sil"],
+    "at": ["protažení", "chůze", "klus", "běh do kopce", "triatlon"]
+  },
+  {
+    "id": "cs-mekky-dopad-bolestivy-pad",
+    "lang": "cs",
+    "ends": ["Měkký dopad", "Bolestivý pád"],
+    "at": ["peřina", "žíněnka", "písek", "hlína", "beton"]
+  },
+  {
+    "id": "cs-maly-micek-velky-mic",
+    "lang": "cs",
+    "ends": ["Malý míček", "Velký míč"],
+    "at": ["kulička", "stolní tenis", "tenis", "fotbal", "gymnastika"]
+  },
+  {
+    "id": "cs-zacatek-zavodu-konec-zavodu",
+    "lang": "cs",
+    "ends": ["Začátek závodu", "Konec závodu"],
+    "at": ["registrace", "rozcvička", "občerstvení", "cílová páska", "medaile"]
+  },
+  {
+    "id": "cs-misto-pro-divaka-misto-pro-sportovce",
+    "lang": "cs",
+    "ends": ["Místo pro diváka", "Místo pro sportovce"],
+    "at": ["gauč", "tribuna", "lavička", "šatna", "hřiště"]
+  },
+  {
+    "id": "cs-vec-do-skoly-vec-na-prazdniny",
+    "lang": "cs",
+    "ends": ["Věc do školy", "Věc na prázdniny"],
+    "at": ["žákovská knížka", "pravítko", "batoh", "sluneční brýle", "nafukovací lehátko"]
+  },
+  {
+    "id": "cs-predmet-plny-cisel-predmet-plny-slov",
+    "lang": "cs",
+    "ends": ["Předmět plný čísel", "Předmět plný slov"],
+    "at": ["matematika", "fyzika", "zeměpis", "dějepis", "literatura"]
+  },
+  {
+    "id": "cs-uceni-zpameti-vlastni-napady",
+    "lang": "cs",
+    "ends": ["Učení zpaměti", "Vlastní nápady"],
+    "at": ["násobilka", "slovíčka", "rozbor věty", "sloh", "malování"]
+  },
+  {
+    "id": "cs-chci-to-v-rozvrhu-nejradsi-bych-utekl",
+    "lang": "cs",
+    "ends": ["Chci to v rozvrhu", "Nejradši bych utekl"],
+    "at": ["volná hodina", "tělocvik", "dějepis", "diktát", "písemka bez ohlášení"]
+  },
+  {
+    "id": "cs-doma-za-minutu-ukol-na-tyden",
+    "lang": "cs",
+    "ends": ["Doma za minutu", "Úkol na týden"],
+    "at": ["podpis rodičů", "krátké cvičení", "slohovka", "referát", "model města"]
+  },
+  {
+    "id": "cs-pise-se-rukou-pise-se-na-klavesnici",
+    "lang": "cs",
+    "ends": ["Píše se rukou", "Píše se na klávesnici"],
+    "at": ["podpis", "pohlednice", "poznámky", "článek", "program"]
+  },
+  {
+    "id": "cs-na-lavici-v-telocvicne",
+    "lang": "cs",
+    "ends": ["Na lavici", "V tělocvičně"],
+    "at": ["sešit", "pravítko", "láhev", "míč", "žíněnka"]
+  },
+  {
+    "id": "cs-bez-prace-jednicka-musim-se-ucit",
+    "lang": "cs",
+    "ends": ["Bez práce jednička", "Musím se učit"],
+    "at": ["vlastní jméno", "abeceda", "násobilka", "hlavní města", "chemické vzorce"]
+  },
+  {
+    "id": "cs-prace-v-teple-prace-venku",
+    "lang": "cs",
+    "ends": ["Práce v teple", "Práce venku"],
+    "at": ["pekař", "knihovník", "pošťák", "stavbař", "lesník"]
+  },
+  {
+    "id": "cs-prace-rukama-prace-hlavou",
+    "lang": "cs",
+    "ends": ["Práce rukama", "Práce hlavou"],
+    "at": ["kopáč", "truhlář", "kuchař", "učitel", "matematik"]
+  },
+  {
+    "id": "cs-povolani-pro-tiche-lidi-cely-den-mluvim",
+    "lang": "cs",
+    "ends": ["Povolání pro tiché lidi", "Celý den mluvím"],
+    "at": ["archivář", "malíř", "prodavač", "učitel", "komentátor"]
+  },
+  {
+    "id": "cs-samostatna-prace-spoluprace-nutna",
+    "lang": "cs",
+    "ends": ["Samostatná práce", "Spolupráce nutná"],
+    "at": ["spisovatel", "fotograf", "číšník", "hasič", "člen orchestru"]
+  },
+  {
+    "id": "cs-bile-obleceni-spinava-kombineza",
+    "lang": "cs",
+    "ends": ["Bílé oblečení", "Špinavá kombinéza"],
+    "at": ["lékař", "kuchař", "zahradník", "mechanik", "kominík"]
+  },
+  {
+    "id": "cs-zvirata-kolem-me-same-pocitace",
+    "lang": "cs",
+    "ends": ["Zvířata kolem mě", "Samé počítače"],
+    "at": ["pastýř", "veterinář", "učitel", "účetní", "programátor"]
+  },
+  {
+    "id": "cs-snadny-prevlek-tezky-prevlek",
+    "lang": "cs",
+    "ends": ["Snadný převlek", "Těžký převlek"],
+    "at": ["duch", "pirát", "rytíř", "drak", "chobotnice"]
+  },
+  {
+    "id": "cs-bezna-prace-povolani-snu",
+    "lang": "cs",
+    "ends": ["Běžná práce", "Povolání snů"],
+    "at": ["pokladní", "řidič", "učitel", "herec", "kosmonaut"]
+  },
+  {
+    "id": "cs-spis-posloucha-spis-vypravi",
+    "lang": "cs",
+    "ends": ["Spíš poslouchá", "Spíš vypráví"],
+    "at": ["divák", "žák", "kamarád", "průvodce", "moderátor"]
+  },
+  {
+    "id": "cs-malo-lidi-me-zna-zna-me-cely-svet",
+    "lang": "cs",
+    "ends": ["Málo lidí mě zná", "Zná mě celý svět"],
+    "at": ["soused", "starosta", "zpěvák", "filmová hvězda", "slavný fotbalista"]
+  },
+  {
+    "id": "cs-tradicni-remeslo-moderni-zamestnani",
+    "lang": "cs",
+    "ends": ["Tradiční řemeslo", "Moderní zaměstnání"],
+    "at": ["kovář", "pekař", "řidič", "technik", "vývojář aplikací"]
+  },
+  {
+    "id": "cs-pracuji-s-detmi-pracuji-se-stroji",
+    "lang": "cs",
+    "ends": ["Pracuji s dětmi", "Pracuji se stroji"],
+    "at": ["vychovatel", "trenér", "fotograf", "řidič", "soustružník"]
+  },
+  {
+    "id": "cs-pred-kamerou-za-kamerou",
+    "lang": "cs",
+    "ends": ["Před kamerou", "Za kamerou"],
+    "at": ["herec", "komparz", "režisér", "zvukař", "střihač"]
+  },
+  {
+    "id": "cs-bez-kostymu-poradna-maska",
+    "lang": "cs",
+    "ends": ["Bez kostýmu", "Pořádná maska"],
+    "at": ["zprávař", "zpěvák", "kouzelník", "klaun", "filmový netvor"]
+  },
+  {
+    "id": "cs-zacatecnik-mistr-oboru",
+    "lang": "cs",
+    "ends": ["Začátečník", "Mistr oboru"],
+    "at": ["první pokus", "učeň", "amatér", "profesionál", "olympijský vítěz"]
+  },
+  {
+    "id": "cs-potrebuje-klid-zvladne-velky-hluk",
+    "lang": "cs",
+    "ends": ["Potřebuje klid", "Zvládne velký hluk"],
+    "at": ["spisovatel", "student", "číšník", "bubeník", "letištní technik"]
+  },
+  {
+    "id": "cs-pracovni-rano-volny-vecer",
+    "lang": "cs",
+    "ends": ["Pracovní ráno", "Volný večer"],
+    "at": ["budík", "cesta autobusem", "oběd", "procházka", "kino"]
+  },
+  {
+    "id": "cs-vec-do-kancelare-vec-do-dilny",
+    "lang": "cs",
+    "ends": ["Věc do kanceláře", "Věc do dílny"],
+    "at": ["sešívačka", "tiskárna", "metr", "kladivo", "svěrák"]
+  },
+  {
+    "id": "cs-darek-uciteli-darek-trenerovi",
+    "lang": "cs",
+    "ends": ["Dárek učiteli", "Dárek trenérovi"],
+    "at": ["křída", "kniha", "hrnek", "píšťalka", "míč"]
+  },
+  {
+    "id": "cs-ctu-kazdy-den-ctu-malokdy",
+    "lang": "cs",
+    "ends": ["Čtu každý den", "Čtu málokdy"],
+    "at": ["zprávy", "noviny", "román", "slovník", "návod k pračce"]
+  },
+  {
+    "id": "cs-kratka-zprava-dlouhe-cteni",
+    "lang": "cs",
+    "ends": ["Krátká zpráva", "Dlouhé čtení"],
+    "at": ["pozdrav", "pohlednice", "článek", "povídka", "román"]
+  },
+  {
+    "id": "cs-pro-male-deti-pro-odborniky",
+    "lang": "cs",
+    "ends": ["Pro malé děti", "Pro odborníky"],
+    "at": ["leporelo", "pohádka", "encyklopedie", "učebnice", "vědecká studie"]
+  },
+  {
+    "id": "cs-poradek-zmatek",
+    "lang": "cs",
+    "ends": ["Pořádek", "Zmatek"],
+    "at": ["knihovna", "muzeum", "třída", "dětský pokoj", "bleší trh"]
+  },
+  {
+    "id": "cs-patri-do-koupelny-patri-do-kuchyne",
+    "lang": "cs",
+    "ends": ["Patří do koupelny", "Patří do kuchyně"],
+    "at": ["kartáček", "ručník", "houbička", "utěrka", "naběračka"]
+  },
+  {
+    "id": "cs-patri-do-loznice-patri-na-zahradu",
+    "lang": "cs",
+    "ends": ["Patří do ložnice", "Patří na zahradu"],
+    "at": ["peřina", "lampa", "židle", "konev", "hrábě"]
+  },
+  {
+    "id": "cs-necham-v-predsini-vezmu-do-postele",
+    "lang": "cs",
+    "ends": ["Nechám v předsíni", "Vezmu do postele"],
+    "at": ["holínky", "kabát", "mobil", "kniha", "polštář"]
+  },
+  {
+    "id": "cs-pouzivam-kazdy-den-vytahnu-jednou-rocne",
+    "lang": "cs",
+    "ends": ["Používám každý den", "Vytáhnu jednou ročně"],
+    "at": ["mýdlo", "hrnek", "vysavač", "stan", "vánoční ozdoby"]
+  },
+  {
+    "id": "cs-oprava-na-chvilku-zavolam-odbornika",
+    "lang": "cs",
+    "ends": ["Oprava na chvilku", "Zavolám odborníka"],
+    "at": ["povolená tkanička", "výměna žárovky", "kapající kohoutek", "rozbitá pračka", "porouchaný výtah"]
+  },
+  {
+    "id": "cs-mensi-nez-dlan-vetsi-nez-clovek",
+    "lang": "cs",
+    "ends": ["Menší než dlaň", "Větší než člověk"],
+    "at": ["knoflík", "hrnek", "polštář", "stůl", "skříň"]
+  },
+  {
+    "id": "cs-malo-neporadku-uklid-na-vikend",
+    "lang": "cs",
+    "ends": ["Málo nepořádku", "Úklid na víkend"],
+    "at": ["skládačka", "pastelky", "pečení", "dětská oslava", "malování bytu"]
+  },
+  {
+    "id": "cs-do-skrine-na-vystavu",
+    "lang": "cs",
+    "ends": ["Do skříně", "Na výstavu"],
+    "at": ["spodní prádlo", "ponožky", "šaty", "kostým", "královská koruna"]
+  },
+  {
+    "id": "cs-doma-naboso-nutne-pevne-boty",
+    "lang": "cs",
+    "ends": ["Doma naboso", "Nutné pevné boty"],
+    "at": ["koberec", "parkety", "zahrada", "štěrk", "staveniště"]
+  },
+  {
+    "id": "cs-da-se-vyprat-pracka-by-trpela",
+    "lang": "cs",
+    "ends": ["Dá se vyprat", "Pračka by trpěla"],
+    "at": ["tričko", "kalhoty", "bunda", "batoh", "stan"]
+  },
+  {
+    "id": "cs-zvladnu-v-pyzamu-potrebuju-oblek",
+    "lang": "cs",
+    "ends": ["Zvládnu v pyžamu", "Potřebuju oblek"],
+    "at": ["spánek", "snídaně", "nákup", "divadlo", "ples"]
+  },
+  {
+    "id": "cs-neutralni-uces-pritahne-pozornost",
+    "lang": "cs",
+    "ends": ["Neutrální účes", "Přitáhne pozornost"],
+    "at": ["krátký sestřih", "culík", "copánky", "číro", "duhová paruka"]
+  },
+  {
+    "id": "cs-na-hlavu-na-nohy",
+    "lang": "cs",
+    "ends": ["Na hlavu", "Na nohy"],
+    "at": ["čepice", "šála", "pásek", "kalhoty", "boty"]
+  },
+  {
+    "id": "cs-prilis-male-prilis-velke",
+    "lang": "cs",
+    "ends": ["Příliš malé", "Příliš velké"],
+    "at": ["oblečení pro panenku", "dětské tričko", "košile", "plášť", "stan"]
+  },
+  {
+    "id": "cs-vejde-se-do-drezu-potrebuje-vanu",
+    "lang": "cs",
+    "ends": ["Vejde se do dřezu", "Potřebuje vanu"],
+    "at": ["lžička", "talíř", "hrnec", "plech", "velký pes"]
+  },
+  {
+    "id": "cs-odpad-na-kompost-odpad-k-recyklaci",
+    "lang": "cs",
+    "ends": ["Odpad na kompost", "Odpad k recyklaci"],
+    "at": ["slupka", "listí", "papír", "plechovka", "sklo"]
+  },
+  {
+    "id": "cs-za-oknem-uprostred-pokoje",
+    "lang": "cs",
+    "ends": ["Za oknem", "Uprostřed pokoje"],
+    "at": ["strom", "květináč", "závěs", "křeslo", "koberec"]
+  },
+  {
+    "id": "cs-na-pradlo-na-podlahu",
+    "lang": "cs",
+    "ends": ["Na prádlo", "Na podlahu"],
+    "at": ["kolíček", "žehlička", "kartáč", "koště", "mop"]
+  },
+  {
+    "id": "cs-vejde-se-do-zasuvky-potrebuje-vlastni-mistnost",
+    "lang": "cs",
+    "ends": ["Vejde se do zásuvky", "Potřebuje vlastní místnost"],
+    "at": ["sponka", "nůžky", "notebook", "skříň", "kulečník"]
+  },
+  {
+    "id": "cs-sousede-nic-neuslysi-sousede-zaklepou",
+    "lang": "cs",
+    "ends": ["Sousedé nic neuslyší", "Sousedé zaklepou"],
+    "at": ["čtení", "televize", "vysávání", "vrtání", "koncert bicích"]
+  },
+  {
+    "id": "cs-bezpecne-pro-batole-radeji-zamknout",
+    "lang": "cs",
+    "ends": ["Bezpečné pro batole", "Raději zamknout"],
+    "at": ["plyšák", "polštář", "tužka", "nůžky", "čisticí prostředky"]
+  },
+  {
+    "id": "cs-vypada-dobre-bez-pece-vyzaduje-stalou-peci",
+    "lang": "cs",
+    "ends": ["Vypadá dobře bez péče", "Vyžaduje stálou péči"],
+    "at": ["kámen", "kaktus", "fíkus", "růže", "bonsaj"]
+  },
+  {
+    "id": "cs-vari-chladi",
+    "lang": "cs",
+    "ends": ["Vaří", "Chladí"],
+    "at": ["sporák", "trouba", "termoska", "lednice", "mrazák"]
+  },
+  {
+    "id": "cs-patri-na-zed-patri-na-zem",
+    "lang": "cs",
+    "ends": ["Patří na zeď", "Patří na zem"],
+    "at": ["obraz", "hodiny", "zrcadlo", "květináč", "rohožka"]
+  },
+  {
+    "id": "cs-bez-vody-potrebuje-zavlazovani",
+    "lang": "cs",
+    "ends": ["Bez vody", "Potřebuje zavlažování"],
+    "at": ["plastová kytka", "kaktus", "tráva", "salát", "rýže"]
+  },
+  {
+    "id": "cs-zavreno-otevreno",
+    "lang": "cs",
+    "ends": ["Zavřeno", "Otevřeno"],
+    "at": ["trezor", "zámek", "pootevřené okno", "brána", "náměstí"]
+  },
+  {
+    "id": "cs-nejradsi-sedim-nejradsi-lezim",
+    "lang": "cs",
+    "ends": ["Nejradši sedím", "Nejradši ležím"],
+    "at": ["stolička", "židle", "křeslo", "gauč", "postel"]
+  },
+  {
+    "id": "cs-hreje-ochladi",
+    "lang": "cs",
+    "ends": ["Hřeje", "Ochladí"],
+    "at": ["krb", "deka", "záclona", "ventilátor", "klimatizace"]
+  },
+  {
+    "id": "cs-snadno-prenesu-bez-jerabu-ani-ranu",
+    "lang": "cs",
+    "ends": ["Snadno přenesu", "Bez jeřábu ani ránu"],
+    "at": ["polštář", "židle", "stůl", "klavír", "panel"]
+  },
+  {
+    "id": "cs-hudba-ke-spani-hudba-k-tanci",
+    "lang": "cs",
+    "ends": ["Hudba ke spaní", "Hudba k tanci"],
+    "at": ["ukolébavka", "klavírní balada", "jazz", "valčík", "salsa"]
+  },
+  {
+    "id": "cs-hraje-potichu-otrasa-se-sal",
+    "lang": "cs",
+    "ends": ["Hraje potichu", "Otřásá se sál"],
+    "at": ["triangl", "flétna", "kytara", "trubka", "bicí"]
+  },
+  {
+    "id": "cs-pohadka-pro-nejmensi-napinava-podivana",
+    "lang": "cs",
+    "ends": ["Pohádka pro nejmenší", "Napínavá podívaná"],
+    "at": ["večerníček", "loutková hra", "dobrodružný film", "detektivka", "horor"]
+  },
+  {
+    "id": "cs-zasmeju-se-urcite-budu-brecet",
+    "lang": "cs",
+    "ends": ["Zasměju se", "Určitě budu brečet"],
+    "at": ["vtip", "komedie", "romance", "loučení", "smutný příběh"]
+  },
+  {
+    "id": "cs-zaporna-postava-hrdina-pribehu",
+    "lang": "cs",
+    "ends": ["Záporná postava", "Hrdina příběhu"],
+    "at": ["černokněžník", "pirát", "šašek", "princ", "zachránce království"]
+  },
+  {
+    "id": "cs-strasidelna-pohadka-vesela-pohadka",
+    "lang": "cs",
+    "ends": ["Strašidelná pohádka", "Veselá pohádka"],
+    "at": ["ježibaba", "čert", "král", "šašek", "zpívající zvířátka"]
+  },
+  {
+    "id": "cs-hra-pro-samotarske-povahy-hra-pro-druzne-povahy",
+    "lang": "cs",
+    "ends": ["Hra pro samotářské povahy", "Hra pro družné povahy"],
+    "at": ["solitér", "puzzle", "šachy", "pantomima", "tichá pošta"]
+  },
+  {
+    "id": "cs-vyhrava-stesti-vyhrava-umeni",
+    "lang": "cs",
+    "ends": ["Vyhrává štěstí", "Vyhrává umění"],
+    "at": ["loterie", "kostky", "karty", "šipky", "šachy"]
+  },
+  {
+    "id": "cs-kratka-zabava-celovecerni-program",
+    "lang": "cs",
+    "ends": ["Krátká zábava", "Celovečerní program"],
+    "at": ["vtip", "písnička", "pohádka", "film", "divadelní představení"]
+  },
+  {
+    "id": "cs-male-publikum-vyprodany-stadion",
+    "lang": "cs",
+    "ends": ["Malé publikum", "Vyprodaný stadion"],
+    "at": ["zpěv ve sprše", "rodinný koncert", "školní besídka", "divadlo", "rockový festival"]
+  },
+  {
+    "id": "cs-snadno-nakreslim-bez-malire-to-nepujde",
+    "lang": "cs",
+    "ends": ["Snadno nakreslím", "Bez malíře to nepůjde"],
+    "at": ["čára", "domek", "auto", "obličej", "dav lidí"]
+  },
+  {
+    "id": "cs-zazpivam-bez-pripravy-potrebuju-noty",
+    "lang": "cs",
+    "ends": ["Zazpívám bez přípravy", "Potřebuju noty"],
+    "at": ["popěvek", "koleda", "hymna", "muzikál", "opera"]
+  },
+  {
+    "id": "cs-zadna-kouzla-cista-magie",
+    "lang": "cs",
+    "ends": ["Žádná kouzla", "Čistá magie"],
+    "at": ["pošťák", "detektiv", "šašek", "víla", "čaroděj"]
+  },
+  {
+    "id": "cs-hra-na-pet-minut-nekonecna-partie",
+    "lang": "cs",
+    "ends": ["Hra na pět minut", "Nekonečná partie"],
+    "at": ["kámen nůžky papír", "piškvorky", "dáma", "šachy", "turnaj v kartách"]
+  },
+  {
+    "id": "cs-patri-do-muzea-patri-na-hriste",
+    "lang": "cs",
+    "ends": ["Patří do muzea", "Patří na hřiště"],
+    "at": ["vykopávky", "socha", "lavička", "švihadlo", "houpačka"]
+  },
+  {
+    "id": "cs-cernobila-vzpominka-moderni-technika",
+    "lang": "cs",
+    "ends": ["Černobílá vzpomínka", "Moderní technika"],
+    "at": ["gramofon", "kazeta", "televize", "chytrý telefon", "virtuální realita"]
+  },
+  {
+    "id": "cs-nejradsi-posloucham-nejradsi-sleduju",
+    "lang": "cs",
+    "ends": ["Nejradši poslouchám", "Nejradši sleduju"],
+    "at": ["podcast", "koncert", "muzikál", "balet", "pantomima"]
+  },
+  {
+    "id": "cs-predstaveni-pro-skolku-predstaveni-pro-znalce",
+    "lang": "cs",
+    "ends": ["Představení pro školku", "Představení pro znalce"],
+    "at": ["maňásci", "kouzelník", "komedie", "opera", "experimentální divadlo"]
+  },
+  {
+    "id": "cs-vtipny-kostym-desivy-kostym",
+    "lang": "cs",
+    "ends": ["Vtipný kostým", "Děsivý kostým"],
+    "at": ["banán", "klaun", "pirát", "kostlivec", "zombie"]
+  },
+  {
+    "id": "cs-kazdy-to-chape-je-to-zahada",
+    "lang": "cs",
+    "ends": ["Každý to chápe", "Je to záhada"],
+    "at": ["pastelka", "nůžky", "hodiny", "počítač", "vesmír"]
+  },
+  {
+    "id": "cs-zvladnu-poslepu-potrebuju-lupu",
+    "lang": "cs",
+    "ends": ["Zvládnu poslepu", "Potřebuju lupu"],
+    "at": ["tleskání", "čištění zubů", "šití", "oprava hodinek", "čtení drobného písma"]
+  },
+  {
+    "id": "cs-dobra-zprava-spatna-zprava",
+    "lang": "cs",
+    "ends": ["Dobrá zpráva", "Špatná zpráva"],
+    "at": ["prázdniny", "volno", "déšť", "zpoždění", "zrušený výlet"]
+  },
+  {
+    "id": "cs-ma-to-cas-specha-to",
+    "lang": "cs",
+    "ends": ["Má to čas", "Spěchá to"],
+    "at": ["příští Vánoce", "víkendový úkol", "oběd", "odjezd vlaku", "přetékající vana"]
+  },
+  {
+    "id": "cs-jsem-v-klidu-srdce-mi-busi",
+    "lang": "cs",
+    "ends": ["Jsem v klidu", "Srdce mi buší"],
+    "at": ["spánek", "čtení", "rozhovor", "zkouška", "skok padákem"]
+  },
+  {
+    "id": "cs-rad-se-podelim-nikomu-nedam",
+    "lang": "cs",
+    "ends": ["Rád se podělím", "Nikomu nedám"],
+    "at": ["letáky", "bonbony", "pizza", "poslední sušenka", "zubní kartáček"]
+  },
+  {
+    "id": "cs-tesim-se-cely-rok-nechci-tam-ani-nahodou",
+    "lang": "cs",
+    "ends": ["Těším se celý rok", "Nechci tam ani náhodou"],
+    "at": ["prázdniny", "výlet", "nákup", "čekárna", "vrtání zubu"]
+  },
+  {
+    "id": "cs-snadno-odpustim-dlouho-me-to-mrzi",
+    "lang": "cs",
+    "ends": ["Snadno odpustím", "Dlouho mě to mrzí"],
+    "at": ["přeřeknutí", "zapomenutý pozdrav", "pozdní příchod", "rozbitá hračka", "prozrazené tajemství"]
+  },
+  {
+    "id": "cs-trapas-mezi-kamarady-doma-se-tomu-smeju",
+    "lang": "cs",
+    "ends": ["Trapas mezi kamarády", "Doma se tomu směju"],
+    "at": ["zapomenuté jméno", "pád na ledu", "škytavka", "zamotaná slova", "vtipná fotka"]
+  },
+  {
+    "id": "cs-bezne-prekvapeni-to-se-snad-nestane",
+    "lang": "cs",
+    "ends": ["Běžné překvapení", "To se snad nestane"],
+    "at": ["návštěva", "dort", "štěně", "výhra zájezdu", "přistání mimozemšťanů"]
+  },
+  {
+    "id": "cs-bez-starosti-velka-odpovednost",
+    "lang": "cs",
+    "ends": ["Bez starostí", "Velká odpovědnost"],
+    "at": ["hraní na písku", "zalévání květin", "venčení psa", "hlídání dětí", "řízení letadla"]
+  },
+  {
+    "id": "cs-za-drobne-stoji-to-balik",
+    "lang": "cs",
+    "ends": ["Za drobné", "Stojí to balík"],
+    "at": ["rohlík", "zmrzlina", "boty", "notebook", "dům"]
+  },
+  {
+    "id": "cs-darek-do-kapsy-pod-stromecek-se-nevejde",
+    "lang": "cs",
+    "ends": ["Dárek do kapsy", "Pod stromeček se nevejde"],
+    "at": ["prstýnek", "telefon", "stavebnice", "kolo", "poník"]
+  },
+  {
+    "id": "cs-na-okamzik-navzdy",
+    "lang": "cs",
+    "ends": ["Na okamžik", "Navždy"],
+    "at": ["kýchnutí", "úsměv", "účes", "jizva", "vzpomínka z dětství"]
+  },
+  {
+    "id": "cs-bez-lidi-hlava-na-hlave",
+    "lang": "cs",
+    "ends": ["Bez lidí", "Hlava na hlavě"],
+    "at": ["pustý ostrov", "les", "park", "nádraží", "vánoční trhy"]
+  },
+  {
+    "id": "cs-prvni-pokus-vyjde-zkusim-to-stokrat",
+    "lang": "cs",
+    "ends": ["První pokus vyjde", "Zkusím to stokrát"],
+    "at": ["rozsvícení lampy", "uvaření čaje", "hod na koš", "stojka", "žonglování s míčky"]
+  },
+  {
+    "id": "cs-potrebuju-pomoc-zvladnu-sam",
+    "lang": "cs",
+    "ends": ["Potřebuju pomoc", "Zvládnu sám"],
+    "at": ["stěhování skříně", "stavění stanu", "pečení", "oblékání", "mrknutí"]
+  },
+  {
+    "id": "cs-prozradim-hned-tajemstvi-pod-zamkem",
+    "lang": "cs",
+    "ends": ["Prozradím hned", "Tajemství pod zámkem"],
+    "at": ["počasí", "plány na víkend", "překvapení", "deník", "heslo"]
+  },
+  {
+    "id": "cs-bez-pravidel-prisny-rad",
+    "lang": "cs",
+    "ends": ["Bez pravidel", "Přísný řád"],
+    "at": ["volná malba", "procházka", "desková hra", "školní výuka", "vojenská přehlídka"]
+  },
+  {
+    "id": "cs-zavolam-kamaradovi-volam-zachranare",
+    "lang": "cs",
+    "ends": ["Zavolám kamarádovi", "Volám záchranáře"],
+    "at": ["nuda", "zmeškaný autobus", "ztracená cesta", "zlomenina", "požár"]
+  },
+  {
+    "id": "cs-tesi-me-to-dostat-tesi-me-to-rozdavat",
+    "lang": "cs",
+    "ends": ["Těší mě to dostat", "Těší mě to rozdávat"],
+    "at": ["odměna", "dárek", "kompliment", "úsměv", "pozvánky"]
+  },
+  {
+    "id": "cs-nikoho-to-nevzbudi-vzhuru-je-cely-dum",
+    "lang": "cs",
+    "ends": ["Nikoho to nevzbudí", "Vzhůru je celý dům"],
+    "at": ["mrknutí", "šeptání", "smích", "vysavač", "siréna"]
+  },
+  {
+    "id": "cs-mala-oslava-velka-slavnost",
+    "lang": "cs",
+    "ends": ["Malá oslava", "Velká slavnost"],
+    "at": ["svátek", "narozeniny", "promoce", "svatba", "městské slavnosti"]
+  },
+  {
+    "id": "cs-patri-k-narozeninam-patri-k-vanocum",
+    "lang": "cs",
+    "ends": ["Patří k narozeninám", "Patří k Vánocům"],
+    "at": ["svíčky na dortu", "balónky", "dárky", "kapr", "stromeček"]
+  },
+  {
+    "id": "cs-jarni-radosti-podzimni-radosti",
+    "lang": "cs",
+    "ends": ["Jarní radosti", "Podzimní radosti"],
+    "at": ["sněženka", "velikonoční vejce", "prázdniny", "kaštany", "spadané listí"]
+  },
+  {
+    "id": "cs-typicky-ceske-z-druheho-konce-sveta",
+    "lang": "cs",
+    "ends": ["Typicky české", "Z druhého konce světa"],
+    "at": ["knedlíky", "řízek", "pizza", "sushi", "klokan"]
+  },
+  {
+    "id": "cs-zvladne-to-mravenec-potrebuju-bagr",
+    "lang": "cs",
+    "ends": ["Zvládne to mravenec", "Potřebuju bagr"],
+    "at": ["drobeček", "kamínek", "cihla", "balvan", "hromada suti"]
+  },
+  {
+    "id": "cs-clovek-to-unese-potrebuju-nakladak",
+    "lang": "cs",
+    "ends": ["Člověk to unese", "Potřebuju náklaďák"],
+    "at": ["kniha", "taška", "židle", "lednice", "paleta cihel"]
+  },
+  {
+    "id": "cs-do-kosiku-na-kole-do-kufru-auta",
+    "lang": "cs",
+    "ends": ["Do košíku na kole", "Do kufru auta"],
+    "at": ["noviny", "svačina", "nákup", "kufřík", "kočárek"]
+  },
+  {
+    "id": "cs-na-oslavu-venku-na-oslavu-uvnitr",
+    "lang": "cs",
+    "ends": ["Na oslavu venku", "Na oslavu uvnitř"],
+    "at": ["ohňostroj", "grilování", "hry", "dort", "tanec v sále"]
+  },
+  {
+    "id": "cs-hodi-se-k-ohni-hodi-se-do-bazenu",
+    "lang": "cs",
+    "ends": ["Hodí se k ohni", "Hodí se do bazénu"],
+    "at": ["kytara", "špekáček", "ručník", "plavky", "potápěčské brýle"]
+  },
+  {
+    "id": "cs-slusi-to-princezne-slusi-to-piratovi",
+    "lang": "cs",
+    "ends": ["Sluší to princezně", "Sluší to pirátovi"],
+    "at": ["korunka", "náhrdelník", "klobouk", "šavle", "páska přes oko"]
+  },
+  {
+    "id": "cs-ze-dreva-z-kovu",
+    "lang": "cs",
+    "ends": ["Ze dřeva", "Z kovu"],
+    "at": ["poleno", "židle", "sekera", "kladivo", "šroubek"]
+  },
+  {
+    "id": "cs-krok-za-krokem-jednim-skokem",
+    "lang": "cs",
+    "ends": ["Krok za krokem", "Jedním skokem"],
+    "at": ["schodiště", "žebřík", "kameny v potoce", "louže", "obrubník"]
+  },
+  {
+    "id": "cs-do-sbirky-do-kose",
+    "lang": "cs",
+    "ends": ["Do sbírky", "Do koše"],
+    "at": ["vzácná mince", "známka", "pohlednice", "obal od čokolády", "ohryzek"]
+  },
+  {
+    "id": "cs-driv-nez-snim-svacinu-dele-nez-prazdniny",
+    "lang": "cs",
+    "ends": ["Dřív než sním svačinu", "Déle než prázdniny"],
+    "at": ["mrknutí", "krátká písnička", "pohádka", "dovolená", "školní rok"]
+  },
+  {
+    "id": "cs-kazdy-pozna-podle-zvuku-tezko-poznam-podle-zvuku",
+    "lang": "cs",
+    "ends": ["Každý pozná podle zvuku", "Těžko poznám podle zvuku"],
+    "at": ["siréna", "kýchnutí", "vrzání", "šustění", "padající vločka"]
+  },
+  {
+    "id": "cs-da-se-spocitat-skoro-nekonecno",
+    "lang": "cs",
+    "ends": ["Dá se spočítat", "Skoro nekonečno"],
+    "at": ["prsty", "žáci ve třídě", "listy stromu", "zrnka písku", "hvězdy"]
+  },
+  {
+    "id": "cs-rovnou-do-pusy-nejdriv-umyt",
+    "lang": "cs",
+    "ends": ["Rovnou do pusy", "Nejdřív umýt"],
+    "at": ["bonbon", "banán", "jablko", "mrkev", "ředkvička od hlíny"]
+  },
+  {
+    "id": "cs-trefim-i-se-zavrenyma-ocima-potrebuju-dokonalou-musku",
+    "lang": "cs",
+    "ends": ["Trefím i se zavřenýma očima", "Potřebuju dokonalou mušku"],
+    "at": ["podlaha", "zeď", "branka", "koš", "střed terče"]
+  },
+  {
+    "id": "cs-prekazka-pro-mravence-prekazka-pro-obra",
+    "lang": "cs",
+    "ends": ["Překážka pro mravence", "Překážka pro obra"],
+    "at": ["stéblo", "kámen", "plot", "hradba", "velehora"]
   }
 ]

@@ -8,7 +8,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many metres long was the Titanic?",
-    "hr": "Koliko je metara bio dug Titanic?"
+    "hr": "Koliko je metara bio dug Titanic?",
+    "cs": "Kolik metrů měřil Titanic na délku?"
   },
   {
     "id": "titanic-20",
@@ -18,7 +19,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many lifeboats did the Titanic carry?",
-    "hr": "Koliko je čamaca za spašavanje imao Titanic?"
+    "hr": "Koliko je čamaca za spašavanje imao Titanic?",
+    "cs": "Kolik záchranných člunů měl Titanic?"
   },
   {
     "id": "titanic-1178",
@@ -28,7 +30,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many people could fit into all of the Titanic's lifeboats together?",
-    "hr": "Koliko je ljudi ukupno stalo u sve čamce za spašavanje na Titanicu?"
+    "hr": "Koliko je ljudi ukupno stalo u sve čamce za spašavanje na Titanicu?",
+    "cs": "Kolik lidí se vešlo do všech záchranných člunů Titanicu dohromady?"
   },
   {
     "id": "titanic-29",
@@ -38,7 +41,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many boilers made steam for the Titanic?",
-    "hr": "Koliko je parnih kotlova pokretalo Titanic?"
+    "hr": "Koliko je parnih kotlova pokretalo Titanic?",
+    "cs": "Kolik kotlů vyrábělo páru pro Titanic?"
   },
   {
     "id": "titanic-2453",
@@ -48,7 +52,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "For how many passengers was there room on the Titanic?",
-    "hr": "Za koliko je putnika bilo mjesta na Titanicu?"
+    "hr": "Za koliko je putnika bilo mjesta na Titanicu?",
+    "cs": "Pro kolik cestujících bylo na Titanicu místo?"
   },
   {
     "id": "titanic-891",
@@ -58,7 +63,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "About how many crew members sailed on the Titanic?",
-    "hr": "Koliko je otprilike članova posade plovilo na Titanicu?"
+    "hr": "Koliko je otprilike članova posade plovilo na Titanicu?",
+    "cs": "Kolik členů měla zhruba posádka Titanicu?"
   },
   {
     "id": "titanic-176",
@@ -68,7 +74,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many stokers shovelled coal on the Titanic?",
-    "hr": "Koliko je ložača lopatama ubacivalo ugljen na Titanicu?"
+    "hr": "Koliko je ložača lopatama ubacivalo ugljen na Titanicu?",
+    "cs": "Kolik topičů přikládalo na Titanicu uhlí?"
   },
   {
     "id": "titanic-1985",
@@ -79,7 +86,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year was the wreck of the Titanic found?",
-    "hr": "Koje je godine pronađena olupina Titanica?"
+    "hr": "Koje je godine pronađena olupina Titanica?",
+    "cs": "Ve kterém roce byl objeven vrak Titanicu?"
   },
   {
     "id": "eiffel-tower-330",
@@ -90,7 +98,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many metres tall is the Eiffel Tower, with its antennas?",
-    "hr": "Koliko je metara visok Eiffelov toranj, zajedno s antenama?"
+    "hr": "Koliko je metara visok Eiffelov toranj, zajedno s antenama?",
+    "cs": "Kolik metrů měří Eiffelova věž i s anténami?"
   },
   {
     "id": "eiffel-tower-1710",
@@ -100,7 +109,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many steps did the first visitors climb to the top of the Eiffel Tower?",
-    "hr": "Koliko su stuba prvi posjetitelji morali prijeći do vrha Eiffelova tornja?"
+    "hr": "Koliko su stuba prvi posjetitelji morali prijeći do vrha Eiffelova tornja?",
+    "cs": "Kolik schodů museli první návštěvníci zdolat až na vrchol Eiffelovy věže?"
   },
   {
     "id": "eiffel-tower-7300",
@@ -111,7 +121,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many tonnes of iron are in the Eiffel Tower?",
-    "hr": "Koliko je tona željeza u Eiffelovu tornju?"
+    "hr": "Koliko je tona željeza u Eiffelovu tornju?",
+    "cs": "Kolik tun železa je v Eiffelově věži?"
   },
   {
     "id": "eiffel-tower-60",
@@ -122,7 +133,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many tons of paint does the Eiffel Tower get each time it is painted?",
-    "hr": "Koliko tona boje ode na jedno bojenje Eiffelova tornja?"
+    "hr": "Koliko tona boje ode na jedno bojenje Eiffelova tornja?",
+    "cs": "Kolik tun barvy se spotřebuje na jeden nátěr Eiffelovy věže?"
   },
   {
     "id": "eiffel-tower-18038",
@@ -132,7 +144,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "From how many iron pieces was the Eiffel Tower put together?",
-    "hr": "Od koliko je željeznih dijelova sastavljen Eiffelov toranj?"
+    "hr": "Od koliko je željeznih dijelova sastavljen Eiffelov toranj?",
+    "cs": "Z kolika železných dílů se skládá Eiffelova věž?"
   },
   {
     "id": "eiffel-tower-300",
@@ -142,7 +155,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many workers were on site when the Eiffel Tower was built?",
-    "hr": "Koliko je ljudi radilo na gradilištu Eiffelova tornja?"
+    "hr": "Koliko je ljudi radilo na gradilištu Eiffelova tornja?",
+    "cs": "Kolik dělníků pracovalo na staveništi Eiffelovy věže?"
   },
   {
     "id": "eiffel-tower-20000",
@@ -152,7 +166,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many flashing bulbs make the Eiffel Tower sparkle?",
-    "hr": "Koliko žaruljica treperi na Eiffelovu tornju?"
+    "hr": "Koliko žaruljica treperi na Eiffelovu tornju?",
+    "cs": "Kolik blikajících žárovek rozzáří Eiffelovu věž?"
   },
   {
     "id": "human-body-42",
@@ -163,7 +178,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "About how many litres of water are in the body of an adult man?",
-    "hr": "Koliko je otprilike litara vode u tijelu odraslog muškarca?"
+    "hr": "Koliko je otprilike litara vode u tijelu odraslog muškarca?",
+    "cs": "Kolik litrů vody má přibližně v těle dospělý muž?"
   },
   {
     "id": "human-body-170",
@@ -174,7 +190,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "About how many litres do your kidneys filter in one day?",
-    "hr": "Koliko otprilike litara bubrezi filtriraju u jednom danu?"
+    "hr": "Koliko otprilike litara bubrezi filtriraju u jednom danu?",
+    "cs": "Kolik litrů tekutiny přibližně přefiltrují ledviny za den?"
   },
   {
     "id": "human-body-60",
@@ -185,7 +202,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percentage of the body of an adult man is water?",
-    "hr": "Koliki je postotak vode u tijelu odraslog muškarca?"
+    "hr": "Koliki je postotak vode u tijelu odraslog muškarca?",
+    "cs": "Kolik procent těla dospělého muže tvoří voda?"
   },
   {
     "id": "list-of-countries-by-number-of-islands-267570",
@@ -195,7 +213,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many islands does Sweden have? It has the most in the world.",
-    "hr": "Koliko otoka ima Švedska? Ima ih najviše na svijetu."
+    "hr": "Koliko otoka ima Švedska? Ima ih najviše na svijetu.",
+    "cs": "Kolik ostrovů má Švédsko, světový rekordman?"
   },
   {
     "id": "list-of-countries-by-number-of-islands-17508",
@@ -205,7 +224,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many islands does Indonesia have?",
-    "hr": "Koliko otoka ima Indonezija?"
+    "hr": "Koliko otoka ima Indonezija?",
+    "cs": "Kolik ostrovů má Indonésie?"
   },
   {
     "id": "list-of-countries-by-number-of-islands-7641",
@@ -215,7 +235,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many islands do the Philippines have?",
-    "hr": "Koliko otoka imaju Filipini?"
+    "hr": "Koliko otoka imaju Filipini?",
+    "cs": "Kolik ostrovů mají Filipíny?"
   },
   {
     "id": "list-of-countries-by-number-of-islands-14125",
@@ -225,7 +246,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many islands does Japan have?",
-    "hr": "Koliko otoka ima Japan?"
+    "hr": "Koliko otoka ima Japan?",
+    "cs": "Kolik ostrovů má Japonsko?"
   },
   {
     "id": "list-of-countries-by-number-of-islands-1246",
@@ -235,7 +257,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many islands, islets and reefs does Croatia have?",
-    "hr": "Koliko otoka, otočića i hridi ima Hrvatska?"
+    "hr": "Koliko otoka, otočića i hridi ima Hrvatska?",
+    "cs": "Kolik ostrovů, ostrůvků a útesů má Chorvatsko?"
   },
   {
     "id": "list-of-countries-by-number-of-islands-48",
@@ -245,7 +268,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "On how many Croatian islands do people live?",
-    "hr": "Na koliko hrvatskih otoka žive ljudi?"
+    "hr": "Na koliko hrvatskih otoka žive ljudi?",
+    "cs": "Na kolika chorvatských ostrovech žijí lidé?"
   },
   {
     "id": "list-of-countries-by-number-of-islands-1192",
@@ -255,7 +279,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many islands do the Maldives have?",
-    "hr": "Koliko otoka imaju Maldivi?"
+    "hr": "Koliko otoka imaju Maldivi?",
+    "cs": "Kolik ostrovů tvoří Maledivy?"
   },
   {
     "id": "list-of-countries-by-number-of-islands-227",
@@ -265,7 +290,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "On how many Greek islands do people live?",
-    "hr": "Na koliko grčkih otoka žive ljudi?"
+    "hr": "Na koliko grčkih otoka žive ljudi?",
+    "cs": "Na kolika řeckých ostrovech žijí lidé?"
   },
   {
     "id": "fastest-animals-389",
@@ -276,7 +302,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What is the top speed of a peregrine falcon in a dive, in km/h?",
-    "hr": "Koliko km/h najviše doseže sivi sokol kad se obrušava?"
+    "hr": "Koliko km/h najviše doseže sivi sokol kad se obrušava?",
+    "cs": "Kolik km/h dosáhne sokol stěhovavý při střemhlavém letu?"
   },
   {
     "id": "fastest-animals-104",
@@ -287,7 +314,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What is the highest reliably measured speed of a cheetah, in km/h?",
-    "hr": "Koja je najveća pouzdano izmjerena brzina geparda, u km/h?"
+    "hr": "Koja je najveća pouzdano izmjerena brzina geparda, u km/h?",
+    "cs": "Kolik km/h činí nejvyšší spolehlivě změřená rychlost geparda?"
   },
   {
     "id": "fastest-animals-44",
@@ -298,7 +326,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many km/h did the fastest human ever run? Leave out the decimals.",
-    "hr": "Kojom je brzinom trčao najbrži čovjek, u km/h? Bez decimala."
+    "hr": "Kojom je brzinom trčao najbrži čovjek, u km/h? Bez decimala.",
+    "cs": "Kolik km/h běžel nejrychlejší člověk v dějinách? Vynech desetinná místa."
   },
   {
     "id": "fastest-animals-160",
@@ -309,7 +338,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many km/h does the fastest bat fly?",
-    "hr": "Koliko km/h leti najbrži šišmiš?"
+    "hr": "Koliko km/h leti najbrži šišmiš?",
+    "cs": "Kolik km/h letí nejrychlejší netopýr?"
   },
   {
     "id": "list-of-tallest-buildings-and-structures-829",
@@ -320,7 +350,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many metres tall is the Burj Khalifa in Dubai? Leave out the decimals.",
-    "hr": "Koliko je metara visok Burj Khalifa u Dubaiju? Bez decimala."
+    "hr": "Koliko je metara visok Burj Khalifa u Dubaiju? Bez decimala.",
+    "cs": "Kolik metrů měří dubajský Burdž Chalífa? Vynech desetinná místa."
   },
   {
     "id": "list-of-tallest-buildings-and-structures-634",
@@ -331,7 +362,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many metres tall is the Tokyo Skytree?",
-    "hr": "Koliko je metara visok Tokyo Skytree?"
+    "hr": "Koliko je metara visok Tokyo Skytree?",
+    "cs": "Kolik metrů měří věž Tokyo Skytree?"
   },
   {
     "id": "list-of-tallest-buildings-and-structures-381",
@@ -342,7 +374,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many metres tall is the Empire State Building, without its antenna?",
-    "hr": "Koliko je metara visok Empire State Building, bez antene?"
+    "hr": "Koliko je metara visok Empire State Building, bez antene?",
+    "cs": "Kolik metrů měří Empire State Building bez antény?"
   },
   {
     "id": "list-of-tallest-buildings-and-structures-553",
@@ -353,7 +386,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many metres tall is the CN Tower in Toronto?",
-    "hr": "Koliko je metara visok CN Tower u Torontu?"
+    "hr": "Koliko je metara visok CN Tower u Torontu?",
+    "cs": "Kolik metrů měří věž CN Tower v Torontu?"
   },
   {
     "id": "list-of-tallest-buildings-and-structures-540",
@@ -364,7 +398,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many metres tall is the television tower in Moscow?",
-    "hr": "Koliko je metara visok televizijski toranj u Moskvi?"
+    "hr": "Koliko je metara visok televizijski toranj u Moskvi?",
+    "cs": "Kolik metrů měří moskevská televizní věž?"
   },
   {
     "id": "list-of-tallest-buildings-and-structures-452",
@@ -375,7 +410,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many metres tall are the Petronas Towers in Kuala Lumpur?",
-    "hr": "Koliko su metara visoki tornjevi Petronas u Kuala Lumpuru?"
+    "hr": "Koliko su metara visoki tornjevi Petronas u Kuala Lumpuru?",
+    "cs": "Kolik metrů měří mrakodrapy Petronas Towers v Kuala Lumpuru?"
   },
   {
     "id": "list-of-tallest-buildings-and-structures-508",
@@ -386,7 +422,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many metres tall is Taipei 101, the giant of Taiwan?",
-    "hr": "Koliko je metara visok Taipei 101, div s Tajvana?"
+    "hr": "Koliko je metara visok Taipei 101, div s Tajvana?",
+    "cs": "Kolik metrů měří tchajwanský obr Tchaj-pej 101?"
   },
   {
     "id": "moon-landing-12",
@@ -396,7 +433,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many people have walked on the Moon?",
-    "hr": "Koliko je ljudi hodalo po Mjesecu?"
+    "hr": "Koliko je ljudi hodalo po Mjesecu?",
+    "cs": "Kolik lidí se prošlo po Měsíci?"
   },
   {
     "id": "moon-landing-37",
@@ -407,7 +445,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many kilometres did the Soviet rover Lunokhod 2 drive on the Moon?",
-    "hr": "Koliko je kilometara po Mjesecu prešlo sovjetsko vozilo Lunohod 2?"
+    "hr": "Koliko je kilometara po Mjesecu prešlo sovjetsko vozilo Lunohod 2?",
+    "cs": "Kolik kilometrů ujel po Měsíci sovětský Lunochod 2?"
   },
   {
     "id": "moon-landing-96",
@@ -418,7 +457,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many minutes did Sputnik 1 need to go around the Earth?",
-    "hr": "Koliko je minuta Sputniku 1 trebalo da obiđe Zemlju?"
+    "hr": "Koliko je minuta Sputniku 1 trebalo da obiđe Zemlju?",
+    "cs": "Kolik minut trval Sputniku 1 jeden oblet Země?"
   },
   {
     "id": "moon-landing-10",
@@ -428,7 +468,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many times did Apollo 8 circle the Moon?",
-    "hr": "Koliko je puta Apollo 8 obišao Mjesec?"
+    "hr": "Koliko je puta Apollo 8 obišao Mjesec?",
+    "cs": "Kolikrát obletělo Apollo 8 Měsíc?"
   },
   {
     "id": "moon-landing-1972",
@@ -439,7 +480,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year did people last land on the Moon?",
-    "hr": "Koje su godine ljudi zadnji put sletjeli na Mjesec?"
+    "hr": "Koje su godine ljudi zadnji put sletjeli na Mjesec?",
+    "cs": "Ve kterém roce lidé naposledy přistáli na Měsíci?"
   },
   {
     "id": "great-pyramid-of-giza-146",
@@ -450,7 +492,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many metres tall was the Great Pyramid when it was new? Leave out the decimals.",
-    "hr": "Koliko je metara Velika piramida bila visoka kad je bila nova? Bez decimala."
+    "hr": "Koliko je metara Velika piramida bila visoka kad je bila nova? Bez decimala.",
+    "cs": "Kolik metrů měřila po dostavbě Cheopsova pyramida? Vynech desetinná místa."
   },
   {
     "id": "great-pyramid-of-giza-230",
@@ -461,7 +504,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many metres long is one side of the Great Pyramid? Leave out the decimals.",
-    "hr": "Koliko je metara duga jedna stranica Velike piramide? Bez decimala."
+    "hr": "Koliko je metara duga jedna stranica Velike piramide? Bez decimala.",
+    "cs": "Kolik metrů měří strana základny Cheopsovy pyramidy? Vynech desetinná místa."
   },
   {
     "id": "great-pyramid-of-giza-2300000",
@@ -471,7 +515,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "About how many stone blocks are in the Great Pyramid?",
-    "hr": "Koliko je otprilike kamenih blokova u Velikoj piramidi?"
+    "hr": "Koliko je otprilike kamenih blokova u Velikoj piramidi?",
+    "cs": "Kolik kamenných kvádrů přibližně tvoří Cheopsovu pyramidu?"
   },
   {
     "id": "great-pyramid-of-giza-26",
@@ -481,7 +526,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "About how many years did it take to build the Great Pyramid?",
-    "hr": "Koliko se otprilike godina gradila Velika piramida?"
+    "hr": "Koliko se otprilike godina gradila Velika piramida?",
+    "cs": "Kolik let přibližně trvala stavba Cheopsovy pyramidy?"
   },
   {
     "id": "great-pyramid-of-giza-203",
@@ -491,7 +537,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many layers of stone does the Great Pyramid still have?",
-    "hr": "Koliko slojeva kamena Velika piramida još ima?"
+    "hr": "Koliko slojeva kamena Velika piramida još ima?",
+    "cs": "Kolik vrstev kamenných kvádrů se na Cheopsově pyramidě dochovalo?"
   },
   {
     "id": "great-pyramid-of-giza-80",
@@ -502,7 +549,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many tonnes do the heaviest granite blocks in the Great Pyramid weigh?",
-    "hr": "Koliko tona teže najteži granitni blokovi u Velikoj piramidi?"
+    "hr": "Koliko tona teže najteži granitni blokovi u Velikoj piramidi?",
+    "cs": "Kolik tun váží nejtěžší žulové bloky v Cheopsově pyramidě?"
   },
   {
     "id": "croatia-56594",
@@ -513,7 +561,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many square kilometres of land does Croatia have?",
-    "hr": "Koliko kvadratnih kilometara ima Hrvatska, bez mora?"
+    "hr": "Koliko kvadratnih kilometara ima Hrvatska, bez mora?",
+    "cs": "Kolik kilometrů čtverečních zabírá chorvatská pevnina s ostrovy?"
   },
   {
     "id": "croatia-1831",
@@ -524,7 +573,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many metres high is Dinara, the highest peak in Croatia?",
-    "hr": "Koliko je metara visoka Dinara, najviši vrh Hrvatske?"
+    "hr": "Koliko je metara visoka Dinara, najviši vrh Hrvatske?",
+    "cs": "Kolik metrů nad mořem měří Dinara, nejvyšší hora Chorvatska?"
   },
   {
     "id": "croatia-28",
@@ -534,7 +584,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "Croatia was member number … of the European Union when it joined?",
-    "hr": "Koja je po redu članica Europske unije bila Hrvatska kad je ušla?"
+    "hr": "Koja je po redu članica Europske unije bila Hrvatska kad je ušla?",
+    "cs": "Jako kolikátá země vstoupilo Chorvatsko do Evropské unie?"
   },
   {
     "id": "croatia-411",
@@ -544,7 +595,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many protected areas of nature does Croatia have?",
-    "hr": "Koliko zaštićenih područja prirode ima Hrvatska?"
+    "hr": "Koliko zaštićenih područja prirode ima Hrvatska?",
+    "cs": "Kolik chráněných přírodních území má Chorvatsko?"
   },
   {
     "id": "croatia-1131",
@@ -554,7 +606,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many animal and plant species does Croatian law protect?",
-    "hr": "Koliko vrsta životinja i biljaka štiti hrvatski zakon?"
+    "hr": "Koliko vrsta životinja i biljaka štiti hrvatski zakon?",
+    "cs": "Kolik druhů rostlin a živočichů chrání chorvatské zákony?"
   },
   {
     "id": "croatia-49",
@@ -564,7 +617,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many Croatian caves are deeper than 250 metres?",
-    "hr": "Koliko je hrvatskih špilja i jama dublje od 250 metara?"
+    "hr": "Koliko je hrvatskih špilja i jama dublje od 250 metara?",
+    "cs": "Kolik chorvatských jeskyní je hlubších než 250 metrů?"
   },
   {
     "id": "timeline-of-historic-inventions-1783",
@@ -575,7 +629,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year did people build the first hot air balloon that carried them?",
-    "hr": "Koje je godine napravljen prvi balon na vrući zrak za ljude?"
+    "hr": "Koje je godine napravljen prvi balon na vrući zrak za ljude?",
+    "cs": "Ve kterém roce vznikl první horkovzdušný balón, který unesl lidi?"
   },
   {
     "id": "timeline-of-historic-inventions-1816",
@@ -586,7 +641,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year was the stethoscope invented?",
-    "hr": "Koje je godine izumljen stetoskop?"
+    "hr": "Koje je godine izumljen stetoskop?",
+    "cs": "Ve kterém roce byl vynalezen stetoskop?"
   },
   {
     "id": "timeline-of-historic-inventions-1823",
@@ -597,7 +653,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year was the first lighter invented?",
-    "hr": "Koje je godine izumljen prvi upaljač?"
+    "hr": "Koje je godine izumljen prvi upaljač?",
+    "cs": "Ve kterém roce vznikl první zapalovač?"
   },
   {
     "id": "timeline-of-historic-inventions-1826",
@@ -608,7 +665,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year was the match that lights by striking invented?",
-    "hr": "Koje je godine izumljena šibica koja se pali kresanjem?"
+    "hr": "Koje je godine izumljena šibica koja se pali kresanjem?",
+    "cs": "Ve kterém roce vznikly zápalky, které se zapalují škrtnutím?"
   },
   {
     "id": "timeline-of-historic-inventions-1830",
@@ -619,7 +677,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year was the lawn mower invented?",
-    "hr": "Koje je godine izumljena kosilica za travu?"
+    "hr": "Koje je godine izumljena kosilica za travu?",
+    "cs": "Ve kterém roce byla vynalezena sekačka na trávu?"
   },
   {
     "id": "timeline-of-historic-inventions-1849",
@@ -630,7 +689,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year was the safety pin invented?",
-    "hr": "Koje je godine izumljena sigurnosna igla, ziherica?"
+    "hr": "Koje je godine izumljena sigurnosna igla, ziherica?",
+    "cs": "Ve kterém roce byl vynalezen zavírací špendlík?"
   },
   {
     "id": "timeline-of-historic-inventions-1867",
@@ -641,7 +701,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year did Alfred Nobel invent dynamite?",
-    "hr": "Koje je godine Alfred Nobel izumio dinamit?"
+    "hr": "Koje je godine Alfred Nobel izumio dinamit?",
+    "cs": "Ve kterém roce vynalezl Alfred Nobel dynamit?"
   },
   {
     "id": "timeline-of-historic-inventions-1876",
@@ -652,7 +713,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year did Alexander Graham Bell patent the telephone?",
-    "hr": "Koje je godine Alexander Graham Bell patentirao telefon?"
+    "hr": "Koje je godine Alexander Graham Bell patentirao telefon?",
+    "cs": "Ve kterém roce si Alexander Graham Bell nechal patentovat telefon?"
   },
   {
     "id": "timeline-of-historic-inventions-1846",
@@ -663,7 +725,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year did Elias Howe patent his sewing machine?",
-    "hr": "Koje je godine Elias Howe patentirao šivaći stroj?"
+    "hr": "Koje je godine Elias Howe patentirao šivaći stroj?",
+    "cs": "Ve kterém roce si Elias Howe nechal patentovat šicí stroj?"
   },
   {
     "id": "elephant-150000",
@@ -673,7 +736,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many bundles of muscle fibres can an elephant's trunk have?",
-    "hr": "Koliko snopova mišićnih vlakana može imati slonova surla?"
+    "hr": "Koliko snopova mišićnih vlakana može imati slonova surla?",
+    "cs": "Kolik svazků svalových vláken může mít sloní chobot?"
   },
   {
     "id": "elephant-300",
@@ -684,7 +748,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many kilograms of food can an elephant eat in one day?",
-    "hr": "Koliko kilograma hrane slon može pojesti u jednom danu?"
+    "hr": "Koliko kilograma hrane slon može pojesti u jednom danu?",
+    "cs": "Kolik kilogramů potravy dokáže slon sníst za den?"
   },
   {
     "id": "elephant-18",
@@ -695,7 +760,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many litres of urine fit into an elephant's bladder?",
-    "hr": "Koliko litara mokraće stane u slonov mjehur?"
+    "hr": "Koliko litara mokraće stane u slonov mjehur?",
+    "cs": "Kolik litrů moči pojme sloní močový měchýř?"
   },
   {
     "id": "elephant-120",
@@ -706,7 +772,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "About how many kilograms does a newborn elephant weigh?",
-    "hr": "Koliko otprilike kilograma teži slonić kad se rodi?"
+    "hr": "Koliko otprilike kilograma teži slonić kad se rodi?",
+    "cs": "Kolik kilogramů přibližně váží novorozené slůně?"
   },
   {
     "id": "elephant-86",
@@ -716,7 +783,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How old did Lin Wang, the oldest elephant in captivity on record, get?",
-    "hr": "Koliko je godina doživio Lin Wang, rekorder među slonovima u zatočeništvu?"
+    "hr": "Koliko je godina doživio Lin Wang, rekorder među slonovima u zatočeništvu?",
+    "cs": "Kolik let se dožil Lin Wang, nejstarší doložený slon v zajetí?"
   },
   {
     "id": "elephant-350",
@@ -727,7 +795,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many kilograms can an elephant lift with its trunk?",
-    "hr": "Koliko kilograma slon može podići surlom?"
+    "hr": "Koliko kilograma slon može podići surlom?",
+    "cs": "Kolik kilogramů dokáže slon zvednout chobotem?"
   },
   {
     "id": "elephant-26",
@@ -737,7 +806,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many teeth does an elephant normally have, the tusks included?",
-    "hr": "Koliko zuba slon obično ima, zajedno s kljovama?"
+    "hr": "Koliko zuba slon obično ima, zajedno s kljovama?",
+    "cs": "Kolik zubů mívá slon včetně klů?"
   },
   {
     "id": "blue-whale-190",
@@ -748,7 +818,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many tonnes did the heaviest blue whale ever recorded weigh?",
-    "hr": "Koliko je tona težio najteži zabilježeni plavetni kit?"
+    "hr": "Koliko je tona težio najteži zabilježeni plavetni kit?",
+    "cs": "Kolik tun vážil nejtěžší zaznamenaný plejtvák obrovský?"
   },
   {
     "id": "blue-whale-180",
@@ -759,7 +830,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many kilograms did the heart of a stranded blue whale weigh?",
-    "hr": "Koliko je kilograma težilo srce nasukanog plavetnog kita?"
+    "hr": "Koliko je kilograma težilo srce nasukanog plavetnog kita?",
+    "cs": "Kolik kilogramů vážilo srdce plejtváka obrovského vyplaveného na břeh?"
   },
   {
     "id": "blue-whale-220",
@@ -770,7 +842,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many kilograms of milk does a blue whale mother likely make in one day?",
-    "hr": "Koliko kilograma mlijeka u danu vjerojatno proizvede majka plavetnog kita?"
+    "hr": "Koliko kilograma mlijeka u danu vjerojatno proizvede majka plavetnog kita?",
+    "cs": "Kolik kilogramů mléka denně podle odhadů vytvoří samice plejtváka obrovského?"
   },
   {
     "id": "blue-whale-188",
@@ -781,7 +854,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many decibels does the loudest call of a blue whale reach?",
-    "hr": "Koliko decibela doseže najglasniji zov plavetnog kita?"
+    "hr": "Koliko decibela doseže najglasniji zov plavetnog kita?",
+    "cs": "Kolik decibelů dosahuje nejhlasitější volání plejtváka obrovského?"
   },
   {
     "id": "blue-whale-110",
@@ -791,7 +865,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How old was the oldest blue whale found so far?",
-    "hr": "Koliko je godina imao najstariji dosad pronađeni plavetni kit?"
+    "hr": "Koliko je godina imao najstariji dosad pronađeni plavetni kit?",
+    "cs": "Kolik let bylo nejstaršímu známému plejtvákovi obrovskému?"
   },
   {
     "id": "blue-whale-2",
@@ -801,7 +876,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many times a minute can a blue whale's heart beat deep under water?",
-    "hr": "Koliko puta u minuti srce plavetnog kita može kucnuti duboko pod morem?"
+    "hr": "Koliko puta u minuti srce plavetnog kita može kucnuti duboko pod morem?",
+    "cs": "Kolikrát za minutu může v hloubce udeřit srdce plejtváka obrovského?"
   },
   {
     "id": "blue-whale-90",
@@ -812,7 +888,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "About how many kilograms does a baby blue whale gain in one day?",
-    "hr": "Koliko se otprilike kilograma mladunče plavetnog kita udeblja u jednom danu?"
+    "hr": "Koliko se otprilike kilograma mladunče plavetnog kita udeblja u jednom danu?",
+    "cs": "Kolik kilogramů přibližně přibere mládě plejtváka obrovského za den?"
   },
   {
     "id": "usain-bolt-195",
@@ -823,7 +900,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many centimetres tall is Usain Bolt?",
-    "hr": "Koliko je centimetara visok Usain Bolt?"
+    "hr": "Koliko je centimetara visok Usain Bolt?",
+    "cs": "Kolik centimetrů měří Usain Bolt?"
   },
   {
     "id": "usain-bolt-8",
@@ -833,7 +911,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many Olympic gold medals does Usain Bolt have?",
-    "hr": "Koliko olimpijskih zlata ima Usain Bolt?"
+    "hr": "Koliko olimpijskih zlata ima Usain Bolt?",
+    "cs": "Kolik zlatých olympijských medailí má Usain Bolt?"
   },
   {
     "id": "usain-bolt-1986",
@@ -844,7 +923,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year was Usain Bolt born?",
-    "hr": "Koje je godine rođen Usain Bolt?"
+    "hr": "Koje je godine rođen Usain Bolt?",
+    "cs": "Ve kterém roce se narodil Usain Bolt?"
   },
   {
     "id": "mount-everest-8848",
@@ -855,7 +935,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many metres high is Mount Everest? Leave out the decimals.",
-    "hr": "Koliko je metara visok Mount Everest? Bez decimala."
+    "hr": "Koliko je metara visok Mount Everest? Bez decimala.",
+    "cs": "Kolik metrů nad mořem měří Mount Everest? Vynech desetinná místa."
   },
   {
     "id": "mount-everest-1953",
@@ -866,7 +947,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year did people first reach the top of Mount Everest?",
-    "hr": "Koje su godine ljudi prvi put stigli na vrh Mount Everesta?"
+    "hr": "Koje su godine ljudi prvi put stigli na vrh Mount Everesta?",
+    "cs": "Ve kterém roce lidé poprvé stanuli na vrcholu Mount Everestu?"
   },
   {
     "id": "mount-everest-80",
@@ -876,7 +958,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How old was the oldest person on the top of Mount Everest?",
-    "hr": "Koliko je godina imala najstarija osoba na vrhu Mount Everesta?"
+    "hr": "Koliko je godina imala najstarija osoba na vrhu Mount Everesta?",
+    "cs": "Kolik let bylo nejstaršímu člověku na vrcholu Mount Everestu?"
   },
   {
     "id": "mount-everest-280",
@@ -887,7 +970,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many km/h did the wind blow on top of Everest in February 2004?",
-    "hr": "Koliko je km/h puhao vjetar na vrhu Everesta u veljači 2004.?"
+    "hr": "Koliko je km/h puhao vjetar na vrhu Everesta u veljači 2004.?",
+    "cs": "Kolik km/h dosáhl vítr na vrcholu Everestu v únoru 2004?"
   },
   {
     "id": "mount-everest-169",
@@ -897,7 +981,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many climbers reached the top of Everest on 23 May 2010?",
-    "hr": "Koliko je penjača stiglo na vrh Everesta 23. svibnja 2010.?"
+    "hr": "Koliko je penjača stiglo na vrh Everesta 23. svibnja 2010.?",
+    "cs": "Kolik horolezců vystoupilo na Everest 23. května 2010?"
   },
   {
     "id": "solar-system-60182",
@@ -907,7 +992,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many Earth days does Neptune need for one trip around the Sun?",
-    "hr": "Koliko Zemljinih dana Neptunu treba za jedan krug oko Sunca?"
+    "hr": "Koliko Zemljinih dana Neptunu treba za jedan krug oko Sunca?",
+    "cs": "Kolik pozemských dní trvá Neptunu jeden oběh kolem Slunce?"
   },
   {
     "id": "solar-system-71000",
@@ -918,7 +1004,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "About how many kilometres is it from the centre of Jupiter to its edge?",
-    "hr": "Koliko je otprilike kilometara od središta Jupitera do ruba?"
+    "hr": "Koliko je otprilike kilometara od središta Jupitera do ruba?",
+    "cs": "Kolik kilometrů měří přibližně poloměr Jupiteru?"
   },
   {
     "id": "solar-system-420",
@@ -929,7 +1016,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many degrees Celsius does the day side of Mercury reach?",
-    "hr": "Koliko stupnjeva Celzija dosegne dnevna strana Merkura?"
+    "hr": "Koliko stupnjeva Celzija dosegne dnevna strana Merkura?",
+    "cs": "Kolik stupňů Celsia dosahuje teplota na denní straně Merkuru?"
   },
   {
     "id": "solar-system-2",
@@ -939,7 +1027,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many moons does Mars have?",
-    "hr": "Koliko mjeseca ima Mars?"
+    "hr": "Koliko mjeseca ima Mars?",
+    "cs": "Kolik měsíců má Mars?"
   },
   {
     "id": "international-space-station-400",
@@ -950,7 +1039,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "About how many kilometres above us does the International Space Station fly?",
-    "hr": "Na kojoj visini, otprilike u kilometrima, leti Međunarodna svemirska postaja?"
+    "hr": "Na kojoj visini, otprilike u kilometrima, leti Međunarodna svemirska postaja?",
+    "cs": "Kolik kilometrů nad námi přibližně létá Mezinárodní vesmírná stanice?"
   },
   {
     "id": "international-space-station-27600",
@@ -961,7 +1051,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many km/h does the International Space Station fly?",
-    "hr": "Koliko km/h leti Međunarodna svemirska postaja?"
+    "hr": "Koliko km/h leti Međunarodna svemirska postaja?",
+    "cs": "Kolik km/h letí Mezinárodní vesmírná stanice?"
   },
   {
     "id": "international-space-station-93",
@@ -972,7 +1063,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In how many minutes does the International Space Station go around the Earth?",
-    "hr": "Za koliko minuta Međunarodna svemirska postaja obiđe Zemlju?"
+    "hr": "Za koliko minuta Međunarodna svemirska postaja obiđe Zemlju?",
+    "cs": "Za kolik minut obletí Mezinárodní vesmírná stanice Zemi?"
   },
   {
     "id": "international-space-station-109",
@@ -983,7 +1075,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many metres long is the International Space Station, with its solar panels?",
-    "hr": "Koliko je metara duga Međunarodna svemirska postaja, sa solarnim pločama?"
+    "hr": "Koliko je metara duga Međunarodna svemirska postaja, sa solarnim pločama?",
+    "cs": "Kolik metrů na délku měří Mezinárodní vesmírná stanice i se solárními panely?"
   },
   {
     "id": "international-space-station-450000",
@@ -994,7 +1087,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "About how many kilograms does the International Space Station weigh?",
-    "hr": "Kolika je otprilike masa Međunarodne svemirske postaje, u kilogramima?"
+    "hr": "Kolika je otprilike masa Međunarodne svemirske postaje, u kilogramima?",
+    "cs": "Kolik kilogramů přibližně váží Mezinárodní vesmírná stanice?"
   },
   {
     "id": "international-space-station-1998",
@@ -1005,7 +1099,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year was the first part of the International Space Station launched?",
-    "hr": "Koje je godine lansiran prvi dio Međunarodne svemirske postaje?"
+    "hr": "Koje je godine lansiran prvi dio Međunarodne svemirske postaje?",
+    "cs": "Ve kterém roce odstartovala první část Mezinárodní vesmírné stanice?"
   },
   {
     "id": "international-space-station-43",
@@ -1015,7 +1110,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "Of how many modules and elements is the International Space Station made?",
-    "hr": "Od koliko se modula i elemenata sastoji Međunarodna svemirska postaja?"
+    "hr": "Od koliko se modula i elemenata sastoji Međunarodna svemirska postaja?",
+    "cs": "Z kolika modulů a dalších částí se skládá Mezinárodní vesmírná stanice?"
   },
   {
     "id": "golden-gate-bridge-2737",
@@ -1026,7 +1122,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many metres long is the Golden Gate Bridge?",
-    "hr": "Koliko je metara dug most Golden Gate?"
+    "hr": "Koliko je metara dug most Golden Gate?",
+    "cs": "Kolik metrů je dlouhý most Golden Gate?"
   },
   {
     "id": "golden-gate-bridge-227",
@@ -1037,7 +1134,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many metres above the water do the towers of the Golden Gate Bridge rise?",
-    "hr": "Koliko se metara iznad vode dižu tornjevi mosta Golden Gate?"
+    "hr": "Koliko se metara iznad vode dižu tornjevi mosta Golden Gate?",
+    "cs": "Kolik metrů nad hladinu ční věže mostu Golden Gate?"
   },
   {
     "id": "golden-gate-bridge-19",
@@ -1047,7 +1145,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many workers did the safety net under the Golden Gate Bridge save?",
-    "hr": "Koliko je radnika spasila zaštitna mreža ispod mosta Golden Gate?"
+    "hr": "Koliko je radnika spasila zaštitna mreža ispod mosta Golden Gate?",
+    "cs": "Kolik dělníků zachránila ochranná síť pod mostem Golden Gate?"
   },
   {
     "id": "golden-gate-bridge-1937",
@@ -1058,7 +1157,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year did the Golden Gate Bridge open?",
-    "hr": "Koje je godine otvoren most Golden Gate?"
+    "hr": "Koje je godine otvoren most Golden Gate?",
+    "cs": "Ve kterém roce byl otevřen most Golden Gate?"
   },
   {
     "id": "golden-gate-bridge-600000",
@@ -1068,7 +1168,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "About how many rivets are in one tower of the Golden Gate Bridge?",
-    "hr": "Koliko je otprilike zakovica u jednom tornju mosta Golden Gate?"
+    "hr": "Koliko je otprilike zakovica u jednom tornju mosta Golden Gate?",
+    "cs": "Kolik nýtů je přibližně v jedné věži mostu Golden Gate?"
   },
   {
     "id": "golden-gate-bridge-38",
@@ -1078,7 +1179,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many painters look after the paint of the Golden Gate Bridge?",
-    "hr": "Koliko se ličilaca brine o boji mosta Golden Gate?"
+    "hr": "Koliko se ličilaca brine o boji mosta Golden Gate?",
+    "cs": "Kolik natěračů se stará o nátěr mostu Golden Gate?"
   },
   {
     "id": "golden-gate-bridge-200000",
@@ -1088,7 +1190,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many people crossed the Golden Gate Bridge the day before the first cars?",
-    "hr": "Koliko je ljudi prešlo most Golden Gate dan prije prvih automobila?"
+    "hr": "Koliko je ljudi prešlo most Golden Gate dan prije prvih automobila?",
+    "cs": "Kolik lidí přešlo most Golden Gate den před prvními auty?"
   },
   {
     "id": "golden-gate-bridge-130000",
@@ -1099,7 +1202,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "About how many kilometres of wire are in the main cables of the Golden Gate Bridge?",
-    "hr": "Koliko je otprilike kilometara žice u glavnim kabelima mosta Golden Gate?"
+    "hr": "Koliko je otprilike kilometara žice u glavnim kabelima mosta Golden Gate?",
+    "cs": "Kolik kilometrů drátu je přibližně v hlavních lanech mostu Golden Gate?"
   },
   {
     "id": "dubrovnik-1667",
@@ -1110,7 +1214,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year did an earthquake destroy almost all of Dubrovnik?",
-    "hr": "Koje je godine potres uništio gotovo cijeli Dubrovnik?"
+    "hr": "Koje je godine potres uništio gotovo cijeli Dubrovnik?",
+    "cs": "Ve kterém roce zemětřesení zničilo téměř celý Dubrovník?"
   },
   {
     "id": "dubrovnik-1377",
@@ -1121,7 +1226,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year did Dubrovnik open its first quarantine?",
-    "hr": "Koje je godine Dubrovnik uveo prvu karantenu?"
+    "hr": "Koje je godine Dubrovnik uveo prvu karantenu?",
+    "cs": "Ve kterém roce zavedl Dubrovník první karanténu?"
   },
   {
     "id": "dubrovnik-1317",
@@ -1132,7 +1238,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year did the old pharmacy in Dubrovnik open?",
-    "hr": "Koje je godine otvorena stara ljekarna u Dubrovniku?"
+    "hr": "Koje je godine otvorena stara ljekarna u Dubrovniku?",
+    "cs": "Ve kterém roce byla otevřena stará lékárna v Dubrovníku?"
   },
   {
     "id": "dubrovnik-1418",
@@ -1143,7 +1250,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year did Dubrovnik forbid the slave trade?",
-    "hr": "Koje je godine Dubrovnik zabranio trgovinu robljem?"
+    "hr": "Koje je godine Dubrovnik zabranio trgovinu robljem?",
+    "cs": "Ve kterém roce zakázal Dubrovník obchod s otroky?"
   },
   {
     "id": "dubrovnik-1808",
@@ -1154,7 +1262,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year was the Republic of Dubrovnik abolished?",
-    "hr": "Koje je godine ukinuta Dubrovačka Republika?"
+    "hr": "Koje je godine ukinuta Dubrovačka Republika?",
+    "cs": "Ve kterém roce zanikla Dubrovnická republika?"
   },
   {
     "id": "dubrovnik-31",
@@ -1165,7 +1274,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many metres high is the bell tower in Dubrovnik?",
-    "hr": "Koliko je metara visok gradski zvonik u Dubrovniku?"
+    "hr": "Koliko je metara visok gradski zvonik u Dubrovniku?",
+    "cs": "Kolik metrů na výšku měří zvonice v Dubrovníku?"
   },
   {
     "id": "dubrovnik-45",
@@ -1175,7 +1285,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many days does the Dubrovnik Summer Festival last?",
-    "hr": "Koliko dana traju Dubrovačke ljetne igre?"
+    "hr": "Koliko dana traju Dubrovačke ljetne igre?",
+    "cs": "Kolik dní trvá Dubrovnický letní festival?"
   },
   {
     "id": "dubrovnik-41562",
@@ -1185,7 +1296,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many people lived in Dubrovnik in 2021?",
-    "hr": "Koliko je ljudi živjelo u Dubrovniku 2021.?"
+    "hr": "Koliko je ljudi živjelo u Dubrovniku 2021.?",
+    "cs": "Kolik lidí žilo v roce 2021 v Dubrovníku?"
   },
   {
     "id": "dubrovnik-30000",
@@ -1195,7 +1307,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many volumes are in the library of the Franciscans in Dubrovnik?",
-    "hr": "Koliko je svezaka u knjižnici dubrovačkih franjevaca?"
+    "hr": "Koliko je svezaka u knjižnici dubrovačkih franjevaca?",
+    "cs": "Kolik svazků má knihovna františkánů v Dubrovníku?"
   },
   {
     "id": "giraffe-1192",
@@ -1206,7 +1319,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many kilograms does an adult male giraffe weigh on average?",
-    "hr": "Koliko kilograma u prosjeku teži odrastao mužjak žirafe?"
+    "hr": "Koliko kilograma u prosjeku teži odrastao mužjak žirafe?",
+    "cs": "Kolik kilogramů váží v průměru dospělý žirafí samec?"
   },
   {
     "id": "giraffe-45",
@@ -1217,7 +1331,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "About how many centimetres long is a giraffe's tongue?",
-    "hr": "Koliko je otprilike centimetara dug jezik žirafe?"
+    "hr": "Koliko je otprilike centimetara dug jezik žirafe?",
+    "cs": "Kolik centimetrů přibližně měří jazyk žirafy?"
   },
   {
     "id": "giraffe-11",
@@ -1228,7 +1343,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many kilograms does a giraffe's heart weigh?",
-    "hr": "Koliko kilograma teži srce žirafe?"
+    "hr": "Koliko kilograma teži srce žirafe?",
+    "cs": "Kolik kilogramů váží žirafí srdce?"
   },
   {
     "id": "giraffe-150",
@@ -1238,7 +1354,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many times a minute does a giraffe's heart beat?",
-    "hr": "Koliko puta u minuti kuca srce žirafe?"
+    "hr": "Koliko puta u minuti kuca srce žirafe?",
+    "cs": "Kolikrát za minutu udeří žirafí srdce?"
   },
   {
     "id": "giraffe-34",
@@ -1249,7 +1366,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "About how many kilograms of leaves and plants does a giraffe eat in a day?",
-    "hr": "Koliko otprilike kilograma lišća i bilja žirafa pojede u danu?"
+    "hr": "Koliko otprilike kilograma lišća i bilja žirafa pojede u danu?",
+    "cs": "Kolik kilogramů listí a další zeleně přibližně sní žirafa za den?"
   },
   {
     "id": "giraffe-28",
@@ -1260,7 +1378,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many centimetres long is a single neck bone of a giraffe?",
-    "hr": "Koliko je centimetara dug jedan vratni kralježak žirafe?"
+    "hr": "Koliko je centimetara dug jedan vratni kralježak žirafe?",
+    "cs": "Kolik centimetrů měří jeden krční obratel žirafy?"
   },
   {
     "id": "lego-1958",
@@ -1271,7 +1390,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year was the Lego brick of today designed?",
-    "hr": "Koje je godine osmišljena današnja Lego kocka?"
+    "hr": "Koje je godine osmišljena današnja Lego kocka?",
+    "cs": "Ve kterém roce vznikla dnešní podoba kostky Lego?"
   },
   {
     "id": "lego-915103765",
@@ -1281,7 +1401,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In how many ways can you join six Lego bricks of the same size, with 2 by 4 studs?",
-    "hr": "Na koliko se načina može spojiti šest jednakih Lego kocaka od 2 puta 4 čepića?"
+    "hr": "Na koliko se načina može spojiti šest jednakih Lego kocaka od 2 puta 4 čepića?",
+    "cs": "Kolika způsoby lze spojit šest stejných kostek Lego se 2 × 4 výstupky?"
   },
   {
     "id": "lego-306000000",
@@ -1291,7 +1412,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "About how many small rubber tyres does Lego make in one year?",
-    "hr": "Koliko otprilike gumica za kotače Lego napravi u jednoj godini?"
+    "hr": "Koliko otprilike gumica za kotače Lego napravi u jednoj godini?",
+    "cs": "Kolik malých gumových pneumatik vyrobí Lego přibližně za rok?"
   },
   {
     "id": "lego-1978",
@@ -1302,7 +1424,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year did the first Lego people with faces and arms appear?",
-    "hr": "Koje su se godine pojavile prve Lego figurice?"
+    "hr": "Koje su se godine pojavile prve Lego figurice?",
+    "cs": "Ve kterém roce se objevily první figurky Lego s obličejem a rukama?"
   },
   {
     "id": "lego-375000",
@@ -1312,7 +1435,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many Lego bricks can stand on top of each other before the lowest one breaks?",
-    "hr": "Koliko Lego kocaka može stajati jedna na drugoj prije nego što najdonja pukne?"
+    "hr": "Koliko Lego kocaka može stajati jedna na drugoj prije nego što najdonja pukne?",
+    "cs": "Kolik kostek Lego lze naskládat na sebe, než ta spodní praskne?"
   },
   {
     "id": "lego-232",
@@ -1323,7 +1447,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "To how many degrees Celsius is plastic heated to make a Lego brick?",
-    "hr": "Na koliko se stupnjeva Celzija grije plastika za Lego kocke?"
+    "hr": "Na koliko se stupnjeva Celzija grije plastika za Lego kocke?",
+    "cs": "Na kolik stupňů Celsia se zahřívá plast při výrobě kostky Lego?"
   },
   {
     "id": "lego-11695",
@@ -1333,7 +1458,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many pieces are in the Lego world map?",
-    "hr": "Koliko dijelova ima Lego karta svijeta?"
+    "hr": "Koliko dijelova ima Lego karta svijeta?",
+    "cs": "Kolik dílků má mapa světa od Lega?"
   },
   {
     "id": "lego-10",
@@ -1343,7 +1469,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many Legoland parks have been built?",
-    "hr": "Koliko je parkova Legoland dosad izgrađeno?"
+    "hr": "Koliko je parkova Legoland dosad izgrađeno?",
+    "cs": "Kolik zábavních parků Legoland už vzniklo?"
   },
   {
     "id": "great-wall-of-china-8850",
@@ -1354,7 +1481,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many kilometres long is the Great Wall of China from the Ming period?",
-    "hr": "Koliko je kilometara dug Kineski zid iz doba dinastije Ming?"
+    "hr": "Koliko je kilometara dug Kineski zid iz doba dinastije Ming?",
+    "cs": "Kolik kilometrů měří Velká čínská zeď z období dynastie Ming?"
   },
   {
     "id": "great-wall-of-china-25000",
@@ -1364,7 +1492,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "Up to how many watchtowers were built on the Great Wall of China?",
-    "hr": "Koliko je najviše stražarnica izgrađeno na Kineskom zidu?"
+    "hr": "Koliko je najviše stražarnica izgrađeno na Kineskom zidu?",
+    "cs": "Až kolik strážních věží vzniklo na Velké čínské zdi?"
   },
   {
     "id": "great-wall-of-china-65000",
@@ -1374,7 +1503,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many visitors a day may enter the busiest part of the Great Wall of China?",
-    "hr": "Koliko posjetitelja u danu smije na najposjećeniji dio Kineskog zida?"
+    "hr": "Koliko posjetitelja u danu smije na najposjećeniji dio Kineskog zida?",
+    "cs": "Kolik návštěvníků denně smí na nejnavštěvovanější úsek Velké čínské zdi?"
   },
   {
     "id": "honey-bee-2000",
@@ -1384,7 +1514,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "Up to how many eggs can a queen bee lay in one day?",
-    "hr": "Koliko najviše jaja pčelinja matica može izleći u jednom danu?"
+    "hr": "Koliko najviše jaja pčelinja matica može izleći u jednom danu?",
+    "cs": "Až kolik vajíček může včelí matka naklást za den?"
   },
   {
     "id": "honey-bee-21",
@@ -1394,7 +1525,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many days does it take from egg to worker bee?",
-    "hr": "Koliko dana prođe od jajašca do pčele radilice?"
+    "hr": "Koliko dana prođe od jajašca do pčele radilice?",
+    "cs": "Kolik dní trvá vývoj včelí dělnice od vajíčka?"
   },
   {
     "id": "honey-bee-60000",
@@ -1404,7 +1536,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "Up to how many worker bees live in one colony?",
-    "hr": "Koliko najviše radilica živi u jednoj pčelinjoj zajednici?"
+    "hr": "Koliko najviše radilica živi u jednoj pčelinjoj zajednici?",
+    "cs": "Až kolik dělnic žije v jednom včelstvu?"
   },
   {
     "id": "honey-bee-500",
@@ -1414,7 +1547,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "Up to how many drones live in one beehive?",
-    "hr": "Koliko najviše trutova živi u jednoj košnici?"
+    "hr": "Koliko najviše trutova živi u jednoj košnici?",
+    "cs": "Až kolik trubců žije v jednom úlu?"
   },
   {
     "id": "honey-bee-20000",
@@ -1424,7 +1558,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "About how many species of bees are there in the world?",
-    "hr": "Koliko otprilike vrsta pčela postoji na svijetu?"
+    "hr": "Koliko otprilike vrsta pčela postoji na svijetu?",
+    "cs": "Kolik druhů včel přibližně žije na světě?"
   },
   {
     "id": "honey-bee-27",
@@ -1435,7 +1570,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many degrees Celsius is it in the middle of a beehive when winter starts?",
-    "hr": "Koliko je stupnjeva Celzija u sredini košnice na početku zime?"
+    "hr": "Koliko je stupnjeva Celzija u sredini košnice na početku zime?",
+    "cs": "Kolik stupňů Celsia je uprostřed úlu na začátku zimy?"
   },
   {
     "id": "fifa-world-cup-1930",
@@ -1446,7 +1582,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year was the first football World Cup?",
-    "hr": "Koje je godine održano prvo Svjetsko nogometno prvenstvo?"
+    "hr": "Koje je godine održano prvo Svjetsko nogometno prvenstvo?",
+    "cs": "Ve kterém roce se konalo první mistrovství světa ve fotbale?"
   },
   {
     "id": "fifa-world-cup-13",
@@ -1456,7 +1593,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many teams played at the first football World Cup?",
-    "hr": "Koliko je reprezentacija igralo na prvom Svjetskom nogometnom prvenstvu?"
+    "hr": "Koliko je reprezentacija igralo na prvom Svjetskom nogometnom prvenstvu?",
+    "cs": "Kolik týmů hrálo na prvním mistrovství světa ve fotbale?"
   },
   {
     "id": "fifa-world-cup-36",
@@ -1467,7 +1605,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many centimetres high is the football World Cup trophy?",
-    "hr": "Koliko je centimetara visok pehar svjetskih prvaka u nogometu?"
+    "hr": "Koliko je centimetara visok pehar svjetskih prvaka u nogometu?",
+    "cs": "Kolik centimetrů na výšku měří trofej pro mistry světa ve fotbale?"
   },
   {
     "id": "fifa-world-cup-104",
@@ -1477,7 +1616,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many matches were played at the 2026 football World Cup?",
-    "hr": "Koliko je utakmica odigrano na Svjetskom nogometnom prvenstvu 2026.?"
+    "hr": "Koliko je utakmica odigrano na Svjetskom nogometnom prvenstvu 2026.?",
+    "cs": "Kolik utkání se odehrálo na fotbalovém mistrovství světa 2026?"
   },
   {
     "id": "fifa-world-cup-1983",
@@ -1488,7 +1628,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year was the old World Cup trophy stolen for good?",
-    "hr": "Koje je godine stari pehar svjetskih prvaka zauvijek ukraden?"
+    "hr": "Koje je godine stari pehar svjetskih prvaka zauvijek ukraden?",
+    "cs": "Ve kterém roce byla původní trofej mistrů světa ve fotbale nadobro ukradena?"
   },
   {
     "id": "fifa-world-cup-93000",
@@ -1498,7 +1639,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many people watched the first World Cup final in the stadium?",
-    "hr": "Koliko je ljudi na stadionu gledalo prvo finale Svjetskog prvenstva?"
+    "hr": "Koliko je ljudi na stadionu gledalo prvo finale Svjetskog prvenstva?",
+    "cs": "Kolik diváků sledovalo na stadionu první finále mistrovství světa ve fotbale?"
   },
   {
     "id": "fifa-world-cup-84",
@@ -1508,7 +1650,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many national teams have ever played at a football World Cup, up to 2026?",
-    "hr": "Koliko je reprezentacija ikad igralo na Svjetskom nogometnom prvenstvu, do 2026.?"
+    "hr": "Koliko je reprezentacija ikad igralo na Svjetskom nogometnom prvenstvu, do 2026.?",
+    "cs": "Kolik reprezentací si do roku 2026 včetně zahrálo na mistrovství světa ve fotbale?"
   },
   {
     "id": "eurovision-song-contest-1956",
@@ -1519,7 +1662,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year was the first Eurovision Song Contest?",
-    "hr": "Koje je godine održana prva Pjesma Eurovizije?"
+    "hr": "Koje je godine održana prva Pjesma Eurovizije?",
+    "cs": "Ve kterém roce se konala první Eurovize?"
   },
   {
     "id": "eurovision-song-contest-7",
@@ -1529,7 +1673,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many countries sang at the first Eurovision Song Contest?",
-    "hr": "Koliko je zemalja pjevalo na prvoj Pjesmi Eurovizije?"
+    "hr": "Koliko je zemalja pjevalo na prvoj Pjesmi Eurovizije?",
+    "cs": "Kolik zemí zpívalo na první Eurovizi?"
   },
   {
     "id": "eurovision-song-contest-1974",
@@ -1540,7 +1685,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year did ABBA win the Eurovision Song Contest?",
-    "hr": "Koje je godine ABBA pobijedila na Pjesmi Eurovizije?"
+    "hr": "Koje je godine ABBA pobijedila na Pjesmi Eurovizije?",
+    "cs": "Ve kterém roce vyhrála skupina ABBA Eurovizi?"
   },
   {
     "id": "eurovision-song-contest-52",
@@ -1550,7 +1696,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many countries have ever taken part in Eurovision, up to 2026?",
-    "hr": "Koliko je zemalja ikad nastupilo na Euroviziji, do 2026.?"
+    "hr": "Koliko je zemalja ikad nastupilo na Euroviziji, do 2026.?",
+    "cs": "Kolik zemí se do roku 2026 včetně zúčastnilo Eurovize?"
   },
   {
     "id": "eurovision-song-contest-6",
@@ -1560,7 +1707,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many people may be on stage at most for one Eurovision song?",
-    "hr": "Koliko ljudi najviše smije biti na pozornici za jednu pjesmu na Euroviziji?"
+    "hr": "Koliko ljudi najviše smije biti na pozornici za jednu pjesmu na Euroviziji?",
+    "cs": "Kolik lidí smí být při jedné písni na Eurovizi nejvýš na pódiu?"
   },
   {
     "id": "venice-126",
@@ -1570,7 +1718,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "On how many islands is Venice built?",
-    "hr": "Na koliko je otoka izgrađena Venecija?"
+    "hr": "Na koliko je otoka izgrađena Venecija?",
+    "cs": "Na kolika ostrovech stojí Benátky?"
   },
   {
     "id": "venice-472",
@@ -1580,7 +1729,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many bridges does Venice have?",
-    "hr": "Koliko mostova ima Venecija?"
+    "hr": "Koliko mostova ima Venecija?",
+    "cs": "Kolik mostů mají Benátky?"
   },
   {
     "id": "venice-400",
@@ -1590,7 +1740,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "About how many licensed gondoliers are there in Venice?",
-    "hr": "Koliko otprilike gondolijera s dozvolom ima u Veneciji?"
+    "hr": "Koliko otprilike gondolijera s dozvolom ima u Veneciji?",
+    "cs": "Kolik gondoliérů s licencí je přibližně v Benátkách?"
   },
   {
     "id": "venice-64",
@@ -1601,7 +1752,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many centimetres above sea level is the lowest part of Venice?",
-    "hr": "Koliko je centimetara iznad mora najniži dio Venecije?"
+    "hr": "Koliko je centimetara iznad mora najniži dio Venecije?",
+    "cs": "Kolik centimetrů nad mořem leží nejnižší část Benátek?"
   },
   {
     "id": "venice-36000",
@@ -1611,7 +1763,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many sailors worked for Venice when it was most powerful?",
-    "hr": "Koliko je mornara radilo za Veneciju kad je bila najmoćnija?"
+    "hr": "Koliko je mornara radilo za Veneciju kad je bila najmoćnija?",
+    "cs": "Kolik námořníků sloužilo Benátkám v době jejich největší moci?"
   },
   {
     "id": "venice-78",
@@ -1621,7 +1774,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many movable barriers protect Venice from the sea?",
-    "hr": "Koliko pomičnih brana štiti Veneciju od mora?"
+    "hr": "Koliko pomičnih brana štiti Veneciju od mora?",
+    "cs": "Kolik pohyblivých bariér chrání Benátky před mořem?"
   },
   {
     "id": "colosseum-189",
@@ -1632,7 +1786,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many metres long is the Colosseum in Rome?",
-    "hr": "Koliko je metara dug Koloseum u Rimu?"
+    "hr": "Koliko je metara dug Koloseum u Rimu?",
+    "cs": "Kolik metrů měří římské Koloseum na délku?"
   },
   {
     "id": "colosseum-48",
@@ -1643,7 +1798,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many metres high is the outer wall of the Colosseum?",
-    "hr": "Koliko je metara visok vanjski zid Koloseuma?"
+    "hr": "Koliko je metara visok vanjski zid Koloseuma?",
+    "cs": "Kolik metrů měří vnější zeď Kolosea na výšku?"
   },
   {
     "id": "colosseum-65000",
@@ -1653,7 +1809,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "About how many spectators came to a normal day in the Colosseum?",
-    "hr": "Koliko je otprilike gledatelja u prosjeku dolazilo u Koloseum?"
+    "hr": "Koliko je otprilike gledatelja u prosjeku dolazilo u Koloseum?",
+    "cs": "Kolik diváků přibližně chodilo do Kolosea v běžný den?"
   },
   {
     "id": "colosseum-80",
@@ -1663,7 +1820,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many entrances did the Colosseum have on the ground floor?",
-    "hr": "Koliko je ulaza u prizemlju imao Koloseum?"
+    "hr": "Koliko je ulaza u prizemlju imao Koloseum?",
+    "cs": "Kolik vchodů mělo Koloseum v přízemí?"
   },
   {
     "id": "colosseum-300",
@@ -1674,7 +1832,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many tons of iron clamps held the stones of the Colosseum together?",
-    "hr": "Koliko je tona željeznih spojnica držalo kamenje Koloseuma?"
+    "hr": "Koliko je tona željeznih spojnica držalo kamenje Koloseuma?",
+    "cs": "Kolik tun železných spon drželo pohromadě kameny Kolosea?"
   },
   {
     "id": "colosseum-123",
@@ -1684,7 +1843,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many days did the games of Emperor Trajan last?",
-    "hr": "Koliko su dana trajale igre cara Trajana?"
+    "hr": "Koliko su dana trajale igre cara Trajana?",
+    "cs": "Kolik dní trvaly hry císaře Traiana?"
   },
   {
     "id": "leaning-tower-of-pisa-296",
@@ -1694,7 +1854,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many steps does the Leaning Tower of Pisa have?",
-    "hr": "Koliko stuba ima Kosi toranj u Pisi?"
+    "hr": "Koliko stuba ima Kosi toranj u Pisi?",
+    "cs": "Kolik schodů má šikmá věž v Pise?"
   },
   {
     "id": "leaning-tower-of-pisa-1173",
@@ -1705,7 +1866,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year did they start to build the Leaning Tower of Pisa?",
-    "hr": "Koje je godine počela gradnja Kosog tornja u Pisi?"
+    "hr": "Koje je godine počela gradnja Kosog tornja u Pisi?",
+    "cs": "Ve kterém roce začala stavba šikmé věže v Pise?"
   },
   {
     "id": "leaning-tower-of-pisa-14500",
@@ -1716,7 +1878,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "About how many tonnes does the Leaning Tower of Pisa weigh?",
-    "hr": "Koliko otprilike tona teži Kosi toranj u Pisi?"
+    "hr": "Koliko otprilike tona teži Kosi toranj u Pisi?",
+    "cs": "Kolik tun přibližně váží šikmá věž v Pise?"
   },
   {
     "id": "leaning-tower-of-pisa-870",
@@ -1727,7 +1890,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many tonnes of lead were used to hold the Leaning Tower of Pisa?",
-    "hr": "Koliko je tona olova upotrijebljeno da se zadrži Kosi toranj u Pisi?"
+    "hr": "Koliko je tona olova upotrijebljeno da se zadrži Kosi toranj u Pisi?",
+    "cs": "Kolik tun olova bylo použito ke stabilizaci šikmé věže v Pise?"
   },
   {
     "id": "leaning-tower-of-pisa-7",
@@ -1737,7 +1901,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many bells hang in the Leaning Tower of Pisa?",
-    "hr": "Koliko zvona visi u Kosom tornju u Pisi?"
+    "hr": "Koliko zvona visi u Kosom tornju u Pisi?",
+    "cs": "Kolik zvonů visí v šikmé věži v Pise?"
   },
   {
     "id": "plitvice-lakes-national-park-16",
@@ -1747,7 +1912,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many lakes can you see in Plitvice?",
-    "hr": "Koliko jezera možeš vidjeti na Plitvicama?"
+    "hr": "Koliko jezera možeš vidjeti na Plitvicama?",
+    "cs": "Kolik jezer uvidíš na Plitvicích?"
   },
   {
     "id": "plitvice-lakes-national-park-78",
@@ -1758,7 +1924,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many metres high is the Great Waterfall in Plitvice?",
-    "hr": "Koliko je metara visok Veliki slap na Plitvicama?"
+    "hr": "Koliko je metara visok Veliki slap na Plitvicama?",
+    "cs": "Kolik metrů na výšku měří Velký vodopád na Plitvicích?"
   },
   {
     "id": "plitvice-lakes-national-park-133",
@@ -1769,7 +1936,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many metres lower is the last Plitvice lake than the first?",
-    "hr": "Koliko je metara zadnje Plitvičko jezero niže od prvog?"
+    "hr": "Koliko je metara zadnje Plitvičko jezero niže od prvog?",
+    "cs": "O kolik metrů níž leží poslední Plitvické jezero než první?"
   },
   {
     "id": "plitvice-lakes-national-park-157",
@@ -1779,7 +1947,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many species of birds have been counted at the Plitvice Lakes?",
-    "hr": "Koliko je vrsta ptica zabilježeno na Plitvičkim jezerima?"
+    "hr": "Koliko je vrsta ptica zabilježeno na Plitvičkim jezerima?",
+    "cs": "Kolik druhů ptáků napočítali u Plitvických jezer?"
   },
   {
     "id": "plitvice-lakes-national-park-1949",
@@ -1790,7 +1959,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year did the Plitvice Lakes become a national park?",
-    "hr": "Koje su godine Plitvička jezera postala nacionalni park?"
+    "hr": "Koje su godine Plitvička jezera postala nacionalni park?",
+    "cs": "Ve kterém roce se Plitvická jezera stala národním parkem?"
   },
   {
     "id": "plitvice-lakes-national-park-1492994",
@@ -1800,7 +1970,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many people visited the Plitvice Lakes in 2024?",
-    "hr": "Koliko je ljudi posjetilo Plitvička jezera 2024.?"
+    "hr": "Koliko je ljudi posjetilo Plitvička jezera 2024.?",
+    "cs": "Kolik lidí navštívilo Plitvická jezera v roce 2024?"
   },
   {
     "id": "pula-arena-23000",
@@ -1810,7 +1981,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "About how many spectators fitted into the Arena in Pula in Roman times?",
-    "hr": "Koliko je otprilike gledatelja u rimsko doba stalo u pulsku Arenu?"
+    "hr": "Koliko je otprilike gledatelja u rimsko doba stalo u pulsku Arenu?",
+    "cs": "Kolik diváků přibližně pojala aréna v Pule v římských dobách?"
   },
   {
     "id": "pula-arena-72",
@@ -1820,7 +1992,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many arches are on one floor of the Arena in Pula?",
-    "hr": "Koliko lukova ima jedan kat pulske Arene?"
+    "hr": "Koliko lukova ima jedan kat pulske Arene?",
+    "cs": "Kolik oblouků má jedno patro arény v Pule?"
   },
   {
     "id": "pula-arena-15",
@@ -1830,7 +2003,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many gates did the Arena in Pula have?",
-    "hr": "Koliko je vrata imala pulska Arena?"
+    "hr": "Koliko je vrata imala pulska Arena?",
+    "cs": "Kolik bran měla aréna v Pule?"
   },
   {
     "id": "pula-arena-1583",
@@ -1841,7 +2015,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year did Venice want to take the Arena in Pula apart and carry it home?",
-    "hr": "Koje je godine Venecija htjela rastaviti pulsku Arenu i odnijeti je?"
+    "hr": "Koje je godine Venecija htjela rastaviti pulsku Arenu i odnijeti je?",
+    "cs": "Ve kterém roce chtěli Benátčané rozebrat arénu v Pule a převézt ji domů?"
   },
   {
     "id": "zagreb-767131",
@@ -1851,7 +2026,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many people lived in Zagreb in 2021?",
-    "hr": "Koliko je ljudi živjelo u Zagrebu 2021.?"
+    "hr": "Koliko je ljudi živjelo u Zagrebu 2021.?",
+    "cs": "Kolik lidí žilo v Záhřebu v roce 2021?"
   },
   {
     "id": "zagreb-1035",
@@ -1862,7 +2038,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many metres high is Sljeme, the mountain above Zagreb?",
-    "hr": "Koliko je metara visoko Sljeme iznad Zagreba?"
+    "hr": "Koliko je metara visoko Sljeme iznad Zagreba?",
+    "cs": "Kolik metrů nad mořem měří Sljeme, vrchol nad Záhřebem?"
   },
   {
     "id": "zagreb-1891",
@@ -1873,7 +2050,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year did the first horse tram run in Zagreb?",
-    "hr": "Koje je godine Zagrebom vozio prvi konjski tramvaj?"
+    "hr": "Koje je godine Zagrebom vozio prvi konjski tramvaj?",
+    "cs": "Ve kterém roce vyjela v Záhřebu první koňská tramvaj?"
   },
   {
     "id": "zagreb-400",
@@ -1883,7 +2061,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "About how many earthquakes does Zagreb have in a year?",
-    "hr": "Koliko otprilike potresa Zagreb ima u godini?"
+    "hr": "Koliko otprilike potresa Zagreb ima u godini?",
+    "cs": "Kolik zemětřesení zažije Záhřeb přibližně za rok?"
   },
   {
     "id": "zagreb-1242",
@@ -1894,7 +2073,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year did Zagreb become a free royal city?",
-    "hr": "Koje je godine Zagreb postao slobodni kraljevski grad?"
+    "hr": "Koje je godine Zagreb postao slobodni kraljevski grad?",
+    "cs": "Ve kterém roce se Záhřeb stal svobodným královským městem?"
   },
   {
     "id": "zagreb-17",
@@ -1904,7 +2084,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many districts does Zagreb have?",
-    "hr": "Koliko gradskih četvrti ima Zagreb?"
+    "hr": "Koliko gradskih četvrti ima Zagreb?",
+    "cs": "Kolik městských částí má Záhřeb?"
   },
   {
     "id": "zagreb-1094",
@@ -1915,7 +2096,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "From which year does the story of Kaptol in Zagreb begin?",
-    "hr": "Od koje godine počinje priča zagrebačkog Kaptola?"
+    "hr": "Od koje godine počinje priča zagrebačkog Kaptola?",
+    "cs": "Do kterého roku sahá historie záhřebského Kaptolu?"
   },
   {
     "id": "nikola-tesla-1856",
@@ -1926,7 +2108,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year was Nikola Tesla born?",
-    "hr": "Koje je godine rođen Nikola Tesla?"
+    "hr": "Koje je godine rođen Nikola Tesla?",
+    "cs": "Ve kterém roce se narodil Nikola Tesla?"
   },
   {
     "id": "nikola-tesla-278",
@@ -1936,7 +2119,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many patents of Nikola Tesla are known?",
-    "hr": "Koliko je poznato patenata Nikole Tesle?"
+    "hr": "Koliko je poznato patenata Nikole Tesle?",
+    "cs": "Kolik patentů Nikoly Tesly známe?"
   },
   {
     "id": "nikola-tesla-86",
@@ -1946,7 +2130,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How old did Nikola Tesla get?",
-    "hr": "Koliko je godina doživio Nikola Tesla?"
+    "hr": "Koliko je godina doživio Nikola Tesla?",
+    "cs": "Kolik let se dožil Nikola Tesla?"
   },
   {
     "id": "nikola-tesla-2",
@@ -1957,7 +2142,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many dollars a day did Nikola Tesla earn when he dug ditches?",
-    "hr": "Koliko je dolara na dan Nikola Tesla zarađivao kopajući jarke?"
+    "hr": "Koliko je dolara na dan Nikola Tesla zarađivao kopajući jarke?",
+    "cs": "Kolik dolarů denně si Nikola Tesla vydělal kopáním příkopů?"
   },
   {
     "id": "nikola-tesla-150000",
@@ -1968,7 +2154,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many dollars did the banker J. P. Morgan give Nikola Tesla in 1901?",
-    "hr": "Koliko je dolara bankar J. P. Morgan dao Nikoli Tesli 1901.?"
+    "hr": "Koliko je dolara bankar J. P. Morgan dao Nikoli Tesli 1901.?",
+    "cs": "Kolik dolarů dal bankéř J. P. Morgan v roce 1901 Nikolovi Teslovi?"
   },
   {
     "id": "the-simpsons-1989",
@@ -1979,7 +2166,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year did The Simpsons begin?",
-    "hr": "Koje su godine počeli Simpsoni?"
+    "hr": "Koje su godine počeli Simpsoni?",
+    "cs": "Ve kterém roce začal seriál Simpsonovi?"
   },
   {
     "id": "the-simpsons-10",
@@ -1989,7 +2177,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How old is Bart Simpson?",
-    "hr": "Koliko godina ima Bart Simpson?"
+    "hr": "Koliko godina ima Bart Simpson?",
+    "cs": "Kolik let je Bartu Simpsonovi?"
   },
   {
     "id": "the-simpsons-6",
@@ -1999,7 +2188,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "About how many months does it take to make one episode of The Simpsons?",
-    "hr": "Koliko se otprilike mjeseci radi jedna epizoda Simpsona?"
+    "hr": "Koliko se otprilike mjeseci radi jedna epizoda Simpsona?",
+    "cs": "Kolik měsíců přibližně trvá výroba jednoho dílu Simpsonových?"
   },
   {
     "id": "the-simpsons-30000",
@@ -2010,7 +2200,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many dollars per episode did each main voice of The Simpsons get before 1998?",
-    "hr": "Koliko je dolara po epizodi dobivao svaki glavni glas u Simpsonima prije 1998.?"
+    "hr": "Koliko je dolara po epizodi dobivao svaki glavni glas u Simpsonima prije 1998.?",
+    "cs": "Kolik dolarů za díl dostával před rokem 1998 každý z hlavních dabérů Simpsonových?"
   },
   {
     "id": "mona-lisa-77",
@@ -2021,7 +2212,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many centimetres high is the Mona Lisa?",
-    "hr": "Koliko je centimetara visoka Mona Lisa?"
+    "hr": "Koliko je centimetara visoka Mona Lisa?",
+    "cs": "Kolik centimetrů na výšku měří Mona Lisa?"
   },
   {
     "id": "mona-lisa-53",
@@ -2032,7 +2224,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many centimetres wide is the Mona Lisa?",
-    "hr": "Koliko je centimetara široka Mona Lisa?"
+    "hr": "Koliko je centimetara široka Mona Lisa?",
+    "cs": "Kolik centimetrů na šířku měří Mona Lisa?"
   },
   {
     "id": "mona-lisa-1911",
@@ -2043,7 +2236,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year was the Mona Lisa stolen from the Louvre?",
-    "hr": "Koje je godine Mona Lisa ukradena iz Louvrea?"
+    "hr": "Koje je godine Mona Lisa ukradena iz Louvrea?",
+    "cs": "Ve kterém roce byla Mona Lisa ukradena z Louvru?"
   },
   {
     "id": "mona-lisa-100000000",
@@ -2054,7 +2248,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "For how many dollars was the Mona Lisa valued for insurance in 1962?",
-    "hr": "Na koliko je dolara Mona Lisa procijenjena za osiguranje 1962.?"
+    "hr": "Na koliko je dolara Mona Lisa procijenjena za osiguranje 1962.?",
+    "cs": "Na kolik dolarů ocenili Monu Lisu kvůli pojištění v roce 1962?"
   },
   {
     "id": "mona-lisa-30",
@@ -2065,7 +2260,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "About how many seconds does a group get in front of the Mona Lisa?",
-    "hr": "Koliko otprilike sekundi jedna grupa provede pred Mona Lisom?"
+    "hr": "Koliko otprilike sekundi jedna grupa provede pred Mona Lisom?",
+    "cs": "Kolik sekund přibližně dostane skupina před Monou Lisou?"
   },
   {
     "id": "chess-1886",
@@ -2076,7 +2272,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year did Steinitz become the first world champion in chess?",
-    "hr": "Koje je godine Steinitz postao prvi svjetski prvak u šahu?"
+    "hr": "Koje je godine Steinitz postao prvi svjetski prvak u šahu?",
+    "cs": "Ve kterém roce se Steinitz stal prvním mistrem světa v šachu?"
   },
   {
     "id": "chess-1997",
@@ -2087,7 +2284,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year did a computer beat the world chess champion in a match?",
-    "hr": "Koje je godine računalo u meču pobijedilo svjetskog prvaka u šahu?"
+    "hr": "Koje je godine računalo u meču pobijedilo svjetskog prvaka u šahu?",
+    "cs": "Ve kterém roce porazil počítač v zápase mistra světa v šachu?"
   },
   {
     "id": "chess-2882",
@@ -2097,7 +2295,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What is the highest chess rating of all time?",
-    "hr": "Koliki je najviši šahovski rejting svih vremena?"
+    "hr": "Koliki je najviši šahovski rejting svih vremena?",
+    "cs": "Jaký je historicky nejvyšší šachový rating?"
   },
   {
     "id": "rubiks-cube-1974",
@@ -2108,7 +2307,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year was Rubik's Cube invented?",
-    "hr": "Koje je godine izumljena Rubikova kocka?"
+    "hr": "Koje je godine izumljena Rubikova kocka?",
+    "cs": "Ve kterém roce byla vynalezena Rubikova kostka?"
   },
   {
     "id": "rubiks-cube-20",
@@ -2118,7 +2318,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In how many moves at most can any mixed Rubik's Cube be solved?",
-    "hr": "U koliko se najviše poteza može složiti svaka Rubikova kocka?"
+    "hr": "U koliko se najviše poteza može složiti svaka Rubikova kocka?",
+    "cs": "Kolik tahů nejvýš stačí na složení libovolně zamíchané Rubikovy kostky?"
   },
   {
     "id": "rubiks-cube-26",
@@ -2128,7 +2329,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many small cubes can you count on a Rubik's Cube?",
-    "hr": "Koliko se malih kockica može izbrojiti na Rubikovoj kocki?"
+    "hr": "Koliko se malih kockica može izbrojiti na Rubikovoj kocki?",
+    "cs": "Kolik malých kostek napočítáš na Rubikově kostce?"
   },
   {
     "id": "rubiks-cube-500000000",
@@ -2138,7 +2340,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "About how many Rubik's Cubes have been sold?",
-    "hr": "Koliko je otprilike Rubikovih kocaka prodano?"
+    "hr": "Koliko je otprilike Rubikovih kocaka prodano?",
+    "cs": "Kolik Rubikových kostek se přibližně prodalo?"
   },
   {
     "id": "trans-siberian-railway-9289",
@@ -2149,7 +2352,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many kilometres long is the Trans-Siberian Railway?",
-    "hr": "Koliko je kilometara duga Transsibirska željeznica?"
+    "hr": "Koliko je kilometara duga Transsibirska željeznica?",
+    "cs": "Kolik kilometrů měří Transsibiřská magistrála?"
   },
   {
     "id": "trans-siberian-railway-8",
@@ -2159,7 +2363,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many time zones does the Trans-Siberian Railway cross?",
-    "hr": "Kroz koliko vremenskih zona prolazi Transsibirska željeznica?"
+    "hr": "Kroz koliko vremenskih zona prolazi Transsibirska željeznica?",
+    "cs": "Kolik časových pásem protíná Transsibiřská magistrála?"
   },
   {
     "id": "trans-siberian-railway-62000",
@@ -2169,7 +2374,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many workers built the Trans-Siberian Railway at the same time?",
-    "hr": "Koliko je radnika istodobno gradilo Transsibirsku željeznicu?"
+    "hr": "Koliko je radnika istodobno gradilo Transsibirsku željeznicu?",
+    "cs": "Kolik dělníků současně stavělo Transsibiřskou magistrálu?"
   },
   {
     "id": "trans-siberian-railway-1891",
@@ -2180,7 +2386,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year did work on the Trans-Siberian Railway begin?",
-    "hr": "Koje je godine počela gradnja Transsibirske željeznice?"
+    "hr": "Koje je godine počela gradnja Transsibirske željeznice?",
+    "cs": "Ve kterém roce začala stavba Transsibiřské magistrály?"
   },
   {
     "id": "channel-tunnel-1994",
@@ -2191,7 +2398,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year did the tunnel between England and France open?",
-    "hr": "Koje je godine otvoren tunel između Engleske i Francuske?"
+    "hr": "Koje je godine otvoren tunel između Engleske i Francuske?",
+    "cs": "Ve kterém roce byl otevřen tunel mezi Anglií a Francií?"
   },
   {
     "id": "channel-tunnel-75",
@@ -2202,7 +2410,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many metres below the sea is the lowest point of the tunnel between England and France?",
-    "hr": "Koliko je metara ispod mora najniža točka tunela između Engleske i Francuske?"
+    "hr": "Koliko je metara ispod mora najniža točka tunela između Engleske i Francuske?",
+    "cs": "Kolik metrů pod hladinou moře je nejnižší bod tunelu mezi Anglií a Francií?"
   },
   {
     "id": "channel-tunnel-15000",
@@ -2212,7 +2421,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many people worked on the tunnel between England and France at the busiest time?",
-    "hr": "Koliko je ljudi najviše odjednom radilo na tunelu između Engleske i Francuske?"
+    "hr": "Koliko je ljudi najviše odjednom radilo na tunelu između Engleske i Francuske?",
+    "cs": "Kolik lidí pracovalo na stavbě tunelu mezi Anglií a Francií v nejrušnějším období?"
   },
   {
     "id": "channel-tunnel-160",
@@ -2223,7 +2433,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many km/h may trains go in the tunnel between England and France?",
-    "hr": "Koliko km/h smiju voziti vlakovi u tunelu između Engleske i Francuske?"
+    "hr": "Koliko km/h smiju voziti vlakovi u tunelu između Engleske i Francuske?",
+    "cs": "Kolik km/h smějí jet vlaky v tunelu mezi Anglií a Francií?"
   },
   {
     "id": "channel-tunnel-11",
@@ -2233,7 +2444,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many giant boring machines dug the tunnel between England and France?",
-    "hr": "Koliko je divovskih strojeva bušilo tunel između Engleske i Francuske?"
+    "hr": "Koliko je divovskih strojeva bušilo tunel između Engleske i Francuske?",
+    "cs": "Kolik obřích razicích strojů hloubilo tunel mezi Anglií a Francií?"
   },
   {
     "id": "cat-470",
@@ -2243,7 +2455,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "About how many taste buds does a cat have?",
-    "hr": "Koliko otprilike okusnih pupoljaka ima mačka?"
+    "hr": "Koliko otprilike okusnih pupoljaka ima mačka?",
+    "cs": "Kolik chuťových pohárků přibližně má kočka?"
   },
   {
     "id": "cat-65",
@@ -2253,7 +2466,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many days is a cat pregnant on average?",
-    "hr": "Koliko je dana mačka u prosjeku skotna?"
+    "hr": "Koliko je dana mačka u prosjeku skotna?",
+    "cs": "Kolik dní je kočka v průměru březí?"
   },
   {
     "id": "common-ostrich-50",
@@ -2264,7 +2478,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many millimetres wide is the eye of an ostrich?",
-    "hr": "Koliko je milimetara široko oko noja?"
+    "hr": "Koliko je milimetara široko oko noja?",
+    "cs": "Kolik milimetrů na šířku měří oko pštrosa?"
   },
   {
     "id": "common-ostrich-55",
@@ -2275,7 +2490,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many km/h can an ostrich keep up for a long time?",
-    "hr": "Koliko km/h noj može dugo trčati?"
+    "hr": "Koliko km/h noj može dugo trčati?",
+    "cs": "Kolik km/h dokáže pštros běžet delší dobu?"
   },
   {
     "id": "common-ostrich-20",
@@ -2285,7 +2501,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many times heavier than a hen's egg is an ostrich egg, at least?",
-    "hr": "Koliko je puta nojevo jaje najmanje teže od kokošjeg?"
+    "hr": "Koliko je puta nojevo jaje najmanje teže od kokošjeg?",
+    "cs": "Kolikrát těžší než slepičí je přinejmenším pštrosí vejce?"
   },
   {
     "id": "common-ostrich-62",
@@ -2295,7 +2512,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many years did the oldest ostriches in captivity live?",
-    "hr": "Koliko su godina živjeli najstariji nojevi u zatočeništvu?"
+    "hr": "Koliko su godina živjeli najstariji nojevi u zatočeništvu?",
+    "cs": "Kolik let se dožili nejstarší pštrosi v zajetí?"
   },
   {
     "id": "emperor-penguin-535",
@@ -2306,7 +2524,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many metres deep did a small female emperor penguin dive?",
-    "hr": "Koliko je metara duboko zaronila jedna mala ženka carskog pingvina?"
+    "hr": "Koliko je metara duboko zaronila jedna mala ženka carskog pingvina?",
+    "cs": "Do kolika metrů se potopila drobná samice tučňáka císařského?"
   },
   {
     "id": "emperor-penguin-120",
@@ -2316,7 +2535,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "About how many days does an emperor penguin father go without food?",
-    "hr": "Koliko otprilike dana tata carskog pingvina ne jede?"
+    "hr": "Koliko otprilike dana tata carskog pingvina ne jede?",
+    "cs": "Kolik dní zhruba nejí samec tučňáka císařského, když pečuje o vejce?"
   },
   {
     "id": "emperor-penguin-66",
@@ -2326,7 +2546,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many colonies of emperor penguins were known in 2022?",
-    "hr": "Koliko je kolonija carskih pingvina bilo poznato 2022.?"
+    "hr": "Koliko je kolonija carskih pingvina bilo poznato 2022.?",
+    "cs": "Kolik kolonií tučňáka císařského bylo známo v roce 2022?"
   },
   {
     "id": "emperor-penguin-315",
@@ -2337,7 +2558,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "About how many grams does an emperor penguin chick weigh when it hatches?",
-    "hr": "Koliko otprilike grama teži ptić carskog pingvina kad se izlegne?"
+    "hr": "Koliko otprilike grama teži ptić carskog pingvina kad se izlegne?",
+    "cs": "Kolik gramů přibližně váží čerstvě vylíhlé mládě tučňáka císařského?"
   },
   {
     "id": "emperor-penguin-595000",
@@ -2347,7 +2569,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "About how many adult emperor penguins were there in 2009?",
-    "hr": "Koliko je otprilike odraslih carskih pingvina bilo 2009.?"
+    "hr": "Koliko je otprilike odraslih carskih pingvina bilo 2009.?",
+    "cs": "Kolik dospělých tučňáků císařských žilo přibližně v roce 2009?"
   },
   {
     "id": "panama-canal-82",
@@ -2358,7 +2581,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many kilometres long is the Panama Canal?",
-    "hr": "Koliko je kilometara dug Panamski kanal?"
+    "hr": "Koliko je kilometara dug Panamski kanal?",
+    "cs": "Kolik kilometrů měří Panamský průplav?"
   },
   {
     "id": "panama-canal-1914",
@@ -2369,7 +2593,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year did the Panama Canal open?",
-    "hr": "Koje je godine otvoren Panamski kanal?"
+    "hr": "Koje je godine otvoren Panamski kanal?",
+    "cs": "Ve kterém roce byl otevřen Panamský průplav?"
   },
   {
     "id": "panama-canal-36",
@@ -2380,7 +2605,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many cents did the cheapest trip through the Panama Canal cost?",
-    "hr": "Koliko je centi stajao najjeftiniji prolaz kroz Panamski kanal?"
+    "hr": "Koliko je centi stajao najjeftiniji prolaz kroz Panamski kanal?",
+    "cs": "Kolik centů stál nejlevnější průjezd Panamským průplavem?"
   },
   {
     "id": "panama-canal-14702",
@@ -2390,7 +2616,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many ships went through the Panama Canal in 2008?",
-    "hr": "Koliko je brodova prošlo Panamskim kanalom 2008.?"
+    "hr": "Koliko je brodova prošlo Panamskim kanalom 2008.?",
+    "cs": "Kolik lodí proplulo Panamským průplavem v roce 2008?"
   },
   {
     "id": "panama-canal-26",
@@ -2401,7 +2628,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many metres are ships lifted in the Panama Canal?",
-    "hr": "Na koliko se metara visine brodovi podignu u Panamskom kanalu?"
+    "hr": "Na koliko se metara visine brodovi podignu u Panamskom kanalu?",
+    "cs": "O kolik metrů se zvedají lodě v Panamském průplavu?"
   },
   {
     "id": "panama-canal-375600",
@@ -2412,7 +2640,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many dollars did one cruise ship pay for the Panama Canal in 2010?",
-    "hr": "Koliko je dolara jedan kruzer platio prolaz kroz Panamski kanal 2010.?"
+    "hr": "Koliko je dolara jedan kruzer platio prolaz kroz Panamski kanal 2010.?",
+    "cs": "Kolik dolarů zaplatila jedna výletní loď za průjezd Panamským průplavem v roce 2010?"
   },
   {
     "id": "panama-canal-1928",
@@ -2423,7 +2652,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year did a man swim the whole Panama Canal?",
-    "hr": "Koje je godine jedan čovjek preplivao cijeli Panamski kanal?"
+    "hr": "Koje je godine jedan čovjek preplivao cijeli Panamski kanal?",
+    "cs": "Ve kterém roce přeplaval člověk celý Panamský průplav?"
   },
   {
     "id": "panama-canal-200000000",
@@ -2434,7 +2664,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many litres of fresh water does one trip through the Panama Canal use?",
-    "hr": "Koliko litara slatke vode potroši jedan prolaz kroz Panamski kanal?"
+    "hr": "Koliko litara slatke vode potroši jedan prolaz kroz Panamski kanal?",
+    "cs": "Kolik litrů sladké vody se spotřebuje při jednom průjezdu Panamským průplavem?"
   },
   {
     "id": "iceland-1332",
@@ -2445,7 +2676,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many kilometres long is the road around Iceland?",
-    "hr": "Koliko je kilometara duga cesta oko Islanda?"
+    "hr": "Koliko je kilometara duga cesta oko Islanda?",
+    "cs": "Kolik kilometrů měří silnice kolem Islandu?"
   },
   {
     "id": "iceland-30",
@@ -2455,7 +2687,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "About how many active volcanic systems does Iceland have?",
-    "hr": "Koliko otprilike aktivnih vulkanskih sustava ima Island?"
+    "hr": "Koliko otprilike aktivnih vulkanskih sustava ima Island?",
+    "cs": "Kolik aktivních sopečných systémů má Island přibližně?"
   },
   {
     "id": "iceland-874",
@@ -2466,7 +2699,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year did people begin to settle in Iceland?",
-    "hr": "Koje su se godine ljudi počeli naseljavati na Islandu?"
+    "hr": "Koje su se godine ljudi počeli naseljavati na Islandu?",
+    "cs": "Ve kterém roce začali lidé osidlovat Island?"
   },
   {
     "id": "iceland-4970",
@@ -2477,7 +2711,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many kilometres long is the coast of Iceland?",
-    "hr": "Koliko je kilometara duga obala Islanda?"
+    "hr": "Koliko je kilometara duga obala Islanda?",
+    "cs": "Kolik kilometrů měří pobřeží Islandu?"
   },
   {
     "id": "iceland-63",
@@ -2487,7 +2722,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many members does the parliament of Iceland have?",
-    "hr": "Koliko zastupnika ima islandski parlament?"
+    "hr": "Koliko zastupnika ima islandski parlament?",
+    "cs": "Kolik členů má islandský parlament?"
   },
   {
     "id": "iceland-1300",
@@ -2497,7 +2733,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "About how many species of insects live in Iceland?",
-    "hr": "Koliko otprilike vrsta kukaca živi na Islandu?"
+    "hr": "Koliko otprilike vrsta kukaca živi na Islandu?",
+    "cs": "Kolik druhů hmyzu přibližně žije na Islandu?"
   },
   {
     "id": "vatican-city-882",
@@ -2507,7 +2744,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many people lived in Vatican City in 2024?",
-    "hr": "Koliko je ljudi živjelo u Vatikanu 2024.?"
+    "hr": "Koliko je ljudi živjelo u Vatikanu 2024.?",
+    "cs": "Kolik lidí žilo ve Vatikánu v roce 2024?"
   },
   {
     "id": "vatican-city-44",
@@ -2518,7 +2756,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many hectares does Vatican City cover?",
-    "hr": "Koliko hektara ima Vatikan?"
+    "hr": "Koliko hektara ima Vatikan?",
+    "cs": "Kolik hektarů zabírá Vatikán?"
   },
   {
     "id": "vatican-city-134",
@@ -2528,7 +2767,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many Swiss Guards protected the Pope in 2005?",
-    "hr": "Koliko je švicarskih gardista čuvalo papu 2005.?"
+    "hr": "Koliko je švicarskih gardista čuvalo papu 2005.?",
+    "cs": "Kolik členů Švýcarské gardy chránilo papeže v roce 2005?"
   },
   {
     "id": "vatican-city-1506",
@@ -2539,7 +2779,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year was the Swiss Guard of the Pope founded?",
-    "hr": "Koje je godine osnovana papina Švicarska garda?"
+    "hr": "Koje je godine osnovana papina Švicarska garda?",
+    "cs": "Ve kterém roce vznikla papežská Švýcarská garda?"
   },
   {
     "id": "vatican-city-852",
@@ -2550,7 +2791,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many metres long is the railway line to the Vatican?",
-    "hr": "Koliko je metara duga pruga do Vatikana?"
+    "hr": "Koliko je metara duga pruga do Vatikana?",
+    "cs": "Kolik metrů měří železniční trať do Vatikánu?"
   },
   {
     "id": "marathon-1896",
@@ -2561,7 +2803,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year was the first Olympic marathon of modern times?",
-    "hr": "Koje je godine održan prvi olimpijski maraton modernog doba?"
+    "hr": "Koje je godine održan prvi olimpijski maraton modernog doba?",
+    "cs": "Ve kterém roce se běžel první novodobý olympijský maraton?"
   },
   {
     "id": "marathon-800",
@@ -2571,7 +2814,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "About how many marathons are run in the world every year?",
-    "hr": "Koliko se otprilike maratona svake godine trči u svijetu?"
+    "hr": "Koliko se otprilike maratona svake godine trči u svijetu?",
+    "cs": "Kolik maratonů se přibližně běží ročně po světě?"
   },
   {
     "id": "marathon-92",
@@ -2581,7 +2825,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How old was Harriette Thompson when she finished a marathon in 2015?",
-    "hr": "Koliko je godina imala Harriette Thompson kad je 2015. istrčala maraton?"
+    "hr": "Koliko je godina imala Harriette Thompson kad je 2015. istrčala maraton?",
+    "cs": "Kolik let bylo Harriette Thompsonové, když v roce 2015 dokončila maraton?"
   },
   {
     "id": "marathon-1214",
@@ -2591,7 +2836,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many marathons did Horst Preisler finish?",
-    "hr": "Koliko je maratona istrčao Horst Preisler?"
+    "hr": "Koliko je maratona istrčao Horst Preisler?",
+    "cs": "Kolik maratonů dokončil Horst Preisler?"
   },
   {
     "id": "marathon-238",
@@ -2601,7 +2847,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many marathons did Larry Macon run in a single year?",
-    "hr": "Koliko je maratona Larry Macon istrčao u samo jednoj godini?"
+    "hr": "Koliko je maratona Larry Macon istrčao u samo jednoj godini?",
+    "cs": "Kolik maratonů uběhl Larry Macon za jediný rok?"
   },
   {
     "id": "marathon-365",
@@ -2611,7 +2858,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "On how many days in a row did Stefaan Engels run a marathon?",
-    "hr": "Koliko je dana zaredom Stefaan Engels trčao maraton?"
+    "hr": "Koliko je dana zaredom Stefaan Engels trčao maraton?",
+    "cs": "Kolik dní v řadě uběhl Stefaan Engels každý den maraton?"
   },
   {
     "id": "tour-de-france-1903",
@@ -2622,7 +2870,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year was the first Tour de France?",
-    "hr": "Koje je godine vožen prvi Tour de France?"
+    "hr": "Koje je godine vožen prvi Tour de France?",
+    "cs": "Ve kterém roce se jela první Tour de France?"
   },
   {
     "id": "tour-de-france-3500",
@@ -2633,7 +2882,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "About how many kilometres do riders cover in one Tour de France?",
-    "hr": "Koliko otprilike kilometara biciklisti prijeđu na jednom Tour de Franceu?"
+    "hr": "Koliko otprilike kilometara biciklisti prijeđu na jednom Tour de Franceu?",
+    "cs": "Kolik kilometrů přibližně ujedou závodníci při jedné Tour de France?"
   },
   {
     "id": "tour-de-france-21",
@@ -2643,7 +2893,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many stages does the Tour de France have today?",
-    "hr": "Koliko etapa danas ima Tour de France?"
+    "hr": "Koliko etapa danas ima Tour de France?",
+    "cs": "Kolik etap má dnes Tour de France?"
   },
   {
     "id": "tour-de-france-35",
@@ -2653,7 +2904,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many stages of the Tour de France did Mark Cavendish win?",
-    "hr": "Koliko je etapa Tour de Francea dobio Mark Cavendish?"
+    "hr": "Koliko je etapa Tour de Francea dobio Mark Cavendish?",
+    "cs": "Kolik etap Tour de France vyhrál Mark Cavendish?"
   },
   {
     "id": "tour-de-france-8",
@@ -2664,7 +2916,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "By how many seconds was the closest Tour de France won?",
-    "hr": "S koliko je sekundi prednosti dobiven najtješnji Tour de France?"
+    "hr": "S koliko je sekundi prednosti dobiven najtješnji Tour de France?",
+    "cs": "O kolik sekund vyhrál vítěz nejtěsnějšího ročníku Tour de France?"
   },
   {
     "id": "tour-de-france-450000",
@@ -2675,7 +2928,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many euros did the winner of the Tour de France get in 2009?",
-    "hr": "Koliko je eura dobio pobjednik Tour de Francea 2009.?"
+    "hr": "Koliko je eura dobio pobjednik Tour de Francea 2009.?",
+    "cs": "Kolik eur dostal vítěz Tour de France v roce 2009?"
   },
   {
     "id": "concorde-20",
@@ -2685,7 +2939,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many Concorde planes were built?",
-    "hr": "Koliko je aviona Concorde izgrađeno?"
+    "hr": "Koliko je aviona Concorde izgrađeno?",
+    "cs": "Kolik letadel Concorde bylo vyrobeno?"
   },
   {
     "id": "concorde-2179",
@@ -2696,7 +2951,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What was the top speed of the Concorde, in km/h?",
-    "hr": "Kolika je bila najveća brzina Concordea, u km/h?"
+    "hr": "Kolika je bila najveća brzina Concordea, u km/h?",
+    "cs": "Kolik km/h činila nejvyšší rychlost Concordu?"
   },
   {
     "id": "concorde-18300",
@@ -2707,7 +2963,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many metres high could the Concorde fly?",
-    "hr": "Na kojoj je visini, u metrima, najviše mogao letjeti Concorde?"
+    "hr": "Na kojoj je visini, u metrima, najviše mogao letjeti Concorde?",
+    "cs": "Do jaké výšky v metrech mohl Concorde vystoupat?"
   },
   {
     "id": "concorde-1969",
@@ -2718,7 +2975,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year did the Concorde fly for the first time?",
-    "hr": "Koje je godine Concorde prvi put poletio?"
+    "hr": "Koje je godine Concorde prvi put poletio?",
+    "cs": "Ve kterém roce poprvé vzlétl Concorde?"
   },
   {
     "id": "concorde-2003",
@@ -2729,7 +2987,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year did the Concorde stop flying?",
-    "hr": "Koje je godine Concorde prestao letjeti?"
+    "hr": "Koje je godine Concorde prestao letjeti?",
+    "cs": "Ve kterém roce přestal Concorde létat?"
   },
   {
     "id": "concorde-400",
@@ -2740,7 +2999,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many km/h did the Concorde need to take off?",
-    "hr": "Koliko je km/h Concordeu trebalo za polijetanje?"
+    "hr": "Koliko je km/h Concordeu trebalo za polijetanje?",
+    "cs": "Kolik km/h potřeboval Concorde ke vzletu?"
   },
   {
     "id": "airbus-a380-853",
@@ -2750,7 +3010,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many passengers may an Airbus A380 carry at most?",
-    "hr": "Koliko putnika najviše smije prevoziti Airbus A380?"
+    "hr": "Koliko putnika najviše smije prevoziti Airbus A380?",
+    "cs": "Kolik cestujících smí Airbus A380 přepravit nejvýš?"
   },
   {
     "id": "airbus-a380-254",
@@ -2760,7 +3021,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many Airbus A380 planes were built?",
-    "hr": "Koliko je aviona Airbus A380 izgrađeno?"
+    "hr": "Koliko je aviona Airbus A380 izgrađeno?",
+    "cs": "Kolik letadel Airbus A380 bylo vyrobeno?"
   },
   {
     "id": "airbus-a380-22",
@@ -2770,7 +3032,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many wheels does an Airbus A380 have?",
-    "hr": "Koliko kotača ima Airbus A380?"
+    "hr": "Koliko kotača ima Airbus A380?",
+    "cs": "Kolik kol má Airbus A380?"
   },
   {
     "id": "airbus-a380-530",
@@ -2781,7 +3044,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many kilometres of wire are in an Airbus A380?",
-    "hr": "Koliko je kilometara žica u Airbusu A380?"
+    "hr": "Koliko je kilometara žica u Airbusu A380?",
+    "cs": "Kolik kilometrů kabelů je v Airbusu A380?"
   },
   {
     "id": "airbus-a380-78",
@@ -2792,7 +3056,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In how many seconds did 873 people leave a dark Airbus A380 in a test?",
-    "hr": "Za koliko su sekundi 873 osobe na testu izašle iz mračnog Airbusa A380?"
+    "hr": "Za koliko su sekundi 873 osobe na testu izašle iz mračnog Airbusa A380?",
+    "cs": "Za kolik sekund při testu opustilo 873 lidí zatemněný Airbus A380?"
   },
   {
     "id": "airbus-a380-575",
@@ -2803,7 +3068,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many tonnes may an Airbus A380 weigh when it takes off?",
-    "hr": "Koliko tona smije težiti Airbus A380 pri polijetanju?"
+    "hr": "Koliko tona smije težiti Airbus A380 pri polijetanju?",
+    "cs": "Kolik tun smí Airbus A380 vážit při vzletu?"
   },
   {
     "id": "lake-baikal-1642",
@@ -2814,7 +3080,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many metres deep is Lake Baikal, the deepest lake in the world?",
-    "hr": "Koliko je metara duboko Bajkalsko jezero, najdublje na svijetu?"
+    "hr": "Koliko je metara duboko Bajkalsko jezero, najdublje na svijetu?",
+    "cs": "Kolik metrů je hluboký Bajkal, nejhlubší jezero světa?"
   },
   {
     "id": "lake-baikal-636",
@@ -2825,7 +3092,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many kilometres long is Lake Baikal?",
-    "hr": "Koliko je kilometara dugo Bajkalsko jezero?"
+    "hr": "Koliko je kilometara dugo Bajkalsko jezero?",
+    "cs": "Kolik kilometrů měří Bajkal na délku?"
   },
   {
     "id": "lake-baikal-27",
@@ -2835,7 +3103,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many islands are in Lake Baikal?",
-    "hr": "Koliko je otoka u Bajkalskom jezeru?"
+    "hr": "Koliko je otoka u Bajkalskom jezeru?",
+    "cs": "Kolik ostrovů je na Bajkalu?"
   },
   {
     "id": "lake-baikal-330",
@@ -2845,7 +3114,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "Up to how many rivers flow into Lake Baikal?",
-    "hr": "Koliko se najviše rijeka ulijeva u Bajkalsko jezero?"
+    "hr": "Koliko se najviše rijeka ulijeva u Bajkalsko jezero?",
+    "cs": "Až kolik řek se vlévá do Bajkalu?"
   },
   {
     "id": "lake-baikal-19",
@@ -2856,7 +3126,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percentage of the world's unfrozen fresh water is in Lake Baikal?",
-    "hr": "Koliki je postotak nezaleđene slatke vode na svijetu u Bajkalskom jezeru?"
+    "hr": "Koliki je postotak nezaleđene slatke vode na svijetu u Bajkalskom jezeru?",
+    "cs": "Kolik procent veškeré nezamrzlé sladké vody na světě je v Bajkalu?"
   },
   {
     "id": "mariana-trench-2550",
@@ -2867,7 +3138,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many kilometres long is the Mariana Trench?",
-    "hr": "Koliko je kilometara duga Marijanska brazda?"
+    "hr": "Koliko je kilometara duga Marijanska brazda?",
+    "cs": "Kolik kilometrů měří Mariánský příkop?"
   },
   {
     "id": "mariana-trench-1960",
@@ -2878,7 +3150,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year did people first reach the bottom of the Mariana Trench?",
-    "hr": "Koje su godine ljudi prvi put stigli na dno Marijanske brazde?"
+    "hr": "Koje su godine ljudi prvi put stigli na dno Marijanske brazde?",
+    "cs": "Ve kterém roce lidé poprvé dosáhli dna Mariánského příkopu?"
   },
   {
     "id": "mariana-trench-10908",
@@ -2889,7 +3162,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many metres deep did film director James Cameron dive in the Mariana Trench?",
-    "hr": "Koliko je metara u Marijansku brazdu zaronio redatelj James Cameron?"
+    "hr": "Koliko je metara u Marijansku brazdu zaronio redatelj James Cameron?",
+    "cs": "Do kolika metrů se v Mariánském příkopu ponořil režisér James Cameron?"
   },
   {
     "id": "mariana-trench-8145",
@@ -2900,7 +3174,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many metres deep does a snailfish swim in the Mariana Trench?",
-    "hr": "Na kojoj dubini, u metrima, u Marijanskoj brazdi pliva riba puž?"
+    "hr": "Na kojoj dubini, u metrima, u Marijanskoj brazdi pliva riba puž?",
+    "cs": "V kolika metrech pod hladinou plave v Mariánském příkopu terčovka?"
   },
   {
     "id": "olympic-games-241",
@@ -2910,7 +3185,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many athletes came to the Olympic Games in 1896?",
-    "hr": "Koliko je sportaša došlo na Olimpijske igre 1896.?"
+    "hr": "Koliko je sportaša došlo na Olimpijske igre 1896.?",
+    "cs": "Kolik sportovců přijelo na olympijské hry v roce 1896?"
   },
   {
     "id": "olympic-games-14",
@@ -2920,7 +3196,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many nations took part in the Olympic Games of 1896?",
-    "hr": "Koliko je nacija sudjelovalo na Olimpijskim igrama 1896.?"
+    "hr": "Koliko je nacija sudjelovalo na Olimpijskim igrama 1896.?",
+    "cs": "Kolik národů se zúčastnilo olympijských her v roce 1896?"
   },
   {
     "id": "olympic-games-43",
@@ -2930,7 +3207,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many events did the Olympic Games of 1896 have?",
-    "hr": "Koliko je natjecanja bilo na Olimpijskim igrama 1896.?"
+    "hr": "Koliko je natjecanja bilo na Olimpijskim igrama 1896.?",
+    "cs": "Kolik disciplín měly olympijské hry v roce 1896?"
   },
   {
     "id": "olympic-games-206",
@@ -2940,7 +3218,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many nations came to the Summer Olympics of 2020?",
-    "hr": "Koliko je nacija došlo na ljetne Olimpijske igre 2020.?"
+    "hr": "Koliko je nacija došlo na ljetne Olimpijske igre 2020.?",
+    "cs": "Kolik národů přijelo na letní olympijské hry 2020?"
   },
   {
     "id": "olympic-games-393",
@@ -2951,7 +3230,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year did the ancient Olympic Games most likely end?",
-    "hr": "Koje su godine najvjerojatnije završile antičke Olimpijske igre?"
+    "hr": "Koje su godine najvjerojatnije završile antičke Olimpijske igre?",
+    "cs": "Ve kterém roce nejspíš skončily starověké olympijské hry?"
   },
   {
     "id": "harry-potter-12",
@@ -2961,7 +3241,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many publishers said no to the first Harry Potter book?",
-    "hr": "Koliko je izdavača odbilo prvu knjigu o Harryju Potteru?"
+    "hr": "Koliko je izdavača odbilo prvu knjigu o Harryju Potteru?",
+    "cs": "Kolik nakladatelství odmítlo první knihu o Harrym Potterovi?"
   },
   {
     "id": "harry-potter-11000000",
@@ -2971,7 +3252,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many copies of the last Harry Potter book were sold in 24 hours?",
-    "hr": "Koliko je primjeraka zadnje knjige o Harryju Potteru prodano u 24 sata?"
+    "hr": "Koliko je primjeraka zadnje knjige o Harryju Potteru prodano u 24 sata?",
+    "cs": "Kolik výtisků posledního dílu Harryho Pottera se prodalo za 24 hodin?"
   },
   {
     "id": "harry-potter-766",
@@ -2981,7 +3263,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many pages does the British “Order of the Phoenix” by J. K. Rowling have?",
-    "hr": "Koliko stranica ima britansko izdanje knjige „Harry Potter i Red feniksa“?"
+    "hr": "Koliko stranica ima britansko izdanje knjige „Harry Potter i Red feniksa“?",
+    "cs": "Kolik stran má britské vydání Fénixova řádu od J. K. Rowlingové?"
   },
   {
     "id": "harry-potter-600000000",
@@ -2991,7 +3274,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "About how many Harry Potter books have been sold?",
-    "hr": "Koliko je otprilike knjiga o Harryju Potteru prodano?"
+    "hr": "Koliko je otprilike knjiga o Harryju Potteru prodano?",
+    "cs": "Kolik knih o Harrym Potterovi se přibližně prodalo?"
   },
   {
     "id": "harry-potter-9000",
@@ -3001,7 +3285,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many trucks carried the fourth Harry Potter book to its American readers?",
-    "hr": "Koliko je kamiona razvozilo četvrtu knjigu o Harryju Potteru po Americi?"
+    "hr": "Koliko je kamiona razvozilo četvrtu knjigu o Harryju Potteru po Americi?",
+    "cs": "Kolik kamionů rozváželo čtvrtý díl Harryho Pottera americkým čtenářům?"
   },
   {
     "id": "tyrannosaurus-28",
@@ -3011,7 +3296,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How old did the T. rex called Sue get?",
-    "hr": "Koliko je godina doživio T. rex po imenu Sue?"
+    "hr": "Koliko je godina doživio T. rex po imenu Sue?",
+    "cs": "Kolik let se dožil tyranosaurus jménem Sue?"
   },
   {
     "id": "tyrannosaurus-5650",
@@ -3022,7 +3308,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "About how many kilograms did the T. rex called Sue weigh?",
-    "hr": "Koliko je otprilike kilograma težio T. rex po imenu Sue?"
+    "hr": "Koliko je otprilike kilograma težio T. rex po imenu Sue?",
+    "cs": "Kolik kilogramů přibližně vážil tyranosaurus jménem Sue?"
   },
   {
     "id": "tyrannosaurus-199",
@@ -3032,7 +3319,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many bones of the T. rex called Stan were found?",
-    "hr": "Koliko je kostiju pronađeno od T. rexa po imenu Stan?"
+    "hr": "Koliko je kostiju pronađeno od T. rexa po imenu Stan?",
+    "cs": "Kolik kostí tyranosaura jménem Stan se našlo?"
   },
   {
     "id": "tyrannosaurus-47",
@@ -3042,7 +3330,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many bones does the tail of the T. rex called Sue have?",
-    "hr": "Koliko kostiju ima rep T. rexa po imenu Sue?"
+    "hr": "Koliko kostiju ima rep T. rexa po imenu Sue?",
+    "cs": "Kolik kostí má ocas tyranosaura jménem Sue?"
   },
   {
     "id": "tyrannosaurus-7000",
@@ -3053,7 +3342,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "For how many dollars was a T. rex skeleton sold in 1941?",
-    "hr": "Za koliko je dolara 1941. prodan kostur T. rexa?"
+    "hr": "Za koliko je dolara 1941. prodan kostur T. rexa?",
+    "cs": "Za kolik dolarů se v roce 1941 prodala kostra tyranosaura?"
   },
   {
     "id": "the-beatles-1960",
@@ -3064,7 +3354,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year were the Beatles formed?",
-    "hr": "Koje su godine osnovani Beatlesi?"
+    "hr": "Koje su godine osnovani Beatlesi?",
+    "cs": "Ve kterém roce vznikli Beatles?"
   },
   {
     "id": "the-beatles-1970",
@@ -3075,7 +3366,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year did the Beatles break up?",
-    "hr": "Koje su se godine razišli Beatlesi?"
+    "hr": "Koje su se godine razišli Beatlesi?",
+    "cs": "Ve kterém roce se Beatles rozpadli?"
   },
   {
     "id": "the-beatles-73000000",
@@ -3085,7 +3377,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "About how many people saw the Beatles on American television in 1964?",
-    "hr": "Koliko je otprilike ljudi gledalo Beatlese na američkoj televiziji 1964.?"
+    "hr": "Koliko je otprilike ljudi gledalo Beatlese na američkoj televiziji 1964.?",
+    "cs": "Kolik lidí přibližně vidělo Beatles v americké televizi v roce 1964?"
   },
   {
     "id": "the-beatles-20",
@@ -3095,7 +3388,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many number one hits did the Beatles have in America?",
-    "hr": "Koliko su hitova na prvom mjestu Beatlesi imali u Americi?"
+    "hr": "Koliko su hitova na prvom mjestu Beatlesi imali u Americi?",
+    "cs": "Kolik hitů číslo jedna měli Beatles v USA?"
   },
   {
     "id": "the-beatles-700",
@@ -3105,7 +3399,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "About how many hours did the Beatles work on the album Sgt. Pepper?",
-    "hr": "Koliko su otprilike sati Beatlesi radili na albumu Sgt. Pepper?"
+    "hr": "Koliko su otprilike sati Beatlesi radili na albumu Sgt. Pepper?",
+    "cs": "Kolik hodin přibližně pracovali Beatles na albu Sgt. Pepper?"
   },
   {
     "id": "the-beatles-17",
@@ -3115,7 +3410,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What was the best place in the British charts for “Love Me Do”?",
-    "hr": "Koje je najbolje mjesto na britanskoj ljestvici osvojila „Love Me Do“?"
+    "hr": "Koje je najbolje mjesto na britanskoj ljestvici osvojila „Love Me Do“?",
+    "cs": "Jaké nejvyšší místo v britské hitparádě obsadila píseň Love Me Do?"
   },
   {
     "id": "scrabble-100",
@@ -3125,7 +3421,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many tiles does an English Scrabble set have?",
-    "hr": "Koliko pločica ima engleski Scrabble?"
+    "hr": "Koliko pločica ima engleski Scrabble?",
+    "cs": "Kolik kamenů má anglická verze hry Scrabble?"
   },
   {
     "id": "scrabble-225",
@@ -3135,7 +3432,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many squares does a Scrabble board have?",
-    "hr": "Koliko polja ima ploča za Scrabble?"
+    "hr": "Koliko polja ima ploča za Scrabble?",
+    "cs": "Kolik políček má hrací deska hry Scrabble?"
   },
   {
     "id": "scrabble-1931",
@@ -3146,7 +3444,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year was Scrabble invented?",
-    "hr": "Koje je godine izmišljen Scrabble?"
+    "hr": "Koje je godine izmišljen Scrabble?",
+    "cs": "Ve kterém roce vznikla hra Scrabble?"
   },
   {
     "id": "scrabble-150000000",
@@ -3156,7 +3455,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "About how many Scrabble sets have been sold?",
-    "hr": "Koliko je otprilike primjeraka Scrabblea prodano?"
+    "hr": "Koliko je otprilike primjeraka Scrabblea prodano?",
+    "cs": "Kolik sad hry Scrabble se přibližně prodalo?"
   },
   {
     "id": "scrabble-1786",
@@ -3166,7 +3466,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many points did the best reported single play in Scrabble bring?",
-    "hr": "Koliko je bodova donio najbolji zabilježeni potez u Scrabbleu?"
+    "hr": "Koliko je bodova donio najbolji zabilježeni potez u Scrabbleu?",
+    "cs": "Kolik bodů vynesl nejlepší zaznamenaný tah ve hře Scrabble?"
   },
   {
     "id": "scrabble-4000",
@@ -3176,7 +3477,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "About how many Scrabble clubs are there in the world?",
-    "hr": "Koliko otprilike klubova Scrabblea ima na svijetu?"
+    "hr": "Koliko otprilike klubova Scrabblea ima na svijetu?",
+    "cs": "Kolik klubů hráčů Scrabble je přibližně na světě?"
   },
   {
     "id": "burj-khalifa-163",
@@ -3186,7 +3488,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many floors does the Burj Khalifa have?",
-    "hr": "Koliko katova ima Burj Khalifa?"
+    "hr": "Koliko katova ima Burj Khalifa?",
+    "cs": "Kolik pater má Burdž Chalífa?"
   },
   {
     "id": "burj-khalifa-2909",
@@ -3196,7 +3499,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many stairs lead to floor 160 of the Burj Khalifa?",
-    "hr": "Koliko stuba vodi do 160. kata Burj Khalife?"
+    "hr": "Koliko stuba vodi do 160. kata Burj Khalife?",
+    "cs": "Kolik schodů vede do 160. patra věže Burdž Chalífa?"
   },
   {
     "id": "burj-khalifa-24348",
@@ -3206,7 +3510,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many windows of the Burj Khalifa have to be washed?",
-    "hr": "Koliko prozora treba oprati na Burj Khalifi?"
+    "hr": "Koliko prozora treba oprati na Burj Khalifi?",
+    "cs": "Kolik oken se musí umýt na věži Burdž Chalífa?"
   },
   {
     "id": "burj-khalifa-57",
@@ -3216,7 +3521,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many lifts does the Burj Khalifa have?",
-    "hr": "Koliko dizala ima Burj Khalifa?"
+    "hr": "Koliko dizala ima Burj Khalifa?",
+    "cs": "Kolik výtahů má Burdž Chalífa?"
   },
   {
     "id": "burj-khalifa-2010",
@@ -3227,7 +3533,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year did the Burj Khalifa open?",
-    "hr": "Koje je godine otvoren Burj Khalifa?"
+    "hr": "Koje je godine otvoren Burj Khalifa?",
+    "cs": "Ve kterém roce byl otevřen Burdž Chalífa?"
   },
   {
     "id": "burj-khalifa-36",
@@ -3237,7 +3544,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many people clean the outside of the Burj Khalifa?",
-    "hr": "Koliko ljudi čisti vanjštinu Burj Khalife?"
+    "hr": "Koliko ljudi čisti vanjštinu Burj Khalife?",
+    "cs": "Kolik lidí čistí Burdž Chalífu zvenku?"
   },
   {
     "id": "burj-khalifa-22000000",
@@ -3247,7 +3555,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "About how many hours of work are in the Burj Khalifa?",
-    "hr": "Koliko je otprilike sati rada u Burj Khalifi?"
+    "hr": "Koliko je otprilike sati rada u Burj Khalifi?",
+    "cs": "Kolik hodin práce přibližně zabrala stavba věže Burdž Chalífa?"
   },
   {
     "id": "piano-88",
@@ -3257,7 +3566,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many keys does a normal piano have?",
-    "hr": "Koliko tipki ima običan klavir?"
+    "hr": "Koliko tipki ima običan klavir?",
+    "cs": "Kolik kláves má běžný klavír?"
   },
   {
     "id": "piano-36",
@@ -3267,7 +3577,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many black keys does a normal piano have?",
-    "hr": "Koliko crnih tipki ima običan klavir?"
+    "hr": "Koliko crnih tipki ima običan klavir?",
+    "cs": "Kolik černých kláves má běžný klavír?"
   },
   {
     "id": "piano-1700",
@@ -3278,7 +3589,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In which year was the piano invented?",
-    "hr": "Koje je godine izumljen klavir?"
+    "hr": "Koje je godine izumljen klavir?",
+    "cs": "Ve kterém roce byl vynalezen klavír?"
   },
   {
     "id": "piano-480",
@@ -3289,7 +3601,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many kilograms does the biggest Steinway piano weigh?",
-    "hr": "Koliko kilograma teži najveći Steinwayev klavir?"
+    "hr": "Koliko kilograma teži najveći Steinwayev klavir?",
+    "cs": "Kolik kilogramů váží největší klavír firmy Steinway?"
   },
   {
     "id": "piano-108",
@@ -3299,6 +3612,7 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "How many keys does the giant piano by Stuart & Sons in Australia have?",
-    "hr": "Koliko tipki ima klavir australske tvrtke Stuart & Sons?"
+    "hr": "Koliko tipki ima klavir australske tvrtke Stuart & Sons?",
+    "cs": "Kolik kláves má obří klavír australské firmy Stuart & Sons?"
   }
 ]

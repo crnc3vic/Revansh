@@ -17,6 +17,7 @@ export interface Question {
   family: boolean;
   en: string;
   hr: string;
+  cs: string;
 }
 
 export const QUESTIONS: readonly Question[] = pack;

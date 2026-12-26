@@ -14,6 +14,11 @@
       "text": "Koji instrument svira Lisa Simpson?",
       "right": "Saksofon",
       "wrong": ["Trubu", "Violinu", "Flautu"]
+    },
+    "cs": {
+      "text": "Na co hraje Líza Simpsonová?",
+      "right": "Na saxofon",
+      "wrong": ["Na trubku", "Na housle", "Na flétnu"]
     }
   },
   {
@@ -31,6 +36,11 @@
       "text": "Koji je film prvi u cijelosti nastao računalnom animacijom?",
       "right": "Priča o igračkama",
       "wrong": ["Shrek", "Potraga za Nemom", "Ledeno doba"]
+    },
+    "cs": {
+      "text": "Který celovečerní film jako první vznikl výhradně počítačovou animací?",
+      "right": "Toy Story: Příběh hraček",
+      "wrong": ["Shrek", "Hledá se Nemo", "Doba ledová"]
     }
   },
   {
@@ -48,6 +58,11 @@
       "text": "Koje je boje bio Hulk u svojem prvom stripu?",
       "right": "Sive",
       "wrong": ["Crvene", "Plave", "Narančaste"]
+    },
+    "cs": {
+      "text": "Jakou barvu měl Hulk v úplně prvním komiksu?",
+      "right": "Šedou",
+      "wrong": ["Červenou", "Modrou", "Oranžovou"]
     }
   },
   {
@@ -65,6 +80,11 @@
       "text": "Što Popaj jede da bi postao jak?",
       "right": "Špinat",
       "wrong": ["Mrkvu", "Brokulu", "Banane"]
+    },
+    "cs": {
+      "text": "Co jí Pepek námořník, aby získal sílu?",
+      "right": "Špenát",
+      "wrong": ["Mrkev", "Brokolici", "Banány"]
     }
   },
   {
@@ -82,7 +102,8 @@
       "text": "Koja je riba Nemo?",
       "right": "Riba klaun",
       "wrong": ["Zlatna ribica", "Sabljarka", "Riba napuhača"]
-    }
+    },
+    "cs": { "text": "Co je Nemo za rybu?", "right": "Klaun", "wrong": ["Zlatá rybka", "Mečoun", "Čtverzubec"] }
   },
   {
     "id": "art-009",
@@ -99,6 +120,11 @@
       "text": "Iz koje nam je zemlje stigla filmska Godzilla?",
       "right": "Iz Japana",
       "wrong": ["Iz Kine", "Iz Brazila", "Iz Njemačke"]
+    },
+    "cs": {
+      "text": "Ze které země pochází filmová Godzilla?",
+      "right": "Z Japonska",
+      "wrong": ["Z Číny", "Z Brazílie", "Z Německa"]
     }
   },
   {
@@ -116,7 +142,8 @@
       "text": "Koje su boje Štrumpfovi?",
       "right": "Plave",
       "wrong": ["Zelene", "Žute", "Ljubičaste"]
-    }
+    },
+    "cs": { "text": "Jakou barvu mají šmoulové?", "right": "Modrou", "wrong": ["Zelenou", "Žlutou", "Fialovou"] }
   },
   {
     "id": "art-020",
@@ -133,7 +160,8 @@
       "text": "Kakvo je stvorenje Shrek?",
       "right": "Ogar",
       "wrong": ["Goblin", "Patuljak", "Zmaj"]
-    }
+    },
+    "cs": { "text": "Co je Shrek zač?", "right": "Zlobr", "wrong": ["Skřet", "Trpaslík", "Drak"] }
   },
   {
     "id": "art-026",
@@ -150,6 +178,11 @@
       "text": "Koji svjetleći kamen oduzima snagu Supermanu?",
       "right": "Kriptonit",
       "wrong": ["Vibranij", "Adamantij", "Mjesečev kamen"]
+    },
+    "cs": {
+      "text": "Který zářící kámen oslabuje Supermana?",
+      "right": "Kryptonit",
+      "wrong": ["Vibranium", "Adamantium", "Měsíční kámen"]
     }
   },
   {
@@ -167,7 +200,8 @@
       "text": "Koja je životinja Jerry, Tomov suparnik iz crtića?",
       "right": "Miš",
       "wrong": ["Pas", "Kanarinac", "Vjeverica"]
-    }
+    },
+    "cs": { "text": "Co je kocourův protivník Jerry za zvíře?", "right": "Myš", "wrong": ["Pes", "Kanárek", "Veverka"] }
   },
   {
     "id": "art-031",
@@ -184,6 +218,11 @@
       "text": "Iz koje zemlje potječe legenda o Mulan?",
       "right": "Iz Kine",
       "wrong": ["Iz Japana", "Iz Indije", "Iz Vijetnama"]
+    },
+    "cs": {
+      "text": "Odkud pochází legenda o Mulan?",
+      "right": "Z Číny",
+      "wrong": ["Z Japonska", "Z Indie", "Z Vietnamu"]
     }
   },
   {
@@ -201,6 +240,11 @@
       "text": "Koje je pokrivalo za glavu nosio Chaplinov Skitnica?",
       "right": "Polucilindar",
       "wrong": ["Cilindar", "Slamnati šešir", "Beretku"]
+    },
+    "cs": {
+      "text": "Jakou pokrývku hlavy nosil Chaplinův tulák?",
+      "right": "Buřinku",
+      "wrong": ["Cylindr", "Slamák", "Baret"]
     }
   },
   {
@@ -218,6 +262,11 @@
       "text": "Što na svahiliju znači ime Simba iz „Kralja lavova“?",
       "right": "Lav",
       "wrong": ["Kralj", "Hrabar", "Izlazak sunca"]
+    },
+    "cs": {
+      "text": "Co ve svahilštině znamená jméno Simba ze Lvího krále?",
+      "right": "Lev",
+      "wrong": ["Král", "Statečný", "Východ slunce"]
     }
   },
   {
@@ -233,6 +282,11 @@
     },
     "hr": {
       "text": "Kako se Mickey Mouse umalo zvao?",
+      "right": "Mortimer",
+      "wrong": ["Maximilian", "Montgomery", "Marvin"]
+    },
+    "cs": {
+      "text": "Jak se měl původně jmenovat Mickey Mouse?",
       "right": "Mortimer",
       "wrong": ["Maximilian", "Montgomery", "Marvin"]
     }
@@ -252,6 +306,11 @@
       "text": "Što je još pomogao razviti tvorac Wonder Woman?",
       "right": "Detektor laži",
       "wrong": ["Mikrovalnu pećnicu", "Padobran", "Pisaći stroj"]
+    },
+    "cs": {
+      "text": "Na vývoji kterého vynálezu se podílel tvůrce Wonder Woman?",
+      "right": "Detektoru lži",
+      "wrong": ["Mikrovlnné trouby", "Padáku", "Psacího stroje"]
     }
   },
   {
@@ -486,7 +545,12 @@
       "right": "Nobody",
       "wrong": ["Sailor", "Little fish", "Brave one"]
     },
-    "hr": { "text": "Što ime Nemo znači na latinskom?", "right": "Nitko", "wrong": ["Mornar", "Ribica", "Hrabri"] }
+    "hr": { "text": "Što ime Nemo znači na latinskom?", "right": "Nitko", "wrong": ["Mornar", "Ribica", "Hrabri"] },
+    "cs": {
+      "text": "Co v latině znamená jméno Nemo?",
+      "right": "Nikdo",
+      "wrong": ["Námořník", "Rybička", "Odvážlivec"]
+    }
   },
   {
     "id": "fil-15",
@@ -975,6 +1039,11 @@
       "text": "Što znači riječ iz jidiša od koje dolazi ime Shrek?",
       "right": "Strah",
       "wrong": ["Močvara", "Zeleno", "Luk"]
+    },
+    "cs": {
+      "text": "Co znamená slovo z jidiš, ze kterého vzniklo jméno Shrek?",
+      "right": "Strach",
+      "wrong": ["Bažina", "Zelená", "Cibule"]
     }
   },
   {
@@ -1549,6 +1618,11 @@
       "text": "U kojoj je zemlji nastao crtić „Psići u ophodnji“?",
       "right": "U Kanadi",
       "wrong": ["U Francuskoj", "U Japanu", "U Danskoj"]
+    },
+    "cs": {
+      "text": "Kde vznikl seriál Tlapková patrola?",
+      "right": "V Kanadě",
+      "wrong": ["Ve Francii", "V Japonsku", "V Dánsku"]
     }
   },
   {
@@ -1715,6 +1789,11 @@
       "text": "Tko je u „Simpsonima“ pucao u gospodina Burnsa?",
       "right": "Beba Maggie",
       "wrong": ["Homer", "Ravnatelj Skinner", "Moe"]
+    },
+    "cs": {
+      "text": "Kdo v Simpsonových postřelil pana Burnse?",
+      "right": "Malá Maggie",
+      "wrong": ["Homer", "Ředitel Skinner", "Vočko"]
     }
   },
   {
@@ -1732,7 +1811,8 @@
       "text": "U čemu živi Spužva Bob?",
       "right": "U ananasu",
       "wrong": ["U školjki", "U čajniku", "U potonulom brodu"]
-    }
+    },
+    "cs": { "text": "V čem bydlí SpongeBob?", "right": "V ananasu", "wrong": ["V mušli", "V konvici", "Ve vraku lodi"] }
   },
   {
     "id": "fil-89",
@@ -1783,7 +1863,8 @@
       "text": "Koje je pasmine pas Scooby-Doo?",
       "right": "Njemačka doga",
       "wrong": ["Bokser", "Dalmatiner", "Hrt"]
-    }
+    },
+    "cs": { "text": "Jaké plemeno je Scooby-Doo?", "right": "Německá doga", "wrong": ["Boxer", "Dalmatin", "Chrt"] }
   },
   {
     "id": "fil-92",
@@ -2582,7 +2663,8 @@
       "text": "Koliko Kamenova beskonačnosti skuplja Thanos?",
       "right": "Šest",
       "wrong": ["Tri", "Devet", "Dvanaest"]
-    }
+    },
+    "cs": { "text": "Kolik kamenů nekonečna shromáždí Thanos?", "right": "Šest", "wrong": ["Tři", "Devět", "Dvanáct"] }
   },
   {
     "id": "fil-139",
@@ -2774,7 +2856,8 @@
       "right": "24",
       "wrong": ["5", "10", "100"]
     },
-    "hr": { "text": "Koliko slika u sekundi prikazuje klasični kinofilm?", "right": "24", "wrong": ["5", "10", "100"] }
+    "hr": { "text": "Koliko slika u sekundi prikazuje klasični kinofilm?", "right": "24", "wrong": ["5", "10", "100"] },
+    "cs": { "text": "Kolik snímků za sekundu má klasický zvukový film?", "right": "24", "wrong": ["5", "10", "100"] }
   },
   {
     "id": "fil-151",
@@ -2808,6 +2891,11 @@
       "text": "Za što je na snimanju filma zadužen „gaffer“?",
       "right": "Za rasvjetu",
       "wrong": ["Za hranu", "Za kostime", "Za kaskade"]
+    },
+    "cs": {
+      "text": "Za co při natáčení zodpovídá člověk s funkcí „gaffer“?",
+      "right": "Osvětlení",
+      "wrong": ["Jídlo", "Kostýmy", "Kaskadérské kousky"]
     }
   },
   {
@@ -3352,7 +3440,8 @@
       "text": "Kojih se životinja boji Indiana Jones?",
       "right": "Zmija",
       "wrong": ["Štakora", "Pauka", "Šišmiša"]
-    }
+    },
+    "cs": { "text": "Kterých zvířat se bojí Indiana Jones?", "right": "Hadů", "wrong": ["Krys", "Pavouků", "Netopýrů"] }
   },
   {
     "id": "fil-185",
@@ -3964,6 +4053,11 @@
       "text": "Koja igra odvede Forresta Gumpa u Kinu?",
       "right": "Stolni tenis",
       "wrong": ["Šah", "Badminton", "Golf"]
+    },
+    "cs": {
+      "text": "Díky které hře se Forrest Gump dostane do Číny?",
+      "right": "Stolnímu tenisu",
+      "wrong": ["Šachům", "Badmintonu", "Golfu"]
     }
   },
   {
@@ -5324,6 +5418,11 @@
       "text": "Od grčke riječi za što dolazi riječ „kino“?",
       "right": "Za kretanje",
       "wrong": ["Za svjetlo", "Za priču", "Za tamu"]
+    },
+    "cs": {
+      "text": "Co znamená řecký výraz, ze kterého pochází slovo kino?",
+      "right": "Pohyb",
+      "wrong": ["Světlo", "Příběh", "Tma"]
     }
   },
   {
@@ -6259,7 +6358,8 @@
       "text": "Koliko želja duh iz svjetiljke ispunjava Aladinu?",
       "right": "Tri",
       "wrong": ["Jednu", "Pet", "Sedam"]
-    }
+    },
+    "cs": { "text": "Kolik přání splní džin Aladinovi?", "right": "Tři", "wrong": ["Jedno", "Pět", "Sedm"] }
   },
   {
     "id": "fil-356",
@@ -6276,6 +6376,11 @@
       "text": "Što si Disneyjev duh iz svjetiljke i sam želi?",
       "right": "Slobodu",
       "wrong": ["Zlato", "Ženu", "Vječnu mladost"]
+    },
+    "cs": {
+      "text": "Co si pro sebe přeje džin z Disneyho Aladina?",
+      "right": "Svobodu",
+      "wrong": ["Zlato", "Manželku", "Věčné mládí"]
     }
   },
   {
@@ -11495,6 +11600,11 @@
       "text": "Što je Joey po zanimanju u seriji „Prijatelji“?",
       "right": "Glumac",
       "wrong": ["Kuhar", "Učitelj", "Odvjetnik"]
+    },
+    "cs": {
+      "text": "Čím se živí Joey ze seriálu Přátelé?",
+      "right": "Je herec",
+      "wrong": ["Je kuchař", "Je učitel", "Je právník"]
     }
   },
   {

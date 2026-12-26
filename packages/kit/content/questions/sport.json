@@ -711,6 +711,11 @@
       "text": "Koliki je zbroj točkica na suprotnim stranama igraće kocke?",
       "right": "Sedam",
       "wrong": ["Pet", "Šest", "Devet"]
+    },
+    "cs": {
+      "text": "Jaký je součet ok na protilehlých stranách běžné hrací kostky?",
+      "right": "Sedm",
+      "wrong": ["Pět", "Šest", "Devět"]
     }
   },
   {
@@ -1954,7 +1959,12 @@
     "source": "https://en.wikipedia.org/wiki/Maximum_break",
     "checked": "2026-12-24",
     "en": { "text": "What is the 'maximum break' in snooker?", "right": "147", "wrong": ["100", "180", "211"] },
-    "hr": { "text": "Koliko iznosi „maksimalni break“ u snookeru?", "right": "147", "wrong": ["100", "180", "211"] }
+    "hr": { "text": "Koliko iznosi „maksimalni break“ u snookeru?", "right": "147", "wrong": ["100", "180", "211"] },
+    "cs": {
+      "text": "Kolik bodů má standardní maximální náběh ve snookeru?",
+      "right": "147",
+      "wrong": ["100", "180", "211"]
+    }
   },
   {
     "id": "spo-72",
@@ -4352,7 +4362,8 @@
     "source": "https://en.wikipedia.org/wiki/Chessboard",
     "checked": "2026-12-24",
     "en": { "text": "How many squares are there on a chessboard?", "right": "64", "wrong": ["48", "81", "100"] },
-    "hr": { "text": "Koliko polja ima šahovska ploča?", "right": "64", "wrong": ["48", "81", "100"] }
+    "hr": { "text": "Koliko polja ima šahovska ploča?", "right": "64", "wrong": ["48", "81", "100"] },
+    "cs": { "text": "Kolik polí má šachovnice?", "right": "64", "wrong": ["48", "81", "100"] }
   },
   {
     "id": "spo-214",
@@ -6645,6 +6656,11 @@
       "text": "Od kojeg se drva rade palice za kriket?",
       "right": "Od vrbe",
       "wrong": ["Od hrasta", "Od bora", "Od masline"]
+    },
+    "cs": {
+      "text": "Ze kterého dřeva se tradičně vyrábí kriketová pálka?",
+      "right": "Z vrby",
+      "wrong": ["Z dubu", "Z borovice", "Z olivovníku"]
     }
   },
   {
@@ -7271,7 +7287,8 @@
     "source": "https://en.wikipedia.org/wiki/Darts",
     "checked": "2026-12-24",
     "en": { "text": "Which number is at the very top of a dartboard?", "right": "20", "wrong": ["1", "12", "50"] },
-    "hr": { "text": "Koji je broj na samom vrhu ploče za pikado?", "right": "20", "wrong": ["1", "12", "50"] }
+    "hr": { "text": "Koji je broj na samom vrhu ploče za pikado?", "right": "20", "wrong": ["1", "12", "50"] },
+    "cs": { "text": "Které číslo je na šipkařském terči úplně nahoře?", "right": "20", "wrong": ["1", "12", "50"] }
   },
   {
     "id": "spo-389",
@@ -9130,7 +9147,8 @@
       "text": "Na kojem se otočju razvio karate?",
       "right": "Na Okinawi",
       "wrong": ["Na Havajima", "Na Siciliji", "Na Kubi"]
-    }
+    },
+    "cs": { "text": "Kde se vyvinulo karate?", "right": "Na Okinawě", "wrong": ["Na Havaji", "Na Sicílii", "Na Kubě"] }
   },
   {
     "id": "spo-500",
@@ -10675,6 +10693,11 @@
       "text": "Lionel Messi: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Snooker", "Odbojka", "Skijaško trčanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Lionel Messi?",
+      "right": "Fotbal",
+      "wrong": ["Snooker", "Volejbal", "Běh na lyžích"]
     }
   },
   {
@@ -10693,6 +10716,11 @@
       "text": "Iz koje je države ovaj nogometni klub: Real Madrid CF?",
       "right": "Španjolska",
       "wrong": ["Francuska", "Grčka", "Meksiko"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub Real Madrid Club de Fútbol?",
+      "right": "Španělsko",
+      "wrong": ["Francie", "Řecko", "Mexiko"]
     }
   },
   {
@@ -10743,6 +10771,11 @@
       "text": "Koji je studio napravio videoigru „Minecraft“?",
       "right": "Mojang Studios",
       "wrong": ["id Software", "Gaijin Entertainment", "Larian Studios"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Minecraft“?",
+      "right": "Mojang Studios",
+      "wrong": ["id Software", "Gaijin Entertainment", "Larian Studios"]
     }
   },
   {
@@ -10761,6 +10794,11 @@
       "text": "Cristiano Ronaldo: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Brzo klizanje", "Šah", "Alpsko skijanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Cristiano Ronaldo?",
+      "right": "Fotbal",
+      "wrong": ["Rychlobruslení", "Šachy", "Alpské lyžování"]
     }
   },
   {
@@ -10771,7 +10809,8 @@
     "source": "https://en.wikipedia.org/wiki/Pelé",
     "checked": "2026-12-24",
     "en": { "text": "Which sport is Pelé known for?", "right": "Football", "wrong": ["Biathlon", "Tennis", "Golf"] },
-    "hr": { "text": "Pelé: koji je to sport?", "right": "Nogomet", "wrong": ["Biatlon", "Tenis", "Golf"] }
+    "hr": { "text": "Pelé: koji je to sport?", "right": "Nogomet", "wrong": ["Biatlon", "Tenis", "Golf"] },
+    "cs": { "text": "Se kterým sportem se pojí jméno Pelé?", "right": "Fotbal", "wrong": ["Biatlon", "Tenis", "Golf"] }
   },
   {
     "id": "spo-598",
@@ -10787,6 +10826,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Grand Theft Auto V“?",
+      "right": "Rockstar North",
+      "wrong": ["Monolith Soft", "Blizzard Albany", "id Software"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Grand Theft Auto V“?",
       "right": "Rockstar North",
       "wrong": ["Monolith Soft", "Blizzard Albany", "id Software"]
     }
@@ -10807,6 +10851,11 @@
       "text": "Muhammad Ali: koji je to sport?",
       "right": "Boks",
       "wrong": ["Atletika", "Hokej na ledu", "Veslanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Muhammad Ali?",
+      "right": "Box",
+      "wrong": ["Atletika", "Lední hokej", "Veslování"]
     }
   },
   {
@@ -10825,6 +10874,11 @@
       "text": "Michael Schumacher: koji je to sport?",
       "right": "Formula 1",
       "wrong": ["Rukomet", "Odbojka", "Kriket"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Michael Schumacher?",
+      "right": "Formule 1",
+      "wrong": ["Házená", "Volejbal", "Kriket"]
     }
   },
   {
@@ -10879,6 +10933,11 @@
       "text": "Roger Federer: koji je to sport?",
       "right": "Tenis",
       "wrong": ["Plivanje", "Košarka", "Motociklizam"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Roger Federer?",
+      "right": "Tenis",
+      "wrong": ["Plavání", "Basketbal", "Motocyklové závody"]
     }
   },
   {
@@ -10893,7 +10952,12 @@
       "right": "Football",
       "wrong": ["Judo", "Swimming", "Volleyball"]
     },
-    "hr": { "text": "Neymar: koji je to sport?", "right": "Nogomet", "wrong": ["Džudo", "Plivanje", "Odbojka"] }
+    "hr": { "text": "Neymar: koji je to sport?", "right": "Nogomet", "wrong": ["Džudo", "Plivanje", "Odbojka"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Neymar?",
+      "right": "Fotbal",
+      "wrong": ["Judo", "Plavání", "Volejbal"]
+    }
   },
   {
     "id": "spo-605",
@@ -10911,6 +10975,11 @@
       "text": "Iz koje je države ovaj nogometni klub: Juventus?",
       "right": "Italija",
       "wrong": ["Gruzija", "Litva", "Španjolska"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub Juventus?",
+      "right": "Itálie",
+      "wrong": ["Gruzie", "Litva", "Španělsko"]
     }
   },
   {
@@ -10929,6 +10998,11 @@
       "text": "Rafael Nadal: koji je to sport?",
       "right": "Tenis",
       "wrong": ["Bejzbol", "Biatlon", "Hokej na ledu"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Rafael Nadal?",
+      "right": "Tenis",
+      "wrong": ["Baseball", "Biatlon", "Lední hokej"]
     }
   },
   {
@@ -10945,6 +11019,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Grand Theft Auto VI“?",
+      "right": "Rockstar Games",
+      "wrong": ["miHoYo", "Santa Monica Studio", "Sledgehammer Games"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Grand Theft Auto VI“?",
       "right": "Rockstar Games",
       "wrong": ["miHoYo", "Santa Monica Studio", "Sledgehammer Games"]
     }
@@ -10965,6 +11044,11 @@
       "text": "Novak Đoković: koji je to sport?",
       "right": "Tenis",
       "wrong": ["Skijaški skokovi", "Alpsko skijanje", "Vaterpolo"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Novak Djokovic?",
+      "right": "Tenis",
+      "wrong": ["Skoky na lyžích", "Alpské lyžování", "Vodní pólo"]
     }
   },
   {
@@ -11001,6 +11085,11 @@
       "text": "Koji je studio napravio videoigru „Grand Theft Auto IV“?",
       "right": "Rockstar North",
       "wrong": ["Santa Monica Studio", "Treyarch", "Wargaming"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Grand Theft Auto IV“?",
+      "right": "Rockstar North",
+      "wrong": ["Santa Monica Studio", "Treyarch", "Wargaming"]
     }
   },
   {
@@ -11019,6 +11108,11 @@
       "text": "David Beckham: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Umjetničko klizanje", "Biciklizam", "Gimnastika"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno David Beckham?",
+      "right": "Fotbal",
+      "wrong": ["Krasobruslení", "Cyklistika", "Gymnastika"]
     }
   },
   {
@@ -11033,7 +11127,12 @@
       "right": "Athletics",
       "wrong": ["Snooker", "Judo", "Baseball"]
     },
-    "hr": { "text": "Usain Bolt: koji je to sport?", "right": "Atletika", "wrong": ["Snooker", "Džudo", "Bejzbol"] }
+    "hr": { "text": "Usain Bolt: koji je to sport?", "right": "Atletika", "wrong": ["Snooker", "Džudo", "Bejzbol"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Usain Bolt?",
+      "right": "Atletika",
+      "wrong": ["Snooker", "Judo", "Baseball"]
+    }
   },
   {
     "id": "spo-613",
@@ -11051,6 +11150,11 @@
       "text": "Koji je studio napravio videoigru „World of Warcraft“?",
       "right": "Blizzard Entertainment",
       "wrong": ["Konami", "miHoYo", "Aleksej Pažitnov"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „World of Warcraft“?",
+      "right": "Blizzard Entertainment",
+      "wrong": ["Konami", "miHoYo", "Alexey Pajitnov"]
     }
   },
   {
@@ -11065,7 +11169,12 @@
       "right": "Football",
       "wrong": ["Formula One", "Rowing", "Chess"]
     },
-    "hr": { "text": "Kylian Mbappé: koji je to sport?", "right": "Nogomet", "wrong": ["Formula 1", "Veslanje", "Šah"] }
+    "hr": { "text": "Kylian Mbappé: koji je to sport?", "right": "Nogomet", "wrong": ["Formula 1", "Veslanje", "Šah"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Kylian Mbappé?",
+      "right": "Fotbal",
+      "wrong": ["Formule 1", "Veslování", "Šachy"]
+    }
   },
   {
     "id": "spo-615",
@@ -11083,6 +11192,11 @@
       "text": "Serena Williams: koji je to sport?",
       "right": "Tenis",
       "wrong": ["Biatlon", "Bejzbol", "Motociklizam"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Serena Williams?",
+      "right": "Tenis",
+      "wrong": ["Biatlon", "Baseball", "Motocyklové závody"]
     }
   },
   {
@@ -11119,6 +11233,11 @@
       "text": "Francesco Totti: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Džudo", "Odbojka", "Skijaški skokovi"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Francesco Totti?",
+      "right": "Fotbal",
+      "wrong": ["Judo", "Volejbal", "Skoky na lyžích"]
     }
   },
   {
@@ -11135,6 +11254,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Grand Theft Auto III“?",
+      "right": "Rockstar North",
+      "wrong": ["Arkane Studios", "Facepunch Studios", "Scott Cawthon"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Grand Theft Auto III“?",
       "right": "Rockstar North",
       "wrong": ["Arkane Studios", "Facepunch Studios", "Scott Cawthon"]
     }
@@ -11169,6 +11293,11 @@
       "text": "Ronaldo Luís Nazário de Lima: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Alpsko skijanje", "Boks", "Tenis"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Ronaldo?",
+      "right": "Fotbal",
+      "wrong": ["Alpské lyžování", "Box", "Tenis"]
     }
   },
   {
@@ -11187,6 +11316,11 @@
       "text": "Iz koje je države ovaj nogometni klub: Arsenal?",
       "right": "Ujedinjeno Kraljevstvo",
       "wrong": ["Italija", "Bugarska", "Belgija"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub Arsenal?",
+      "right": "Spojené království",
+      "wrong": ["Itálie", "Bulharsko", "Belgie"]
     }
   },
   {
@@ -11203,6 +11337,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Pokémon Go“?",
+      "right": "Niantic",
+      "wrong": ["Game Science", "Monolith Soft", "Avalanche Software"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Pokémon Go“?",
       "right": "Niantic",
       "wrong": ["Game Science", "Monolith Soft", "Avalanche Software"]
     }
@@ -11223,6 +11362,11 @@
       "text": "Zlatan Ibrahimović: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Tenis", "Atletika", "Veslanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Zlatan Ibrahimović?",
+      "right": "Fotbal",
+      "wrong": ["Tenis", "Atletika", "Veslování"]
     }
   },
   {
@@ -11259,6 +11403,11 @@
       "text": "Lewis Hamilton: koji je to sport?",
       "right": "Formula 1",
       "wrong": ["Vaterpolo", "Golf", "Hrvanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Lewis Hamilton?",
+      "right": "Formule 1",
+      "wrong": ["Vodní pólo", "Golf", "Zápas"]
     }
   },
   {
@@ -11275,6 +11424,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Pac-Man“?",
+      "right": "Namco",
+      "wrong": ["Ubisoft Quebec", "Crystal Dynamics", "TaleWorlds"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Pac-Man“?",
       "right": "Namco",
       "wrong": ["Ubisoft Quebec", "Crystal Dynamics", "TaleWorlds"]
     }
@@ -11295,6 +11449,11 @@
       "text": "Fernando Alonso: koji je to sport?",
       "right": "Formula 1",
       "wrong": ["Motociklizam", "Ragbi", "Golf"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Fernando Alonso?",
+      "right": "Formule 1",
+      "wrong": ["Motocyklové závody", "Ragby", "Golf"]
     }
   },
   {
@@ -11313,6 +11472,11 @@
       "text": "Bobby Fischer: koji je to sport?",
       "right": "Šah",
       "wrong": ["Bejzbol", "Alpsko skijanje", "Hrvanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Bobby Fischer?",
+      "right": "Šachy",
+      "wrong": ["Baseball", "Alpské lyžování", "Zápas"]
     }
   },
   {
@@ -11327,7 +11491,12 @@
       "right": "Basketball",
       "wrong": ["Volleyball", "Cricket", "Biathlon"]
     },
-    "hr": { "text": "Kobe Bryant: koji je to sport?", "right": "Košarka", "wrong": ["Odbojka", "Kriket", "Biatlon"] }
+    "hr": { "text": "Kobe Bryant: koji je to sport?", "right": "Košarka", "wrong": ["Odbojka", "Kriket", "Biatlon"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Kobe Bryant?",
+      "right": "Basketbal",
+      "wrong": ["Volejbal", "Kriket", "Biatlon"]
+    }
   },
   {
     "id": "spo-630",
@@ -11343,6 +11512,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Fortnite“?",
+      "right": "Epic Games",
+      "wrong": ["Infinity Ward", "Respawn Entertainment", "2K Czech"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Fortnite“?",
       "right": "Epic Games",
       "wrong": ["Infinity Ward", "Respawn Entertainment", "2K Czech"]
     }
@@ -11363,6 +11537,11 @@
       "text": "Franz Beckenbauer: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Bejzbol", "Formula 1", "Skijaško trčanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Franz Beckenbauer?",
+      "right": "Fotbal",
+      "wrong": ["Baseball", "Formule 1", "Běh na lyžích"]
     }
   },
   {
@@ -11395,7 +11574,12 @@
       "right": "Football",
       "wrong": ["Table tennis", "Handball", "Golf"]
     },
-    "hr": { "text": "Ronaldinho: koji je to sport?", "right": "Nogomet", "wrong": ["Stolni tenis", "Rukomet", "Golf"] }
+    "hr": { "text": "Ronaldinho: koji je to sport?", "right": "Nogomet", "wrong": ["Stolni tenis", "Rukomet", "Golf"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Ronaldinho?",
+      "right": "Fotbal",
+      "wrong": ["Stolní tenis", "Házená", "Golf"]
+    }
   },
   {
     "id": "spo-634",
@@ -11411,6 +11595,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Half-Life“?",
+      "right": "Valve",
+      "wrong": ["Irrational Games", "Cyan Worlds", "Blizzard Albany"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Half-Life“?",
       "right": "Valve",
       "wrong": ["Irrational Games", "Cyan Worlds", "Blizzard Albany"]
     }
@@ -11431,6 +11620,11 @@
       "text": "LeBron James: koji je to sport?",
       "right": "Košarka",
       "wrong": ["Umjetničko klizanje", "Vaterpolo", "Hrvanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno LeBron James?",
+      "right": "Basketbal",
+      "wrong": ["Krasobruslení", "Vodní pólo", "Zápas"]
     }
   },
   {
@@ -11449,6 +11643,11 @@
       "text": "Gianluigi Buffon: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Bejzbol", "Umjetničko klizanje", "Odbojka"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Gianluigi Buffon?",
+      "right": "Fotbal",
+      "wrong": ["Baseball", "Krasobruslení", "Volejbal"]
     }
   },
   {
@@ -11463,7 +11662,12 @@
       "right": "Football",
       "wrong": ["Sumo", "Volleyball", "Athletics"]
     },
-    "hr": { "text": "Luka Modrić: koji je to sport?", "right": "Nogomet", "wrong": ["Sumo", "Odbojka", "Atletika"] }
+    "hr": { "text": "Luka Modrić: koji je to sport?", "right": "Nogomet", "wrong": ["Sumo", "Odbojka", "Atletika"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Luka Modrić?",
+      "right": "Fotbal",
+      "wrong": ["Sumó", "Volejbal", "Atletika"]
+    }
   },
   {
     "id": "spo-638",
@@ -11479,6 +11683,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Team Fortress 2“?",
+      "right": "Valve",
+      "wrong": ["GSC Game World", "Rockstar San Diego", "Quantic Dream"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Team Fortress 2“?",
       "right": "Valve",
       "wrong": ["GSC Game World", "Rockstar San Diego", "Quantic Dream"]
     }
@@ -11513,7 +11722,12 @@
       "right": "Tennis",
       "wrong": ["Basketball", "Snooker", "Boxing"]
     },
-    "hr": { "text": "Marija Šarapova: koji je to sport?", "right": "Tenis", "wrong": ["Košarka", "Snooker", "Boks"] }
+    "hr": { "text": "Marija Šarapova: koji je to sport?", "right": "Tenis", "wrong": ["Košarka", "Snooker", "Boks"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Maria Sharapova?",
+      "right": "Tenis",
+      "wrong": ["Basketbal", "Snooker", "Box"]
+    }
   },
   {
     "id": "spo-641",
@@ -11531,6 +11745,11 @@
       "text": "Magnus Carlsen: koji je to sport?",
       "right": "Šah",
       "wrong": ["Umjetničko klizanje", "Plivanje", "Biciklizam"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Magnus Carlsen?",
+      "right": "Šachy",
+      "wrong": ["Krasobruslení", "Plavání", "Cyklistika"]
     }
   },
   {
@@ -11549,6 +11768,11 @@
       "text": "Koji je studio napravio videoigru „StarCraft“?",
       "right": "Blizzard Entertainment",
       "wrong": ["Bethesda Game Studios", "Respawn Entertainment", "Roblox Corporation"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „StarCraft“?",
+      "right": "Blizzard Entertainment",
+      "wrong": ["Bethesda Game Studios", "Respawn Entertainment", "Roblox Corporation"]
     }
   },
   {
@@ -11563,7 +11787,12 @@
       "right": "Football",
       "wrong": ["Volleyball", "Tennis", "Judo"]
     },
-    "hr": { "text": "Luis Suárez: koji je to sport?", "right": "Nogomet", "wrong": ["Odbojka", "Tenis", "Džudo"] }
+    "hr": { "text": "Luis Suárez: koji je to sport?", "right": "Nogomet", "wrong": ["Odbojka", "Tenis", "Džudo"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Luis Suárez?",
+      "right": "Fotbal",
+      "wrong": ["Volejbal", "Tenis", "Judo"]
+    }
   },
   {
     "id": "spo-644",
@@ -11577,7 +11806,12 @@
       "right": "Boxing",
       "wrong": ["Handball", "Cycling", "Baseball"]
     },
-    "hr": { "text": "Mike Tyson: koji je to sport?", "right": "Boks", "wrong": ["Rukomet", "Biciklizam", "Bejzbol"] }
+    "hr": { "text": "Mike Tyson: koji je to sport?", "right": "Boks", "wrong": ["Rukomet", "Biciklizam", "Bejzbol"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Mike Tyson?",
+      "right": "Box",
+      "wrong": ["Házená", "Cyklistika", "Baseball"]
+    }
   },
   {
     "id": "spo-645",
@@ -11595,6 +11829,11 @@
       "text": "Iz koje je države ovaj nogometni klub: Atlético Madrid?",
       "right": "Španjolska",
       "wrong": ["Belgija", "Cipar", "Portugal"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub Atlético Madrid?",
+      "right": "Španělsko",
+      "wrong": ["Belgie", "Kypr", "Portugalsko"]
     }
   },
   {
@@ -11611,6 +11850,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „League of Legends“?",
+      "right": "Riot Games",
+      "wrong": ["Eidos Montreal", "Remedy Entertainment", "Rockstar Games"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „League of Legends“?",
       "right": "Riot Games",
       "wrong": ["Eidos Montreal", "Remedy Entertainment", "Rockstar Games"]
     }
@@ -11631,6 +11875,11 @@
       "text": "Ayrton Senna: koji je to sport?",
       "right": "Formula 1",
       "wrong": ["Veslanje", "Stolni tenis", "Hokej na ledu"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Ayrton Senna?",
+      "right": "Formule 1",
+      "wrong": ["Veslování", "Stolní tenis", "Lední hokej"]
     }
   },
   {
@@ -11667,6 +11916,11 @@
       "text": "Michael Phelps: koji je to sport?",
       "right": "Plivanje",
       "wrong": ["Hrvanje", "Biciklizam", "Golf"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Michael Phelps?",
+      "right": "Plavání",
+      "wrong": ["Zápas", "Cyklistika", "Golf"]
     }
   },
   {
@@ -11685,6 +11939,11 @@
       "text": "Karim Benzema: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Golf", "Brzo klizanje", "Skijaško trčanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Karim Benzema?",
+      "right": "Fotbal",
+      "wrong": ["Golf", "Rychlobruslení", "Běh na lyžích"]
     }
   },
   {
@@ -11703,6 +11962,11 @@
       "text": "Koji je studio napravio videoigru „Clash of Clans“?",
       "right": "Supercell",
       "wrong": ["Facepunch Studios", "Team Silent", "Konami"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Clash of Clans“?",
+      "right": "Supercell",
+      "wrong": ["Facepunch Studios", "Team Silent", "Konami"]
     }
   },
   {
@@ -11717,7 +11981,12 @@
       "right": "Football",
       "wrong": ["Tennis", "Biathlon", "Sumo"]
     },
-    "hr": { "text": "Mesut Özil: koji je to sport?", "right": "Nogomet", "wrong": ["Tenis", "Biatlon", "Sumo"] }
+    "hr": { "text": "Mesut Özil: koji je to sport?", "right": "Nogomet", "wrong": ["Tenis", "Biatlon", "Sumo"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Mesut Özil?",
+      "right": "Fotbal",
+      "wrong": ["Tenis", "Biatlon", "Sumó"]
+    }
   },
   {
     "id": "spo-653",
@@ -11735,6 +12004,11 @@
       "text": "Max Verstappen: koji je to sport?",
       "right": "Formula 1",
       "wrong": ["Tenis", "Brzo klizanje", "Biatlon"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Max Verstappen?",
+      "right": "Formule 1",
+      "wrong": ["Tenis", "Rychlobruslení", "Biatlon"]
     }
   },
   {
@@ -11751,6 +12025,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Counter-Strike“?",
+      "right": "Valve",
+      "wrong": ["Ubisoft Toronto", "Insomniac Games", "Toby Fox"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Counter-Strike“?",
       "right": "Valve",
       "wrong": ["Ubisoft Toronto", "Insomniac Games", "Toby Fox"]
     }
@@ -11789,6 +12068,11 @@
       "text": "Robert Lewandowski: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Formula 1", "Džudo", "Odbojka"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Robert Lewandowski?",
+      "right": "Fotbal",
+      "wrong": ["Formule 1", "Judo", "Volejbal"]
     }
   },
   {
@@ -11807,6 +12091,11 @@
       "text": "Iz koje je države ovaj nogometni klub: A.S. Roma?",
       "right": "Italija",
       "wrong": ["Češka", "Švicarska", "Francuska"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub AS Roma?",
+      "right": "Itálie",
+      "wrong": ["Česko", "Švýcarsko", "Francie"]
     }
   },
   {
@@ -11821,7 +12110,12 @@
       "right": "Football",
       "wrong": ["Formula One", "Biathlon", "Sumo"]
     },
-    "hr": { "text": "Mohamed Salah: koji je to sport?", "right": "Nogomet", "wrong": ["Formula 1", "Biatlon", "Sumo"] }
+    "hr": { "text": "Mohamed Salah: koji je to sport?", "right": "Nogomet", "wrong": ["Formula 1", "Biatlon", "Sumo"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Mohamed Salah?",
+      "right": "Fotbal",
+      "wrong": ["Formule 1", "Biatlon", "Sumó"]
+    }
   },
   {
     "id": "spo-659",
@@ -11837,6 +12131,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Genshin Impact“?",
+      "right": "miHoYo",
+      "wrong": ["Niantic", "Supercell", "CD Projekt RED"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Genshin Impact“?",
       "right": "miHoYo",
       "wrong": ["Niantic", "Supercell", "CD Projekt RED"]
     }
@@ -11857,6 +12156,11 @@
       "text": "Andrés Iniesta: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Biciklizam", "Kriket", "Skijaški skokovi"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Andrés Iniesta?",
+      "right": "Fotbal",
+      "wrong": ["Cyklistika", "Kriket", "Skoky na lyžích"]
     }
   },
   {
@@ -11889,7 +12193,12 @@
       "right": "Football",
       "wrong": ["Tennis", "Rowing", "Chess"]
     },
-    "hr": { "text": "Michel Platini: koji je to sport?", "right": "Nogomet", "wrong": ["Tenis", "Veslanje", "Šah"] }
+    "hr": { "text": "Michel Platini: koji je to sport?", "right": "Nogomet", "wrong": ["Tenis", "Veslanje", "Šah"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Michel Platini?",
+      "right": "Fotbal",
+      "wrong": ["Tenis", "Veslování", "Šachy"]
+    }
   },
   {
     "id": "spo-663",
@@ -11907,6 +12216,11 @@
       "text": "Thierry Henry: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Skijaško trčanje", "Rukomet", "Kriket"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Thierry Henry?",
+      "right": "Fotbal",
+      "wrong": ["Běh na lyžích", "Házená", "Kriket"]
     }
   },
   {
@@ -11943,6 +12257,11 @@
       "text": "Koji je studio napravio videoigru „Among Us“?",
       "right": "Innersloth",
       "wrong": ["GSC Game World", "Remedy Entertainment", "Turtle Rock Studios"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Among Us“?",
+      "right": "Innersloth",
+      "wrong": ["GSC Game World", "Remedy Entertainment", "Turtle Rock Studios"]
     }
   },
   {
@@ -11961,6 +12280,11 @@
       "text": "Viswanathan Anand: koji je to sport?",
       "right": "Šah",
       "wrong": ["Biciklizam", "Hokej na ledu", "Skijaški skokovi"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Viswanathan Anand?",
+      "right": "Šachy",
+      "wrong": ["Cyklistika", "Lední hokej", "Skoky na lyžích"]
     }
   },
   {
@@ -11979,6 +12303,11 @@
       "text": "Sebastian Vettel: koji je to sport?",
       "right": "Formula 1",
       "wrong": ["Šah", "Stolni tenis", "Biatlon"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Sebastian Vettel?",
+      "right": "Formule 1",
+      "wrong": ["Šachy", "Stolní tenis", "Biatlon"]
     }
   },
   {
@@ -11997,6 +12326,11 @@
       "text": "Koji je studio napravio videoigru „Half-Life 2“?",
       "right": "Valve",
       "wrong": ["Sony Interactive Entertainment", "2K Czech", "BioWare"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Half-Life 2“?",
+      "right": "Valve",
+      "wrong": ["Sony Interactive Entertainment", "2K Czech", "BioWare"]
     }
   },
   {
@@ -12011,7 +12345,16 @@
       "right": "Football",
       "wrong": ["Wrestling", "Volleyball", "Athletics"]
     },
-    "hr": { "text": "Lamine Yamal: koji je to sport?", "right": "Nogomet", "wrong": ["Hrvanje", "Odbojka", "Atletika"] }
+    "hr": {
+      "text": "Lamine Yamal: koji je to sport?",
+      "right": "Nogomet",
+      "wrong": ["Hrvanje", "Odbojka", "Atletika"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Lamine Yamal?",
+      "right": "Fotbal",
+      "wrong": ["Zápas", "Volejbal", "Atletika"]
+    }
   },
   {
     "id": "spo-670",
@@ -12029,6 +12372,11 @@
       "text": "Lance Armstrong: koji je to sport?",
       "right": "Biciklizam",
       "wrong": ["Snooker", "Tenis", "Odbojka"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Lance Armstrong?",
+      "right": "Cyklistika",
+      "wrong": ["Snooker", "Tenis", "Volejbal"]
     }
   },
   {
@@ -12061,7 +12409,12 @@
       "right": "Football",
       "wrong": ["Golf", "Biathlon", "Baseball"]
     },
-    "hr": { "text": "Iker Casillas: koji je to sport?", "right": "Nogomet", "wrong": ["Golf", "Biatlon", "Bejzbol"] }
+    "hr": { "text": "Iker Casillas: koji je to sport?", "right": "Nogomet", "wrong": ["Golf", "Biatlon", "Bejzbol"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Iker Casillas?",
+      "right": "Fotbal",
+      "wrong": ["Golf", "Biatlon", "Baseball"]
+    }
   },
   {
     "id": "spo-673",
@@ -12079,6 +12432,11 @@
       "text": "Iz koje je države ovaj nogometni klub: Aston Villa?",
       "right": "Ujedinjeno Kraljevstvo",
       "wrong": ["Njemačka", "Moldavija", "Norveška"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub Aston Villa?",
+      "right": "Spojené království",
+      "wrong": ["Německo", "Moldavsko", "Norsko"]
     }
   },
   {
@@ -12095,6 +12453,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Red Dead Redemption 2“?",
+      "right": "Rockstar Games",
+      "wrong": ["EA Vancouver", "Eric Barone", "Aspyr"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Red Dead Redemption 2“?",
       "right": "Rockstar Games",
       "wrong": ["EA Vancouver", "Eric Barone", "Aspyr"]
     }
@@ -12115,6 +12478,11 @@
       "text": "Antoine Griezmann: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Snooker", "Sumo", "Odbojka"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Antoine Griezmann?",
+      "right": "Fotbal",
+      "wrong": ["Snooker", "Sumó", "Volejbal"]
     }
   },
   {
@@ -12133,6 +12501,11 @@
       "text": "Andre Agassi: koji je to sport?",
       "right": "Tenis",
       "wrong": ["Umjetničko klizanje", "Biciklizam", "Atletika"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Andre Agassi?",
+      "right": "Tenis",
+      "wrong": ["Krasobruslení", "Cyklistika", "Atletika"]
     }
   },
   {
@@ -12151,6 +12524,11 @@
       "text": "Koji je studio napravio videoigru „The Sims“?",
       "right": "Maxis",
       "wrong": ["Rovio Entertainment", "Gearbox Software", "Ubisoft Toronto"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „The Sims“?",
+      "right": "Maxis",
+      "wrong": ["Rovio Entertainment", "Gearbox Software", "Ubisoft Toronto"]
     }
   },
   {
@@ -12161,7 +12539,12 @@
     "source": "https://en.wikipedia.org/wiki/Kaká",
     "checked": "2026-12-24",
     "en": { "text": "Which sport is Kaká known for?", "right": "Football", "wrong": ["Athletics", "Rowing", "Golf"] },
-    "hr": { "text": "Kaká: koji je to sport?", "right": "Nogomet", "wrong": ["Atletika", "Veslanje", "Golf"] }
+    "hr": { "text": "Kaká: koji je to sport?", "right": "Nogomet", "wrong": ["Atletika", "Veslanje", "Golf"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Kaká?",
+      "right": "Fotbal",
+      "wrong": ["Atletika", "Veslování", "Golf"]
+    }
   },
   {
     "id": "spo-679",
@@ -12179,6 +12562,11 @@
       "text": "Iz koje je države ovaj nogometni klub: Tottenham Hotspur?",
       "right": "Ujedinjeno Kraljevstvo",
       "wrong": ["Francuska", "Slovačka", "Hrvatska"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub Tottenham Hotspur?",
+      "right": "Spojené království",
+      "wrong": ["Francie", "Slovensko", "Chorvatsko"]
     }
   },
   {
@@ -12197,6 +12585,11 @@
       "text": "Robin van Persie: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Košarka", "Šah", "Biciklizam"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Robin van Persie?",
+      "right": "Fotbal",
+      "wrong": ["Basketbal", "Šachy", "Cyklistika"]
     }
   },
   {
@@ -12215,6 +12608,11 @@
       "text": "Koji je studio napravio videoigru „Dota 2“?",
       "right": "Valve",
       "wrong": ["Crytek", "Core Design", "EA Vancouver"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Dota 2“?",
+      "right": "Valve",
+      "wrong": ["Crytek", "Core Design", "EA Vancouver"]
     }
   },
   {
@@ -12229,7 +12627,12 @@
       "right": "Football",
       "wrong": ["Swimming", "Baseball", "Sumo"]
     },
-    "hr": { "text": "Manuel Neuer: koji je to sport?", "right": "Nogomet", "wrong": ["Plivanje", "Bejzbol", "Sumo"] }
+    "hr": { "text": "Manuel Neuer: koji je to sport?", "right": "Nogomet", "wrong": ["Plivanje", "Bejzbol", "Sumo"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Manuel Neuer?",
+      "right": "Fotbal",
+      "wrong": ["Plavání", "Baseball", "Sumó"]
+    }
   },
   {
     "id": "spo-683",
@@ -12243,7 +12646,12 @@
       "right": "Football",
       "wrong": ["Swimming", "Biathlon", "Handball"]
     },
-    "hr": { "text": "Harry Kane: koji je to sport?", "right": "Nogomet", "wrong": ["Plivanje", "Biatlon", "Rukomet"] }
+    "hr": { "text": "Harry Kane: koji je to sport?", "right": "Nogomet", "wrong": ["Plivanje", "Biatlon", "Rukomet"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Harry Kane?",
+      "right": "Fotbal",
+      "wrong": ["Plavání", "Biatlon", "Házená"]
+    }
   },
   {
     "id": "spo-684",
@@ -12261,6 +12669,11 @@
       "text": "Iz koje je države ovaj nogometni klub: Everton?",
       "right": "Ujedinjeno Kraljevstvo",
       "wrong": ["Irska", "Švedska", "Poljska"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub Everton?",
+      "right": "Spojené království",
+      "wrong": ["Irsko", "Švédsko", "Polsko"]
     }
   },
   {
@@ -12279,6 +12692,11 @@
       "text": "Erling Haaland: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Ragbi", "Hokej na ledu", "Golf"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Erling Haaland?",
+      "right": "Fotbal",
+      "wrong": ["Ragby", "Lední hokej", "Golf"]
     }
   },
   {
@@ -12295,6 +12713,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Portal“?",
+      "right": "Valve",
+      "wrong": ["Gearbox Software", "Psyonix", "Gaijin Entertainment"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Portal“?",
       "right": "Valve",
       "wrong": ["Gearbox Software", "Psyonix", "Gaijin Entertainment"]
     }
@@ -12315,6 +12738,11 @@
       "text": "Martina Navratilova: koji je to sport?",
       "right": "Tenis",
       "wrong": ["Kriket", "Ragbi", "Alpsko skijanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Martina Navratilova?",
+      "right": "Tenis",
+      "wrong": ["Kriket", "Ragby", "Alpské lyžování"]
     }
   },
   {
@@ -12351,6 +12779,11 @@
       "text": "Jesse Owens: koji je to sport?",
       "right": "Atletika",
       "wrong": ["Stolni tenis", "Skijaško trčanje", "Džudo"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Jesse Owens?",
+      "right": "Atletika",
+      "wrong": ["Stolní tenis", "Běh na lyžích", "Judo"]
     }
   },
   {
@@ -12367,6 +12800,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Assassin's Creed“?",
+      "right": "Ubisoft Montreal",
+      "wrong": ["Red Barrels", "MicroProse", "Sucker Punch Productions"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Assassin's Creed“?",
       "right": "Ubisoft Montreal",
       "wrong": ["Red Barrels", "MicroProse", "Sucker Punch Productions"]
     }
@@ -12387,6 +12825,11 @@
       "text": "Thomas Müller: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Skijaško trčanje", "Skijaški skokovi", "Rukomet"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Thomas Müller?",
+      "right": "Fotbal",
+      "wrong": ["Běh na lyžích", "Skoky na lyžích", "Házená"]
     }
   },
   {
@@ -12405,6 +12848,11 @@
       "text": "Eusébio: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Vaterpolo", "Umjetničko klizanje", "Stolni tenis"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Eusébio?",
+      "right": "Fotbal",
+      "wrong": ["Vodní pólo", "Krasobruslení", "Stolní tenis"]
     }
   },
   {
@@ -12423,6 +12871,11 @@
       "text": "Koji je studio napravio videoigru „The Last of Us“?",
       "right": "Naughty Dog",
       "wrong": ["Aspyr", "Sledgehammer Games", "Tiger Electronics"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „The Last of Us“?",
+      "right": "Naughty Dog",
+      "wrong": ["Aspyr", "Sledgehammer Games", "Tiger Electronics"]
     }
   },
   {
@@ -12437,7 +12890,12 @@
       "right": "Tennis",
       "wrong": ["Sumo", "Rugby", "Water polo"]
     },
-    "hr": { "text": "Steffi Graf: koji je to sport?", "right": "Tenis", "wrong": ["Sumo", "Ragbi", "Vaterpolo"] }
+    "hr": { "text": "Steffi Graf: koji je to sport?", "right": "Tenis", "wrong": ["Sumo", "Ragbi", "Vaterpolo"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Steffi Graf?",
+      "right": "Tenis",
+      "wrong": ["Sumó", "Ragby", "Vodní pólo"]
+    }
   },
   {
     "id": "spo-695",
@@ -12455,6 +12913,11 @@
       "text": "Iz koje je države ovaj nogometni klub: S.S. Lazio?",
       "right": "Italija",
       "wrong": ["Španjolska", "Rusija", "Belgija"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub SS Lazio?",
+      "right": "Itálie",
+      "wrong": ["Španělsko", "Rusko", "Belgie"]
     }
   },
   {
@@ -12473,6 +12936,11 @@
       "text": "Nadia Comăneci: koji je to sport?",
       "right": "Gimnastika",
       "wrong": ["Biatlon", "Hokej na ledu", "Biciklizam"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Nadia Comăneci?",
+      "right": "Gymnastika",
+      "wrong": ["Biatlon", "Lední hokej", "Cyklistika"]
     }
   },
   {
@@ -12491,6 +12959,11 @@
       "text": "Gareth Bale: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Košarka", "Motociklizam", "Odbojka"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Gareth Bale?",
+      "right": "Fotbal",
+      "wrong": ["Basketbal", "Motocyklové závody", "Volejbal"]
     }
   },
   {
@@ -12507,6 +12980,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Cyberpunk 2077“?",
+      "right": "CD Projekt RED",
+      "wrong": ["miHoYo", "Rocksteady Studios", "Turtle Rock Studios"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Cyberpunk 2077“?",
       "right": "CD Projekt RED",
       "wrong": ["miHoYo", "Rocksteady Studios", "Turtle Rock Studios"]
     }
@@ -12527,6 +13005,11 @@
       "text": "Kevin De Bruyne: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Šah", "Plivanje", "Motociklizam"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Kevin De Bruyne?",
+      "right": "Fotbal",
+      "wrong": ["Šachy", "Plavání", "Motocyklové závody"]
     }
   },
   {
@@ -12545,6 +13028,11 @@
       "text": "Iz koje je države ovaj nogometni klub: Borussia Dortmund?",
       "right": "Njemačka",
       "wrong": ["Francuska", "Švicarska", "Belgija"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub Borussia Dortmund?",
+      "right": "Německo",
+      "wrong": ["Francie", "Švýcarsko", "Belgie"]
     }
   },
   {
@@ -12563,6 +13051,11 @@
       "text": "Ferenc Puskás: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Bejzbol", "Hrvanje", "Umjetničko klizanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Ferenc Puskás?",
+      "right": "Fotbal",
+      "wrong": ["Baseball", "Zápas", "Krasobruslení"]
     }
   },
   {
@@ -12599,6 +13092,11 @@
       "text": "Venus Williams: koji je to sport?",
       "right": "Tenis",
       "wrong": ["Formula 1", "Alpsko skijanje", "Rukomet"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Venus Williams?",
+      "right": "Tenis",
+      "wrong": ["Formule 1", "Alpské lyžování", "Házená"]
     }
   },
   {
@@ -12631,7 +13129,16 @@
       "right": "Football",
       "wrong": ["Gymnastics", "Baseball", "Handball"]
     },
-    "hr": { "text": "Paul Pogba: koji je to sport?", "right": "Nogomet", "wrong": ["Gimnastika", "Bejzbol", "Rukomet"] }
+    "hr": {
+      "text": "Paul Pogba: koji je to sport?",
+      "right": "Nogomet",
+      "wrong": ["Gimnastika", "Bejzbol", "Rukomet"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Paul Pogba?",
+      "right": "Fotbal",
+      "wrong": ["Gymnastika", "Baseball", "Házená"]
+    }
   },
   {
     "id": "spo-706",
@@ -12649,6 +13156,11 @@
       "text": "Iz koje je države ovaj nogometni klub: ACF Fiorentina?",
       "right": "Italija",
       "wrong": ["Turska", "Francuska", "Švicarska"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub ACF Fiorentina?",
+      "right": "Itálie",
+      "wrong": ["Turecko", "Francie", "Švýcarsko"]
     }
   },
   {
@@ -12667,6 +13179,11 @@
       "text": "Arjen Robben: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Tenis", "Sumo", "Alpsko skijanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Arjen Robben?",
+      "right": "Fotbal",
+      "wrong": ["Tenis", "Sumó", "Alpské lyžování"]
     }
   },
   {
@@ -12683,6 +13200,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Doom“?",
+      "right": "id Software",
+      "wrong": ["Wargaming", "Sledgehammer Games", "Black Isle Studios"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Doom“?",
       "right": "id Software",
       "wrong": ["Wargaming", "Sledgehammer Games", "Black Isle Studios"]
     }
@@ -12703,6 +13225,11 @@
       "text": "Didier Drogba: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Golf", "Hokej na ledu", "Tenis"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Didier Drogba?",
+      "right": "Fotbal",
+      "wrong": ["Golf", "Lední hokej", "Tenis"]
     }
   },
   {
@@ -12717,7 +13244,12 @@
       "right": "Football",
       "wrong": ["Snooker", "Sumo", "Chess"]
     },
-    "hr": { "text": "Sadio Mané: koji je to sport?", "right": "Nogomet", "wrong": ["Snooker", "Sumo", "Šah"] }
+    "hr": { "text": "Sadio Mané: koji je to sport?", "right": "Nogomet", "wrong": ["Snooker", "Sumo", "Šah"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Sadio Mané?",
+      "right": "Fotbal",
+      "wrong": ["Snooker", "Sumó", "Šachy"]
+    }
   },
   {
     "id": "spo-711",
@@ -12753,6 +13285,11 @@
       "text": "Koji je studio napravio videoigru „Grand Theft Auto“?",
       "right": "Rockstar North",
       "wrong": ["EA Vancouver", "Rockstar Toronto", "Rockstar San Diego"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Grand Theft Auto“?",
+      "right": "Rockstar North",
+      "wrong": ["EA Vancouver", "Rockstar Toronto", "Rockstar San Diego"]
     }
   },
   {
@@ -12771,6 +13308,11 @@
       "text": "Eden Hazard: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Bejzbol", "Skijaški skokovi", "Umjetničko klizanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Eden Hazard?",
+      "right": "Fotbal",
+      "wrong": ["Baseball", "Skoky na lyžích", "Krasobruslení"]
     }
   },
   {
@@ -12789,6 +13331,11 @@
       "text": "Mario Balotelli: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Brzo klizanje", "Košarka", "Stolni tenis"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Mario Balotelli?",
+      "right": "Fotbal",
+      "wrong": ["Rychlobruslení", "Basketbal", "Stolní tenis"]
     }
   },
   {
@@ -12805,6 +13352,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Second Life“?",
+      "right": "Linden Lab",
+      "wrong": ["Big Huge Games", "Ensemble Studios", "Infinity Ward"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Second Life“?",
       "right": "Linden Lab",
       "wrong": ["Big Huge Games", "Ensemble Studios", "Infinity Ward"]
     }
@@ -12825,6 +13377,11 @@
       "text": "James Rodríguez: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Alpsko skijanje", "Gimnastika", "Hokej na ledu"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno James Rodríguez?",
+      "right": "Fotbal",
+      "wrong": ["Alpské lyžování", "Gymnastika", "Lední hokej"]
     }
   },
   {
@@ -12839,7 +13396,12 @@
       "right": "Chess",
       "wrong": ["Tennis", "Rugby", "Gymnastics"]
     },
-    "hr": { "text": "Anatolij Karpov: koji je to sport?", "right": "Šah", "wrong": ["Tenis", "Ragbi", "Gimnastika"] }
+    "hr": { "text": "Anatolij Karpov: koji je to sport?", "right": "Šah", "wrong": ["Tenis", "Ragbi", "Gimnastika"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Anatoly Karpov?",
+      "right": "Šachy",
+      "wrong": ["Tenis", "Ragby", "Gymnastika"]
+    }
   },
   {
     "id": "spo-718",
@@ -12855,6 +13417,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „The Sims 3“?",
+      "right": "Maxis",
+      "wrong": ["Santa Monica Studio", "Rockstar San Diego", "FromSoftware"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „The Sims 3“?",
       "right": "Maxis",
       "wrong": ["Santa Monica Studio", "Rockstar San Diego", "FromSoftware"]
     }
@@ -12875,6 +13442,11 @@
       "text": "Gerard Piqué: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Motociklizam", "Umjetničko klizanje", "Skijaško trčanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Gerard Piqué?",
+      "right": "Fotbal",
+      "wrong": ["Motocyklové závody", "Krasobruslení", "Běh na lyžích"]
     }
   },
   {
@@ -12893,6 +13465,11 @@
       "text": "Iz koje je države ovaj nogometni klub: Valencia C.F.?",
       "right": "Španjolska",
       "wrong": ["Francuska", "Poljska", "Litva"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub Valencia CF?",
+      "right": "Španělsko",
+      "wrong": ["Francie", "Polsko", "Litva"]
     }
   },
   {
@@ -12911,6 +13488,11 @@
       "text": "Roberto Baggio: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Košarka", "Brzo klizanje", "Džudo"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Roberto Baggio?",
+      "right": "Fotbal",
+      "wrong": ["Basketbal", "Rychlobruslení", "Judo"]
     }
   },
   {
@@ -12929,6 +13511,11 @@
       "text": "Koji je studio napravio videoigru „BioShock“?",
       "right": "Irrational Games",
       "wrong": ["Rockstar Toronto", "Creative Assembly", "Rocksteady Studios"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „BioShock“?",
+      "right": "Irrational Games",
+      "wrong": ["Rockstar Toronto", "Creative Assembly", "Rocksteady Studios"]
     }
   },
   {
@@ -12943,7 +13530,12 @@
       "right": "Football",
       "wrong": ["Golf", "Gymnastics", "Chess"]
     },
-    "hr": { "text": "Gerd Müller: koji je to sport?", "right": "Nogomet", "wrong": ["Golf", "Gimnastika", "Šah"] }
+    "hr": { "text": "Gerd Müller: koji je to sport?", "right": "Nogomet", "wrong": ["Golf", "Gimnastika", "Šah"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Gerd Müller?",
+      "right": "Fotbal",
+      "wrong": ["Golf", "Gymnastika", "Šachy"]
+    }
   },
   {
     "id": "spo-724",
@@ -12961,6 +13553,11 @@
       "text": "Lukas Podolski: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Brzo klizanje", "Stolni tenis", "Hokej na ledu"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Lukas Podolski?",
+      "right": "Fotbal",
+      "wrong": ["Rychlobruslení", "Stolní tenis", "Lední hokej"]
     }
   },
   {
@@ -12979,6 +13576,11 @@
       "text": "Iz koje je države ovaj nogometni klub: FC Porto?",
       "right": "Portugal",
       "wrong": ["Italija", "Belgija", "Litva"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub FC Porto?",
+      "right": "Portugalsko",
+      "wrong": ["Itálie", "Belgie", "Litva"]
     }
   },
   {
@@ -12995,6 +13597,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „The Sims 2“?",
+      "right": "Maxis",
+      "wrong": ["Rocksteady Studios", "DICE", "Square Enix"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „The Sims 2“?",
       "right": "Maxis",
       "wrong": ["Rocksteady Studios", "DICE", "Square Enix"]
     }
@@ -13015,6 +13622,11 @@
       "text": "Alfredo Di Stéfano: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Hokej na ledu", "Biatlon", "Košarka"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Alfredo Di Stéfano?",
+      "right": "Fotbal",
+      "wrong": ["Lední hokej", "Biatlon", "Basketbal"]
     }
   },
   {
@@ -13029,7 +13641,12 @@
       "right": "Football",
       "wrong": ["Snooker", "Cricket", "Swimming"]
     },
-    "hr": { "text": "Samuel Eto'o: koji je to sport?", "right": "Nogomet", "wrong": ["Snooker", "Kriket", "Plivanje"] }
+    "hr": { "text": "Samuel Eto'o: koji je to sport?", "right": "Nogomet", "wrong": ["Snooker", "Kriket", "Plivanje"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Samuel Eto'o?",
+      "right": "Fotbal",
+      "wrong": ["Snooker", "Kriket", "Plavání"]
+    }
   },
   {
     "id": "spo-729",
@@ -13043,7 +13660,12 @@
       "right": "Tennis",
       "wrong": ["Wrestling", "Judo", "Cycling"]
     },
-    "hr": { "text": "Andy Murray: koji je to sport?", "right": "Tenis", "wrong": ["Hrvanje", "Džudo", "Biciklizam"] }
+    "hr": { "text": "Andy Murray: koji je to sport?", "right": "Tenis", "wrong": ["Hrvanje", "Džudo", "Biciklizam"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Andy Murray?",
+      "right": "Tenis",
+      "wrong": ["Zápas", "Judo", "Cyklistika"]
+    }
   },
   {
     "id": "spo-730",
@@ -13061,6 +13683,11 @@
       "text": "Iz koje je države ovaj nogometni klub: Galatasaray SK?",
       "right": "Turska",
       "wrong": ["Urugvaj", "Gruzija", "Azerbajdžan"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub Galatasaray S.K.?",
+      "right": "Turecko",
+      "wrong": ["Uruguay", "Gruzie", "Ázerbájdžán"]
     }
   },
   {
@@ -13075,7 +13702,12 @@
       "right": "Formula One",
       "wrong": ["Sumo", "Rugby", "Basketball"]
     },
-    "hr": { "text": "Kimi Räikkönen: koji je to sport?", "right": "Formula 1", "wrong": ["Sumo", "Ragbi", "Košarka"] }
+    "hr": { "text": "Kimi Räikkönen: koji je to sport?", "right": "Formula 1", "wrong": ["Sumo", "Ragbi", "Košarka"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Kimi Räikkönen?",
+      "right": "Formule 1",
+      "wrong": ["Sumó", "Ragby", "Basketbal"]
+    }
   },
   {
     "id": "spo-732",
@@ -13093,6 +13725,11 @@
       "text": "Sergio Agüero: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Snooker", "Veslanje", "Skijaško trčanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Sergio Agüero?",
+      "right": "Fotbal",
+      "wrong": ["Snooker", "Veslování", "Běh na lyžích"]
     }
   },
   {
@@ -13129,6 +13766,11 @@
       "text": "Koji je studio napravio videoigru „Grand Theft Auto 2“?",
       "right": "Rockstar North",
       "wrong": ["Nintendo", "Treyarch", "Rockstar Vancouver"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Grand Theft Auto 2“?",
+      "right": "Rockstar North",
+      "wrong": ["Nintendo", "Treyarch", "Rockstar Vancouver"]
     }
   },
   {
@@ -13143,7 +13785,12 @@
       "right": "Football",
       "wrong": ["Boxing", "Athletics", "Cricket"]
     },
-    "hr": { "text": "Sergio Ramos: koji je to sport?", "right": "Nogomet", "wrong": ["Boks", "Atletika", "Kriket"] }
+    "hr": { "text": "Sergio Ramos: koji je to sport?", "right": "Nogomet", "wrong": ["Boks", "Atletika", "Kriket"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Sergio Ramos?",
+      "right": "Fotbal",
+      "wrong": ["Box", "Atletika", "Kriket"]
+    }
   },
   {
     "id": "spo-736",
@@ -13161,6 +13808,11 @@
       "text": "Olivier Giroud: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Skijaško trčanje", "Snooker", "Tenis"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Olivier Giroud?",
+      "right": "Fotbal",
+      "wrong": ["Běh na lyžích", "Snooker", "Tenis"]
     }
   },
   {
@@ -13179,6 +13831,11 @@
       "text": "Franck Ribéry: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Biciklizam", "Ragbi", "Motociklizam"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Franck Ribéry?",
+      "right": "Fotbal",
+      "wrong": ["Cyklistika", "Ragby", "Motocyklové závody"]
     }
   },
   {
@@ -13197,6 +13854,11 @@
       "text": "Koji je studio napravio videoigru „Space Invaders“?",
       "right": "Taito",
       "wrong": ["CD Projekt RED", "Playdead", "Rockstar Games"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Space Invaders“?",
+      "right": "Taito",
+      "wrong": ["CD Projekt RED", "Playdead", "Rockstar Games"]
     }
   },
   {
@@ -13211,7 +13873,12 @@
       "right": "Football",
       "wrong": ["Chess", "Wrestling", "Cycling"]
     },
-    "hr": { "text": "Romelu Lukaku: koji je to sport?", "right": "Nogomet", "wrong": ["Šah", "Hrvanje", "Biciklizam"] }
+    "hr": { "text": "Romelu Lukaku: koji je to sport?", "right": "Nogomet", "wrong": ["Šah", "Hrvanje", "Biciklizam"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Romelu Lukaku?",
+      "right": "Fotbal",
+      "wrong": ["Šachy", "Zápas", "Cyklistika"]
+    }
   },
   {
     "id": "spo-740",
@@ -13229,6 +13896,11 @@
       "text": "Iz koje je države ovaj nogometni klub: S.L. Benfica?",
       "right": "Portugal",
       "wrong": ["Hrvatska", "Španjolska", "Poljska"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub S.L. Benfica?",
+      "right": "Portugalsko",
+      "wrong": ["Chorvatsko", "Španělsko", "Polsko"]
     }
   },
   {
@@ -13265,6 +13937,11 @@
       "text": "José Raúl Capablanca: koji je to sport?",
       "right": "Šah",
       "wrong": ["Motociklizam", "Ragbi", "Veslanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno José Raúl Capablanca?",
+      "right": "Šachy",
+      "wrong": ["Motocyklové závody", "Ragby", "Veslování"]
     }
   },
   {
@@ -13283,6 +13960,11 @@
       "text": "Koji je studio napravio videoigru „Far Cry 3“?",
       "right": "Ubisoft Montreal",
       "wrong": ["MicroProse", "Gearbox Software", "Guerrilla Games"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Far Cry 3“?",
+      "right": "Ubisoft Montreal",
+      "wrong": ["MicroProse", "Gearbox Software", "Guerrilla Games"]
     }
   },
   {
@@ -13297,7 +13979,12 @@
       "right": "Football",
       "wrong": ["Golf", "Basketball", "Boxing"]
     },
-    "hr": { "text": "Ryan Giggs: koji je to sport?", "right": "Nogomet", "wrong": ["Golf", "Košarka", "Boks"] }
+    "hr": { "text": "Ryan Giggs: koji je to sport?", "right": "Nogomet", "wrong": ["Golf", "Košarka", "Boks"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Ryan Giggs?",
+      "right": "Fotbal",
+      "wrong": ["Golf", "Basketbal", "Box"]
+    }
   },
   {
     "id": "spo-745",
@@ -13315,6 +14002,11 @@
       "text": "Thibaut Courtois: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Sumo", "Bejzbol", "Veslanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Thibaut Courtois?",
+      "right": "Fotbal",
+      "wrong": ["Sumó", "Baseball", "Veslování"]
     }
   },
   {
@@ -13333,6 +14025,11 @@
       "text": "Iz koje je države ovaj nogometni klub: Club Social y Deportivo Colo-Colo?",
       "right": "Čile",
       "wrong": ["Češka", "Švedska", "Argentina"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub Club Social y Deportivo Colo-Colo?",
+      "right": "Chile",
+      "wrong": ["Česko", "Švédsko", "Argentina"]
     }
   },
   {
@@ -13351,6 +14048,11 @@
       "text": "Koji je studio napravio videoigru „The Sims 4“?",
       "right": "Maxis",
       "wrong": ["Treyarch", "Rockstar North", "TaleWorlds"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „The Sims 4“?",
+      "right": "Maxis",
+      "wrong": ["Treyarch", "Rockstar North", "TaleWorlds"]
     }
   },
   {
@@ -13365,7 +14067,12 @@
       "right": "Football",
       "wrong": ["Rugby", "Golf", "Basketball"]
     },
-    "hr": { "text": "George Best: koji je to sport?", "right": "Nogomet", "wrong": ["Ragbi", "Golf", "Košarka"] }
+    "hr": { "text": "George Best: koji je to sport?", "right": "Nogomet", "wrong": ["Ragbi", "Golf", "Košarka"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno George Best?",
+      "right": "Fotbal",
+      "wrong": ["Ragby", "Golf", "Basketbal"]
+    }
   },
   {
     "id": "spo-749",
@@ -13383,6 +14090,11 @@
       "text": "Lav Jašin: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Biciklizam", "Ragbi", "Skijaški skokovi"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Lev Yashin?",
+      "right": "Fotbal",
+      "wrong": ["Cyklistika", "Ragby", "Skoky na lyžích"]
     }
   },
   {
@@ -13401,6 +14113,11 @@
       "text": "Marcus Rashford: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Džudo", "Hrvanje", "Vaterpolo"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Marcus Rashford?",
+      "right": "Fotbal",
+      "wrong": ["Judo", "Zápas", "Vodní pólo"]
     }
   },
   {
@@ -13419,6 +14136,11 @@
       "text": "Iz koje je države ovaj nogometni klub: Flamengo?",
       "right": "Brazil",
       "wrong": ["Slovenija", "Argentina", "Kolumbija"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub Clube de Regatas do Flamengo?",
+      "right": "Brazílie",
+      "wrong": ["Slovinsko", "Argentina", "Kolumbie"]
     }
   },
   {
@@ -13437,6 +14159,11 @@
       "text": "Koji je studio napravio videoigru „Clash Royale“?",
       "right": "Supercell",
       "wrong": ["Aspyr", "Capcom", "Sony Interactive Entertainment"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Clash Royale“?",
+      "right": "Supercell",
+      "wrong": ["Aspyr", "Capcom", "Sony Interactive Entertainment"]
     }
   },
   {
@@ -13451,7 +14178,12 @@
       "right": "Chess",
       "wrong": ["Rugby", "Water polo", "Formula One"]
     },
-    "hr": { "text": "Emanuel Lasker: koji je to sport?", "right": "Šah", "wrong": ["Ragbi", "Vaterpolo", "Formula 1"] }
+    "hr": { "text": "Emanuel Lasker: koji je to sport?", "right": "Šah", "wrong": ["Ragbi", "Vaterpolo", "Formula 1"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Emanuel Lasker?",
+      "right": "Šachy",
+      "wrong": ["Ragby", "Vodní pólo", "Formule 1"]
+    }
   },
   {
     "id": "spo-754",
@@ -13469,6 +14201,11 @@
       "text": "Alessandro Del Piero: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Bejzbol", "Vaterpolo", "Odbojka"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Alessandro Del Piero?",
+      "right": "Fotbal",
+      "wrong": ["Baseball", "Vodní pólo", "Volejbal"]
     }
   },
   {
@@ -13485,6 +14222,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Donkey Kong“?",
+      "right": "Nintendo",
+      "wrong": ["Paradox Development Studio", "SCS Software", "Epic Games"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Donkey Kong“?",
       "right": "Nintendo",
       "wrong": ["Paradox Development Studio", "SCS Software", "Epic Games"]
     }
@@ -13505,6 +14247,11 @@
       "text": "Philipp Lahm: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Tenis", "Atletika", "Skijaški skokovi"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Philipp Lahm?",
+      "right": "Fotbal",
+      "wrong": ["Tenis", "Atletika", "Skoky na lyžích"]
     }
   },
   {
@@ -13523,6 +14270,11 @@
       "text": "Iz koje je države ovaj nogometni klub: Bayer Leverkusen?",
       "right": "Njemačka",
       "wrong": ["Belgija", "Francuska", "Bjelorusija"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub Bayer Leverkusen?",
+      "right": "Německo",
+      "wrong": ["Belgie", "Francie", "Bělorusko"]
     }
   },
   {
@@ -13541,6 +14293,11 @@
       "text": "Magic Johnson: koji je to sport?",
       "right": "Košarka",
       "wrong": ["Stolni tenis", "Kriket", "Veslanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Magic Johnson?",
+      "right": "Basketbal",
+      "wrong": ["Stolní tenis", "Kriket", "Veslování"]
     }
   },
   {
@@ -13557,6 +14314,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Valorant“?",
+      "right": "Riot Games",
+      "wrong": ["Naughty Dog", "Rockstar North", "Respawn Entertainment"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Valorant“?",
       "right": "Riot Games",
       "wrong": ["Naughty Dog", "Rockstar North", "Respawn Entertainment"]
     }
@@ -13577,6 +14339,11 @@
       "text": "Kareem Abdul-Jabbar: koji je to sport?",
       "right": "Košarka",
       "wrong": ["Rukomet", "Kriket", "Ragbi"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Kareem Abdul-Jabbar?",
+      "right": "Basketbal",
+      "wrong": ["Házená", "Kriket", "Ragby"]
     }
   },
   {
@@ -13595,6 +14362,11 @@
       "text": "Toni Kroos: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Golf", "Alpsko skijanje", "Biciklizam"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Toni Kroos?",
+      "right": "Fotbal",
+      "wrong": ["Golf", "Alpské lyžování", "Cyklistika"]
     }
   },
   {
@@ -13613,6 +14385,11 @@
       "text": "Iz koje je države ovaj nogometni klub: Atalanta BC?",
       "right": "Italija",
       "wrong": ["Španjolska", "Hrvatska", "Austrija"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub Atalanta BC?",
+      "right": "Itálie",
+      "wrong": ["Španělsko", "Chorvatsko", "Rakousko"]
     }
   },
   {
@@ -13627,7 +14404,12 @@
       "right": "Football",
       "wrong": ["Golf", "Tennis", "Basketball"]
     },
-    "hr": { "text": "Edinson Cavani: koji je to sport?", "right": "Nogomet", "wrong": ["Golf", "Tenis", "Košarka"] }
+    "hr": { "text": "Edinson Cavani: koji je to sport?", "right": "Nogomet", "wrong": ["Golf", "Tenis", "Košarka"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Edinson Cavani?",
+      "right": "Fotbal",
+      "wrong": ["Golf", "Tenis", "Basketbal"]
+    }
   },
   {
     "id": "spo-764",
@@ -13643,6 +14425,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Spore“?",
+      "right": "Maxis",
+      "wrong": ["Namco", "Bethesda Game Studios", "Quantic Dream"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Spore“?",
       "right": "Maxis",
       "wrong": ["Namco", "Bethesda Game Studios", "Quantic Dream"]
     }
@@ -13663,6 +14450,11 @@
       "text": "Ousmane Dembélé: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Vaterpolo", "Atletika", "Ragbi"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Ousmane Dembélé?",
+      "right": "Fotbal",
+      "wrong": ["Vodní pólo", "Atletika", "Ragby"]
     }
   },
   {
@@ -13699,6 +14491,11 @@
       "text": "Shaquille O'Neal: koji je to sport?",
       "right": "Košarka",
       "wrong": ["Atletika", "Bejzbol", "Tenis"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Shaquille O'Neal?",
+      "right": "Basketbal",
+      "wrong": ["Atletika", "Baseball", "Tenis"]
     }
   },
   {
@@ -13715,6 +14512,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Call of Duty“?",
+      "right": "Infinity Ward",
+      "wrong": ["505 Games", "MicroProse", "Rockstar North"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Call of Duty“?",
       "right": "Infinity Ward",
       "wrong": ["505 Games", "MicroProse", "Rockstar North"]
     }
@@ -13735,6 +14537,11 @@
       "text": "Aleksandar Aljehin: koji je to sport?",
       "right": "Šah",
       "wrong": ["Plivanje", "Vaterpolo", "Biatlon"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Alexander Alekhine?",
+      "right": "Šachy",
+      "wrong": ["Plavání", "Vodní pólo", "Biatlon"]
     }
   },
   {
@@ -13753,6 +14560,11 @@
       "text": "David Villa: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Hokej na ledu", "Biatlon", "Skijaški skokovi"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno David Villa?",
+      "right": "Fotbal",
+      "wrong": ["Lední hokej", "Biatlon", "Skoky na lyžích"]
     }
   },
   {
@@ -13771,6 +14583,11 @@
       "text": "Iz koje je države ovaj nogometni klub: Bologna FC 1909?",
       "right": "Italija",
       "wrong": ["Portugal", "Njemačka", "Francuska"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub Bologna F.C. 1909?",
+      "right": "Itálie",
+      "wrong": ["Portugalsko", "Německo", "Francie"]
     }
   },
   {
@@ -13789,6 +14606,11 @@
       "text": "Koji je studio napravio videoigru „Max Payne“?",
       "right": "Remedy Entertainment",
       "wrong": ["Playdead", "Namco", "GSC Game World"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Max Payne“?",
+      "right": "Remedy Entertainment",
+      "wrong": ["Playdead", "Namco", "GSC Game World"]
     }
   },
   {
@@ -13803,7 +14625,12 @@
       "right": "Football",
       "wrong": ["Rugby", "Judo", "Snooker"]
     },
-    "hr": { "text": "Ángel Di María: koji je to sport?", "right": "Nogomet", "wrong": ["Ragbi", "Džudo", "Snooker"] }
+    "hr": { "text": "Ángel Di María: koji je to sport?", "right": "Nogomet", "wrong": ["Ragbi", "Džudo", "Snooker"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Ángel Di María?",
+      "right": "Fotbal",
+      "wrong": ["Ragby", "Judo", "Snooker"]
+    }
   },
   {
     "id": "spo-774",
@@ -13821,6 +14648,11 @@
       "text": "Ana Kurnjikova: koji je to sport?",
       "right": "Tenis",
       "wrong": ["Snooker", "Skijaški skokovi", "Ragbi"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Anna Kournikova?",
+      "right": "Tenis",
+      "wrong": ["Snooker", "Skoky na lyžích", "Ragby"]
     }
   },
   {
@@ -13839,6 +14671,11 @@
       "text": "Koji je studio napravio videoigru „Resident Evil 4“?",
       "right": "Capcom",
       "wrong": ["id Software", "Facepunch Studios", "Eidos Montreal"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Resident Evil 4“?",
+      "right": "Capcom",
+      "wrong": ["id Software", "Facepunch Studios", "Eidos Montreal"]
     }
   },
   {
@@ -13853,7 +14690,12 @@
       "right": "Tennis",
       "wrong": ["Cycling", "Handball", "Basketball"]
     },
-    "hr": { "text": "Naomi Osaka: koji je to sport?", "right": "Tenis", "wrong": ["Biciklizam", "Rukomet", "Košarka"] }
+    "hr": { "text": "Naomi Osaka: koji je to sport?", "right": "Tenis", "wrong": ["Biciklizam", "Rukomet", "Košarka"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Naomi Osaka?",
+      "right": "Tenis",
+      "wrong": ["Cyklistika", "Házená", "Basketbal"]
+    }
   },
   {
     "id": "spo-777",
@@ -13871,6 +14713,11 @@
       "text": "Iz koje je države ovaj nogometni klub: Athletic Bilbao?",
       "right": "Španjolska",
       "wrong": ["Bugarska", "Slovačka", "Portugal"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub Athletic Bilbao?",
+      "right": "Španělsko",
+      "wrong": ["Bulharsko", "Slovensko", "Portugalsko"]
     }
   },
   {
@@ -13885,7 +14732,12 @@
       "right": "Football",
       "wrong": ["Basketball", "Boxing", "Gymnastics"]
     },
-    "hr": { "text": "Hugo Lloris: koji je to sport?", "right": "Nogomet", "wrong": ["Košarka", "Boks", "Gimnastika"] }
+    "hr": { "text": "Hugo Lloris: koji je to sport?", "right": "Nogomet", "wrong": ["Košarka", "Boks", "Gimnastika"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Hugo Lloris?",
+      "right": "Fotbal",
+      "wrong": ["Basketbal", "Box", "Gymnastika"]
+    }
   },
   {
     "id": "spo-779",
@@ -13901,6 +14753,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Terraria“?",
+      "right": "Re-Logic",
+      "wrong": ["Aspyr", "Quantic Dream", "Steve Russell"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Terraria“?",
       "right": "Re-Logic",
       "wrong": ["Aspyr", "Quantic Dream", "Steve Russell"]
     }
@@ -13921,6 +14778,11 @@
       "text": "Fabio Cannavaro: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Kriket", "Snooker", "Odbojka"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Fabio Cannavaro?",
+      "right": "Fotbal",
+      "wrong": ["Kriket", "Snooker", "Volejbal"]
     }
   },
   {
@@ -13957,6 +14819,11 @@
       "text": "Iz koje je države ovaj nogometni klub: Sevilla?",
       "right": "Španjolska",
       "wrong": ["Švedska", "Mađarska", "Poljska"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub Sevilla?",
+      "right": "Španělsko",
+      "wrong": ["Švédsko", "Maďarsko", "Polsko"]
     }
   },
   {
@@ -13971,7 +14838,12 @@
       "right": "Chess",
       "wrong": ["Wrestling", "Biathlon", "Judo"]
     },
-    "hr": { "text": "Boris Spaski: koji je to sport?", "right": "Šah", "wrong": ["Hrvanje", "Biatlon", "Džudo"] }
+    "hr": { "text": "Boris Spaski: koji je to sport?", "right": "Šah", "wrong": ["Hrvanje", "Biatlon", "Džudo"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Boris Spassky?",
+      "right": "Šachy",
+      "wrong": ["Zápas", "Biatlon", "Judo"]
+    }
   },
   {
     "id": "spo-784",
@@ -13987,6 +14859,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Red Dead Redemption“?",
+      "right": "Rockstar San Diego",
+      "wrong": ["Gearbox Software", "Rockstar London", "DICE"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Red Dead Redemption“?",
       "right": "Rockstar San Diego",
       "wrong": ["Gearbox Software", "Rockstar London", "DICE"]
     }
@@ -14007,6 +14884,11 @@
       "text": "Mihail Botvinik: koji je to sport?",
       "right": "Šah",
       "wrong": ["Rukomet", "Skijaški skokovi", "Hokej na ledu"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Mikhail Botvinnik?",
+      "right": "Šachy",
+      "wrong": ["Házená", "Skoky na lyžích", "Lední hokej"]
     }
   },
   {
@@ -14025,6 +14907,11 @@
       "text": "Raúl González: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Umjetničko klizanje", "Šah", "Kriket"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Raúl?",
+      "right": "Fotbal",
+      "wrong": ["Krasobruslení", "Šachy", "Kriket"]
     }
   },
   {
@@ -14043,6 +14930,11 @@
       "text": "Iz koje je države ovaj nogometni klub: FC Schalke 04 Gelsenkirchen?",
       "right": "Njemačka",
       "wrong": ["Francuska", "Švicarska", "Rumunjska"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub Schalke 04?",
+      "right": "Německo",
+      "wrong": ["Francie", "Švýcarsko", "Rumunsko"]
     }
   },
   {
@@ -14059,6 +14951,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Age of Empires“?",
+      "right": "Ensemble Studios",
+      "wrong": ["Firaxis Games", "Big Huge Games", "Creative Assembly"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Age of Empires“?",
       "right": "Ensemble Studios",
       "wrong": ["Firaxis Games", "Big Huge Games", "Creative Assembly"]
     }
@@ -14079,6 +14976,11 @@
       "text": "Michael Ballack: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Skijaški skokovi", "Atletika", "Vaterpolo"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Michael Ballack?",
+      "right": "Fotbal",
+      "wrong": ["Skoky na lyžích", "Atletika", "Vodní pólo"]
     }
   },
   {
@@ -14097,6 +14999,11 @@
       "text": "Koji je studio napravio videoigru „Final Fantasy VII“?",
       "right": "Square",
       "wrong": ["Rockstar San Diego", "Playdead", "Eidos Montreal"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Final Fantasy VII“?",
+      "right": "Square",
+      "wrong": ["Rockstar San Diego", "Playdead", "Eidos Montreal"]
     }
   },
   {
@@ -14111,7 +15018,12 @@
       "right": "Football",
       "wrong": ["Golf", "Sumo", "Snooker"]
     },
-    "hr": { "text": "Oliver Kahn: koji je to sport?", "right": "Nogomet", "wrong": ["Golf", "Sumo", "Snooker"] }
+    "hr": { "text": "Oliver Kahn: koji je to sport?", "right": "Nogomet", "wrong": ["Golf", "Sumo", "Snooker"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Oliver Kahn?",
+      "right": "Fotbal",
+      "wrong": ["Golf", "Sumó", "Snooker"]
+    }
   },
   {
     "id": "spo-792",
@@ -14129,6 +15041,11 @@
       "text": "Bobby Charlton: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Brzo klizanje", "Vaterpolo", "Hrvanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Bobby Charlton?",
+      "right": "Fotbal",
+      "wrong": ["Rychlobruslení", "Vodní pólo", "Zápas"]
     }
   },
   {
@@ -14165,6 +15082,11 @@
       "text": "Roberto Carlos: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Skijaški skokovi", "Plivanje", "Bejzbol"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Roberto Carlos?",
+      "right": "Fotbal",
+      "wrong": ["Skoky na lyžích", "Plavání", "Baseball"]
     }
   },
   {
@@ -14183,6 +15105,11 @@
       "text": "Koji je studio napravio videoigru „Plants vs. Zombies“?",
       "right": "PopCap Games",
       "wrong": ["DICE", "Treyarch", "Naughty Dog"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Plants vs. Zombies“?",
+      "right": "PopCap Games",
+      "wrong": ["DICE", "Treyarch", "Naughty Dog"]
     }
   },
   {
@@ -14197,7 +15124,12 @@
       "right": "Football",
       "wrong": ["Tennis", "Basketball", "Athletics"]
     },
-    "hr": { "text": "Paolo Maldini: koji je to sport?", "right": "Nogomet", "wrong": ["Tenis", "Košarka", "Atletika"] }
+    "hr": { "text": "Paolo Maldini: koji je to sport?", "right": "Nogomet", "wrong": ["Tenis", "Košarka", "Atletika"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Paolo Maldini?",
+      "right": "Fotbal",
+      "wrong": ["Tenis", "Basketbal", "Atletika"]
+    }
   },
   {
     "id": "spo-797",
@@ -14215,6 +15147,11 @@
       "text": "Vinícius Júnior: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Rukomet", "Boks", "Gimnastika"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Vinícius Júnior?",
+      "right": "Fotbal",
+      "wrong": ["Házená", "Box", "Gymnastika"]
     }
   },
   {
@@ -14231,6 +15168,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Metal Gear Solid“?",
+      "right": "Konami",
+      "wrong": ["Sony Interactive Entertainment", "Lucas Pope", "Supercell"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Metal Gear Solid“?",
       "right": "Konami",
       "wrong": ["Sony Interactive Entertainment", "Lucas Pope", "Supercell"]
     }
@@ -14251,6 +15193,11 @@
       "text": "Larry Bird: koji je to sport?",
       "right": "Košarka",
       "wrong": ["Gimnastika", "Hokej na ledu", "Snooker"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Larry Bird?",
+      "right": "Basketbal",
+      "wrong": ["Gymnastika", "Lední hokej", "Snooker"]
     }
   },
   {
@@ -14269,6 +15216,11 @@
       "text": "Martina Hingis: koji je to sport?",
       "right": "Tenis",
       "wrong": ["Brzo klizanje", "Vaterpolo", "Bejzbol"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Martina Hingis?",
+      "right": "Tenis",
+      "wrong": ["Rychlobruslení", "Vodní pólo", "Baseball"]
     }
   },
   {
@@ -14301,7 +15253,16 @@
       "right": "Football",
       "wrong": ["Wrestling", "Gymnastics", "Tennis"]
     },
-    "hr": { "text": "David de Gea: koji je to sport?", "right": "Nogomet", "wrong": ["Hrvanje", "Gimnastika", "Tenis"] }
+    "hr": {
+      "text": "David de Gea: koji je to sport?",
+      "right": "Nogomet",
+      "wrong": ["Hrvanje", "Gimnastika", "Tenis"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno David de Gea?",
+      "right": "Fotbal",
+      "wrong": ["Zápas", "Gymnastika", "Tenis"]
+    }
   },
   {
     "id": "spo-803",
@@ -14319,6 +15280,11 @@
       "text": "Koji je studio napravio videoigru „Left 4 Dead“?",
       "right": "Turtle Rock Studios",
       "wrong": ["Ensemble Studios", "Aleksej Pažitnov", "Bethesda Game Studios"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Left 4 Dead“?",
+      "right": "Turtle Rock Studios",
+      "wrong": ["Ensemble Studios", "Alexey Pajitnov", "Bethesda Game Studios"]
     }
   },
   {
@@ -14351,7 +15317,12 @@
       "right": "Tennis",
       "wrong": ["Cricket", "Volleyball", "Cycling"]
     },
-    "hr": { "text": "Björn Borg: koji je to sport?", "right": "Tenis", "wrong": ["Kriket", "Odbojka", "Biciklizam"] }
+    "hr": { "text": "Björn Borg: koji je to sport?", "right": "Tenis", "wrong": ["Kriket", "Odbojka", "Biciklizam"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Björn Borg?",
+      "right": "Tenis",
+      "wrong": ["Kriket", "Volejbal", "Cyklistika"]
+    }
   },
   {
     "id": "spo-806",
@@ -14369,6 +15340,11 @@
       "text": "Iz koje je države ovaj nogometni klub: Beşiktaş JK?",
       "right": "Turska",
       "wrong": ["Gruzija", "Rusija", "Belgija"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub Beşiktaş J.K.?",
+      "right": "Turecko",
+      "wrong": ["Gruzie", "Rusko", "Belgie"]
     }
   },
   {
@@ -14385,6 +15361,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Subway Surfers“?",
+      "right": "Kiloo",
+      "wrong": ["EA Mobile", "Game Science", "Psyonix"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Subway Surfers“?",
       "right": "Kiloo",
       "wrong": ["EA Mobile", "Game Science", "Psyonix"]
     }
@@ -14405,6 +15386,11 @@
       "text": "Mihail Talj: koji je to sport?",
       "right": "Šah",
       "wrong": ["Rukomet", "Brzo klizanje", "Skijaško trčanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Mikhail Tal?",
+      "right": "Šachy",
+      "wrong": ["Házená", "Rychlobruslení", "Běh na lyžích"]
     }
   },
   {
@@ -14441,6 +15427,11 @@
       "text": "John Terry: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Sumo", "Umjetničko klizanje", "Brzo klizanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno John Terry?",
+      "right": "Fotbal",
+      "wrong": ["Sumó", "Krasobruslení", "Rychlobruslení"]
     }
   },
   {
@@ -14457,6 +15448,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Brawl Stars“?",
+      "right": "Supercell",
+      "wrong": ["Scott Cawthon", "Capcom", "Cyan Worlds"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Brawl Stars“?",
       "right": "Supercell",
       "wrong": ["Scott Cawthon", "Capcom", "Cyan Worlds"]
     }
@@ -14477,6 +15473,11 @@
       "text": "Sergio Busquets: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Tenis", "Atletika", "Košarka"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Sergio Busquets?",
+      "right": "Fotbal",
+      "wrong": ["Tenis", "Atletika", "Basketbal"]
     }
   },
   {
@@ -14495,6 +15496,11 @@
       "text": "Iz koje je države ovaj nogometni klub: Wolverhampton Wanderers?",
       "right": "Ujedinjeno Kraljevstvo",
       "wrong": ["Slovenija", "Saudijska Arabija", "Češka"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub Wolverhampton Wanderers?",
+      "right": "Spojené království",
+      "wrong": ["Slovinsko", "Saúdská Arábie", "Česko"]
     }
   },
   {
@@ -14513,6 +15519,11 @@
       "text": "Eric Cantona: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Veslanje", "Atletika", "Biatlon"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Eric Cantona?",
+      "right": "Fotbal",
+      "wrong": ["Veslování", "Atletika", "Biatlon"]
     }
   },
   {
@@ -14531,6 +15542,11 @@
       "text": "Jude Bellingham: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Golf", "Snooker", "Stolni tenis"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Jude Bellingham?",
+      "right": "Fotbal",
+      "wrong": ["Golf", "Snooker", "Stolní tenis"]
     }
   },
   {
@@ -14549,6 +15565,11 @@
       "text": "Marcelo: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Brzo klizanje", "Hokej na ledu", "Gimnastika"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Marcelo Vieira?",
+      "right": "Fotbal",
+      "wrong": ["Rychlobruslení", "Lední hokej", "Gymnastika"]
     }
   },
   {
@@ -14567,6 +15588,11 @@
       "text": "Iz koje je države ovaj nogometni klub: Borussia Mönchengladbach?",
       "right": "Njemačka",
       "wrong": ["Francuska", "Belgija", "Rusija"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub Borussia Mönchengladbach?",
+      "right": "Německo",
+      "wrong": ["Francie", "Belgie", "Rusko"]
     }
   },
   {
@@ -14603,6 +15629,11 @@
       "text": "Ivan Rakitić: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Biatlon", "Rukomet", "Stolni tenis"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Ivan Rakitić?",
+      "right": "Fotbal",
+      "wrong": ["Biatlon", "Házená", "Stolní tenis"]
     }
   },
   {
@@ -14619,6 +15650,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Fallout 3“?",
+      "right": "Bethesda Game Studios",
+      "wrong": ["Ubisoft Montreal", "CD Projekt RED", "Don’t Nod"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Fallout 3“?",
       "right": "Bethesda Game Studios",
       "wrong": ["Ubisoft Montreal", "CD Projekt RED", "Don’t Nod"]
     }
@@ -14639,6 +15675,11 @@
       "text": "Michael Owen: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Alpsko skijanje", "Veslanje", "Stolni tenis"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Michael Owen?",
+      "right": "Fotbal",
+      "wrong": ["Alpské lyžování", "Veslování", "Stolní tenis"]
     }
   },
   {
@@ -14653,7 +15694,16 @@
       "right": "Football",
       "wrong": ["Handball", "Rowing", "Baseball"]
     },
-    "hr": { "text": "Paulo Dybala: koji je to sport?", "right": "Nogomet", "wrong": ["Rukomet", "Veslanje", "Bejzbol"] }
+    "hr": {
+      "text": "Paulo Dybala: koji je to sport?",
+      "right": "Nogomet",
+      "wrong": ["Rukomet", "Veslanje", "Bejzbol"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Paulo Dybala?",
+      "right": "Fotbal",
+      "wrong": ["Házená", "Veslování", "Baseball"]
+    }
   },
   {
     "id": "spo-823",
@@ -14671,6 +15721,11 @@
       "text": "Iz koje je države ovaj nogometni klub: U.C. Sampdoria?",
       "right": "Italija",
       "wrong": ["Njemačka", "Francuska", "Cipar"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub U.C. Sampdoria?",
+      "right": "Itálie",
+      "wrong": ["Německo", "Francie", "Kypr"]
     }
   },
   {
@@ -14687,6 +15742,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Euro Truck Simulator 2“?",
+      "right": "SCS Software",
+      "wrong": ["Psyonix", "Insomniac Games", "GSC Game World"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Euro Truck Simulator 2“?",
       "right": "SCS Software",
       "wrong": ["Psyonix", "Insomniac Games", "GSC Game World"]
     }
@@ -14707,6 +15767,11 @@
       "text": "Son Heung-min: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Motociklizam", "Veslanje", "Formula 1"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Son Heung-min?",
+      "right": "Fotbal",
+      "wrong": ["Motocyklové závody", "Veslování", "Formule 1"]
     }
   },
   {
@@ -14743,6 +15808,11 @@
       "text": "Luís Figo: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Kriket", "Veslanje", "Skijaški skokovi"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Luís Figo?",
+      "right": "Fotbal",
+      "wrong": ["Kriket", "Veslování", "Skoky na lyžích"]
     }
   },
   {
@@ -14761,6 +15831,11 @@
       "text": "Casemiro: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Gimnastika", "Hokej na ledu", "Brzo klizanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Casemiro?",
+      "right": "Fotbal",
+      "wrong": ["Gymnastika", "Lední hokej", "Rychlobruslení"]
     }
   },
   {
@@ -14777,6 +15852,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Candy Crush Saga“?",
+      "right": "King",
+      "wrong": ["Gearbox Software", "Playdead", "Avalanche Software"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Candy Crush Saga“?",
       "right": "King",
       "wrong": ["Gearbox Software", "Playdead", "Avalanche Software"]
     }
@@ -14797,6 +15877,11 @@
       "text": "Babe Ruth: koji je to sport?",
       "right": "Bejzbol",
       "wrong": ["Hokej na ledu", "Formula 1", "Snooker"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Babe Ruth?",
+      "right": "Baseball",
+      "wrong": ["Lední hokej", "Formule 1", "Snooker"]
     }
   },
   {
@@ -14811,7 +15896,12 @@
       "right": "Football",
       "wrong": ["Baseball", "Chess", "Sumo"]
     },
-    "hr": { "text": "Carles Puyol: koji je to sport?", "right": "Nogomet", "wrong": ["Bejzbol", "Šah", "Sumo"] }
+    "hr": { "text": "Carles Puyol: koji je to sport?", "right": "Nogomet", "wrong": ["Bejzbol", "Šah", "Sumo"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Carles Puyol?",
+      "right": "Fotbal",
+      "wrong": ["Baseball", "Šachy", "Sumó"]
+    }
   },
   {
     "id": "spo-832",
@@ -14827,6 +15917,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Hearts of Iron IV“?",
+      "right": "Paradox Development Studio",
+      "wrong": ["Ubisoft Montpellier", "Steve Russell", "Sonic Team"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Hearts of Iron IV“?",
       "right": "Paradox Development Studio",
       "wrong": ["Ubisoft Montpellier", "Steve Russell", "Sonic Team"]
     }
@@ -14847,6 +15942,11 @@
       "text": "Jérôme Boateng: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Tenis", "Boks", "Skijaško trčanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Jérôme Boateng?",
+      "right": "Fotbal",
+      "wrong": ["Tenis", "Box", "Běh na lyžích"]
     }
   },
   {
@@ -14865,6 +15965,11 @@
       "text": "Iz koje je države ovaj nogometni klub: Fulham FC?",
       "right": "Ujedinjeno Kraljevstvo",
       "wrong": ["Francuska", "Irska", "Cipar"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub Fulham?",
+      "right": "Spojené království",
+      "wrong": ["Francie", "Irsko", "Kypr"]
     }
   },
   {
@@ -14897,7 +16002,12 @@
       "right": "Football",
       "wrong": ["Basketball", "Golf", "Speed skating"]
     },
-    "hr": { "text": "Garrincha: koji je to sport?", "right": "Nogomet", "wrong": ["Košarka", "Golf", "Brzo klizanje"] }
+    "hr": { "text": "Garrincha: koji je to sport?", "right": "Nogomet", "wrong": ["Košarka", "Golf", "Brzo klizanje"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Garrincha?",
+      "right": "Fotbal",
+      "wrong": ["Basketbal", "Golf", "Rychlobruslení"]
+    }
   },
   {
     "id": "spo-837",
@@ -14915,6 +16025,11 @@
       "text": "Jordi Alba: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Vaterpolo", "Biciklizam", "Skijaški skokovi"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Jordi Alba?",
+      "right": "Fotbal",
+      "wrong": ["Vodní pólo", "Cyklistika", "Skoky na lyžích"]
     }
   },
   {
@@ -14929,7 +16044,12 @@
       "right": "Football",
       "wrong": ["Speed skating", "Rugby", "Tennis"]
     },
-    "hr": { "text": "Rivaldo: koji je to sport?", "right": "Nogomet", "wrong": ["Brzo klizanje", "Ragbi", "Tenis"] }
+    "hr": { "text": "Rivaldo: koji je to sport?", "right": "Nogomet", "wrong": ["Brzo klizanje", "Ragbi", "Tenis"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Rivaldo?",
+      "right": "Fotbal",
+      "wrong": ["Rychlobruslení", "Ragby", "Tenis"]
+    }
   },
   {
     "id": "spo-839",
@@ -14943,7 +16063,12 @@
       "right": "Football",
       "wrong": ["Judo", "Cricket", "Rowing"]
     },
-    "hr": { "text": "Riyad Mahrez: koji je to sport?", "right": "Nogomet", "wrong": ["Džudo", "Kriket", "Veslanje"] }
+    "hr": { "text": "Riyad Mahrez: koji je to sport?", "right": "Nogomet", "wrong": ["Džudo", "Kriket", "Veslanje"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Riyad Mahrez?",
+      "right": "Fotbal",
+      "wrong": ["Judo", "Kriket", "Veslování"]
+    }
   },
   {
     "id": "spo-840",
@@ -14961,6 +16086,11 @@
       "text": "Koji je studio napravio videoigru „Mafia II“?",
       "right": "2K Czech",
       "wrong": ["Gearbox Software", "Toby Fox", "Core Design"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Mafia II“?",
+      "right": "2K Czech",
+      "wrong": ["Gearbox Software", "Toby Fox", "Core Design"]
     }
   },
   {
@@ -14975,7 +16105,12 @@
       "right": "Tennis",
       "wrong": ["Snooker", "Boxing", "Handball"]
     },
-    "hr": { "text": "Pete Sampras: koji je to sport?", "right": "Tenis", "wrong": ["Snooker", "Boks", "Rukomet"] }
+    "hr": { "text": "Pete Sampras: koji je to sport?", "right": "Tenis", "wrong": ["Snooker", "Boks", "Rukomet"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Pete Sampras?",
+      "right": "Tenis",
+      "wrong": ["Snooker", "Box", "Házená"]
+    }
   },
   {
     "id": "spo-842",
@@ -14993,6 +16128,11 @@
       "text": "Wesley Sneijder: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Skijaški skokovi", "Biatlon", "Odbojka"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Wesley Sneijder?",
+      "right": "Fotbal",
+      "wrong": ["Skoky na lyžích", "Biatlon", "Volejbal"]
     }
   },
   {
@@ -15011,6 +16151,11 @@
       "text": "Iz koje je države ovaj nogometni klub: Crystal Palace?",
       "right": "Ujedinjeno Kraljevstvo",
       "wrong": ["Portugal", "Irska", "Meksiko"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub Crystal Palace?",
+      "right": "Spojené království",
+      "wrong": ["Portugalsko", "Irsko", "Mexiko"]
     }
   },
   {
@@ -15029,6 +16174,11 @@
       "text": "Koji je studio napravio videoigru „The Legend of Zelda“?",
       "right": "Nintendo",
       "wrong": ["Respawn Entertainment", "Guerrilla Games", "Taito"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „The Legend of Zelda“?",
+      "right": "Nintendo",
+      "wrong": ["Respawn Entertainment", "Guerrilla Games", "Taito"]
     }
   },
   {
@@ -15043,7 +16193,12 @@
       "right": "Football",
       "wrong": ["Boxing", "Rugby", "Volleyball"]
     },
-    "hr": { "text": "Marco Reus: koji je to sport?", "right": "Nogomet", "wrong": ["Boks", "Ragbi", "Odbojka"] }
+    "hr": { "text": "Marco Reus: koji je to sport?", "right": "Nogomet", "wrong": ["Boks", "Ragbi", "Odbojka"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Marco Reus?",
+      "right": "Fotbal",
+      "wrong": ["Box", "Ragby", "Volejbal"]
+    }
   },
   {
     "id": "spo-846",
@@ -15061,6 +16216,11 @@
       "text": "Hernán Crespo: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Brzo klizanje", "Ragbi", "Veslanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Hernán Crespo?",
+      "right": "Fotbal",
+      "wrong": ["Rychlobruslení", "Ragby", "Veslování"]
     }
   },
   {
@@ -15079,6 +16239,11 @@
       "text": "Nemanja Vidić: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Ragbi", "Brzo klizanje", "Bejzbol"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Nemanja Vidić?",
+      "right": "Fotbal",
+      "wrong": ["Ragby", "Rychlobruslení", "Baseball"]
     }
   },
   {
@@ -15095,6 +16260,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Far Cry“?",
+      "right": "Crytek",
+      "wrong": ["Black Isle Studios", "Bethesda Game Studios", "Ubisoft Reflections"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Far Cry“?",
       "right": "Crytek",
       "wrong": ["Black Isle Studios", "Bethesda Game Studios", "Ubisoft Reflections"]
     }
@@ -15115,6 +16285,11 @@
       "text": "Edwin van der Sar: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Veslanje", "Motociklizam", "Boks"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Edwin van der Sar?",
+      "right": "Fotbal",
+      "wrong": ["Veslování", "Motocyklové závody", "Box"]
     }
   },
   {
@@ -15133,6 +16308,11 @@
       "text": "Raphaël Varane: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Boks", "Stolni tenis", "Ragbi"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Raphaël Varane?",
+      "right": "Fotbal",
+      "wrong": ["Box", "Stolní tenis", "Ragby"]
     }
   },
   {
@@ -15149,6 +16329,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „World of Tanks“?",
+      "right": "Wargaming",
+      "wrong": ["Playdead", "Eric Barone", "Rockstar Games"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „World of Tanks“?",
       "right": "Wargaming",
       "wrong": ["Playdead", "Eric Barone", "Rockstar Games"]
     }
@@ -15169,6 +16354,11 @@
       "text": "Stephen Curry: koji je to sport?",
       "right": "Košarka",
       "wrong": ["Sumo", "Atletika", "Umjetničko klizanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Stephen Curry?",
+      "right": "Basketbal",
+      "wrong": ["Sumó", "Atletika", "Krasobruslení"]
     }
   },
   {
@@ -15187,6 +16377,11 @@
       "text": "Iz koje je države ovaj nogometni klub: Torino?",
       "right": "Italija",
       "wrong": ["Njemačka", "Francuska", "Španjolska"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub Torino?",
+      "right": "Itálie",
+      "wrong": ["Německo", "Francie", "Španělsko"]
     }
   },
   {
@@ -15205,6 +16400,11 @@
       "text": "Billie Jean King: koji je to sport?",
       "right": "Tenis",
       "wrong": ["Brzo klizanje", "Nogomet", "Šah"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Billie Jean King?",
+      "right": "Tenis",
+      "wrong": ["Rychlobruslení", "Fotbal", "Šachy"]
     }
   },
   {
@@ -15221,6 +16421,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „War Thunder“?",
+      "right": "Gaijin Entertainment",
+      "wrong": ["Psyonix", "Rockstar San Diego", "Lucas Pope"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „War Thunder“?",
       "right": "Gaijin Entertainment",
       "wrong": ["Psyonix", "Rockstar San Diego", "Lucas Pope"]
     }
@@ -15241,6 +16446,11 @@
       "text": "Juan Manuel Fangio: koji je to sport?",
       "right": "Formula 1",
       "wrong": ["Odbojka", "Ragbi", "Atletika"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Juan Manuel Fangio?",
+      "right": "Formule 1",
+      "wrong": ["Volejbal", "Ragby", "Atletika"]
     }
   },
   {
@@ -15259,6 +16469,11 @@
       "text": "Tigran Petrosjan: koji je to sport?",
       "right": "Šah",
       "wrong": ["Tenis", "Gimnastika", "Formula 1"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Tigran Petrosian?",
+      "right": "Šachy",
+      "wrong": ["Tenis", "Gymnastika", "Formule 1"]
     }
   },
   {
@@ -15277,6 +16492,11 @@
       "text": "Iz koje je države ovaj nogometni klub: FK Dinamo Kijev?",
       "right": "Ukrajina",
       "wrong": ["Moldavija", "Ujedinjeno Kraljevstvo", "Rumunjska"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub FC Dynamo Kyiv?",
+      "right": "Ukrajina",
+      "wrong": ["Moldavsko", "Spojené království", "Rumunsko"]
     }
   },
   {
@@ -15295,6 +16515,11 @@
       "text": "Mario Götze: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Umjetničko klizanje", "Odbojka", "Biciklizam"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Mario Götze?",
+      "right": "Fotbal",
+      "wrong": ["Krasobruslení", "Volejbal", "Cyklistika"]
     }
   },
   {
@@ -15311,6 +16536,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Angry Birds“?",
+      "right": "Rovio Entertainment",
+      "wrong": ["Toby Fox", "Insomniac Games", "Hidden Path Entertainment"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Angry Birds“?",
       "right": "Rovio Entertainment",
       "wrong": ["Toby Fox", "Insomniac Games", "Hidden Path Entertainment"]
     }
@@ -15331,6 +16561,11 @@
       "text": "David Silva: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Formula 1", "Košarka", "Biciklizam"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno David Silva?",
+      "right": "Fotbal",
+      "wrong": ["Formule 1", "Basketbal", "Cyklistika"]
     }
   },
   {
@@ -15349,6 +16584,11 @@
       "text": "Iz koje je države ovaj nogometni klub: West Bromwich Albion?",
       "right": "Ujedinjeno Kraljevstvo",
       "wrong": ["Portugal", "Italija", "Irska"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub West Bromwich Albion?",
+      "right": "Spojené království",
+      "wrong": ["Portugalsko", "Itálie", "Irsko"]
     }
   },
   {
@@ -15385,6 +16625,11 @@
       "text": "Koji je studio napravio videoigru „Overwatch“?",
       "right": "Blizzard Entertainment",
       "wrong": ["Eidos Montreal", "Big Huge Games", "Rockstar Lincoln"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Overwatch“?",
+      "right": "Blizzard Entertainment",
+      "wrong": ["Eidos Montreal", "Big Huge Games", "Rockstar Lincoln"]
     }
   },
   {
@@ -15399,7 +16644,12 @@
       "right": "Football",
       "wrong": ["Cricket", "Judo", "Boxing"]
     },
-    "hr": { "text": "Yaya Touré: koji je to sport?", "right": "Nogomet", "wrong": ["Kriket", "Džudo", "Boks"] }
+    "hr": { "text": "Yaya Touré: koji je to sport?", "right": "Nogomet", "wrong": ["Kriket", "Džudo", "Boks"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Yaya Touré?",
+      "right": "Fotbal",
+      "wrong": ["Kriket", "Judo", "Box"]
+    }
   },
   {
     "id": "spo-866",
@@ -15417,6 +16667,11 @@
       "text": "Dennis Bergkamp: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Biatlon", "Veslanje", "Ragbi"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Dennis Bergkamp?",
+      "right": "Fotbal",
+      "wrong": ["Biatlon", "Veslování", "Ragby"]
     }
   },
   {
@@ -15435,6 +16690,11 @@
       "text": "Jordan Henderson: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Plivanje", "Džudo", "Snooker"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Jordan Henderson?",
+      "right": "Fotbal",
+      "wrong": ["Plavání", "Judo", "Snooker"]
     }
   },
   {
@@ -15467,7 +16727,16 @@
       "right": "Football",
       "wrong": ["Judo", "Cycling", "Basketball"]
     },
-    "hr": { "text": "N'Golo Kanté: koji je to sport?", "right": "Nogomet", "wrong": ["Džudo", "Biciklizam", "Košarka"] }
+    "hr": {
+      "text": "N'Golo Kanté: koji je to sport?",
+      "right": "Nogomet",
+      "wrong": ["Džudo", "Biciklizam", "Košarka"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno N'Golo Kanté?",
+      "right": "Fotbal",
+      "wrong": ["Judo", "Cyklistika", "Basketbal"]
+    }
   },
   {
     "id": "spo-870",
@@ -15485,6 +16754,11 @@
       "text": "Vladimir Kramnik: koji je to sport?",
       "right": "Šah",
       "wrong": ["Skijaški skokovi", "Stolni tenis", "Veslanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Vladimir Kramnik?",
+      "right": "Šachy",
+      "wrong": ["Skoky na lyžích", "Stolní tenis", "Veslování"]
     }
   },
   {
@@ -15501,6 +16775,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „The Last of Us Part II“?",
+      "right": "Naughty Dog",
+      "wrong": ["Ubisoft Montreal", "FromSoftware", "Konami"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „The Last of Us Part II“?",
       "right": "Naughty Dog",
       "wrong": ["Ubisoft Montreal", "FromSoftware", "Konami"]
     }
@@ -15521,6 +16800,11 @@
       "text": "Niki Lauda: koji je to sport?",
       "right": "Formula 1",
       "wrong": ["Stolni tenis", "Rukomet", "Džudo"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Niki Lauda?",
+      "right": "Formule 1",
+      "wrong": ["Stolní tenis", "Házená", "Judo"]
     }
   },
   {
@@ -15539,6 +16823,11 @@
       "text": "Koji je studio napravio videoigru „Elden Ring“?",
       "right": "FromSoftware",
       "wrong": ["Aspyr", "Insomniac Games", "Blizzard Albany"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Elden Ring“?",
+      "right": "FromSoftware",
+      "wrong": ["Aspyr", "Insomniac Games", "Blizzard Albany"]
     }
   },
   {
@@ -15553,7 +16842,16 @@
       "right": "Football",
       "wrong": ["Chess", "Judo", "Sumo"]
     },
-    "hr": { "text": "Bastian Schweinsteiger: koji je to sport?", "right": "Nogomet", "wrong": ["Šah", "Džudo", "Sumo"] }
+    "hr": {
+      "text": "Bastian Schweinsteiger: koji je to sport?",
+      "right": "Nogomet",
+      "wrong": ["Šah", "Džudo", "Sumo"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Bastian Schweinsteiger?",
+      "right": "Fotbal",
+      "wrong": ["Šachy", "Judo", "Sumó"]
+    }
   },
   {
     "id": "spo-875",
@@ -15567,7 +16865,12 @@
       "right": "Football",
       "wrong": ["Cycling", "Golf", "Rugby"]
     },
-    "hr": { "text": "Carlos Tévez: koji je to sport?", "right": "Nogomet", "wrong": ["Biciklizam", "Golf", "Ragbi"] }
+    "hr": { "text": "Carlos Tévez: koji je to sport?", "right": "Nogomet", "wrong": ["Biciklizam", "Golf", "Ragbi"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Carlos Tevez?",
+      "right": "Fotbal",
+      "wrong": ["Cyklistika", "Golf", "Ragby"]
+    }
   },
   {
     "id": "spo-876",
@@ -15599,7 +16902,12 @@
       "right": "Football",
       "wrong": ["Golf", "Formula One", "Cricket"]
     },
-    "hr": { "text": "Sami Khedira: koji je to sport?", "right": "Nogomet", "wrong": ["Golf", "Formula 1", "Kriket"] }
+    "hr": { "text": "Sami Khedira: koji je to sport?", "right": "Nogomet", "wrong": ["Golf", "Formula 1", "Kriket"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Sami Khedira?",
+      "right": "Fotbal",
+      "wrong": ["Golf", "Formule 1", "Kriket"]
+    }
   },
   {
     "id": "spo-878",
@@ -15615,6 +16923,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Civilization IV“?",
+      "right": "Firaxis Games",
+      "wrong": ["Raven Software", "Insomniac Games", "Playdead"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Civilization IV“?",
       "right": "Firaxis Games",
       "wrong": ["Raven Software", "Insomniac Games", "Playdead"]
     }
@@ -15635,6 +16948,11 @@
       "text": "Arturo Vidal: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Formula 1", "Kriket", "Atletika"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Arturo Vidal?",
+      "right": "Fotbal",
+      "wrong": ["Formule 1", "Kriket", "Atletika"]
     }
   },
   {
@@ -15653,6 +16971,11 @@
       "text": "Mario Mandžukić: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Bejzbol", "Formula 1", "Vaterpolo"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Mario Mandžukić?",
+      "right": "Fotbal",
+      "wrong": ["Baseball", "Formule 1", "Vodní pólo"]
     }
   },
   {
@@ -15671,6 +16994,11 @@
       "text": "Iz koje je države ovaj nogometni klub: RCD Espanyol?",
       "right": "Španjolska",
       "wrong": ["Portugal", "Belgija", "Njemačka"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub RCD Espanyol de Barcelona?",
+      "right": "Španělsko",
+      "wrong": ["Portugalsko", "Belgie", "Německo"]
     }
   },
   {
@@ -15689,6 +17017,11 @@
       "text": "Koji je studio napravio videoigru „RuneScape“?",
       "right": "Jagex",
       "wrong": ["Rockstar Games", "Gearbox Software", "Niantic"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „RuneScape“?",
+      "right": "Jagex",
+      "wrong": ["Rockstar Games", "Gearbox Software", "Niantic"]
     }
   },
   {
@@ -15703,7 +17036,12 @@
       "right": "Football",
       "wrong": ["Biathlon", "Wrestling", "Cricket"]
     },
-    "hr": { "text": "Diego Godín: koji je to sport?", "right": "Nogomet", "wrong": ["Biatlon", "Hrvanje", "Kriket"] }
+    "hr": { "text": "Diego Godín: koji je to sport?", "right": "Nogomet", "wrong": ["Biatlon", "Hrvanje", "Kriket"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Diego Godín?",
+      "right": "Fotbal",
+      "wrong": ["Biatlon", "Zápas", "Kriket"]
+    }
   },
   {
     "id": "spo-884",
@@ -15721,6 +17059,11 @@
       "text": "Philippe Coutinho: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Umjetničko klizanje", "Ragbi", "Džudo"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Philippe Coutinho?",
+      "right": "Fotbal",
+      "wrong": ["Krasobruslení", "Ragby", "Judo"]
     }
   },
   {
@@ -15737,6 +17080,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Call of Duty 2“?",
+      "right": "Infinity Ward",
+      "wrong": ["Crytek", "Ubisoft Montreal", "id Software"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Call of Duty 2“?",
       "right": "Infinity Ward",
       "wrong": ["Crytek", "Ubisoft Montreal", "id Software"]
     }
@@ -15757,6 +17105,11 @@
       "text": "Raheem Sterling: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Košarka", "Veslanje", "Snooker"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Raheem Sterling?",
+      "right": "Fotbal",
+      "wrong": ["Basketbal", "Veslování", "Snooker"]
     }
   },
   {
@@ -15775,6 +17128,11 @@
       "text": "Iz koje je države ovaj nogometni klub: FK Žalgiris Vilnius?",
       "right": "Litva",
       "wrong": ["Monako", "Norveška", "Bjelorusija"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub Žalgiris Vilnius?",
+      "right": "Litva",
+      "wrong": ["Monako", "Norsko", "Bělorusko"]
     }
   },
   {
@@ -15789,7 +17147,16 @@
       "right": "Football",
       "wrong": ["Athletics", "Handball", "Boxing"]
     },
-    "hr": { "text": "Gonzalo Higuaín: koji je to sport?", "right": "Nogomet", "wrong": ["Atletika", "Rukomet", "Boks"] }
+    "hr": {
+      "text": "Gonzalo Higuaín: koji je to sport?",
+      "right": "Nogomet",
+      "wrong": ["Atletika", "Rukomet", "Boks"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Gonzalo Higuaín?",
+      "right": "Fotbal",
+      "wrong": ["Atletika", "Házená", "Box"]
+    }
   },
   {
     "id": "spo-889",
@@ -15807,6 +17174,11 @@
       "text": "Pepe: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Skijaški skokovi", "Biatlon", "Veslanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Pepe?",
+      "right": "Fotbal",
+      "wrong": ["Skoky na lyžích", "Biatlon", "Veslování"]
     }
   },
   {
@@ -15825,6 +17197,11 @@
       "text": "Koji je studio napravio videoigru „Assassin's Creed II“?",
       "right": "Ubisoft Montreal",
       "wrong": ["DICE", "Capcom", "Blizzard Albany"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Assassin's Creed II“?",
+      "right": "Ubisoft Montreal",
+      "wrong": ["DICE", "Capcom", "Blizzard Albany"]
     }
   },
   {
@@ -15835,7 +17212,8 @@
     "source": "https://en.wikipedia.org/wiki/Rodri",
     "checked": "2026-12-24",
     "en": { "text": "Which sport is Rodri known for?", "right": "Football", "wrong": ["Boxing", "Snooker", "Golf"] },
-    "hr": { "text": "Rodri: koji je to sport?", "right": "Nogomet", "wrong": ["Boks", "Snooker", "Golf"] }
+    "hr": { "text": "Rodri: koji je to sport?", "right": "Nogomet", "wrong": ["Boks", "Snooker", "Golf"] },
+    "cs": { "text": "Se kterým sportem se pojí jméno Rodri?", "right": "Fotbal", "wrong": ["Box", "Snooker", "Golf"] }
   },
   {
     "id": "spo-892",
@@ -15853,6 +17231,11 @@
       "text": "Iz koje je države ovaj nogometni klub: Sunderland?",
       "right": "Ujedinjeno Kraljevstvo",
       "wrong": ["Ukrajina", "Moldavija", "Češka"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub Sunderland?",
+      "right": "Spojené království",
+      "wrong": ["Ukrajina", "Moldavsko", "Česko"]
     }
   },
   {
@@ -15867,7 +17250,12 @@
       "right": "Athletics",
       "wrong": ["Sumo", "Baseball", "Volleyball"]
     },
-    "hr": { "text": "Carl Lewis: koji je to sport?", "right": "Atletika", "wrong": ["Sumo", "Bejzbol", "Odbojka"] }
+    "hr": { "text": "Carl Lewis: koji je to sport?", "right": "Atletika", "wrong": ["Sumo", "Bejzbol", "Odbojka"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Carl Lewis?",
+      "right": "Atletika",
+      "wrong": ["Sumó", "Baseball", "Volejbal"]
+    }
   },
   {
     "id": "spo-894",
@@ -15883,6 +17271,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Diablo III“?",
+      "right": "Blizzard Entertainment",
+      "wrong": ["Mojang Studios", "Creative Assembly", "PopCap Games"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Diablo III“?",
       "right": "Blizzard Entertainment",
       "wrong": ["Mojang Studios", "Creative Assembly", "PopCap Games"]
     }
@@ -15903,6 +17296,11 @@
       "text": "Kevin Durant: koji je to sport?",
       "right": "Košarka",
       "wrong": ["Hokej na ledu", "Plivanje", "Rukomet"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Kevin Durant?",
+      "right": "Basketbal",
+      "wrong": ["Lední hokej", "Plavání", "Házená"]
     }
   },
   {
@@ -15921,6 +17319,11 @@
       "text": "Viktorija Azarenka: koji je to sport?",
       "right": "Tenis",
       "wrong": ["Kriket", "Biciklizam", "Vaterpolo"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Victoria Azarenka?",
+      "right": "Tenis",
+      "wrong": ["Kriket", "Cyklistika", "Vodní pólo"]
     }
   },
   {
@@ -15939,6 +17342,11 @@
       "text": "Iz koje je države ovaj nogometni klub: Celtic FC?",
       "right": "Ujedinjeno Kraljevstvo",
       "wrong": ["Turska", "Norveška", "Urugvaj"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub Celtic?",
+      "right": "Spojené království",
+      "wrong": ["Turecko", "Norsko", "Uruguay"]
     }
   },
   {
@@ -15957,6 +17365,11 @@
       "text": "John McEnroe: koji je to sport?",
       "right": "Tenis",
       "wrong": ["Sumo", "Skijaško trčanje", "Ragbi"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno John McEnroe?",
+      "right": "Tenis",
+      "wrong": ["Sumó", "Běh na lyžích", "Ragby"]
     }
   },
   {
@@ -15975,6 +17388,11 @@
       "text": "Mats Hummels: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Plivanje", "Alpsko skijanje", "Motociklizam"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Mats Hummels?",
+      "right": "Fotbal",
+      "wrong": ["Plavání", "Alpské lyžování", "Motocyklové závody"]
     }
   },
   {
@@ -15993,6 +17411,11 @@
       "text": "Pepe Reina: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Košarka", "Plivanje", "Hokej na ledu"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Pepe Reina?",
+      "right": "Fotbal",
+      "wrong": ["Basketbal", "Plavání", "Lední hokej"]
     }
   },
   {
@@ -16011,6 +17434,11 @@
       "text": "Iz koje je države ovaj nogometni klub: VfL Wolfsburg?",
       "right": "Njemačka",
       "wrong": ["Irska", "Belgija", "Francuska"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub VfL Wolfsburg?",
+      "right": "Německo",
+      "wrong": ["Irsko", "Belgie", "Francie"]
     }
   },
   {
@@ -16027,6 +17455,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Far Cry 4“?",
+      "right": "Ubisoft Montreal",
+      "wrong": ["Black Isle Studios", "Rockstar Leeds", "Toby Fox"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Far Cry 4“?",
       "right": "Ubisoft Montreal",
       "wrong": ["Black Isle Studios", "Rockstar Leeds", "Toby Fox"]
     }
@@ -16047,6 +17480,11 @@
       "text": "Juan Mata: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Umjetničko klizanje", "Snooker", "Formula 1"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Juan Mata?",
+      "right": "Fotbal",
+      "wrong": ["Krasobruslení", "Snooker", "Formule 1"]
     }
   },
   {
@@ -16061,7 +17499,12 @@
       "right": "Football",
       "wrong": ["Sumo", "Biathlon", "Golf"]
     },
-    "hr": { "text": "Alexis Sánchez: koji je to sport?", "right": "Nogomet", "wrong": ["Sumo", "Biatlon", "Golf"] }
+    "hr": { "text": "Alexis Sánchez: koji je to sport?", "right": "Nogomet", "wrong": ["Sumo", "Biatlon", "Golf"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Alexis Sánchez?",
+      "right": "Fotbal",
+      "wrong": ["Sumó", "Biatlon", "Golf"]
+    }
   },
   {
     "id": "spo-905",
@@ -16079,6 +17522,11 @@
       "text": "Thiago Silva: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Rukomet", "Motociklizam", "Sumo"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Thiago Silva?",
+      "right": "Fotbal",
+      "wrong": ["Házená", "Motocyklové závody", "Sumó"]
     }
   },
   {
@@ -16093,7 +17541,12 @@
       "right": "Football",
       "wrong": ["Athletics", "Water polo", "Chess"]
     },
-    "hr": { "text": "Rio Ferdinand: koji je to sport?", "right": "Nogomet", "wrong": ["Atletika", "Vaterpolo", "Šah"] }
+    "hr": { "text": "Rio Ferdinand: koji je to sport?", "right": "Nogomet", "wrong": ["Atletika", "Vaterpolo", "Šah"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Rio Ferdinand?",
+      "right": "Fotbal",
+      "wrong": ["Atletika", "Vodní pólo", "Šachy"]
+    }
   },
   {
     "id": "spo-907",
@@ -16111,6 +17564,11 @@
       "text": "Alan Shearer: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Bejzbol", "Tenis", "Skijaško trčanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Alan Shearer?",
+      "right": "Fotbal",
+      "wrong": ["Baseball", "Tenis", "Běh na lyžích"]
     }
   },
   {
@@ -16127,6 +17585,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Far Cry 5“?",
+      "right": "Ubisoft Montreal",
+      "wrong": ["Avalanche Software", "Rockstar North", "Colossal Order"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Far Cry 5“?",
       "right": "Ubisoft Montreal",
       "wrong": ["Avalanche Software", "Rockstar North", "Colossal Order"]
     }
@@ -16147,6 +17610,11 @@
       "text": "Víctor Valdés: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Vaterpolo", "Brzo klizanje", "Rukomet"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Víctor Valdés?",
+      "right": "Fotbal",
+      "wrong": ["Vodní pólo", "Rychlobruslení", "Házená"]
     }
   },
   {
@@ -16165,6 +17633,11 @@
       "text": "Iz koje je države ovaj nogometni klub: Real Sociedad?",
       "right": "Španjolska",
       "wrong": ["Litva", "Francuska", "Norveška"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub Real Sociedad?",
+      "right": "Španělsko",
+      "wrong": ["Litva", "Francie", "Norsko"]
     }
   },
   {
@@ -16183,6 +17656,11 @@
       "text": "Virgil van Dijk: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Biatlon", "Vaterpolo", "Tenis"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Virgil van Dijk?",
+      "right": "Fotbal",
+      "wrong": ["Biatlon", "Vodní pólo", "Tenis"]
     }
   },
   {
@@ -16199,6 +17677,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Quake“?",
+      "right": "id Software",
+      "wrong": ["Riot Games", "Turtle Rock Studios", "Rockstar Leeds"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Quake“?",
       "right": "id Software",
       "wrong": ["Riot Games", "Turtle Rock Studios", "Rockstar Leeds"]
     }
@@ -16219,6 +17702,11 @@
       "text": "Henrih Mhitarjan: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Hokej na ledu", "Motociklizam", "Stolni tenis"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Henrikh Mkhitaryan?",
+      "right": "Fotbal",
+      "wrong": ["Lední hokej", "Motocyklové závody", "Stolní tenis"]
     }
   },
   {
@@ -16255,6 +17743,11 @@
       "text": "Lilian Thuram: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Motociklizam", "Šah", "Atletika"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Lilian Thuram?",
+      "right": "Fotbal",
+      "wrong": ["Motocyklové závody", "Šachy", "Atletika"]
     }
   },
   {
@@ -16273,6 +17766,11 @@
       "text": "Iz koje je države ovaj nogometni klub: Villarreal CF?",
       "right": "Španjolska",
       "wrong": ["SAD", "Portugal", "Argentina"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub Villarreal CF?",
+      "right": "Španělsko",
+      "wrong": ["USA", "Portugalsko", "Argentina"]
     }
   },
   {
@@ -16291,6 +17789,11 @@
       "text": "Koji je studio napravio videoigru „Final Fantasy X“?",
       "right": "Square",
       "wrong": ["BioWare", "Black Isle Studios", "Massive Entertainment"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Final Fantasy X“?",
+      "right": "Square",
+      "wrong": ["BioWare", "Black Isle Studios", "Massive Entertainment"]
     }
   },
   {
@@ -16305,7 +17808,12 @@
       "right": "Football",
       "wrong": ["Motorcycle racing", "Golf", "Volleyball"]
     },
-    "hr": { "text": "Nani: koji je to sport?", "right": "Nogomet", "wrong": ["Motociklizam", "Golf", "Odbojka"] }
+    "hr": { "text": "Nani: koji je to sport?", "right": "Nogomet", "wrong": ["Motociklizam", "Golf", "Odbojka"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Nani?",
+      "right": "Fotbal",
+      "wrong": ["Motocyklové závody", "Golf", "Volejbal"]
+    }
   },
   {
     "id": "spo-919",
@@ -16319,7 +17827,12 @@
       "right": "Football",
       "wrong": ["Chess", "Formula One", "Tennis"]
     },
-    "hr": { "text": "Alisson Becker: koji je to sport?", "right": "Nogomet", "wrong": ["Šah", "Formula 1", "Tenis"] }
+    "hr": { "text": "Alisson Becker: koji je to sport?", "right": "Nogomet", "wrong": ["Šah", "Formula 1", "Tenis"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Alisson Becker?",
+      "right": "Fotbal",
+      "wrong": ["Šachy", "Formule 1", "Tenis"]
+    }
   },
   {
     "id": "spo-920",
@@ -16355,6 +17868,11 @@
       "text": "Achraf Hakimi: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Gimnastika", "Umjetničko klizanje", "Kriket"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Achraf Hakimi?",
+      "right": "Fotbal",
+      "wrong": ["Gymnastika", "Krasobruslení", "Kriket"]
     }
   },
   {
@@ -16373,6 +17891,11 @@
       "text": "Koji je studio napravio videoigru „Diablo II“?",
       "right": "Blizzard North",
       "wrong": ["Santa Monica Studio", "Rovio Entertainment", "Infinity Ward"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Diablo II“?",
+      "right": "Blizzard North",
+      "wrong": ["Santa Monica Studio", "Rovio Entertainment", "Infinity Ward"]
     }
   },
   {
@@ -16387,7 +17910,12 @@
       "right": "Chess",
       "wrong": ["Cycling", "Sumo", "Cricket"]
     },
-    "hr": { "text": "Wilhelm Steinitz: koji je to sport?", "right": "Šah", "wrong": ["Biciklizam", "Sumo", "Kriket"] }
+    "hr": { "text": "Wilhelm Steinitz: koji je to sport?", "right": "Šah", "wrong": ["Biciklizam", "Sumo", "Kriket"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Wilhelm Steinitz?",
+      "right": "Šachy",
+      "wrong": ["Cyklistika", "Sumó", "Kriket"]
+    }
   },
   {
     "id": "spo-924",
@@ -16401,7 +17929,12 @@
       "right": "Chess",
       "wrong": ["Boxing", "Handball", "Gymnastics"]
     },
-    "hr": { "text": "Gukesh Dommaraju: koji je to sport?", "right": "Šah", "wrong": ["Boks", "Rukomet", "Gimnastika"] }
+    "hr": { "text": "Gukesh Dommaraju: koji je to sport?", "right": "Šah", "wrong": ["Boks", "Rukomet", "Gimnastika"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Gukesh Dommaraju?",
+      "right": "Šachy",
+      "wrong": ["Box", "Házená", "Gymnastika"]
+    }
   },
   {
     "id": "spo-925",
@@ -16417,6 +17950,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Age of Mythology“?",
+      "right": "Ensemble Studios",
+      "wrong": ["Bungie", "Ubisoft Montreal", "Guerrilla Games"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Age of Mythology“?",
       "right": "Ensemble Studios",
       "wrong": ["Bungie", "Ubisoft Montreal", "Guerrilla Games"]
     }
@@ -16437,6 +17975,11 @@
       "text": "Giorgio Chiellini: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Vaterpolo", "Motociklizam", "Tenis"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Giorgio Chiellini?",
+      "right": "Fotbal",
+      "wrong": ["Vodní pólo", "Motocyklové závody", "Tenis"]
     }
   },
   {
@@ -16455,6 +17998,11 @@
       "text": "Pierre-Emerick Aubameyang: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Snooker", "Skijaški skokovi", "Veslanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Pierre-Emerick Aubameyang?",
+      "right": "Fotbal",
+      "wrong": ["Snooker", "Skoky na lyžích", "Veslování"]
     }
   },
   {
@@ -16487,7 +18035,12 @@
       "right": "Football",
       "wrong": ["Judo", "Volleyball", "Wrestling"]
     },
-    "hr": { "text": "Paul Scholes: koji je to sport?", "right": "Nogomet", "wrong": ["Džudo", "Odbojka", "Hrvanje"] }
+    "hr": { "text": "Paul Scholes: koji je to sport?", "right": "Nogomet", "wrong": ["Džudo", "Odbojka", "Hrvanje"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Paul Scholes?",
+      "right": "Fotbal",
+      "wrong": ["Judo", "Volejbal", "Zápas"]
+    }
   },
   {
     "id": "spo-930",
@@ -16505,6 +18058,11 @@
       "text": "Koji je studio napravio videoigru „Call of Duty 3“?",
       "right": "Treyarch",
       "wrong": ["Ubisoft Montreal", "Rockstar Lincoln", "Infinity Ward"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Call of Duty 3“?",
+      "right": "Treyarch",
+      "wrong": ["Ubisoft Montreal", "Rockstar Lincoln", "Infinity Ward"]
     }
   },
   {
@@ -16519,7 +18077,12 @@
       "right": "Football",
       "wrong": ["Sumo", "Judo", "Handball"]
     },
-    "hr": { "text": "Ashley Cole: koji je to sport?", "right": "Nogomet", "wrong": ["Sumo", "Džudo", "Rukomet"] }
+    "hr": { "text": "Ashley Cole: koji je to sport?", "right": "Nogomet", "wrong": ["Sumo", "Džudo", "Rukomet"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Ashley Cole?",
+      "right": "Fotbal",
+      "wrong": ["Sumó", "Judo", "Házená"]
+    }
   },
   {
     "id": "spo-932",
@@ -16537,6 +18100,11 @@
       "text": "Harry Maguire: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Atletika", "Tenis", "Motociklizam"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Harry Maguire?",
+      "right": "Fotbal",
+      "wrong": ["Atletika", "Tenis", "Motocyklové závody"]
     }
   },
   {
@@ -16555,6 +18123,11 @@
       "text": "Koji je studio napravio videoigru „Resident Evil“?",
       "right": "Capcom",
       "wrong": ["Supercell", "Infinity Ward", "Insomniac Games"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Resident Evil“?",
+      "right": "Capcom",
+      "wrong": ["Supercell", "Infinity Ward", "Insomniac Games"]
     }
   },
   {
@@ -16569,7 +18142,12 @@
       "right": "Football",
       "wrong": ["Rugby", "Volleyball", "Basketball"]
     },
-    "hr": { "text": "David Luiz: koji je to sport?", "right": "Nogomet", "wrong": ["Ragbi", "Odbojka", "Košarka"] }
+    "hr": { "text": "David Luiz: koji je to sport?", "right": "Nogomet", "wrong": ["Ragbi", "Odbojka", "Košarka"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno David Luiz?",
+      "right": "Fotbal",
+      "wrong": ["Ragby", "Volejbal", "Basketbal"]
+    }
   },
   {
     "id": "spo-935",
@@ -16605,6 +18183,11 @@
       "text": "Diego Costa: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Stolni tenis", "Košarka", "Plivanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Diego Costa?",
+      "right": "Fotbal",
+      "wrong": ["Stolní tenis", "Basketbal", "Plavání"]
     }
   },
   {
@@ -16623,6 +18206,11 @@
       "text": "Iz koje je države ovaj nogometni klub: Club Atlético River Plate?",
       "right": "Argentina",
       "wrong": ["Čile", "Brazil", "Bugarska"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub Club Atlético River Plate?",
+      "right": "Argentina",
+      "wrong": ["Chile", "Brazílie", "Bulharsko"]
     }
   },
   {
@@ -16639,6 +18227,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Fallout 4“?",
+      "right": "Bethesda Game Studios",
+      "wrong": ["Firaxis Games", "Red Storm Entertainment", "Arkane Studios"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Fallout 4“?",
       "right": "Bethesda Game Studios",
       "wrong": ["Firaxis Games", "Red Storm Entertainment", "Arkane Studios"]
     }
@@ -16659,6 +18252,11 @@
       "text": "Keylor Navas: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Hokej na ledu", "Rukomet", "Alpsko skijanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Keylor Navas?",
+      "right": "Fotbal",
+      "wrong": ["Lední hokej", "Házená", "Alpské lyžování"]
     }
   },
   {
@@ -16673,7 +18271,16 @@
       "right": "Football",
       "wrong": ["Biathlon", "Ice hockey", "Sumo"]
     },
-    "hr": { "text": "Diogo Jota: koji je to sport?", "right": "Nogomet", "wrong": ["Biatlon", "Hokej na ledu", "Sumo"] }
+    "hr": {
+      "text": "Diogo Jota: koji je to sport?",
+      "right": "Nogomet",
+      "wrong": ["Biatlon", "Hokej na ledu", "Sumo"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Diogo Jota?",
+      "right": "Fotbal",
+      "wrong": ["Biatlon", "Lední hokej", "Sumó"]
+    }
   },
   {
     "id": "spo-941",
@@ -16691,6 +18298,11 @@
       "text": "Wilt Chamberlain: koji je to sport?",
       "right": "Košarka",
       "wrong": ["Brzo klizanje", "Snooker", "Tenis"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Wilt Chamberlain?",
+      "right": "Basketbal",
+      "wrong": ["Rychlobruslení", "Snooker", "Tenis"]
     }
   },
   {
@@ -16707,6 +18319,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Apex Legends“?",
+      "right": "Respawn Entertainment",
+      "wrong": ["Aspyr", "FromSoftware", "Infinity Ward"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Apex Legends“?",
       "right": "Respawn Entertainment",
       "wrong": ["Aspyr", "FromSoftware", "Infinity Ward"]
     }
@@ -16745,6 +18362,11 @@
       "text": "Kim Clijsters: koji je to sport?",
       "right": "Tenis",
       "wrong": ["Skijaški skokovi", "Snooker", "Ragbi"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Kim Clijsters?",
+      "right": "Tenis",
+      "wrong": ["Skoky na lyžích", "Snooker", "Ragby"]
     }
   },
   {
@@ -16777,7 +18399,12 @@
       "right": "Formula One",
       "wrong": ["Basketball", "Judo", "Athletics"]
     },
-    "hr": { "text": "Alain Prost: koji je to sport?", "right": "Formula 1", "wrong": ["Košarka", "Džudo", "Atletika"] }
+    "hr": { "text": "Alain Prost: koji je to sport?", "right": "Formula 1", "wrong": ["Košarka", "Džudo", "Atletika"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Alain Prost?",
+      "right": "Formule 1",
+      "wrong": ["Basketbal", "Judo", "Atletika"]
+    }
   },
   {
     "id": "spo-947",
@@ -16793,6 +18420,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Age of Empires III“?",
+      "right": "Ensemble Studios",
+      "wrong": ["Crystal Dynamics", "Ubisoft Montreal", "Psyonix"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Age of Empires III“?",
       "right": "Ensemble Studios",
       "wrong": ["Crystal Dynamics", "Ubisoft Montreal", "Psyonix"]
     }
@@ -16813,6 +18445,11 @@
       "text": "Jenson Button: koji je to sport?",
       "right": "Formula 1",
       "wrong": ["Plivanje", "Skijaško trčanje", "Odbojka"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Jenson Button?",
+      "right": "Formule 1",
+      "wrong": ["Plavání", "Běh na lyžích", "Volejbal"]
     }
   },
   {
@@ -16827,7 +18464,12 @@
       "right": "Chess",
       "wrong": ["Swimming", "Rowing", "Handball"]
     },
-    "hr": { "text": "Judit Polgár: koji je to sport?", "right": "Šah", "wrong": ["Plivanje", "Veslanje", "Rukomet"] }
+    "hr": { "text": "Judit Polgár: koji je to sport?", "right": "Šah", "wrong": ["Plivanje", "Veslanje", "Rukomet"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Judit Polgár?",
+      "right": "Šachy",
+      "wrong": ["Plavání", "Veslování", "Házená"]
+    }
   },
   {
     "id": "spo-950",
@@ -16843,6 +18485,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Final Fantasy VIII“?",
+      "right": "Square",
+      "wrong": ["Mojang Studios", "Rockstar North", "Santa Monica Studio"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Final Fantasy VIII“?",
       "right": "Square",
       "wrong": ["Mojang Studios", "Rockstar North", "Santa Monica Studio"]
     }
@@ -16863,6 +18510,11 @@
       "text": "Joe Frazier: koji je to sport?",
       "right": "Boks",
       "wrong": ["Brzo klizanje", "Skijaško trčanje", "Skijaški skokovi"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Joe Frazier?",
+      "right": "Box",
+      "wrong": ["Rychlobruslení", "Běh na lyžích", "Skoky na lyžích"]
     }
   },
   {
@@ -16881,6 +18533,11 @@
       "text": "Wayne Gretzky: koji je to sport?",
       "right": "Hokej na ledu",
       "wrong": ["Skijaški skokovi", "Stolni tenis", "Biciklizam"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Wayne Gretzky?",
+      "right": "Lední hokej",
+      "wrong": ["Skoky na lyžích", "Stolní tenis", "Cyklistika"]
     }
   },
   {
@@ -16899,6 +18556,11 @@
       "text": "Iz koje je države ovaj nogometni klub: Real Betis?",
       "right": "Španjolska",
       "wrong": ["Cipar", "Rumunjska", "Norveška"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub Real Betis Balompié?",
+      "right": "Španělsko",
+      "wrong": ["Kypr", "Rumunsko", "Norsko"]
     }
   },
   {
@@ -16935,6 +18597,11 @@
       "text": "Koji je studio napravio videoigru „Diablo“?",
       "right": "Blizzard North",
       "wrong": ["Santa Monica Studio", "Rockstar Leeds", "Toby Fox"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Diablo“?",
+      "right": "Blizzard North",
+      "wrong": ["Santa Monica Studio", "Rockstar Leeds", "Toby Fox"]
     }
   },
   {
@@ -16949,7 +18616,12 @@
       "right": "Football",
       "wrong": ["Athletics", "Wrestling", "Handball"]
     },
-    "hr": { "text": "Mario Gomez: koji je to sport?", "right": "Nogomet", "wrong": ["Atletika", "Hrvanje", "Rukomet"] }
+    "hr": { "text": "Mario Gomez: koji je to sport?", "right": "Nogomet", "wrong": ["Atletika", "Hrvanje", "Rukomet"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Mario Gomez?",
+      "right": "Fotbal",
+      "wrong": ["Atletika", "Zápas", "Házená"]
+    }
   },
   {
     "id": "spo-957",
@@ -16967,6 +18639,11 @@
       "text": "Javier Zanetti: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Skijaški skokovi", "Tenis", "Ragbi"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Javier Zanetti?",
+      "right": "Fotbal",
+      "wrong": ["Skoky na lyžích", "Tenis", "Ragby"]
     }
   },
   {
@@ -16985,6 +18662,11 @@
       "text": "Iz koje je države ovaj nogometni klub: Palmeiras?",
       "right": "Brazil",
       "wrong": ["Argentina", "Urugvaj", "Kolumbija"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub Sociedade Esportiva Palmeiras?",
+      "right": "Brazílie",
+      "wrong": ["Argentina", "Uruguay", "Kolumbie"]
     }
   },
   {
@@ -17003,6 +18685,11 @@
       "text": "Koji je studio napravio videoigru „Mass Effect“?",
       "right": "BioWare",
       "wrong": ["Konami", "Eric Barone", "Rockstar San Diego"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Mass Effect“?",
+      "right": "BioWare",
+      "wrong": ["Konami", "Eric Barone", "Rockstar San Diego"]
     }
   },
   {
@@ -17017,7 +18704,12 @@
       "right": "Football",
       "wrong": ["Boxing", "Rugby", "Swimming"]
     },
-    "hr": { "text": "Ivan Perišić: koji je to sport?", "right": "Nogomet", "wrong": ["Boks", "Ragbi", "Plivanje"] }
+    "hr": { "text": "Ivan Perišić: koji je to sport?", "right": "Nogomet", "wrong": ["Boks", "Ragbi", "Plivanje"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Ivan Perišić?",
+      "right": "Fotbal",
+      "wrong": ["Box", "Ragby", "Plavání"]
+    }
   },
   {
     "id": "spo-961",
@@ -17053,6 +18745,11 @@
       "text": "Wojciech Szczęsny: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Snooker", "Hokej na ledu", "Šah"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Wojciech Szczęsny?",
+      "right": "Fotbal",
+      "wrong": ["Snooker", "Lední hokej", "Šachy"]
     }
   },
   {
@@ -17071,6 +18768,11 @@
       "text": "Aaron Ramsey: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Vaterpolo", "Odbojka", "Hrvanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Aaron Ramsey?",
+      "right": "Fotbal",
+      "wrong": ["Vodní pólo", "Volejbal", "Zápas"]
     }
   },
   {
@@ -17089,6 +18791,11 @@
       "text": "Iz koje je države ovaj nogometni klub: 1. FC Köln?",
       "right": "Njemačka",
       "wrong": ["Belgija", "Francuska", "Grčka"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub 1. FC Köln?",
+      "right": "Německo",
+      "wrong": ["Belgie", "Francie", "Řecko"]
     }
   },
   {
@@ -17107,6 +18814,11 @@
       "text": "Koji je studio napravio videoigru „The Witcher“?",
       "right": "CD Projekt RED",
       "wrong": ["MicroProse", "SCS Software", "Taito"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „The Witcher“?",
+      "right": "CD Projekt RED",
+      "wrong": ["MicroProse", "SCS Software", "Taito"]
     }
   },
   {
@@ -17121,7 +18833,16 @@
       "right": "Football",
       "wrong": ["Chess", "Judo", "Ski jumping"]
     },
-    "hr": { "text": "Arda Turan: koji je to sport?", "right": "Nogomet", "wrong": ["Šah", "Džudo", "Skijaški skokovi"] }
+    "hr": {
+      "text": "Arda Turan: koji je to sport?",
+      "right": "Nogomet",
+      "wrong": ["Šah", "Džudo", "Skijaški skokovi"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Arda Turan?",
+      "right": "Fotbal",
+      "wrong": ["Šachy", "Judo", "Skoky na lyžích"]
+    }
   },
   {
     "id": "spo-967",
@@ -17139,6 +18860,11 @@
       "text": "Roberto Firmino Barbosa de Oliveira: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Tenis", "Snooker", "Biciklizam"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Roberto Firmino?",
+      "right": "Fotbal",
+      "wrong": ["Tenis", "Snooker", "Cyklistika"]
     }
   },
   {
@@ -17175,6 +18901,11 @@
       "text": "Bukayo Saka: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Rukomet", "Šah", "Skijaško trčanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Bukayo Saka?",
+      "right": "Fotbal",
+      "wrong": ["Házená", "Šachy", "Běh na lyžích"]
     }
   },
   {
@@ -17193,6 +18924,11 @@
       "text": "Iz koje je države ovaj nogometni klub: PFK CSKA Moskva?",
       "right": "Rusija",
       "wrong": ["Ukrajina", "Norveška", "Bjelorusija"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub PFC CSKA Moscow?",
+      "right": "Rusko",
+      "wrong": ["Ukrajina", "Norsko", "Bělorusko"]
     }
   },
   {
@@ -17211,6 +18947,11 @@
       "text": "Angelique Kerber: koji je to sport?",
       "right": "Tenis",
       "wrong": ["Hrvanje", "Motociklizam", "Bejzbol"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Angelique Kerber?",
+      "right": "Tenis",
+      "wrong": ["Zápas", "Motocyklové závody", "Baseball"]
     }
   },
   {
@@ -17227,6 +18968,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Sid Meier's Civilization“?",
+      "right": "MicroProse",
+      "wrong": ["miHoYo", "Arkane Studios", "Rockstar San Diego"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Civilization“?",
       "right": "MicroProse",
       "wrong": ["miHoYo", "Arkane Studios", "Rockstar San Diego"]
     }
@@ -17247,6 +18993,11 @@
       "text": "Caroline Wozniacki: koji je to sport?",
       "right": "Tenis",
       "wrong": ["Odbojka", "Ragbi", "Biciklizam"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Caroline Wozniacki?",
+      "right": "Tenis",
+      "wrong": ["Volejbal", "Ragby", "Cyklistika"]
     }
   },
   {
@@ -17265,6 +19016,11 @@
       "text": "Nico Rosberg: koji je to sport?",
       "right": "Formula 1",
       "wrong": ["Kriket", "Skijaški skokovi", "Gimnastika"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Nico Rosberg?",
+      "right": "Formule 1",
+      "wrong": ["Kriket", "Skoky na lyžích", "Gymnastika"]
     }
   },
   {
@@ -17297,7 +19053,12 @@
       "right": "Football",
       "wrong": ["Chess", "Sumo", "Water polo"]
     },
-    "hr": { "text": "Andrej Aršavin: koji je to sport?", "right": "Nogomet", "wrong": ["Šah", "Sumo", "Vaterpolo"] }
+    "hr": { "text": "Andrej Aršavin: koji je to sport?", "right": "Nogomet", "wrong": ["Šah", "Sumo", "Vaterpolo"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Andrey Arshavin?",
+      "right": "Fotbal",
+      "wrong": ["Šachy", "Sumó", "Vodní pólo"]
+    }
   },
   {
     "id": "spo-977",
@@ -17313,6 +19074,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Horizon Zero Dawn“?",
+      "right": "Guerrilla Games",
+      "wrong": ["Sonic Team", "Square Enix", "Capcom"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Horizon Zero Dawn“?",
       "right": "Guerrilla Games",
       "wrong": ["Sonic Team", "Square Enix", "Capcom"]
     }
@@ -17333,6 +19099,11 @@
       "text": "Álvaro Morata: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Biatlon", "Motociklizam", "Atletika"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Álvaro Morata?",
+      "right": "Fotbal",
+      "wrong": ["Biatlon", "Motocyklové závody", "Atletika"]
     }
   },
   {
@@ -17351,6 +19122,11 @@
       "text": "Leonardo Bonucci: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Skijaško trčanje", "Brzo klizanje", "Šah"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Leonardo Bonucci?",
+      "right": "Fotbal",
+      "wrong": ["Běh na lyžích", "Rychlobruslení", "Šachy"]
     }
   },
   {
@@ -17369,6 +19145,11 @@
       "text": "Iz koje je države ovaj nogometni klub: Santos?",
       "right": "Brazil",
       "wrong": ["Argentina", "Švedska", "Urugvaj"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub Santos?",
+      "right": "Brazílie",
+      "wrong": ["Argentina", "Švédsko", "Uruguay"]
     }
   },
   {
@@ -17385,6 +19166,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Civilization V“?",
+      "right": "Firaxis Games",
+      "wrong": ["Taito", "Larian Studios", "Ubisoft Montreal"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Civilization V“?",
       "right": "Firaxis Games",
       "wrong": ["Taito", "Larian Studios", "Ubisoft Montreal"]
     }
@@ -17405,6 +19191,11 @@
       "text": "Paolo Rossi: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Biciklizam", "Šah", "Hokej na ledu"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Paolo Rossi?",
+      "right": "Fotbal",
+      "wrong": ["Cyklistika", "Šachy", "Lední hokej"]
     }
   },
   {
@@ -17423,6 +19214,11 @@
       "text": "Hristo Stoičkov: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Košarka", "Sumo", "Biciklizam"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Hristo Stoichkov?",
+      "right": "Fotbal",
+      "wrong": ["Basketbal", "Sumó", "Cyklistika"]
     }
   },
   {
@@ -17459,6 +19255,11 @@
       "text": "Koji je studio napravio videoigru „Crysis“?",
       "right": "Crytek",
       "wrong": ["Remedy Entertainment", "Taito", "GSC Game World"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Crysis“?",
+      "right": "Crytek",
+      "wrong": ["Remedy Entertainment", "Taito", "GSC Game World"]
     }
   },
   {
@@ -17477,6 +19278,11 @@
       "text": "Xherdan Shaqiri: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Vaterpolo", "Košarka", "Skijaški skokovi"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Xherdan Shaqiri?",
+      "right": "Fotbal",
+      "wrong": ["Vodní pólo", "Basketbal", "Skoky na lyžích"]
     }
   },
   {
@@ -17495,6 +19301,11 @@
       "text": "Iz koje je države ovaj nogometni klub: FC Augsburg?",
       "right": "Njemačka",
       "wrong": ["Srbija", "Švicarska", "Poljska"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub FC Augsburg?",
+      "right": "Německo",
+      "wrong": ["Srbsko", "Švýcarsko", "Polsko"]
     }
   },
   {
@@ -17513,6 +19324,11 @@
       "text": "Emmanuel Adebayor: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Odbojka", "Ragbi", "Skijaški skokovi"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Emmanuel Adebayor?",
+      "right": "Fotbal",
+      "wrong": ["Volejbal", "Ragby", "Skoky na lyžích"]
     }
   },
   {
@@ -17545,7 +19361,12 @@
       "right": "Football",
       "wrong": ["Boxing", "Speed skating", "Motorcycle racing"]
     },
-    "hr": { "text": "Deco: koji je to sport?", "right": "Nogomet", "wrong": ["Boks", "Brzo klizanje", "Motociklizam"] }
+    "hr": { "text": "Deco: koji je to sport?", "right": "Nogomet", "wrong": ["Boks", "Brzo klizanje", "Motociklizam"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Deco?",
+      "right": "Fotbal",
+      "wrong": ["Box", "Rychlobruslení", "Motocyklové závody"]
+    }
   },
   {
     "id": "spo-991",
@@ -17563,6 +19384,11 @@
       "text": "Bruno Fernandes: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Hrvanje", "Tenis", "Plivanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Bruno Fernandes?",
+      "right": "Fotbal",
+      "wrong": ["Zápas", "Tenis", "Plavání"]
     }
   },
   {
@@ -17581,6 +19407,11 @@
       "text": "Iz koje je države ovaj nogometni klub: TSG 1899 Hoffenheim?",
       "right": "Njemačka",
       "wrong": ["Francuska", "Rumunjska", "Belgija"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub TSG 1899 Hoffenheim?",
+      "right": "Německo",
+      "wrong": ["Francie", "Rumunsko", "Belgie"]
     }
   },
   {
@@ -17617,6 +19448,11 @@
       "text": "Joshua Kimmich: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Biatlon", "Snooker", "Umjetničko klizanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Joshua Kimmich?",
+      "right": "Fotbal",
+      "wrong": ["Biatlon", "Snooker", "Krasobruslení"]
     }
   },
   {
@@ -17633,6 +19469,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Resident Evil 2“?",
+      "right": "Capcom",
+      "wrong": ["4J Studios", "Square Enix", "Rockstar Vancouver"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Resident Evil 2“?",
       "right": "Capcom",
       "wrong": ["4J Studios", "Square Enix", "Rockstar Vancouver"]
     }
@@ -17653,6 +19494,11 @@
       "text": "Pedri: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Veslanje", "Kriket", "Umjetničko klizanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Pedri?",
+      "right": "Fotbal",
+      "wrong": ["Veslování", "Kriket", "Krasobruslení"]
     }
   },
   {
@@ -17671,6 +19517,11 @@
       "text": "Jannik Sinner: koji je to sport?",
       "right": "Tenis",
       "wrong": ["Golf", "Veslanje", "Umjetničko klizanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Jannik Sinner?",
+      "right": "Tenis",
+      "wrong": ["Golf", "Veslování", "Krasobruslení"]
     }
   },
   {
@@ -17685,7 +19536,12 @@
       "right": "Formula One",
       "wrong": ["Swimming", "Tennis", "Judo"]
     },
-    "hr": { "text": "Felipe Massa: koji je to sport?", "right": "Formula 1", "wrong": ["Plivanje", "Tenis", "Džudo"] }
+    "hr": { "text": "Felipe Massa: koji je to sport?", "right": "Formula 1", "wrong": ["Plivanje", "Tenis", "Džudo"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Felipe Massa?",
+      "right": "Formule 1",
+      "wrong": ["Plavání", "Tenis", "Judo"]
+    }
   },
   {
     "id": "spo-999",
@@ -17701,6 +19557,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Bully“?",
+      "right": "Rockstar Vancouver",
+      "wrong": ["Massive Entertainment", "Guerrilla Games", "Respawn Entertainment"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Bully“?",
       "right": "Rockstar Vancouver",
       "wrong": ["Massive Entertainment", "Guerrilla Games", "Respawn Entertainment"]
     }
@@ -17721,6 +19582,11 @@
       "text": "Paavo Nurmi: koji je to sport?",
       "right": "Atletika",
       "wrong": ["Veslanje", "Formula 1", "Hrvanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Paavo Nurmi?",
+      "right": "Atletika",
+      "wrong": ["Veslování", "Formule 1", "Zápas"]
     }
   },
   {
@@ -17757,6 +19623,11 @@
       "text": "Sergej Bubka: koji je to sport?",
       "right": "Atletika",
       "wrong": ["Formula 1", "Sumo", "Skijaško trčanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Sergei Bubka?",
+      "right": "Atletika",
+      "wrong": ["Formule 1", "Sumó", "Běh na lyžích"]
     }
   },
   {
@@ -17773,6 +19644,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Myst“?",
+      "right": "Cyan Worlds",
+      "wrong": ["Crystal Dynamics", "Black Isle Studios", "Niantic"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Myst“?",
       "right": "Cyan Worlds",
       "wrong": ["Crystal Dynamics", "Black Isle Studios", "Niantic"]
     }
@@ -17793,6 +19669,11 @@
       "text": "Nicolas Anelka: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Stolni tenis", "Hokej na ledu", "Biatlon"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Nicolas Anelka?",
+      "right": "Fotbal",
+      "wrong": ["Stolní tenis", "Lední hokej", "Biatlon"]
     }
   },
   {
@@ -17811,6 +19692,11 @@
       "text": "Ashley Young: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Biciklizam", "Gimnastika", "Plivanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Ashley Young?",
+      "right": "Fotbal",
+      "wrong": ["Cyklistika", "Gymnastika", "Plavání"]
     }
   },
   {
@@ -17827,6 +19713,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Super Mario Odyssey“?",
+      "right": "Nintendo",
+      "wrong": ["Rovio Entertainment", "Riot Games", "Capcom"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Super Mario Odyssey“?",
       "right": "Nintendo",
       "wrong": ["Rovio Entertainment", "Riot Games", "Capcom"]
     }
@@ -17847,6 +19738,11 @@
       "text": "Klaas-Jan Huntelaar: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Brzo klizanje", "Skijaško trčanje", "Odbojka"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Klaas-Jan Huntelaar?",
+      "right": "Fotbal",
+      "wrong": ["Rychlobruslení", "Běh na lyžích", "Volejbal"]
     }
   },
   {
@@ -17865,6 +19761,11 @@
       "text": "Dani Carvajal: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Ragbi", "Formula 1", "Gimnastika"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Dani Carvajal?",
+      "right": "Fotbal",
+      "wrong": ["Ragby", "Formule 1", "Gymnastika"]
     }
   },
   {
@@ -17881,6 +19782,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Ghost of Tsushima“?",
+      "right": "Sucker Punch Productions",
+      "wrong": ["Insomniac Games", "Psyonix", "Facepunch Studios"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Ghost of Tsushima“?",
       "right": "Sucker Punch Productions",
       "wrong": ["Insomniac Games", "Psyonix", "Facepunch Studios"]
     }
@@ -17901,6 +19807,11 @@
       "text": "David Trezeguet: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Rukomet", "Atletika", "Hokej na ledu"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno David Trezeguet?",
+      "right": "Fotbal",
+      "wrong": ["Házená", "Atletika", "Lední hokej"]
     }
   },
   {
@@ -17919,6 +19830,11 @@
       "text": "Michael Laudrup: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Stolni tenis", "Biatlon", "Šah"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Michael Laudrup?",
+      "right": "Fotbal",
+      "wrong": ["Stolní tenis", "Biatlon", "Šachy"]
     }
   },
   {
@@ -17935,6 +19851,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Far Cry 2“?",
+      "right": "Ubisoft Montreal",
+      "wrong": ["Sony Interactive Entertainment", "Red Barrels", "EA Jawbreaker"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Far Cry 2“?",
       "right": "Ubisoft Montreal",
       "wrong": ["Sony Interactive Entertainment", "Red Barrels", "EA Jawbreaker"]
     }
@@ -17955,6 +19876,11 @@
       "text": "Christian Eriksen: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Motociklizam", "Gimnastika", "Ragbi"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Christian Eriksen?",
+      "right": "Fotbal",
+      "wrong": ["Motocyklové závody", "Gymnastika", "Ragby"]
     }
   },
   {
@@ -17991,6 +19917,11 @@
       "text": "Ferran Torres: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Umjetničko klizanje", "Biciklizam", "Boks"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Ferran Torres?",
+      "right": "Fotbal",
+      "wrong": ["Krasobruslení", "Cyklistika", "Box"]
     }
   },
   {
@@ -18009,6 +19940,11 @@
       "text": "Bill Russell: koji je to sport?",
       "right": "Košarka",
       "wrong": ["Stolni tenis", "Formula 1", "Plivanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Bill Russell?",
+      "right": "Basketbal",
+      "wrong": ["Stolní tenis", "Formule 1", "Plavání"]
     }
   },
   {
@@ -18023,7 +19959,12 @@
       "right": "Tennis",
       "wrong": ["Cycling", "Golf", "Handball"]
     },
-    "hr": { "text": "Simona Halep: koji je to sport?", "right": "Tenis", "wrong": ["Biciklizam", "Golf", "Rukomet"] }
+    "hr": { "text": "Simona Halep: koji je to sport?", "right": "Tenis", "wrong": ["Biciklizam", "Golf", "Rukomet"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Simona Halep?",
+      "right": "Tenis",
+      "wrong": ["Cyklistika", "Golf", "Házená"]
+    }
   },
   {
     "id": "spo-1018",
@@ -18041,6 +19982,11 @@
       "text": "Ana Ivanović: koji je to sport?",
       "right": "Tenis",
       "wrong": ["Džudo", "Sumo", "Skijaški skokovi"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Ana Ivanovic?",
+      "right": "Tenis",
+      "wrong": ["Judo", "Sumó", "Skoky na lyžích"]
     }
   },
   {
@@ -18057,6 +20003,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Final Fantasy“?",
+      "right": "Square",
+      "wrong": ["FromSoftware", "MicroProse", "GSC Game World"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Final Fantasy“?",
       "right": "Square",
       "wrong": ["FromSoftware", "MicroProse", "GSC Game World"]
     }
@@ -18077,6 +20028,11 @@
       "text": "Andy Roddick: koji je to sport?",
       "right": "Tenis",
       "wrong": ["Ragbi", "Gimnastika", "Alpsko skijanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Andy Roddick?",
+      "right": "Tenis",
+      "wrong": ["Ragby", "Gymnastika", "Alpské lyžování"]
     }
   },
   {
@@ -18095,6 +20051,11 @@
       "text": "Charles Leclerc: koji je to sport?",
       "right": "Formula 1",
       "wrong": ["Kriket", "Atletika", "Nogomet"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Charles Leclerc?",
+      "right": "Formule 1",
+      "wrong": ["Kriket", "Atletika", "Fotbal"]
     }
   },
   {
@@ -18113,6 +20074,11 @@
       "text": "Iz koje je države ovaj nogometni klub: FC Girondins de Bordeaux?",
       "right": "Francuska",
       "wrong": ["Belgija", "Njemačka", "Švicarska"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub FC Girondins de Bordeaux?",
+      "right": "Francie",
+      "wrong": ["Belgie", "Německo", "Švýcarsko"]
     }
   },
   {
@@ -18131,6 +20097,11 @@
       "text": "Memphis Depay: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Vaterpolo", "Atletika", "Skijaško trčanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Memphis Depay?",
+      "right": "Fotbal",
+      "wrong": ["Vodní pólo", "Atletika", "Běh na lyžích"]
     }
   },
   {
@@ -18149,6 +20120,11 @@
       "text": "Patrice Evra: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Biciklizam", "Rukomet", "Hokej na ledu"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Patrice Evra?",
+      "right": "Fotbal",
+      "wrong": ["Cyklistika", "Házená", "Lední hokej"]
     }
   },
   {
@@ -18165,6 +20141,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Hearthstone“?",
+      "right": "Blizzard Entertainment",
+      "wrong": ["Paradox Development Studio", "DICE", "2K Czech"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Hearthstone“?",
       "right": "Blizzard Entertainment",
       "wrong": ["Paradox Development Studio", "DICE", "2K Czech"]
     }
@@ -18203,6 +20184,11 @@
       "text": "Eric Abidal: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Skijaško trčanje", "Džudo", "Vaterpolo"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Eric Abidal?",
+      "right": "Fotbal",
+      "wrong": ["Běh na lyžích", "Judo", "Vodní pólo"]
     }
   },
   {
@@ -18221,6 +20207,11 @@
       "text": "Park Ji-sung: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Tenis", "Skijaški skokovi", "Vaterpolo"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Park Ji-Sung?",
+      "right": "Fotbal",
+      "wrong": ["Tenis", "Skoky na lyžích", "Vodní pólo"]
     }
   },
   {
@@ -18237,6 +20228,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Outlast“?",
+      "right": "Red Barrels",
+      "wrong": ["EA Vancouver", "Ubisoft Reflections", "Remedy Entertainment"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Outlast“?",
       "right": "Red Barrels",
       "wrong": ["EA Vancouver", "Ubisoft Reflections", "Remedy Entertainment"]
     }
@@ -18257,6 +20253,11 @@
       "text": "Edin Džeko: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Umjetničko klizanje", "Gimnastika", "Snooker"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Edin Džeko?",
+      "right": "Fotbal",
+      "wrong": ["Krasobruslení", "Gymnastika", "Snooker"]
     }
   },
   {
@@ -18275,6 +20276,11 @@
       "text": "Shinji Kagawa: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Alpsko skijanje", "Vaterpolo", "Plivanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Shinji Kagawa?",
+      "right": "Fotbal",
+      "wrong": ["Alpské lyžování", "Vodní pólo", "Plavání"]
     }
   },
   {
@@ -18311,6 +20317,11 @@
       "text": "Koji je studio napravio videoigru „Cuphead“?",
       "right": "Studio MDHR",
       "wrong": ["Bethesda Game Studios", "Larian Studios", "Blizzard Entertainment"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Cuphead“?",
+      "right": "Studio MDHR",
+      "wrong": ["Bethesda Game Studios", "Larian Studios", "Blizzard Entertainment"]
     }
   },
   {
@@ -18329,6 +20340,11 @@
       "text": "Marc-André ter Stegen: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Skijaško trčanje", "Bejzbol", "Brzo klizanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Marc-André ter Stegen?",
+      "right": "Fotbal",
+      "wrong": ["Běh na lyžích", "Baseball", "Rychlobruslení"]
     }
   },
   {
@@ -18347,6 +20363,11 @@
       "text": "Javier Hernández: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Ragbi", "Golf", "Motociklizam"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Javier Hernández?",
+      "right": "Fotbal",
+      "wrong": ["Ragby", "Golf", "Motocyklové závody"]
     }
   },
   {
@@ -18383,6 +20404,11 @@
       "text": "Gabriel Batistuta: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Boks", "Motociklizam", "Plivanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Gabriel Batistuta?",
+      "right": "Fotbal",
+      "wrong": ["Box", "Motocyklové závody", "Plavání"]
     }
   },
   {
@@ -18401,6 +20427,11 @@
       "text": "Iz koje je države ovaj nogometni klub: Fluminense?",
       "right": "Brazil",
       "wrong": ["Argentina", "Kolumbija", "Rusija"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub Fluminense?",
+      "right": "Brazílie",
+      "wrong": ["Argentina", "Kolumbie", "Rusko"]
     }
   },
   {
@@ -18433,7 +20464,12 @@
       "right": "Football",
       "wrong": ["Golf", "Figure skating", "Rugby"]
     },
-    "hr": { "text": "Dunga: koji je to sport?", "right": "Nogomet", "wrong": ["Golf", "Umjetničko klizanje", "Ragbi"] }
+    "hr": { "text": "Dunga: koji je to sport?", "right": "Nogomet", "wrong": ["Golf", "Umjetničko klizanje", "Ragbi"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Dunga?",
+      "right": "Fotbal",
+      "wrong": ["Golf", "Krasobruslení", "Ragby"]
+    }
   },
   {
     "id": "spo-1041",
@@ -18451,6 +20487,11 @@
       "text": "Koji je studio napravio videoigru „Hogwarts Legacy“?",
       "right": "Avalanche Software",
       "wrong": ["FromSoftware", "Sledgehammer Games", "EA Mobile"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Hogwarts Legacy“?",
+      "right": "Avalanche Software",
+      "wrong": ["FromSoftware", "Sledgehammer Games", "EA Mobile"]
     }
   },
   {
@@ -18465,7 +20506,12 @@
       "right": "Cycling",
       "wrong": ["Chess", "Golf", "Snooker"]
     },
-    "hr": { "text": "Eddy Merckx: koji je to sport?", "right": "Biciklizam", "wrong": ["Šah", "Golf", "Snooker"] }
+    "hr": { "text": "Eddy Merckx: koji je to sport?", "right": "Biciklizam", "wrong": ["Šah", "Golf", "Snooker"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Eddy Merckx?",
+      "right": "Cyklistika",
+      "wrong": ["Šachy", "Golf", "Snooker"]
+    }
   },
   {
     "id": "spo-1043",
@@ -18483,6 +20529,11 @@
       "text": "Iz koje je države ovaj nogometni klub: Celta Vigo?",
       "right": "Španjolska",
       "wrong": ["Italija", "Francuska", "Hrvatska"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub Celta Vigo?",
+      "right": "Španělsko",
+      "wrong": ["Itálie", "Francie", "Chorvatsko"]
     }
   },
   {
@@ -18501,6 +20552,11 @@
       "text": "Amélie Mauresmo: koji je to sport?",
       "right": "Tenis",
       "wrong": ["Golf", "Hokej na ledu", "Snooker"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Amélie Mauresmo?",
+      "right": "Tenis",
+      "wrong": ["Golf", "Lední hokej", "Snooker"]
     }
   },
   {
@@ -18517,6 +20573,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Mass Effect 2“?",
+      "right": "BioWare",
+      "wrong": ["Creative Assembly", "Square", "Naughty Dog"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Mass Effect 2“?",
       "right": "BioWare",
       "wrong": ["Creative Assembly", "Square", "Naughty Dog"]
     }
@@ -18537,6 +20598,11 @@
       "text": "Marat Safin: koji je to sport?",
       "right": "Tenis",
       "wrong": ["Atletika", "Košarka", "Hokej na ledu"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Marat Safin?",
+      "right": "Tenis",
+      "wrong": ["Atletika", "Basketbal", "Lední hokej"]
     }
   },
   {
@@ -18551,7 +20617,12 @@
       "right": "Tennis",
       "wrong": ["Boxing", "Swimming", "Football"]
     },
-    "hr": { "text": "Chris Evert: koji je to sport?", "right": "Tenis", "wrong": ["Boks", "Plivanje", "Nogomet"] }
+    "hr": { "text": "Chris Evert: koji je to sport?", "right": "Tenis", "wrong": ["Boks", "Plivanje", "Nogomet"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Chris Evert?",
+      "right": "Tenis",
+      "wrong": ["Box", "Plavání", "Fotbal"]
+    }
   },
   {
     "id": "spo-1048",
@@ -18569,6 +20640,11 @@
       "text": "Iz koje je države ovaj nogometni klub: FK Šahtar Donjeck?",
       "right": "Ukrajina",
       "wrong": ["Švicarska", "Španjolska", "Italija"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub FC Shakhtar Donetsk?",
+      "right": "Ukrajina",
+      "wrong": ["Švýcarsko", "Španělsko", "Itálie"]
     }
   },
   {
@@ -18587,6 +20663,11 @@
       "text": "Carlos Alcaraz: koji je to sport?",
       "right": "Tenis",
       "wrong": ["Bejzbol", "Kriket", "Motociklizam"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Carlos Alcaraz?",
+      "right": "Tenis",
+      "wrong": ["Baseball", "Kriket", "Motocyklové závody"]
     }
   },
   {
@@ -18603,6 +20684,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Dark Souls“?",
+      "right": "FromSoftware",
+      "wrong": ["Niantic", "Raven Software", "Wargaming"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Dark Souls“?",
       "right": "FromSoftware",
       "wrong": ["Niantic", "Raven Software", "Wargaming"]
     }
@@ -18623,6 +20709,11 @@
       "text": "Johnny Weissmuller: koji je to sport?",
       "right": "Plivanje",
       "wrong": ["Alpsko skijanje", "Gimnastika", "Biciklizam"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Johnny Weissmuller?",
+      "right": "Plavání",
+      "wrong": ["Alpské lyžování", "Gymnastika", "Cyklistika"]
     }
   },
   {
@@ -18641,6 +20732,11 @@
       "text": "Larisa Latinjina: koji je to sport?",
       "right": "Gimnastika",
       "wrong": ["Motociklizam", "Skijaški skokovi", "Snooker"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Larisa Latynina?",
+      "right": "Gymnastika",
+      "wrong": ["Motocyklové závody", "Skoky na lyžích", "Snooker"]
     }
   },
   {
@@ -18659,6 +20755,11 @@
       "text": "Iz koje je države ovaj nogometni klub: Al-Nassr?",
       "right": "Saudijska Arabija",
       "wrong": ["Ujedinjeno Kraljevstvo", "Litva", "SAD"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub Al-Nassr?",
+      "right": "Saúdská Arábie",
+      "wrong": ["Spojené království", "Litva", "USA"]
     }
   },
   {
@@ -18677,6 +20778,11 @@
       "text": "Koji je studio napravio videoigru „Final Fantasy XII“?",
       "right": "Square Enix",
       "wrong": ["Maxis", "EA Vancouver", "BioWare"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Final Fantasy XII“?",
+      "right": "Square Enix",
+      "wrong": ["Maxis", "EA Vancouver", "BioWare"]
     }
   },
   {
@@ -18691,7 +20797,12 @@
       "right": "Football",
       "wrong": ["Volleyball", "Athletics", "Boxing"]
     },
-    "hr": { "text": "David Alaba: koji je to sport?", "right": "Nogomet", "wrong": ["Odbojka", "Atletika", "Boks"] }
+    "hr": { "text": "David Alaba: koji je to sport?", "right": "Nogomet", "wrong": ["Odbojka", "Atletika", "Boks"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno David Alaba?",
+      "right": "Fotbal",
+      "wrong": ["Volejbal", "Atletika", "Box"]
+    }
   },
   {
     "id": "spo-1056",
@@ -18709,6 +20820,11 @@
       "text": "Iz koje je države ovaj nogometni klub: FK Spartak Moskva?",
       "right": "Rusija",
       "wrong": ["Bjelorusija", "Ukrajina", "Poljska"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub Spartak Moscow?",
+      "right": "Rusko",
+      "wrong": ["Bělorusko", "Ukrajina", "Polsko"]
     }
   },
   {
@@ -18727,6 +20843,11 @@
       "text": "Koji je studio napravio videoigru „Europa Universalis IV“?",
       "right": "Paradox Development Studio",
       "wrong": ["Massive Entertainment", "Gearbox Software", "Rockstar Toronto"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Europa Universalis IV“?",
+      "right": "Paradox Development Studio",
+      "wrong": ["Massive Entertainment", "Gearbox Software", "Rockstar Toronto"]
     }
   },
   {
@@ -18741,7 +20862,12 @@
       "right": "Football",
       "wrong": ["Rugby", "Wrestling", "Volleyball"]
     },
-    "hr": { "text": "Dino Zoff: koji je to sport?", "right": "Nogomet", "wrong": ["Ragbi", "Hrvanje", "Odbojka"] }
+    "hr": { "text": "Dino Zoff: koji je to sport?", "right": "Nogomet", "wrong": ["Ragbi", "Hrvanje", "Odbojka"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Dino Zoff?",
+      "right": "Fotbal",
+      "wrong": ["Ragby", "Zápas", "Volejbal"]
+    }
   },
   {
     "id": "spo-1059",
@@ -18759,6 +20885,11 @@
       "text": "Salvatore Schillaci: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Gimnastika", "Atletika", "Rukomet"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Salvatore Schillaci?",
+      "right": "Fotbal",
+      "wrong": ["Gymnastika", "Atletika", "Házená"]
     }
   },
   {
@@ -18775,6 +20906,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Civilization VI“?",
+      "right": "Firaxis Games",
+      "wrong": ["Psyonix", "Cyan Worlds", "CD Projekt RED"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Civilization VI“?",
       "right": "Firaxis Games",
       "wrong": ["Psyonix", "Cyan Worlds", "CD Projekt RED"]
     }
@@ -18795,6 +20931,11 @@
       "text": "Iz koje je države ovaj nogometni klub: RSC Anderlecht?",
       "right": "Belgija",
       "wrong": ["Norveška", "Mađarska", "Njemačka"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub R.S.C. Anderlecht?",
+      "right": "Belgie",
+      "wrong": ["Norsko", "Maďarsko", "Německo"]
     }
   },
   {
@@ -18831,6 +20972,11 @@
       "text": "Charles Barkley: koji je to sport?",
       "right": "Košarka",
       "wrong": ["Snooker", "Veslanje", "Alpsko skijanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Charles Barkley?",
+      "right": "Basketbal",
+      "wrong": ["Snooker", "Veslování", "Alpské lyžování"]
     }
   },
   {
@@ -18847,6 +20993,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Halo 3“?",
+      "right": "Bungie",
+      "wrong": ["Sonic Team", "Massive Entertainment", "Monolith Soft"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Halo 3“?",
       "right": "Bungie",
       "wrong": ["Sonic Team", "Massive Entertainment", "Monolith Soft"]
     }
@@ -18867,6 +21018,11 @@
       "text": "Mark Spitz: koji je to sport?",
       "right": "Plivanje",
       "wrong": ["Brzo klizanje", "Hokej na ledu", "Šah"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Mark Spitz?",
+      "right": "Plavání",
+      "wrong": ["Rychlobruslení", "Lední hokej", "Šachy"]
     }
   },
   {
@@ -18885,6 +21041,11 @@
       "text": "Jackie Stewart: koji je to sport?",
       "right": "Formula 1",
       "wrong": ["Skijaško trčanje", "Bejzbol", "Stolni tenis"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Jackie Stewart?",
+      "right": "Formule 1",
+      "wrong": ["Běh na lyžích", "Baseball", "Stolní tenis"]
     }
   },
   {
@@ -18903,6 +21064,11 @@
       "text": "Floyd Mayweather Jr.: koji je to sport?",
       "right": "Boks",
       "wrong": ["Rukomet", "Biciklizam", "Skijaško trčanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Floyd Mayweather?",
+      "right": "Box",
+      "wrong": ["Házená", "Cyklistika", "Běh na lyžích"]
     }
   },
   {
@@ -18919,6 +21085,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Assassin’s Creed III“?",
+      "right": "Ubisoft Montreal",
+      "wrong": ["Quantic Dream", "MicroProse", "Crystal Dynamics"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Assassin's Creed III“?",
       "right": "Ubisoft Montreal",
       "wrong": ["Quantic Dream", "MicroProse", "Crystal Dynamics"]
     }
@@ -18939,6 +21110,11 @@
       "text": "Theo Walcott: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Formula 1", "Motociklizam", "Alpsko skijanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Theo Walcott?",
+      "right": "Fotbal",
+      "wrong": ["Formule 1", "Motocyklové závody", "Alpské lyžování"]
     }
   },
   {
@@ -18975,6 +21151,11 @@
       "text": "Per Mertesacker: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Rukomet", "Skijaški skokovi", "Tenis"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Per Mertesacker?",
+      "right": "Fotbal",
+      "wrong": ["Házená", "Skoky na lyžích", "Tenis"]
     }
   },
   {
@@ -18993,6 +21174,11 @@
       "text": "Iz koje je države ovaj nogometni klub: Deportivo La Coruña?",
       "right": "Španjolska",
       "wrong": ["Portugal", "Belgija", "Francuska"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub Deportivo La Coruña?",
+      "right": "Španělsko",
+      "wrong": ["Portugalsko", "Belgie", "Francie"]
     }
   },
   {
@@ -19029,6 +21215,11 @@
       "text": "Koji je studio napravio videoigru „Doom 3“?",
       "right": "id Software",
       "wrong": ["BioWare", "Playdead", "Ensemble Studios"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Doom 3“?",
+      "right": "id Software",
+      "wrong": ["BioWare", "Playdead", "Ensemble Studios"]
     }
   },
   {
@@ -19047,6 +21238,11 @@
       "text": "Jens Lehmann: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Vaterpolo", "Ragbi", "Umjetničko klizanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Jens Lehmann?",
+      "right": "Fotbal",
+      "wrong": ["Vodní pólo", "Ragby", "Krasobruslení"]
     }
   },
   {
@@ -19061,7 +21257,12 @@
       "right": "Football",
       "wrong": ["Baseball", "Cycling", "Athletics"]
     },
-    "hr": { "text": "Hulk: koji je to sport?", "right": "Nogomet", "wrong": ["Bejzbol", "Biciklizam", "Atletika"] }
+    "hr": { "text": "Hulk: koji je to sport?", "right": "Nogomet", "wrong": ["Bejzbol", "Biciklizam", "Atletika"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Hulk?",
+      "right": "Fotbal",
+      "wrong": ["Baseball", "Cyklistika", "Atletika"]
+    }
   },
   {
     "id": "spo-1077",
@@ -19077,6 +21278,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Silent Hill“?",
+      "right": "Konami",
+      "wrong": ["Rockstar London", "Capcom", "MicroProse"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Silent Hill“?",
       "right": "Konami",
       "wrong": ["Rockstar London", "Capcom", "MicroProse"]
     }
@@ -19097,6 +21303,11 @@
       "text": "Radamel Falcao García: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Gimnastika", "Džudo", "Bejzbol"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Radamel Falcao?",
+      "right": "Fotbal",
+      "wrong": ["Gymnastika", "Judo", "Baseball"]
     }
   },
   {
@@ -19115,6 +21326,11 @@
       "text": "Rafael van der Vaart: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Boks", "Rukomet", "Skijaški skokovi"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Rafael van der Vaart?",
+      "right": "Fotbal",
+      "wrong": ["Box", "Házená", "Skoky na lyžích"]
     }
   },
   {
@@ -19131,6 +21347,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Resident Evil 5“?",
+      "right": "Capcom",
+      "wrong": ["Rockstar Games", "Crystal Dynamics", "Epic Games"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Resident Evil 5“?",
       "right": "Capcom",
       "wrong": ["Rockstar Games", "Crystal Dynamics", "Epic Games"]
     }
@@ -19151,6 +21372,11 @@
       "text": "Giuseppe Meazza: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Vaterpolo", "Skijaško trčanje", "Brzo klizanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Giuseppe Meazza?",
+      "right": "Fotbal",
+      "wrong": ["Vodní pólo", "Běh na lyžích", "Rychlobruslení"]
     }
   },
   {
@@ -19169,6 +21395,11 @@
       "text": "Iz koje je države ovaj nogometni klub: Rayo Vallecano?",
       "right": "Španjolska",
       "wrong": ["Portugal", "Bugarska", "Moldavija"]
+    },
+    "cs": {
+      "text": "Odkud pochází fotbalový klub Rayo Vallecano?",
+      "right": "Španělsko",
+      "wrong": ["Portugalsko", "Bulharsko", "Moldavsko"]
     }
   },
   {
@@ -19187,6 +21418,11 @@
       "text": "Julian Draxler: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Džudo", "Atletika", "Hokej na ledu"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Julian Draxler?",
+      "right": "Fotbal",
+      "wrong": ["Judo", "Atletika", "Lední hokej"]
     }
   },
   {
@@ -19205,6 +21441,11 @@
       "text": "Dejan Lovren: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Ragbi", "Umjetničko klizanje", "Sumo"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Dejan Lovren?",
+      "right": "Fotbal",
+      "wrong": ["Ragby", "Krasobruslení", "Sumó"]
     }
   },
   {
@@ -19219,7 +21460,12 @@
       "right": "Football",
       "wrong": ["Basketball", "Cricket", "Golf"]
     },
-    "hr": { "text": "Jamie Vardy: koji je to sport?", "right": "Nogomet", "wrong": ["Košarka", "Kriket", "Golf"] }
+    "hr": { "text": "Jamie Vardy: koji je to sport?", "right": "Nogomet", "wrong": ["Košarka", "Kriket", "Golf"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Jamie Vardy?",
+      "right": "Fotbal",
+      "wrong": ["Basketbal", "Kriket", "Golf"]
+    }
   },
   {
     "id": "spo-1086",
@@ -19237,6 +21483,11 @@
       "text": "Jordan Pickford: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Džudo", "Snooker", "Gimnastika"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Jordan Pickford?",
+      "right": "Fotbal",
+      "wrong": ["Judo", "Snooker", "Gymnastika"]
     }
   },
   {
@@ -19255,6 +21506,11 @@
       "text": "Federico Valverde: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Formula 1", "Vaterpolo", "Kriket"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Federico Valverde?",
+      "right": "Fotbal",
+      "wrong": ["Formule 1", "Vodní pólo", "Kriket"]
     }
   },
   {
@@ -19273,6 +21529,11 @@
       "text": "Kai Havertz: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Formula 1", "Alpsko skijanje", "Odbojka"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Kai Havertz?",
+      "right": "Fotbal",
+      "wrong": ["Formule 1", "Alpské lyžování", "Volejbal"]
     }
   },
   {
@@ -19291,6 +21552,11 @@
       "text": "Khvicha Kvaratskhelia: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Hokej na ledu", "Gimnastika", "Rukomet"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Khvicha Kvaratskhelia?",
+      "right": "Fotbal",
+      "wrong": ["Lední hokej", "Gymnastika", "Házená"]
     }
   },
   {
@@ -19305,7 +21571,12 @@
       "right": "Football",
       "wrong": ["Athletics", "Cross-country skiing", "Golf"]
     },
-    "hr": { "text": "Gavi: koji je to sport?", "right": "Nogomet", "wrong": ["Atletika", "Skijaško trčanje", "Golf"] }
+    "hr": { "text": "Gavi: koji je to sport?", "right": "Nogomet", "wrong": ["Atletika", "Skijaško trčanje", "Golf"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Gavi?",
+      "right": "Fotbal",
+      "wrong": ["Atletika", "Běh na lyžích", "Golf"]
+    }
   },
   {
     "id": "spo-1091",
@@ -19319,7 +21590,12 @@
       "right": "Tennis",
       "wrong": ["Basketball", "Gymnastics", "Chess"]
     },
-    "hr": { "text": "Monika Seleš: koji je to sport?", "right": "Tenis", "wrong": ["Košarka", "Gimnastika", "Šah"] }
+    "hr": { "text": "Monika Seleš: koji je to sport?", "right": "Tenis", "wrong": ["Košarka", "Gimnastika", "Šah"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Monica Seles?",
+      "right": "Tenis",
+      "wrong": ["Basketbal", "Gymnastika", "Šachy"]
+    }
   },
   {
     "id": "spo-1092",
@@ -19333,7 +21609,16 @@
       "right": "Tennis",
       "wrong": ["Rowing", "Snooker", "Ski jumping"]
     },
-    "hr": { "text": "Li Na: koji je to sport?", "right": "Tenis", "wrong": ["Veslanje", "Snooker", "Skijaški skokovi"] }
+    "hr": {
+      "text": "Li Na: koji je to sport?",
+      "right": "Tenis",
+      "wrong": ["Veslanje", "Snooker", "Skijaški skokovi"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Li Na?",
+      "right": "Tenis",
+      "wrong": ["Veslování", "Snooker", "Skoky na lyžích"]
+    }
   },
   {
     "id": "spo-1093",
@@ -19351,6 +21636,11 @@
       "text": "Stan Wawrinka: koji je to sport?",
       "right": "Tenis",
       "wrong": ["Ragbi", "Umjetničko klizanje", "Biciklizam"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Stan Wawrinka?",
+      "right": "Tenis",
+      "wrong": ["Ragby", "Krasobruslení", "Cyklistika"]
     }
   },
   {
@@ -19365,7 +21655,12 @@
       "right": "Tennis",
       "wrong": ["Athletics", "Boxing", "Rowing"]
     },
-    "hr": { "text": "Sania Mirza: koji je to sport?", "right": "Tenis", "wrong": ["Atletika", "Boks", "Veslanje"] }
+    "hr": { "text": "Sania Mirza: koji je to sport?", "right": "Tenis", "wrong": ["Atletika", "Boks", "Veslanje"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Sania Mirza?",
+      "right": "Tenis",
+      "wrong": ["Atletika", "Box", "Veslování"]
+    }
   },
   {
     "id": "spo-1095",
@@ -19379,7 +21674,12 @@
       "right": "Tennis",
       "wrong": ["Formula One", "Football", "Golf"]
     },
-    "hr": { "text": "Justine Henin: koji je to sport?", "right": "Tenis", "wrong": ["Formula 1", "Nogomet", "Golf"] }
+    "hr": { "text": "Justine Henin: koji je to sport?", "right": "Tenis", "wrong": ["Formula 1", "Nogomet", "Golf"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Justine Henin?",
+      "right": "Tenis",
+      "wrong": ["Formule 1", "Fotbal", "Golf"]
+    }
   },
   {
     "id": "spo-1096",
@@ -19397,6 +21697,11 @@
       "text": "Mika Häkkinen: koji je to sport?",
       "right": "Formula 1",
       "wrong": ["Hokej na ledu", "Plivanje", "Bejzbol"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Mika Häkkinen?",
+      "right": "Formule 1",
+      "wrong": ["Lední hokej", "Plavání", "Baseball"]
     }
   },
   {
@@ -19411,7 +21716,12 @@
       "right": "Chess",
       "wrong": ["Swimming", "Tennis", "Volleyball"]
     },
-    "hr": { "text": "Hikaru Nakamura: koji je to sport?", "right": "Šah", "wrong": ["Plivanje", "Tenis", "Odbojka"] }
+    "hr": { "text": "Hikaru Nakamura: koji je to sport?", "right": "Šah", "wrong": ["Plivanje", "Tenis", "Odbojka"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Hikaru Nakamura?",
+      "right": "Šachy",
+      "wrong": ["Plavání", "Tenis", "Volejbal"]
+    }
   },
   {
     "id": "spo-1098",
@@ -19429,6 +21739,11 @@
       "text": "Ding Liren: koji je to sport?",
       "right": "Šah",
       "wrong": ["Stolni tenis", "Ragbi", "Skijaško trčanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Ding Liren?",
+      "right": "Šachy",
+      "wrong": ["Stolní tenis", "Ragby", "Běh na lyžích"]
     }
   },
   {
@@ -19443,7 +21758,12 @@
       "right": "Boxing",
       "wrong": ["Rugby", "Sumo", "Motorcycle racing"]
     },
-    "hr": { "text": "George Foreman: koji je to sport?", "right": "Boks", "wrong": ["Ragbi", "Sumo", "Motociklizam"] }
+    "hr": { "text": "George Foreman: koji je to sport?", "right": "Boks", "wrong": ["Ragbi", "Sumo", "Motociklizam"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno George Foreman?",
+      "right": "Box",
+      "wrong": ["Ragby", "Sumó", "Motocyklové závody"]
+    }
   },
   {
     "id": "spo-1100",
@@ -19461,6 +21781,11 @@
       "text": "Samir Nasri: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Košarka", "Skijaški skokovi", "Hokej na ledu"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Samir Nasri?",
+      "right": "Fotbal",
+      "wrong": ["Basketbal", "Skoky na lyžích", "Lední hokej"]
     }
   },
   {
@@ -19475,7 +21800,12 @@
       "right": "Football",
       "wrong": ["Handball", "Biathlon", "Wrestling"]
     },
-    "hr": { "text": "Luke Shaw: koji je to sport?", "right": "Nogomet", "wrong": ["Rukomet", "Biatlon", "Hrvanje"] }
+    "hr": { "text": "Luke Shaw: koji je to sport?", "right": "Nogomet", "wrong": ["Rukomet", "Biatlon", "Hrvanje"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Luke Shaw?",
+      "right": "Fotbal",
+      "wrong": ["Házená", "Biatlon", "Zápas"]
+    }
   },
   {
     "id": "spo-1102",
@@ -19489,7 +21819,12 @@
       "right": "Football",
       "wrong": ["Swimming", "Golf", "Chess"]
     },
-    "hr": { "text": "Antonio Rüdiger: koji je to sport?", "right": "Nogomet", "wrong": ["Plivanje", "Golf", "Šah"] }
+    "hr": { "text": "Antonio Rüdiger: koji je to sport?", "right": "Nogomet", "wrong": ["Plivanje", "Golf", "Šah"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Antonio Rüdiger?",
+      "right": "Fotbal",
+      "wrong": ["Plavání", "Golf", "Šachy"]
+    }
   },
   {
     "id": "spo-1103",
@@ -19507,6 +21842,11 @@
       "text": "İlkay Gündoğan: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Džudo", "Motociklizam", "Golf"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno İlkay Gündoğan?",
+      "right": "Fotbal",
+      "wrong": ["Judo", "Motocyklové závody", "Golf"]
     }
   },
   {
@@ -19525,6 +21865,11 @@
       "text": "John Obi Mikel: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Umjetničko klizanje", "Brzo klizanje", "Snooker"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Mikel John Obi?",
+      "right": "Fotbal",
+      "wrong": ["Krasobruslení", "Rychlobruslení", "Snooker"]
     }
   },
   {
@@ -19543,6 +21888,11 @@
       "text": "Igor Akinfejev: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Motociklizam", "Biciklizam", "Snooker"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Igor Akinfeev?",
+      "right": "Fotbal",
+      "wrong": ["Motocyklové závody", "Cyklistika", "Snooker"]
     }
   },
   {
@@ -19561,6 +21911,11 @@
       "text": "Davor Šuker: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Skijaško trčanje", "Skijaški skokovi", "Tenis"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Davor Šuker?",
+      "right": "Fotbal",
+      "wrong": ["Běh na lyžích", "Skoky na lyžích", "Tenis"]
     }
   },
   {
@@ -19575,6 +21930,11 @@
       "text": "Marta Vieira da Silva: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Rukomet", "Sumo", "Bejzbol"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Marta?",
+      "right": "Fotbal",
+      "wrong": ["Házená", "Sumó", "Baseball"]
     }
   },
   {
@@ -19593,6 +21953,11 @@
       "text": "César Azpilicueta: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Rukomet", "Atletika", "Hokej na ledu"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno César Azpilicueta?",
+      "right": "Fotbal",
+      "wrong": ["Házená", "Atletika", "Lední hokej"]
     }
   },
   {
@@ -19611,6 +21976,11 @@
       "text": "Clarence Seedorf: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Kriket", "Hokej na ledu", "Odbojka"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Clarence Seedorf?",
+      "right": "Fotbal",
+      "wrong": ["Kriket", "Lední hokej", "Volejbal"]
     }
   },
   {
@@ -19629,6 +21999,11 @@
       "text": "Michael Essien: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Biciklizam", "Odbojka", "Brzo klizanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Michael Essien?",
+      "right": "Fotbal",
+      "wrong": ["Cyklistika", "Volejbal", "Rychlobruslení"]
     }
   },
   {
@@ -19647,6 +22022,11 @@
       "text": "Gianluigi Donnarumma: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Hokej na ledu", "Skijaški skokovi", "Stolni tenis"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Gianluigi Donnarumma?",
+      "right": "Fotbal",
+      "wrong": ["Lední hokej", "Skoky na lyžích", "Stolní tenis"]
     }
   },
   {
@@ -19665,6 +22045,11 @@
       "text": "Lautaro Martínez: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Odbojka", "Umjetničko klizanje", "Košarka"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Lautaro Martínez?",
+      "right": "Fotbal",
+      "wrong": ["Volejbal", "Krasobruslení", "Basketbal"]
     }
   },
   {
@@ -19675,7 +22060,12 @@
     "source": "https://en.wikipedia.org/wiki/Declan_Rice",
     "checked": "2026-12-24",
     "en": { "text": "Which sport is Declan Rice known for?", "right": "Football", "wrong": ["Sumo", "Chess", "Rugby"] },
-    "hr": { "text": "Declan Rice: koji je to sport?", "right": "Nogomet", "wrong": ["Sumo", "Šah", "Ragbi"] }
+    "hr": { "text": "Declan Rice: koji je to sport?", "right": "Nogomet", "wrong": ["Sumo", "Šah", "Ragbi"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Declan Rice?",
+      "right": "Fotbal",
+      "wrong": ["Sumó", "Šachy", "Ragby"]
+    }
   },
   {
     "id": "spo-1114",
@@ -19693,6 +22083,11 @@
       "text": "Julián Álvarez: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Skijaški skokovi", "Džudo", "Snooker"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Julián Álvarez?",
+      "right": "Fotbal",
+      "wrong": ["Skoky na lyžích", "Judo", "Snooker"]
     }
   },
   {
@@ -19711,6 +22106,11 @@
       "text": "Ansu Fati: koji je to sport?",
       "right": "Nogomet",
       "wrong": ["Vaterpolo", "Skijaški skokovi", "Umjetničko klizanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Ansu Fati?",
+      "right": "Fotbal",
+      "wrong": ["Vodní pólo", "Skoky na lyžích", "Krasobruslení"]
     }
   },
   {
@@ -19729,6 +22129,11 @@
       "text": "Alberto Contador: koji je to sport?",
       "right": "Biciklizam",
       "wrong": ["Plivanje", "Džudo", "Umjetničko klizanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Alberto Contador?",
+      "right": "Cyklistika",
+      "wrong": ["Plavání", "Judo", "Krasobruslení"]
     }
   },
   {
@@ -19747,6 +22152,11 @@
       "text": "Tim Duncan: koji je to sport?",
       "right": "Košarka",
       "wrong": ["Skijaški skokovi", "Odbojka", "Umjetničko klizanje"]
+    },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Tim Duncan?",
+      "right": "Basketbal",
+      "wrong": ["Skoky na lyžích", "Volejbal", "Krasobruslení"]
     }
   },
   {
@@ -19761,7 +22171,12 @@
       "right": "Chess",
       "wrong": ["Rowing", "Baseball", "Golf"]
     },
-    "hr": { "text": "Veselin Topalov: koji je to sport?", "right": "Šah", "wrong": ["Veslanje", "Bejzbol", "Golf"] }
+    "hr": { "text": "Veselin Topalov: koji je to sport?", "right": "Šah", "wrong": ["Veslanje", "Bejzbol", "Golf"] },
+    "cs": {
+      "text": "Se kterým sportem se pojí jméno Veselin Topalov?",
+      "right": "Šachy",
+      "wrong": ["Veslování", "Baseball", "Golf"]
+    }
   },
   {
     "id": "spo-1119",
@@ -19777,6 +22192,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Final Fantasy IX“?",
+      "right": "Square",
+      "wrong": ["Ubisoft Montreal", "Paradox Development Studio", "Remedy Entertainment"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Final Fantasy IX“?",
       "right": "Square",
       "wrong": ["Ubisoft Montreal", "Paradox Development Studio", "Remedy Entertainment"]
     }
@@ -19797,6 +22217,11 @@
       "text": "Koji je studio napravio videoigru „Limbo“?",
       "right": "Playdead",
       "wrong": ["Ubisoft Reflections", "EA Mobile", "Ubisoft Montreal"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Limbo“?",
+      "right": "Playdead",
+      "wrong": ["Ubisoft Reflections", "EA Mobile", "Ubisoft Montreal"]
     }
   },
   {
@@ -19813,6 +22238,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Geometry Dash“?",
+      "right": "RobTop Games",
+      "wrong": ["Bethesda Game Studios", "Blizzard Albany", "Rockstar San Diego"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Geometry Dash“?",
       "right": "RobTop Games",
       "wrong": ["Bethesda Game Studios", "Blizzard Albany", "Rockstar San Diego"]
     }
@@ -19833,6 +22263,11 @@
       "text": "Koji je studio napravio videoigru „Tom Clancy's Rainbow Six Siege“?",
       "right": "Ubisoft Montreal",
       "wrong": ["Guerrilla Games", "Playdead", "Maxis"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Tom Clancy's Rainbow Six Siege“?",
+      "right": "Ubisoft Montreal",
+      "wrong": ["Guerrilla Games", "Playdead", "Maxis"]
     }
   },
   {
@@ -19849,6 +22284,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Halo 2“?",
+      "right": "Bungie",
+      "wrong": ["Crystal Dynamics", "Firaxis Games", "SCS Software"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Halo 2“?",
       "right": "Bungie",
       "wrong": ["Crystal Dynamics", "Firaxis Games", "SCS Software"]
     }
@@ -19869,6 +22309,11 @@
       "text": "Koji je studio napravio videoigru „Chrono Trigger“?",
       "right": "Square",
       "wrong": ["TaleWorlds", "Scott Cawthon", "Treyarch"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Chrono Trigger“?",
+      "right": "Square",
+      "wrong": ["TaleWorlds", "Scott Cawthon", "Treyarch"]
     }
   },
   {
@@ -19887,6 +22332,11 @@
       "text": "Koji je studio napravio videoigru „Garry's Mod“?",
       "right": "Facepunch Studios",
       "wrong": ["Aleksej Pažitnov", "Feral Interactive", "Crytek"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Garry's Mod“?",
+      "right": "Facepunch Studios",
+      "wrong": ["Alexey Pajitnov", "Feral Interactive", "Crytek"]
     }
   },
   {
@@ -19903,6 +22353,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Tekken 3“?",
+      "right": "Namco",
+      "wrong": ["Santa Monica Studio", "Ubisoft Reflections", "Red Storm Entertainment"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Tekken 3“?",
       "right": "Namco",
       "wrong": ["Santa Monica Studio", "Ubisoft Reflections", "Red Storm Entertainment"]
     }
@@ -19923,6 +22378,11 @@
       "text": "Koji je studio napravio videoigru „God of War II“?",
       "right": "Santa Monica Studio",
       "wrong": ["Namco", "Creative Assembly", "Wargaming"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „God of War II“?",
+      "right": "Santa Monica Studio",
+      "wrong": ["Namco", "Creative Assembly", "Wargaming"]
     }
   },
   {
@@ -19941,6 +22401,11 @@
       "text": "Koji je studio napravio videoigru „Hay Day“?",
       "right": "Supercell",
       "wrong": ["Tiger Electronics", "Aleksej Pažitnov", "CD Projekt RED"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Hay Day“?",
+      "right": "Supercell",
+      "wrong": ["Tiger Electronics", "Alexey Pajitnov", "CD Projekt RED"]
     }
   },
   {
@@ -19959,6 +22424,11 @@
       "text": "Koji je studio napravio videoigru „Rocket League“?",
       "right": "Psyonix",
       "wrong": ["EA Mobile", "Rockstar Toronto", "Rockstar Leeds"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Rocket League“?",
+      "right": "Psyonix",
+      "wrong": ["EA Mobile", "Rockstar Toronto", "Rockstar Leeds"]
     }
   },
   {
@@ -19975,6 +22445,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Hollow Knight“?",
+      "right": "Team Cherry",
+      "wrong": ["Guerrilla Games", "Rockstar Vancouver", "Ubisoft Reflections"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Hollow Knight“?",
       "right": "Team Cherry",
       "wrong": ["Guerrilla Games", "Rockstar Vancouver", "Ubisoft Reflections"]
     }
@@ -20013,6 +22488,11 @@
       "text": "Koji je studio napravio videoigru „FIFA 18“?",
       "right": "EA Vancouver",
       "wrong": ["Rockstar North", "Crytek", "Core Design"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „FIFA 18“?",
+      "right": "EA Vancouver",
+      "wrong": ["Rockstar North", "Crytek", "Core Design"]
     }
   },
   {
@@ -20031,6 +22511,11 @@
       "text": "Koji je studio napravio videoigru „Baldur's Gate 3“?",
       "right": "Larian Studios",
       "wrong": ["Crystal Dynamics", "Raven Software", "Monolith Soft"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Baldur's Gate 3“?",
+      "right": "Larian Studios",
+      "wrong": ["Crystal Dynamics", "Raven Software", "Monolith Soft"]
     }
   },
   {
@@ -20047,6 +22532,11 @@
     },
     "hr": {
       "text": "Koji je studio napravio videoigru „Far Cry 6“?",
+      "right": "Ubisoft Toronto",
+      "wrong": ["Larian Studios", "Rockstar Toronto", "Wargaming"]
+    },
+    "cs": {
+      "text": "Které studio vyvinulo hru „Far Cry 6“?",
       "right": "Ubisoft Toronto",
       "wrong": ["Larian Studios", "Rockstar Toronto", "Wargaming"]
     }

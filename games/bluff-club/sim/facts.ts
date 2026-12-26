@@ -31,8 +31,8 @@ const PACKS = Object.fromEntries(
   LANGS.map((lang) => [
     lang,
     new Map(
-      ENTRIES.flatMap(({ en, hr, ...rest }): [string, Fact][] => {
-        const words = { en, hr }[lang];
+      ENTRIES.flatMap(({ en, hr, cs, ...rest }): [string, Fact][] => {
+        const words = { en, hr, cs }[lang];
         return words ? [[rest.id, { ...rest, ...words, lang }]] : [];
       }),
     ),

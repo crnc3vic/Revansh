@@ -24,7 +24,8 @@
     "source": "https://en.wikipedia.org/wiki/List_of_animal_names",
     "checked": "2026-12-23",
     "en": { "text": "What is a female horse called?", "right": "Mare", "wrong": ["Ewe", "Sow", "Doe"] },
-    "hr": { "text": "Kako se zove ženka konja?", "right": "Kobila", "wrong": ["Ovca", "Krmača", "Košuta"] }
+    "hr": { "text": "Kako se zove ženka konja?", "right": "Kobila", "wrong": ["Ovca", "Krmača", "Košuta"] },
+    "cs": { "text": "Jak se říká samici koně?", "right": "Klisna", "wrong": ["Bahnice", "Prasnice", "Laň"] }
   },
   {
     "id": "nat-004",
@@ -33,7 +34,8 @@
     "source": "https://en.wikipedia.org/wiki/List_of_common_misconceptions_about_science,_technology,_and_mathematics",
     "checked": "2026-12-23",
     "en": { "text": "What does a camel store in its hump?", "right": "Fat", "wrong": ["Water", "Air", "Milk"] },
-    "hr": { "text": "Što deva sprema u svojoj grbi?", "right": "Mast", "wrong": ["Vodu", "Zrak", "Mlijeko"] }
+    "hr": { "text": "Što deva sprema u svojoj grbi?", "right": "Mast", "wrong": ["Vodu", "Zrak", "Mlijeko"] },
+    "cs": { "text": "Co si velbloud ukládá do hrbu?", "right": "Tuk", "wrong": ["Vodu", "Vzduch", "Mléko"] }
   },
   {
     "id": "nat-005",
@@ -50,6 +52,11 @@
       "text": "Kako se psi uglavnom hlade?",
       "right": "Dahtanjem",
       "wrong": ["Kihanjem", "Zijevanjem", "Lajanjem"]
+    },
+    "cs": {
+      "text": "Jak se psi nejčastěji ochlazují?",
+      "right": "Zrychleným dýcháním",
+      "wrong": ["Kýcháním", "Zíváním", "Štěkáním"]
     }
   },
   {
@@ -67,6 +74,11 @@
       "text": "U koju skupinu živih bića spada šampinjon?",
       "right": "U gljive",
       "wrong": ["U biljke", "U životinje", "U bakterije"]
+    },
+    "cs": {
+      "text": "Do které říše organismů patří hřib?",
+      "right": "Houby",
+      "wrong": ["Rostliny", "Živočichové", "Bakterie"]
     }
   },
   {
@@ -84,6 +96,11 @@
       "text": "Lišćem kojeg se drveta hrane koale?",
       "right": "Eukaliptusa",
       "wrong": ["Kokosove palme", "Trešnje", "Vrbe"]
+    },
+    "cs": {
+      "text": "Listy kterého stromu se živí koaly?",
+      "right": "Blahovičníku",
+      "wrong": ["Kokosové palmy", "Třešně", "Vrby"]
     }
   },
   {
@@ -97,7 +114,8 @@
       "right": "Giraffe",
       "wrong": ["Elephant", "Camel", "Moose"]
     },
-    "hr": { "text": "Koja je životinja najviša na svijetu?", "right": "Žirafa", "wrong": ["Slon", "Deva", "Los"] }
+    "hr": { "text": "Koja je životinja najviša na svijetu?", "right": "Žirafa", "wrong": ["Slon", "Deva", "Los"] },
+    "cs": { "text": "Které zvíře je nejvyšší na světě?", "right": "Žirafa", "wrong": ["Slon", "Velbloud", "Los"] }
   },
   {
     "id": "nat-009",
@@ -114,6 +132,11 @@
       "text": "Koja riba bez straha živi među lovkama moruzgve koja žari?",
       "right": "Riba klaun",
       "wrong": ["Losos", "Sabljarka", "Tuna"]
+    },
+    "cs": {
+      "text": "Která ryba bezpečně žije mezi žahavými chapadly sasanek?",
+      "right": "Klaun",
+      "wrong": ["Losos", "Mečoun", "Tuňák"]
     }
   },
   {
@@ -131,6 +154,11 @@
       "text": "Koja je kopnena životinja najbrža u sprintu?",
       "right": "Gepard",
       "wrong": ["Lav", "Hrt", "Trkaći konj"]
+    },
+    "cs": {
+      "text": "Které suchozemské zvíře je nejrychlejší na krátkou vzdálenost?",
+      "right": "Gepard",
+      "wrong": ["Lev", "Chrt", "Závodní kůň"]
     }
   },
   {
@@ -268,7 +296,8 @@
     "source": "https://en.wikipedia.org/wiki/List_of_animal_names",
     "checked": "2026-12-23",
     "en": { "text": "What is a baby goat called?", "right": "Kid", "wrong": ["Lamb", "Calf", "Foal"] },
-    "hr": { "text": "Kako se zove mladunče koze?", "right": "Jare", "wrong": ["Janje", "Tele", "Ždrijebe"] }
+    "hr": { "text": "Kako se zove mladunče koze?", "right": "Jare", "wrong": ["Janje", "Tele", "Ždrijebe"] },
+    "cs": { "text": "Jak se říká mláděti kozy?", "right": "Kůzle", "wrong": ["Jehně", "Tele", "Hříbě"] }
   },
   {
     "id": "nat-020",
@@ -840,7 +869,8 @@
     "source": "https://en.wikipedia.org/wiki/Octopus",
     "checked": "2026-12-23",
     "en": { "text": "How many hearts does an octopus have?", "right": "Three", "wrong": ["Two", "Five", "Eight"] },
-    "hr": { "text": "Koliko srca ima hobotnica?", "right": "Tri", "wrong": ["Dva", "Pet", "Osam"] }
+    "hr": { "text": "Koliko srca ima hobotnica?", "right": "Tri", "wrong": ["Dva", "Pet", "Osam"] },
+    "cs": { "text": "Kolik srdcí má chobotnice?", "right": "Tři", "wrong": ["Dvě", "Pět", "Osm"] }
   },
   {
     "id": "nat-056",
@@ -853,7 +883,8 @@
       "text": "Kakvog je oblika kakica vombata?",
       "right": "Kockastog",
       "wrong": ["Spiralnog", "Plosnatog", "Prstenastog"]
-    }
+    },
+    "cs": { "text": "Jaký tvar má trus vombata?", "right": "Kostičky", "wrong": ["Spirálky", "Placky", "Kroužky"] }
   },
   {
     "id": "nat-057",
@@ -913,7 +944,8 @@
     "source": "https://en.wikipedia.org/wiki/Bamboo",
     "checked": "2026-12-23",
     "en": { "text": "Bamboo is a giant kind of what?", "right": "Grass", "wrong": ["Fern", "Palm", "Moss"] },
-    "hr": { "text": "Bambus je divovska vrsta čega?", "right": "Trave", "wrong": ["Paprati", "Palme", "Mahovine"] }
+    "hr": { "text": "Bambus je divovska vrsta čega?", "right": "Trave", "wrong": ["Paprati", "Palme", "Mahovine"] },
+    "cs": { "text": "Mezi které rostliny patří bambus?", "right": "Trávy", "wrong": ["Kapradiny", "Palmy", "Mechy"] }
   },
   {
     "id": "nat-061",
@@ -926,7 +958,8 @@
       "text": "Koja krznena životinja nese jaja?",
       "right": "Čudnovati kljunaš",
       "wrong": ["Koala", "Dabar", "Merkat"]
-    }
+    },
+    "cs": { "text": "Který chlupatý savec klade vejce?", "right": "Ptakopysk", "wrong": ["Koala", "Bobr", "Surikata"] }
   },
   {
     "id": "nat-062",
@@ -1275,7 +1308,8 @@
     "source": "https://en.wikipedia.org/wiki/Octopus",
     "checked": "2026-12-23",
     "en": { "text": "What colour is an octopus's blood?", "right": "Blue", "wrong": ["Yellow", "Black", "Purple"] },
-    "hr": { "text": "Koje je boje krv hobotnice?", "right": "Plave", "wrong": ["Žute", "Crne", "Ljubičaste"] }
+    "hr": { "text": "Koje je boje krv hobotnice?", "right": "Plave", "wrong": ["Žute", "Crne", "Ljubičaste"] },
+    "cs": { "text": "Jakou barvu má krev chobotnice?", "right": "Modrou", "wrong": ["Žlutou", "Černou", "Fialovou"] }
   },
   {
     "id": "nat-083",
@@ -1556,7 +1590,8 @@
     "source": "https://en.wikipedia.org/wiki/Cat",
     "checked": "2026-12-23",
     "en": { "text": "Which taste can cats not detect?", "right": "Sweet", "wrong": ["Salty", "Sour", "Bitter"] },
-    "hr": { "text": "Koji okus mačke ne osjećaju?", "right": "Slatko", "wrong": ["Slano", "Kiselo", "Gorko"] }
+    "hr": { "text": "Koji okus mačke ne osjećaju?", "right": "Slatko", "wrong": ["Slano", "Kiselo", "Gorko"] },
+    "cs": { "text": "Kterou chuť kočky nevnímají?", "right": "Sladkou", "wrong": ["Slanou", "Kyselou", "Hořkou"] }
   },
   {
     "id": "nat-101",
@@ -1667,7 +1702,8 @@
     "source": "https://en.wikipedia.org/wiki/Dromedary",
     "checked": "2026-12-24",
     "en": { "text": "How many humps does a dromedary camel have?", "right": "One", "wrong": ["Two", "Three", "None"] },
-    "hr": { "text": "Koliko grba ima dromedar?", "right": "Jednu", "wrong": ["Dvije", "Tri", "Nijednu"] }
+    "hr": { "text": "Koliko grba ima dromedar?", "right": "Jednu", "wrong": ["Dvije", "Tri", "Nijednu"] },
+    "cs": { "text": "Kolik hrbů má dromedár?", "right": "Jeden", "wrong": ["Dva", "Tři", "Žádný"] }
   },
   {
     "id": "nat-108",
@@ -1884,7 +1920,8 @@
       "text": "Koja od ovih velikih mačaka ne može rikati?",
       "right": "Gepard",
       "wrong": ["Lav", "Tigar", "Jaguar"]
-    }
+    },
+    "cs": { "text": "Která z těchto šelem neumí řvát jako lev?", "right": "Gepard", "wrong": ["Lev", "Tygr", "Jaguár"] }
   },
   {
     "id": "nat-121",
@@ -2016,7 +2053,8 @@
       "right": "One",
       "wrong": ["Two", "Three", "Five"]
     },
-    "hr": { "text": "Koliko prstiju konj danas ima na svakoj nozi?", "right": "Jedan", "wrong": ["Dva", "Tri", "Pet"] }
+    "hr": { "text": "Koliko prstiju konj danas ima na svakoj nozi?", "right": "Jedan", "wrong": ["Dva", "Tri", "Pet"] },
+    "cs": { "text": "Kolik prstů má dnešní kůň na každé noze?", "right": "Jeden", "wrong": ["Dva", "Tři", "Pět"] }
   },
   {
     "id": "nat-129",
@@ -3608,7 +3646,8 @@
     "source": "https://en.wikipedia.org/wiki/Cuttlefish",
     "checked": "2026-12-24",
     "en": { "text": "Which letter does the pupil of a cuttlefish look like?", "right": "W", "wrong": ["O", "T", "X"] },
-    "hr": { "text": "Na koje slovo podsjeća zjenica sipe?", "right": "Na W", "wrong": ["Na O", "Na T", "Na X"] }
+    "hr": { "text": "Na koje slovo podsjeća zjenica sipe?", "right": "Na W", "wrong": ["Na O", "Na T", "Na X"] },
+    "cs": { "text": "Které písmeno připomíná zornice sépie?", "right": "W", "wrong": ["O", "T", "X"] }
   },
   {
     "id": "nat-225",
@@ -3796,7 +3835,8 @@
     "source": "https://en.wikipedia.org/wiki/Coral",
     "checked": "2026-12-24",
     "en": { "text": "What are corals?", "right": "Animals", "wrong": ["Rocks", "Plants", "Shells"] },
-    "hr": { "text": "Što su koralji?", "right": "Životinje", "wrong": ["Kamenje", "Biljke", "Školjke"] }
+    "hr": { "text": "Što su koralji?", "right": "Životinje", "wrong": ["Kamenje", "Biljke", "Školjke"] },
+    "cs": { "text": "Co jsou koráli?", "right": "Živočichové", "wrong": ["Kameny", "Rostliny", "Mušle"] }
   },
   {
     "id": "nat-237",
@@ -4307,7 +4347,8 @@
     "source": "https://en.wikipedia.org/wiki/Insect",
     "checked": "2026-12-24",
     "en": { "text": "How many legs does an insect have?", "right": "Six", "wrong": ["Four", "Eight", "Ten"] },
-    "hr": { "text": "Koliko nogu ima kukac?", "right": "Šest", "wrong": ["Četiri", "Osam", "Deset"] }
+    "hr": { "text": "Koliko nogu ima kukac?", "right": "Šest", "wrong": ["Četiri", "Osam", "Deset"] },
+    "cs": { "text": "Kolik nohou má dospělý hmyz?", "right": "Šest", "wrong": ["Čtyři", "Osm", "Deset"] }
   },
   {
     "id": "nat-268",
@@ -4469,7 +4510,12 @@
     "source": "https://en.wikipedia.org/wiki/Drone_(bee)",
     "checked": "2026-12-24",
     "en": { "text": "What can a male honeybee, a drone, not do?", "right": "Sting", "wrong": ["Fly", "See", "Eat"] },
-    "hr": { "text": "Što trut, mužjak pčele, ne može?", "right": "Ubosti", "wrong": ["Letjeti", "Vidjeti", "Jesti"] }
+    "hr": { "text": "Što trut, mužjak pčele, ne može?", "right": "Ubosti", "wrong": ["Letjeti", "Vidjeti", "Jesti"] },
+    "cs": {
+      "text": "Co včelí sameček neboli trubec nedokáže?",
+      "right": "Bodnout žihadlem",
+      "wrong": ["Létat", "Vidět", "Jíst"]
+    }
   },
   {
     "id": "nat-278",
@@ -7162,7 +7208,8 @@
     "source": "https://en.wikipedia.org/wiki/Foal",
     "checked": "2026-12-24",
     "en": { "text": "What is a baby horse called?", "right": "Foal", "wrong": ["Calf", "Lamb", "Piglet"] },
-    "hr": { "text": "Kako se zove mladunče konja?", "right": "Ždrijebe", "wrong": ["Tele", "Janje", "Prase"] }
+    "hr": { "text": "Kako se zove mladunče konja?", "right": "Ždrijebe", "wrong": ["Tele", "Janje", "Prase"] },
+    "cs": { "text": "Jak se říká mláděti koně?", "right": "Hříbě", "wrong": ["Tele", "Jehně", "Sele"] }
   },
   {
     "id": "nat-439",
@@ -7171,7 +7218,8 @@
     "source": "https://en.wikipedia.org/wiki/Sheep",
     "checked": "2026-12-24",
     "en": { "text": "What is a male sheep called?", "right": "Ram", "wrong": ["Stallion", "Boar", "Drake"] },
-    "hr": { "text": "Kako se zove mužjak ovce?", "right": "Ovan", "wrong": ["Pastuh", "Nerast", "Patak"] }
+    "hr": { "text": "Kako se zove mužjak ovce?", "right": "Ovan", "wrong": ["Pastuh", "Nerast", "Patak"] },
+    "cs": { "text": "Jak se říká samci ovce?", "right": "Beran", "wrong": ["Hřebec", "Kanec", "Kačer"] }
   },
   {
     "id": "nat-440",
@@ -7805,7 +7853,8 @@
       "text": "Zbog kojeg su metala dabrovi prednji zubi narančasti?",
       "right": "Zbog željeza",
       "wrong": ["Zbog zlata", "Zbog bakra", "Zbog kositra"]
-    }
+    },
+    "cs": { "text": "Který kov barví bobří řezáky do oranžova?", "right": "Železo", "wrong": ["Zlato", "Měď", "Cín"] }
   },
   {
     "id": "nat-478",
@@ -10552,6 +10601,11 @@
       "text": "Što prekrasni odrasli noćni leptir luna nikad ne radi?",
       "right": "Ne jede",
       "wrong": ["Ne leti", "Ne pari se", "Ne odmara se"]
+    },
+    "cs": {
+      "text": "Co dospělý motýl martináč měsíčitý nikdy nedělá?",
+      "right": "Nejí",
+      "wrong": ["Nelétá", "Nepáří se", "Neodpočívá"]
     }
   },
   {

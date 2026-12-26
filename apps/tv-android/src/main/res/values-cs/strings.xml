@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Revansh</string>
+    <string name="start_title">Připoj televizi</string>
+    <string name="start_help">Spusť Revansh na počítači ve stejné síti jako televize. Server se tu objeví sám.</string>
+    <string name="searching">Hledám Revansh v síti…</string>
+    <string name="opening">Otevírám %1$s…</string>
+    <string name="no_answer">Server %1$s neodpovídá</string>
+    <string name="no_game">Na adrese %1$s není stránka hry</string>
+    <string name="bad_certificate">Server %1$s nemá platný certifikát</string>
+    <string name="stopped">Hra se zastavila. Znovu se připoj a pokračuj ve hře.</string>
+    <string name="too_old">Televize má webové jádro verze %1$s. Revansh potřebuje aspoň verzi 94. V Obchodě Play aktualizuj Android System WebView.</string>
+    <string name="not_an_address">Neplatná adresa. Zkus třeba 192.168.1.20</string>
+    <string name="connected">Připojeno k serveru %1$s</string>
+    <string name="public_server">%1$s (veřejný server)</string>
+    <string name="play_on">Hrát na %1$s</string>
+    <string name="address_label">Nebo zadej adresu, třeba 192.168.1.20</string>
+    <string name="connect">Připojit</string>
+    <string name="leave_title">Ukončit Revansh?</string>
+    <string name="leave_no">Pokračovat ve hře</string>
+    <string name="leave_change">Změnit server</string>
+    <string name="leave_yes">Ukončit</string>
+</resources>

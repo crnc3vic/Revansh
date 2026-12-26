@@ -2,6 +2,7 @@
 import { spawnSync } from "node:child_process";
 import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join, relative } from "node:path";
+import { pathToFileURL } from "node:url";
 import { isRude, LANGS, plainText } from "@gamerr/kit";
 import { type Content, slug } from "@gamerr/kit/content";
 
@@ -54,7 +55,7 @@ export async function load(name: string): Promise<Pack> {
   const file = join(ROOT, folder, "index.ts");
   if (!existsSync(file))
     throw new Error(`${folder} needs an index.ts that describes its entries. See @gamerr/kit/content.`);
-  return { name, folder, content: (await import(file)).default };
+  return { name, folder, content: (await import(pathToFileURL(file).href)).default };
 }
 
 /** Reads a list of entries. Throws with the line of the mistake when it is not JSON. */

@@ -16,7 +16,7 @@ const { values: args } = parseArgs({
     seconds: { type: "string", default: "300" },
     length: { type: "string", default: "quick" },
     out: { type: "string" },
-    /** en, hr, or mixed: the TV in Croatian and every second phone in English. */
+    /** en, hr, cs, or mixed: the TV in Croatian and every second phone in English. */
     lang: { type: "string", default: "en" },
     "no-drop": { type: "boolean", default: false },
     /** good, or bad: 60 to 260 ms each way, and one cut of several seconds. */
@@ -33,7 +33,7 @@ const seated = Math.min(8, playerCount + guests);
 const matchSeconds = Number(args.seconds);
 if (!args.game || !Number.isInteger(playerCount) || playerCount < 1 || !(matchSeconds > 0)) {
   console.error(
-    "Usage: playtest.mjs --game <id> [--players 4] [--audience 0] [--base URL] [--seconds 300] [--length quick|full] [--out DIR] [--lang en|hr|mixed] [--no-drop] [--network good|bad] [--matches 1]",
+    "Usage: playtest.mjs --game <id> [--players 4] [--audience 0] [--base URL] [--seconds 300] [--length quick|full] [--out DIR] [--lang en|hr|cs|mixed] [--no-drop] [--network good|bad] [--matches 1]",
   );
   process.exit(2);
 }

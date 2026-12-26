@@ -14,10 +14,10 @@ export interface Word {
 export const WORDS: readonly Word[] = [
   ...DOODLES.map((doodle) => ({
     id: doodle.id,
-    names: { en: answersIn(doodle, "en"), hr: answersIn(doodle, "hr") },
+    names: { en: answersIn(doodle, "en"), hr: answersIn(doodle, "hr"), cs: answersIn(doodle, "cs") },
     doodle,
   })),
-  ...pack.map(({ id, en, hr }) => ({ id, names: { en: [en], hr: [hr] } })),
+  ...pack.map(({ id, en, hr, cs }) => ({ id, names: { en: [en], hr: [hr], cs: [cs] } })),
 ];
 
 const byId = new Map(WORDS.map((w) => [w.id, w]));

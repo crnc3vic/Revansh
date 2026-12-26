@@ -50,7 +50,9 @@ A jinx needs three clean words with that letter. The phone offers every letter w
 
 **Traps:** `sim/traps.ts` has them all, 24 for each language. Four English ones catch nearly nothing or nearly everything in Croatian: A, E at the end, double letters, and two vowels side by side. In their place Croatian has K, I, A at the end, and letters with a mark (č, ć, đ, š, ž). Y is a consonant. Š is not S, and lj and nj are two letters. "Not first: last word's last letter" does nothing on the first word of a round.
 
-**Languages:** the words are in the language of the TV, English or Croatian, because all players share them and the traps look at their letters. Categories, rules and buttons follow each phone, so a phone in English asks for "One Croatian word" when the TV is in Croatian.
+**Languages:** the words are in the language of the TV, English, Croatian or Czech, because all players share them and the traps look at their letters. Categories, rules and buttons follow each phone, so a phone in English asks for "One Croatian word" when the TV is in Croatian.
+
+**Czech words:** The Czech starter dictionary draws on all 30 categories. The game restores missing accents, so players can type "lzice" for "lžíce". Czech uses the same set of traps as Croatian. Its vowel rules include Y, all long vowels and Ě, and the trap for letters with a mark covers all Czech diacritics. Each written letter counts once, so CH counts as two.
 
 **Croatian words:** every form of a word is on the list, such as "žlica", "žlice" and "žlicom". After one of them the others count as used, as far as `sameCroatianWord` sees it. A word typed without marks gets them back: "zlica" becomes "žlica". The words of the category come first, so "kuca" means "kuća" in a city.
 
@@ -64,7 +66,7 @@ A jinx needs three clean words with that letter. The phone offers every letter w
 
 **Look and sound:** dry, busy, a little official. Palette: `#123a35`, `#fbf3df`, `#c02a22`, `#15714a`, `#e86a4a`. Typewriter, bell and stamps, over a tiptoeing bass.
 
-**Content:** 30 categories with 150 or more words in each language, which decide what is solvable and what bots play. People may type any word of the word lists: 114,516 English words and 932,993 Croatian forms.
+**Content:** 30 categories with 150 or more words in each language, which decide what is solvable and what bots play. People may type any word of the word lists: 114,516 English words, 932,993 Croatian forms and the Czech category vocabulary.
 
 **Options:** time usual or double, sabotage on or off.
 

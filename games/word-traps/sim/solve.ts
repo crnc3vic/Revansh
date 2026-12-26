@@ -8,7 +8,8 @@ export interface Pick {
 }
 
 /** The rules that each word breaks as the first word of a round. */
-export const table = (words: readonly string[]): number[] => words.map((word) => broken(word, null));
+export const table = (words: readonly string[], lang: Lang = "en"): number[] =>
+  words.map((word) => broken(word, null, lang));
 
 /** Whether each player has enough words that break no trap of the others. */
 export function isSolvable(words: readonly number[], picks: readonly Pick[], seats: readonly number[]): boolean {
@@ -60,6 +61,7 @@ export function offerAgain(
 
 /** These go together in every category, for up to eight players. A test proves it. */
 export const EASY: Record<Lang, readonly RuleId[]> = {
+  cs: ["S01", "S02", "S03", "A02", "E04", "N03", "V03", "C01"],
   en: ["S01", "S03", "A02", "E01", "E02", "N03", "D01", "C01"],
   hr: ["S01", "S02", "S03", "A02", "N03", "M01", "V03", "C01"],
 };

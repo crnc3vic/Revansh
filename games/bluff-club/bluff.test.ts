@@ -456,7 +456,8 @@ it("does not let one lie test many guesses", () => {
 
 describe("the pack", () => {
   it("is enough for eight full matches without a repeat in each language", () => {
-    for (const facts of [FACTS, CROATIAN]) expect(facts.length).toBeGreaterThanOrEqual(8 * (10 + RULES.duels));
+    for (const facts of [FACTS, CROATIAN, factsIn("cs")])
+      expect(facts.length).toBeGreaterThanOrEqual(8 * (10 + RULES.duels));
   });
 
   it("brings new facts first, and the oldest ones when all have been seen", () => {

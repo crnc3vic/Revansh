@@ -14,7 +14,7 @@ export default {
     { lang: "hr", ends: ["Tiho", "Glasno"], at: ["snijeg koji pada", "knjižnica", "kafić", "usisavač", "raketa"] },
   ],
   longest: { ends: 34, at: 40 },
-  oneOf: { lang: ["en", "hr"] },
+  oneOf: { lang: ["en", "hr", "cs"] },
   rules: [
     'Each language has its own pairs, because players write their clues in one language. "lang" says which one it is.',
     '"ends" are the two opposites. Many things must fit between them, and people may argue about where.',

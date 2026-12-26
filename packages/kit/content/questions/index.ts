@@ -27,6 +27,11 @@ export default {
         right: "Nepal",
         wrong: ["Bhutan", "Sri Lanka", "Qatar"],
       },
+      cs: {
+        text: "Který stát má jako jediný na světě vlajku, která není obdélníková?",
+        right: "Nepál",
+        wrong: ["Bhútán", "Srí Lanka", "Katar"],
+      },
       hr: {
         text: "Koja jedina država ima zastavu koja nije pravokutna?",
         right: "Nepal",
@@ -46,7 +51,7 @@ export default {
       },
     },
   ],
-  optional: ["series"],
+  optional: ["series", "cs"],
   longest: { text: 90, right: 30, wrong: 30 },
   oneOf: { topic: Object.keys(PREFIX), level: [1, 2, 3] },
   levels: [
@@ -58,13 +63,13 @@ export default {
     'Leave "series" out. It is for many questions of one kind that were made from data, such as all capitals.',
     "Level 1: most people in the room know it. Level 3: perhaps one person knows it.",
     "Wrong answers are certainly wrong, but sound possible. They are about as long as the right one.",
-    "The wrong answers stand in the same order in both languages, because the phone and the TV can differ in language.",
+    "The wrong answers stand in the same order in every language, because the phone and the TV can differ in language.",
     "The game shuffles the answers. Never write the right one among the wrong ones.",
   ],
   file: (e) => e.topic,
   id: (e) => `${PREFIX[e.topic]}-#`,
   problems: (e) =>
-    ([e.en, e.hr] as const).flatMap((words) =>
+    ([e.en, e.hr, e.cs] as const).flatMap((words) =>
       words
         ? [
             ...(words.text.endsWith("?") ? [] : [`"text" must end with a question mark: "${words.text}"`]),

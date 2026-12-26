@@ -13,7 +13,7 @@ export interface Pair {
 
 /** Each language has its own list, because players write their clues in one language. */
 const listOf = (lang: Lang): readonly Pair[] => (list as Pair[]).filter((entry) => entry.lang === lang);
-const LISTS: Readonly<Record<Lang, readonly Pair[]>> = { en: listOf("en"), hr: listOf("hr") };
+const LISTS: Readonly<Record<Lang, readonly Pair[]>> = { en: listOf("en"), hr: listOf("hr"), cs: listOf("cs") };
 
 export const pairs = (lang: Lang): readonly Pair[] => LISTS[lang];
 /** Where the example with this number belongs. */

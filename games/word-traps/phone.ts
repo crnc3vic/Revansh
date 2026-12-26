@@ -99,16 +99,16 @@ function choose(state: Readonly<State>, me: Readonly<Player>, lang: Lang): Layou
     title: state.phase === "again" ? text.pickAgain : text.pickTrap,
     word: categoryNow(state)[lang],
     options: me.offers.map((rule): ChoiceOption => {
-      const caught = examples(rule, wordsNow(state));
+      const caught = examples(rule, wordsNow(state), state.lang);
       return { text: text.rules[rule], ...(caught ? { detail: text.catches(caught) } : {}) };
     }),
   };
 }
 
 /** Two words of the category that this trap would catch. */
-function examples(rule: RuleId, words: readonly string[]): string {
+function examples(rule: RuleId, words: readonly string[], lang: Lang): string {
   const found: string[] = [];
-  for (const word of words) if (breaks(rule, word, null) && found.push(word) === 2) break;
+  for (const word of words) if (breaks(rule, word, null, lang) && found.push(word) === 2) break;
   return found.join(", ");
 }
 

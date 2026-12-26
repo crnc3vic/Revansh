@@ -11,6 +11,7 @@ interface Entry {
   doodle: string;
   en: Words;
   hr: Words;
+  cs: Words;
 }
 
 /** What is wrong with a drawing. */
@@ -47,6 +48,18 @@ export default {
           "pizza delivery",
         ],
       },
+      cs: {
+        text: "šnek jde pozdě do práce",
+        lies: [
+          "čas letí",
+          "pomalý internet",
+          "závod s časem",
+          "pondělní ráno",
+          "rychlé občerstvení",
+          "stále ve frontě",
+          "rozvoz pizzy",
+        ],
+      },
       hr: {
         text: "puž kasni na posao",
         lies: [
@@ -79,7 +92,7 @@ export default {
           .filter((title) => tidy(title, lang) !== title.toUpperCase())
           .map((title) => `"${title}" in "${lang}" must have no quotes, no article in front and no mark at the end`),
         ...lies
-          .filter((lie) => saysTruth(tidy(lie, lang), { ...e, words: { en: e.en, hr: e.hr } }))
+          .filter((lie) => saysTruth(tidy(lie, lang), { ...e, words: { en: e.en, hr: e.hr, cs: e.cs } }))
           .map((lie) => `the lie "${lie}" in "${lang}" says the same as the secret: write another lie`),
       ];
     }),

@@ -112,7 +112,12 @@
       "right": "Augustus",
       "wrong": ["Julius Caesar", "Nero", "Hadrian"]
     },
-    "hr": { "text": "Tko je bio prvi rimski car?", "right": "August", "wrong": ["Julije Cezar", "Neron", "Hadrijan"] }
+    "hr": { "text": "Tko je bio prvi rimski car?", "right": "August", "wrong": ["Julije Cezar", "Neron", "Hadrijan"] },
+    "cs": {
+      "text": "Kdo byl prvním římským císařem?",
+      "right": "Augustus",
+      "wrong": ["Julius Caesar", "Nero", "Hadrián"]
+    }
   },
   {
     "id": "his-016",
@@ -1906,6 +1911,11 @@
       "text": "Koliko je otprilike godina imao Tutankamon kad je postao faraon?",
       "right": "9",
       "wrong": ["25", "40", "60"]
+    },
+    "cs": {
+      "text": "Kolik let bylo přibližně Tutanchamonovi, když se stal faraonem?",
+      "right": "9",
+      "wrong": ["25", "40", "60"]
     }
   },
   {
@@ -2659,7 +2669,8 @@
     "source": "https://en.wikipedia.org/wiki/Roman_numerals",
     "checked": "2026-12-24",
     "en": { "text": "What does the Roman numeral C stand for?", "right": "100", "wrong": ["10", "50", "500"] },
-    "hr": { "text": "Koji broj označava rimska brojka C?", "right": "100", "wrong": ["10", "50", "500"] }
+    "hr": { "text": "Koji broj označava rimska brojka C?", "right": "100", "wrong": ["10", "50", "500"] },
+    "cs": { "text": "Kolik znamená římská číslice C?", "right": "100", "wrong": ["10", "50", "500"] }
   },
   {
     "id": "his-166",
@@ -8704,7 +8715,8 @@
       "text": "Koliko je šilinga vrijedila britanska funta prije 1971.?",
       "right": "20",
       "wrong": ["8", "10", "50"]
-    }
+    },
+    "cs": { "text": "Kolik šilinků měla britská libra před rokem 1971?", "right": "20", "wrong": ["8", "10", "50"] }
   },
   {
     "id": "his-523",
@@ -12418,6 +12430,11 @@
       "text": "Koja je godina došla odmah nakon 1. godine prije Krista?",
       "right": "1. poslije Krista",
       "wrong": ["Nulta", "10. poslije Krista", "100. poslije Krista"]
+    },
+    "cs": {
+      "text": "Který rok následoval po roce 1 př. n. l.?",
+      "right": "1 n. l.",
+      "wrong": ["Rok 0", "10 n. l.", "100 n. l."]
     }
   },
   {
@@ -13541,7 +13558,8 @@
     "source": "https://en.wikipedia.org/wiki/Mars_(mythology)",
     "checked": "2026-12-24",
     "en": { "text": "What was Mars the Roman god of?", "right": "War", "wrong": ["Sleep", "Music", "Wine"] },
-    "hr": { "text": "Čega je bog bio rimski Mars?", "right": "Rata", "wrong": ["Sna", "Glazbe", "Vina"] }
+    "hr": { "text": "Čega je bog bio rimski Mars?", "right": "Rata", "wrong": ["Sna", "Glazbe", "Vina"] },
+    "cs": { "text": "Čeho byl Mars u Římanů bohem?", "right": "Války", "wrong": ["Spánku", "Hudby", "Vína"] }
   },
   {
     "id": "his-812",
@@ -13894,6 +13912,11 @@
       "text": "Čiji je nasljednik u Bijeloj kući Barack Obama?",
       "right": "George W. Bush",
       "wrong": ["William Howard Taft", "James Madison", "Martin Van Buren"]
+    },
+    "cs": {
+      "text": "Barack Obama – kdo byl prezidentem USA těsně před ním?",
+      "right": "George W. Bush",
+      "wrong": ["William Howard Taft", "James Madison", "Martin Van Buren"]
     }
   },
   {
@@ -14056,6 +14079,11 @@
       "text": "Čiji je nasljednik u Bijeloj kući Donald Trump?",
       "right": "Barack Obama",
       "wrong": ["Theodore Roosevelt", "Woodrow Wilson", "Zachary Taylor"]
+    },
+    "cs": {
+      "text": "Donald Trump – kdo byl prezidentem USA těsně před ním?",
+      "right": "Barack Obama",
+      "wrong": ["Theodore Roosevelt", "Woodrow Wilson", "Zachary Taylor"]
     }
   },
   {
@@ -14176,6 +14204,11 @@
     },
     "hr": {
       "text": "Čiji je nasljednik u Bijeloj kući Ronald Reagan?",
+      "right": "Jimmy Carter",
+      "wrong": ["Millard Fillmore", "Thomas Jefferson", "Calvin Coolidge"]
+    },
+    "cs": {
+      "text": "Ronald Reagan – kdo byl prezidentem USA těsně před ním?",
       "right": "Jimmy Carter",
       "wrong": ["Millard Fillmore", "Thomas Jefferson", "Calvin Coolidge"]
     }
@@ -14334,6 +14367,11 @@
     },
     "hr": {
       "text": "Čiji je nasljednik u Bijeloj kući Abraham Lincoln?",
+      "right": "James Buchanan",
+      "wrong": ["William Howard Taft", "Warren G. Harding", "John Tyler"]
+    },
+    "cs": {
+      "text": "Abraham Lincoln – kdo byl prezidentem USA těsně před ním?",
       "right": "James Buchanan",
       "wrong": ["William Howard Taft", "Warren G. Harding", "John Tyler"]
     }
@@ -14498,6 +14536,11 @@
       "text": "Čiji je nasljednik u Bijeloj kući George W. Bush?",
       "right": "Bill Clinton",
       "wrong": ["Thomas Jefferson", "Ulysses S. Grant", "John Adams"]
+    },
+    "cs": {
+      "text": "George W. Bush – kdo byl prezidentem USA těsně před ním?",
+      "right": "Bill Clinton",
+      "wrong": ["Thomas Jefferson", "Ulysses S. Grant", "John Adams"]
     }
   },
   {
@@ -14656,6 +14699,11 @@
       "text": "Čiji je nasljednik u Bijeloj kući Joe Biden?",
       "right": "Donald Trump",
       "wrong": ["William Henry Harrison", "John Adams", "John Tyler"]
+    },
+    "cs": {
+      "text": "Joe Biden – kdo byl prezidentem USA těsně před ním?",
+      "right": "Donald Trump",
+      "wrong": ["William Henry Harrison", "John Adams", "John Tyler"]
     }
   },
   {
@@ -14790,6 +14838,11 @@
     },
     "hr": {
       "text": "Čiji je nasljednik u Bijeloj kući John F. Kennedy?",
+      "right": "Dwight D. Eisenhower",
+      "wrong": ["William Henry Harrison", "Rutherford B. Hayes", "Woodrow Wilson"]
+    },
+    "cs": {
+      "text": "John F. Kennedy – kdo byl prezidentem USA těsně před ním?",
       "right": "Dwight D. Eisenhower",
       "wrong": ["William Henry Harrison", "Rutherford B. Hayes", "Woodrow Wilson"]
     }
@@ -14946,6 +14999,11 @@
       "text": "Čiji je nasljednik u Bijeloj kući Franklin Delano Roosevelt?",
       "right": "Herbert Hoover",
       "wrong": ["James A. Garfield", "Millard Fillmore", "James K. Polk"]
+    },
+    "cs": {
+      "text": "Franklin Delano Roosevelt – kdo byl prezidentem USA těsně před ním?",
+      "right": "Herbert Hoover",
+      "wrong": ["James A. Garfield", "Millard Fillmore", "James K. Polk"]
     }
   },
   {
@@ -15086,6 +15144,11 @@
       "text": "Čiji je nasljednik u Bijeloj kući Bill Clinton?",
       "right": "George H. W. Bush",
       "wrong": ["Theodore Roosevelt", "Gerald Ford", "Zachary Taylor"]
+    },
+    "cs": {
+      "text": "Bill Clinton – kdo byl prezidentem USA těsně před ním?",
+      "right": "George H. W. Bush",
+      "wrong": ["Theodore Roosevelt", "Gerald Ford", "Zachary Taylor"]
     }
   },
   {
@@ -15190,6 +15253,11 @@
       "text": "Čiji je nasljednik u Bijeloj kući Thomas Jefferson?",
       "right": "John Adams",
       "wrong": ["Calvin Coolidge", "Joe Biden", "Lyndon B. Johnson"]
+    },
+    "cs": {
+      "text": "Thomas Jefferson – kdo byl prezidentem USA těsně před ním?",
+      "right": "John Adams",
+      "wrong": ["Calvin Coolidge", "Joe Biden", "Lyndon B. Johnson"]
     }
   },
   {
@@ -15288,6 +15356,11 @@
     },
     "hr": {
       "text": "Čiji je nasljednik u Bijeloj kući Jimmy Carter?",
+      "right": "Gerald Ford",
+      "wrong": ["Woodrow Wilson", "William Henry Harrison", "Martin Van Buren"]
+    },
+    "cs": {
+      "text": "Jimmy Carter – kdo byl prezidentem USA těsně před ním?",
       "right": "Gerald Ford",
       "wrong": ["Woodrow Wilson", "William Henry Harrison", "Martin Van Buren"]
     }
@@ -15416,6 +15489,11 @@
       "text": "Čiji je nasljednik u Bijeloj kući Harry S. Truman?",
       "right": "Franklin Delano Roosevelt",
       "wrong": ["Zachary Taylor", "George W. Bush", "John Quincy Adams"]
+    },
+    "cs": {
+      "text": "Harry S. Truman – kdo byl prezidentem USA těsně před ním?",
+      "right": "Franklin Delano Roosevelt",
+      "wrong": ["Zachary Taylor", "George W. Bush", "John Quincy Adams"]
     }
   },
   {
@@ -15538,6 +15616,11 @@
       "text": "Čiji je nasljednik u Bijeloj kući George H. W. Bush?",
       "right": "Ronald Reagan",
       "wrong": ["Abraham Lincoln", "Millard Fillmore", "Joe Biden"]
+    },
+    "cs": {
+      "text": "George H. W. Bush – kdo byl prezidentem USA těsně před ním?",
+      "right": "Ronald Reagan",
+      "wrong": ["Abraham Lincoln", "Millard Fillmore", "Joe Biden"]
     }
   },
   {
@@ -15574,6 +15657,11 @@
       "text": "U kojem je stoljeću rođen Albert Einstein?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 17.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Albert Einstein?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
     }
   },
   {
@@ -15628,6 +15716,11 @@
       "text": "U kojem je stoljeću rođen Abraham Lincoln?",
       "right": "U 19.",
       "wrong": ["U 16.", "U 18.", "U 17."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Abraham Lincoln?",
+      "right": "19. století",
+      "wrong": ["16. století", "18. století", "17. století"]
     }
   },
   {
@@ -15664,6 +15757,11 @@
       "text": "U kojem je stoljeću rođen Vladimir Lenjin?",
       "right": "U 19.",
       "wrong": ["U 16.", "U 18.", "U 17."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Vladimir Iljič Lenin?",
+      "right": "19. století",
+      "wrong": ["16. století", "18. století", "17. století"]
     }
   },
   {
@@ -15700,6 +15798,11 @@
       "text": "U kojem je stoljeću rođen Napoleon Bonaparte?",
       "right": "U 18.",
       "wrong": ["U 16.", "U 17.", "U 19."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Napoleon Bonaparte?",
+      "right": "18. století",
+      "wrong": ["16. století", "17. století", "19. století"]
     }
   },
   {
@@ -15736,6 +15839,11 @@
       "text": "U kojem je stoljeću rođen Mahatma Gandhi?",
       "right": "U 19.",
       "wrong": ["U 17.", "U 18.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Mahátma Gándhí?",
+      "right": "19. století",
+      "wrong": ["17. století", "18. století", "16. století"]
     }
   },
   {
@@ -15768,7 +15876,12 @@
       "right": "In the 19th",
       "wrong": ["In the 18th", "In the 17th", "In the 16th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Lav Tolstoj?", "right": "U 19.", "wrong": ["U 18.", "U 17.", "U 16."] }
+    "hr": { "text": "U kojem je stoljeću rođen Lav Tolstoj?", "right": "U 19.", "wrong": ["U 18.", "U 17.", "U 16."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Lev Nikolajevič Tolstoj?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
+    }
   },
   {
     "id": "his-940",
@@ -15804,6 +15917,11 @@
       "text": "U kojem je stoljeću rođen Johann Wolfgang von Goethe?",
       "right": "U 18.",
       "wrong": ["U 15.", "U 17.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Johann Wolfgang von Goethe?",
+      "right": "18. století",
+      "wrong": ["15. století", "17. století", "16. století"]
     }
   },
   {
@@ -15820,6 +15938,11 @@
     },
     "hr": {
       "text": "Čiji je nasljednik u Bijeloj kući Theodore Roosevelt?",
+      "right": "William McKinley",
+      "wrong": ["Gerald Ford", "James Buchanan", "Zachary Taylor"]
+    },
+    "cs": {
+      "text": "Theodore Roosevelt – kdo byl prezidentem USA těsně před ním?",
       "right": "William McKinley",
       "wrong": ["Gerald Ford", "James Buchanan", "Zachary Taylor"]
     }
@@ -15858,6 +15981,11 @@
       "text": "U kojem je stoljeću rođen George Washington?",
       "right": "U 18.",
       "wrong": ["U 15.", "U 17.", "U 19."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil George Washington?",
+      "right": "18. století",
+      "wrong": ["15. století", "17. století", "19. století"]
     }
   },
   {
@@ -15890,7 +16018,12 @@
       "right": "In the 19th",
       "wrong": ["In the 17th", "In the 18th", "In the 16th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Victor Hugo?", "right": "U 19.", "wrong": ["U 17.", "U 18.", "U 16."] }
+    "hr": { "text": "U kojem je stoljeću rođen Victor Hugo?", "right": "U 19.", "wrong": ["U 17.", "U 18.", "U 16."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Victor Hugo?",
+      "right": "19. století",
+      "wrong": ["17. století", "18. století", "16. století"]
+    }
   },
   {
     "id": "his-947",
@@ -15926,6 +16059,11 @@
       "text": "U kojem je stoljeću rođen Vincent van Gogh?",
       "right": "U 19.",
       "wrong": ["U 16.", "U 18.", "U 17."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Vincent van Gogh?",
+      "right": "19. století",
+      "wrong": ["16. století", "18. století", "17. století"]
     }
   },
   {
@@ -15976,7 +16114,16 @@
       "right": "In the 19th",
       "wrong": ["In the 18th", "In the 17th", "In the 16th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Pablo Picasso?", "right": "U 19.", "wrong": ["U 18.", "U 17.", "U 16."] }
+    "hr": {
+      "text": "U kojem je stoljeću rođen Pablo Picasso?",
+      "right": "U 19.",
+      "wrong": ["U 18.", "U 17.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Pablo Picasso?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
+    }
   },
   {
     "id": "his-952",
@@ -16012,6 +16159,11 @@
       "text": "U kojem je stoljeću rođen Charlie Chaplin?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 17.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Charlie Chaplin?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
     }
   },
   {
@@ -16044,6 +16196,11 @@
       "text": "U kojem je stoljeću rođen Johann Sebastian Bach?",
       "right": "U 17.",
       "wrong": ["U 18.", "U 19.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Johann Sebastian Bach?",
+      "right": "17. století",
+      "wrong": ["18. století", "19. století", "16. století"]
     }
   },
   {
@@ -16098,6 +16255,11 @@
       "text": "Čiji je nasljednik u Bijeloj kući Richard Nixon?",
       "right": "Lyndon B. Johnson",
       "wrong": ["Calvin Coolidge", "Woodrow Wilson", "Martin Van Buren"]
+    },
+    "cs": {
+      "text": "Richard Nixon – kdo byl prezidentem USA těsně před ním?",
+      "right": "Lyndon B. Johnson",
+      "wrong": ["Calvin Coolidge", "Woodrow Wilson", "Martin Van Buren"]
     }
   },
   {
@@ -16134,6 +16296,11 @@
       "text": "U kojem je stoljeću rođen Fjodor Dostojevski?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 17.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Fjodor Michajlovič Dostojevskij?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
     }
   },
   {
@@ -16170,6 +16337,11 @@
       "text": "U kojem je stoljeću rođen René Descartes?",
       "right": "U 16.",
       "wrong": ["U 15.", "U 17.", "U 18."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil René Descartes?",
+      "right": "16. století",
+      "wrong": ["15. století", "17. století", "18. století"]
     }
   },
   {
@@ -16184,7 +16356,16 @@
       "right": "In the 19th",
       "wrong": ["In the 18th", "In the 17th", "In the 16th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Sigmund Freud?", "right": "U 19.", "wrong": ["U 18.", "U 17.", "U 16."] }
+    "hr": {
+      "text": "U kojem je stoljeću rođen Sigmund Freud?",
+      "right": "U 19.",
+      "wrong": ["U 18.", "U 17.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Sigmund Freud?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
+    }
   },
   {
     "id": "his-964",
@@ -16234,6 +16415,11 @@
       "text": "U kojem je stoljeću rođen Mustafa Kemal Atatürk?",
       "right": "U 19.",
       "wrong": ["U 16.", "U 18.", "U 17."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Mustafa Kemal Atatürk?",
+      "right": "19. století",
+      "wrong": ["16. století", "18. století", "17. století"]
     }
   },
   {
@@ -16248,7 +16434,12 @@
       "right": "In the 19th",
       "wrong": ["In the 18th", "In the 17th", "In the 16th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Mark Twain?", "right": "U 19.", "wrong": ["U 18.", "U 17.", "U 16."] }
+    "hr": { "text": "U kojem je stoljeću rođen Mark Twain?", "right": "U 19.", "wrong": ["U 18.", "U 17.", "U 16."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Mark Twain?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
+    }
   },
   {
     "id": "his-968",
@@ -16298,7 +16489,12 @@
       "right": "In the 19th",
       "wrong": ["In the 17th", "In the 18th", "In the 16th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođena Marie Curie?", "right": "U 19.", "wrong": ["U 17.", "U 18.", "U 16."] }
+    "hr": { "text": "U kojem je stoljeću rođena Marie Curie?", "right": "U 19.", "wrong": ["U 17.", "U 18.", "U 16."] },
+    "cs": {
+      "text": "Ve kterém století se narodila Marie Curie-Skłodowská?",
+      "right": "19. století",
+      "wrong": ["17. století", "18. století", "16. století"]
+    }
   },
   {
     "id": "his-971",
@@ -16352,6 +16548,11 @@
       "text": "U kojem je stoljeću rođen Franklin Delano Roosevelt?",
       "right": "U 19.",
       "wrong": ["U 17.", "U 16.", "U 18."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Franklin Delano Roosevelt?",
+      "right": "19. století",
+      "wrong": ["17. století", "16. století", "18. století"]
     }
   },
   {
@@ -16368,6 +16569,11 @@
     },
     "hr": {
       "text": "Čiji je nasljednik u Bijeloj kući Dwight D. Eisenhower?",
+      "right": "Harry S. Truman",
+      "wrong": ["Grover Cleveland", "George H. W. Bush", "Jimmy Carter"]
+    },
+    "cs": {
+      "text": "Dwight D. Eisenhower – kdo byl prezidentem USA těsně před ním?",
       "right": "Harry S. Truman",
       "wrong": ["Grover Cleveland", "George H. W. Bush", "Jimmy Carter"]
     }
@@ -16406,6 +16612,11 @@
       "text": "U kojem je stoljeću rođen Hans Christian Andersen?",
       "right": "U 19.",
       "wrong": ["U 16.", "U 18.", "U 17."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Hans Christian Andersen?",
+      "right": "19. století",
+      "wrong": ["16. století", "18. století", "17. století"]
     }
   },
   {
@@ -16442,6 +16653,11 @@
       "text": "U kojem je stoljeću rođen Aleksandar Puškin?",
       "right": "U 18.",
       "wrong": ["U 16.", "U 19.", "U 17."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Alexandr Sergejevič Puškin?",
+      "right": "18. století",
+      "wrong": ["16. století", "19. století", "17. století"]
     }
   },
   {
@@ -16478,6 +16694,11 @@
       "text": "U kojem je stoljeću rođen Kristofor Kolumbo?",
       "right": "U 15.",
       "wrong": ["U 13.", "U 16.", "U 12."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Kryštof Kolumbus?",
+      "right": "15. století",
+      "wrong": ["13. století", "16. století", "12. století"]
     }
   },
   {
@@ -16492,7 +16713,12 @@
       "right": "In the 19th",
       "wrong": ["In the 18th", "In the 16th", "In the 17th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Anton Čehov?", "right": "U 19.", "wrong": ["U 18.", "U 16.", "U 17."] }
+    "hr": { "text": "U kojem je stoljeću rođen Anton Čehov?", "right": "U 19.", "wrong": ["U 18.", "U 16.", "U 17."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Anton Pavlovič Čechov?",
+      "right": "19. století",
+      "wrong": ["18. století", "16. století", "17. století"]
+    }
   },
   {
     "id": "his-982",
@@ -16560,7 +16786,12 @@
       "right": "In the 19th",
       "wrong": ["In the 17th", "In the 16th", "In the 18th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Mao Ce-tung?", "right": "U 19.", "wrong": ["U 17.", "U 16.", "U 18."] }
+    "hr": { "text": "U kojem je stoljeću rođen Mao Ce-tung?", "right": "U 19.", "wrong": ["U 17.", "U 16.", "U 18."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Mao Ce-tung?",
+      "right": "19. století",
+      "wrong": ["17. století", "16. století", "18. století"]
+    }
   },
   {
     "id": "his-986",
@@ -16606,7 +16837,12 @@
       "right": "In the 18th",
       "wrong": ["In the 19th", "In the 17th", "In the 16th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Adam Smith?", "right": "U 18.", "wrong": ["U 19.", "U 17.", "U 16."] }
+    "hr": { "text": "U kojem je stoljeću rođen Adam Smith?", "right": "U 18.", "wrong": ["U 19.", "U 17.", "U 16."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Adam Smith?",
+      "right": "18. století",
+      "wrong": ["19. století", "17. století", "16. století"]
+    }
   },
   {
     "id": "his-989",
@@ -16622,6 +16858,11 @@
     },
     "hr": {
       "text": "Čiji je nasljednik u Bijeloj kući Woodrow Wilson?",
+      "right": "William Howard Taft",
+      "wrong": ["Benjamin Harrison", "Martin Van Buren", "James Buchanan"]
+    },
+    "cs": {
+      "text": "Woodrow Wilson – kdo byl prezidentem USA těsně před ním?",
       "right": "William Howard Taft",
       "wrong": ["Benjamin Harrison", "Martin Van Buren", "James Buchanan"]
     }
@@ -16660,6 +16901,11 @@
       "text": "U kojem je stoljeću rođen Edgar Allan Poe?",
       "right": "U 19.",
       "wrong": ["U 16.", "U 18.", "U 17."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Edgar Allan Poe?",
+      "right": "19. století",
+      "wrong": ["16. století", "18. století", "17. století"]
     }
   },
   {
@@ -16710,6 +16956,11 @@
       "text": "U kojem je stoljeću rođen Thomas Jefferson?",
       "right": "U 18.",
       "wrong": ["U 17.", "U 19.", "U 15."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Thomas Jefferson?",
+      "right": "18. století",
+      "wrong": ["17. století", "19. století", "15. století"]
     }
   },
   {
@@ -16724,7 +16975,12 @@
       "right": "In the 19th",
       "wrong": ["In the 18th", "In the 17th", "In the 16th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Oscar Wilde?", "right": "U 19.", "wrong": ["U 18.", "U 17.", "U 16."] }
+    "hr": { "text": "U kojem je stoljeću rođen Oscar Wilde?", "right": "U 19.", "wrong": ["U 18.", "U 17.", "U 16."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Oscar Wilde?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
+    }
   },
   {
     "id": "his-996",
@@ -16760,6 +17016,11 @@
       "text": "U kojem je stoljeću rođen Charles de Gaulle?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 17.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Charles de Gaulle?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
     }
   },
   {
@@ -16806,7 +17067,12 @@
       "right": "In the 18th",
       "wrong": ["In the 19th", "In the 15th", "In the 16th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Lord Byron?", "right": "U 18.", "wrong": ["U 19.", "U 15.", "U 16."] }
+    "hr": { "text": "U kojem je stoljeću rođen Lord Byron?", "right": "U 18.", "wrong": ["U 19.", "U 15.", "U 16."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Lord Byron?",
+      "right": "18. století",
+      "wrong": ["19. století", "15. století", "16. století"]
+    }
   },
   {
     "id": "his-1001",
@@ -16860,6 +17126,11 @@
       "text": "U kojem je stoljeću rođen Otto von Bismarck?",
       "right": "U 19.",
       "wrong": ["U 16.", "U 17.", "U 18."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Otto von Bismarck?",
+      "right": "19. století",
+      "wrong": ["16. století", "17. století", "18. století"]
     }
   },
   {
@@ -16896,6 +17167,11 @@
       "text": "U kojem je stoljeću rođen Benjamin Franklin?",
       "right": "U 18.",
       "wrong": ["U 19.", "U 15.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Benjamin Franklin?",
+      "right": "18. století",
+      "wrong": ["19. století", "15. století", "16. století"]
     }
   },
   {
@@ -16932,6 +17208,11 @@
       "text": "Čiji je nasljednik u Bijeloj kući John Adams?",
       "right": "George Washington",
       "wrong": ["Abraham Lincoln", "Donald Trump", "Joe Biden"]
+    },
+    "cs": {
+      "text": "John Adams – kdo byl prezidentem USA těsně před ním?",
+      "right": "George Washington",
+      "wrong": ["Abraham Lincoln", "Donald Trump", "Joe Biden"]
     }
   },
   {
@@ -16964,7 +17245,12 @@
       "right": "In the 12th",
       "wrong": ["In the 13th", "In the 14th", "In the 11th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Džingis-kan?", "right": "U 12.", "wrong": ["U 13.", "U 14.", "U 11."] }
+    "hr": { "text": "U kojem je stoljeću rođen Džingis-kan?", "right": "U 12.", "wrong": ["U 13.", "U 14.", "U 11."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Čingischán?",
+      "right": "12. století",
+      "wrong": ["13. století", "14. století", "11. století"]
+    }
   },
   {
     "id": "his-1010",
@@ -17000,6 +17286,11 @@
       "text": "U kojem je stoljeću rođen Ernest Hemingway?",
       "right": "U 19.",
       "wrong": ["U 17.", "U 16.", "U 18."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Ernest Hemingway?",
+      "right": "19. století",
+      "wrong": ["17. století", "16. století", "18. století"]
     }
   },
   {
@@ -17014,7 +17305,12 @@
       "right": "In the 19th",
       "wrong": ["In the 16th", "In the 18th", "In the 17th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen James Joyce?", "right": "U 19.", "wrong": ["U 16.", "U 18.", "U 17."] }
+    "hr": { "text": "U kojem je stoljeću rođen James Joyce?", "right": "U 19.", "wrong": ["U 16.", "U 18.", "U 17."] },
+    "cs": {
+      "text": "Ve kterém století se narodil James Joyce?",
+      "right": "19. století",
+      "wrong": ["16. století", "18. století", "17. století"]
+    }
   },
   {
     "id": "his-1013",
@@ -17050,6 +17346,11 @@
       "text": "U kojem je stoljeću rođen Sveti Toma Akvinski?",
       "right": "U 13.",
       "wrong": ["U 10.", "U 16.", "U 14."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Tomáš Akvinský?",
+      "right": "13. století",
+      "wrong": ["10. století", "16. století", "14. století"]
     }
   },
   {
@@ -17118,6 +17419,11 @@
       "text": "U kojem je stoljeću rođen J. R. R. Tolkien?",
       "right": "U 19.",
       "wrong": ["U 16.", "U 17.", "U 18."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil J. R. R. Tolkien?",
+      "right": "19. století",
+      "wrong": ["16. století", "17. století", "18. století"]
     }
   },
   {
@@ -17132,7 +17438,12 @@
       "right": "In the 19th",
       "wrong": ["In the 18th", "In the 17th", "In the 16th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Henry Ford?", "right": "U 19.", "wrong": ["U 18.", "U 17.", "U 16."] }
+    "hr": { "text": "U kojem je stoljeću rođen Henry Ford?", "right": "U 19.", "wrong": ["U 18.", "U 17.", "U 16."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Henry Ford?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
+    }
   },
   {
     "id": "his-1020",
@@ -17182,7 +17493,12 @@
       "right": "In the 17th",
       "wrong": ["In the 18th", "In the 15th", "In the 16th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Macuo Bašo?", "right": "U 17.", "wrong": ["U 18.", "U 15.", "U 16."] }
+    "hr": { "text": "U kojem je stoljeću rođen Macuo Bašo?", "right": "U 17.", "wrong": ["U 18.", "U 15.", "U 16."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Macuo Bašó?",
+      "right": "17. století",
+      "wrong": ["18. století", "15. století", "16. století"]
+    }
   },
   {
     "id": "his-1023",
@@ -17198,6 +17514,11 @@
     },
     "hr": {
       "text": "Čiji je nasljednik u Bijeloj kući James Madison?",
+      "right": "Thomas Jefferson",
+      "wrong": ["Warren G. Harding", "Andrew Johnson", "Barack Obama"]
+    },
+    "cs": {
+      "text": "James Madison – kdo byl prezidentem USA těsně před ním?",
       "right": "Thomas Jefferson",
       "wrong": ["Warren G. Harding", "Andrew Johnson", "Barack Obama"]
     }
@@ -17272,6 +17593,11 @@
       "text": "U kojem je stoljeću rođen Frédéric Chopin?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 17.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Frédéric Chopin?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
     }
   },
   {
@@ -17290,6 +17616,11 @@
       "text": "U kojem je stoljeću rođen Harry S. Truman?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 16.", "U 17."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Harry S. Truman?",
+      "right": "19. století",
+      "wrong": ["18. století", "16. století", "17. století"]
     }
   },
   {
@@ -17358,7 +17689,12 @@
       "right": "In the 19th",
       "wrong": ["In the 17th", "In the 18th", "In the 16th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Le Corbusier?", "right": "U 19.", "wrong": ["U 17.", "U 18.", "U 16."] }
+    "hr": { "text": "U kojem je stoljeću rođen Le Corbusier?", "right": "U 19.", "wrong": ["U 17.", "U 18.", "U 16."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Le Corbusier?",
+      "right": "19. století",
+      "wrong": ["17. století", "18. století", "16. století"]
+    }
   },
   {
     "id": "his-1033",
@@ -17394,6 +17730,11 @@
       "text": "U kojem je stoljeću rođena Agatha Christie?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 17.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodila Agatha Christie?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
     }
   },
   {
@@ -17412,6 +17753,11 @@
       "text": "U kojem je stoljeću rođen Džavaharlal Nehru?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 16.", "U 17."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Džaváharlál Néhrú?",
+      "right": "19. století",
+      "wrong": ["18. století", "16. století", "17. století"]
     }
   },
   {
@@ -17448,6 +17794,11 @@
       "text": "U kojem je stoljeću rođen Theodore Roosevelt?",
       "right": "U 19.",
       "wrong": ["U 16.", "U 18.", "U 17."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Theodore Roosevelt?",
+      "right": "19. století",
+      "wrong": ["16. století", "18. století", "17. století"]
     }
   },
   {
@@ -17464,6 +17815,11 @@
     },
     "hr": {
       "text": "Čiji je nasljednik u Bijeloj kući Lyndon B. Johnson?",
+      "right": "John F. Kennedy",
+      "wrong": ["James A. Garfield", "Thomas Jefferson", "James Monroe"]
+    },
+    "cs": {
+      "text": "Lyndon B. Johnson – kdo byl prezidentem USA těsně před ním?",
       "right": "John F. Kennedy",
       "wrong": ["James A. Garfield", "Thomas Jefferson", "James Monroe"]
     }
@@ -17516,6 +17872,11 @@
       "text": "U kojem je stoljeću rođena Sarah Bernhardt?",
       "right": "U 19.",
       "wrong": ["U 16.", "U 18.", "U 17."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodila Sarah Bernhardt?",
+      "right": "19. století",
+      "wrong": ["16. století", "18. století", "17. století"]
     }
   },
   {
@@ -17534,6 +17895,11 @@
       "text": "U kojem je stoljeću rođen Jorge Luis Borges?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 17.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Jorge Luis Borges?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
     }
   },
   {
@@ -17580,7 +17946,16 @@
       "right": "In the 19th",
       "wrong": ["In the 18th", "In the 17th", "In the 16th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Marcel Proust?", "right": "U 19.", "wrong": ["U 18.", "U 17.", "U 16."] }
+    "hr": {
+      "text": "U kojem je stoljeću rođen Marcel Proust?",
+      "right": "U 19.",
+      "wrong": ["U 18.", "U 17.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Marcel Proust?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
+    }
   },
   {
     "id": "his-1046",
@@ -17630,7 +18005,16 @@
       "right": "In the 16th",
       "wrong": ["In the 15th", "In the 14th", "In the 18th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođena Elizabeta I.?", "right": "U 16.", "wrong": ["U 15.", "U 14.", "U 18."] }
+    "hr": {
+      "text": "U kojem je stoljeću rođena Elizabeta I.?",
+      "right": "U 16.",
+      "wrong": ["U 15.", "U 14.", "U 18."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodila Alžběta I. Anglická?",
+      "right": "16. století",
+      "wrong": ["15. století", "14. století", "18. století"]
+    }
   },
   {
     "id": "his-1049",
@@ -17684,6 +18068,11 @@
       "text": "U kojem je stoljeću rođen Petar Iljič Čajkovski?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 17.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Petr Iljič Čajkovskij?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
     }
   },
   {
@@ -17716,6 +18105,11 @@
       "text": "U kojem je stoljeću rođen Dwight D. Eisenhower?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 16.", "U 17."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Dwight D. Eisenhower?",
+      "right": "19. století",
+      "wrong": ["18. století", "16. století", "17. století"]
     }
   },
   {
@@ -17770,6 +18164,11 @@
       "text": "Čiji je nasljednik u Bijeloj kući Gerald Ford?",
       "right": "Richard Nixon",
       "wrong": ["Calvin Coolidge", "James Monroe", "Woodrow Wilson"]
+    },
+    "cs": {
+      "text": "Gerald Ford – kdo byl prezidentem USA těsně před ním?",
+      "right": "Richard Nixon",
+      "wrong": ["Calvin Coolidge", "James Monroe", "Woodrow Wilson"]
     }
   },
   {
@@ -17806,6 +18205,11 @@
       "text": "U kojem je stoljeću rođen Leonhard Euler?",
       "right": "U 18.",
       "wrong": ["U 16.", "U 17.", "U 15."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Leonhard Euler?",
+      "right": "18. století",
+      "wrong": ["16. století", "17. století", "15. století"]
     }
   },
   {
@@ -17824,6 +18228,11 @@
       "text": "U kojem je stoljeću rođen Roald Amundsen?",
       "right": "U 19.",
       "wrong": ["U 17.", "U 18.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Roald Amundsen?",
+      "right": "19. století",
+      "wrong": ["17. století", "18. století", "16. století"]
     }
   },
   {
@@ -17878,6 +18287,11 @@
       "text": "U kojem je stoljeću rođen Woodrow Wilson?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 16.", "U 17."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Woodrow Wilson?",
+      "right": "19. století",
+      "wrong": ["18. století", "16. století", "17. století"]
     }
   },
   {
@@ -17892,7 +18306,12 @@
       "right": "In the 8th",
       "wrong": ["In the 7th", "In the 6th", "In the 5th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Karlo Veliki?", "right": "U 8.", "wrong": ["U 7.", "U 6.", "U 5."] }
+    "hr": { "text": "U kojem je stoljeću rođen Karlo Veliki?", "right": "U 8.", "wrong": ["U 7.", "U 6.", "U 5."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Karel Veliký?",
+      "right": "8. století",
+      "wrong": ["7. století", "6. století", "5. století"]
+    }
   },
   {
     "id": "his-1064",
@@ -17964,6 +18383,11 @@
       "text": "U kojem je stoljeću rođen Alfred Hitchcock?",
       "right": "U 19.",
       "wrong": ["U 17.", "U 18.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Alfred Hitchcock?",
+      "right": "19. století",
+      "wrong": ["17. století", "18. století", "16. století"]
     }
   },
   {
@@ -17996,7 +18420,12 @@
       "right": "In the 19th",
       "wrong": ["In the 17th", "In the 16th", "In the 18th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Jules Verne?", "right": "U 19.", "wrong": ["U 17.", "U 16.", "U 18."] }
+    "hr": { "text": "U kojem je stoljeću rođen Jules Verne?", "right": "U 19.", "wrong": ["U 17.", "U 16.", "U 18."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Jules Verne?",
+      "right": "19. století",
+      "wrong": ["17. století", "16. století", "18. století"]
+    }
   },
   {
     "id": "his-1070",
@@ -18032,6 +18461,11 @@
       "text": "U kojem je stoljeću rođen Rudyard Kipling?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 16.", "U 17."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Rudyard Kipling?",
+      "right": "19. století",
+      "wrong": ["18. století", "16. století", "17. století"]
     }
   },
   {
@@ -18068,6 +18502,11 @@
       "text": "U kojem je stoljeću rođen Francisco Goya?",
       "right": "U 18.",
       "wrong": ["U 15.", "U 16.", "U 17."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Francisco Goya?",
+      "right": "18. století",
+      "wrong": ["15. století", "16. století", "17. století"]
     }
   },
   {
@@ -18100,7 +18539,12 @@
       "right": "In the 19th",
       "wrong": ["In the 17th", "In the 18th", "In the 16th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Niels Bohr?", "right": "U 19.", "wrong": ["U 17.", "U 18.", "U 16."] }
+    "hr": { "text": "U kojem je stoljeću rođen Niels Bohr?", "right": "U 19.", "wrong": ["U 17.", "U 18.", "U 16."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Niels Bohr?",
+      "right": "19. století",
+      "wrong": ["17. století", "18. století", "16. století"]
+    }
   },
   {
     "id": "his-1076",
@@ -18114,7 +18558,12 @@
       "right": "In the 18th",
       "wrong": ["In the 15th", "In the 17th", "In the 19th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen John Adams?", "right": "U 18.", "wrong": ["U 15.", "U 17.", "U 19."] }
+    "hr": { "text": "U kojem je stoljeću rođen John Adams?", "right": "U 18.", "wrong": ["U 15.", "U 17.", "U 19."] },
+    "cs": {
+      "text": "Ve kterém století se narodil John Adams?",
+      "right": "18. století",
+      "wrong": ["15. století", "17. století", "19. století"]
+    }
   },
   {
     "id": "his-1077",
@@ -18178,7 +18627,12 @@
       "right": "In the 19th",
       "wrong": ["In the 17th", "In the 18th", "In the 16th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Lav Trocki?", "right": "U 19.", "wrong": ["U 17.", "U 18.", "U 16."] }
+    "hr": { "text": "U kojem je stoljeću rođen Lav Trocki?", "right": "U 19.", "wrong": ["U 17.", "U 18.", "U 16."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Lev Trockij?",
+      "right": "19. století",
+      "wrong": ["17. století", "18. století", "16. století"]
+    }
   },
   {
     "id": "his-1081",
@@ -18232,6 +18686,11 @@
       "text": "U kojem je stoljeću rođen Bertrand Russell?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 17.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Bertrand Russell?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
     }
   },
   {
@@ -18268,6 +18727,11 @@
       "text": "U kojem je stoljeću rođen George Bernard Shaw?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 17.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil George Bernard Shaw?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
     }
   },
   {
@@ -18340,6 +18804,11 @@
       "text": "U kojem je stoljeću rođen Luj XIV. Bourbon?",
       "right": "U 17.",
       "wrong": ["U 16.", "U 19.", "U 18."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Ludvík XIV.?",
+      "right": "17. století",
+      "wrong": ["16. století", "19. století", "18. století"]
     }
   },
   {
@@ -18376,6 +18845,11 @@
       "text": "U kojem je stoljeću rođen Arthur Conan Doyle?",
       "right": "U 19.",
       "wrong": ["U 16.", "U 17.", "U 18."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Arthur Conan Doyle?",
+      "right": "19. století",
+      "wrong": ["16. století", "17. století", "18. století"]
     }
   },
   {
@@ -18390,7 +18864,12 @@
       "right": "In the 17th",
       "wrong": ["In the 18th", "In the 19th", "In the 16th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Petar Veliki?", "right": "U 17.", "wrong": ["U 18.", "U 19.", "U 16."] }
+    "hr": { "text": "U kojem je stoljeću rođen Petar Veliki?", "right": "U 17.", "wrong": ["U 18.", "U 19.", "U 16."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Petr Veliký?",
+      "right": "17. století",
+      "wrong": ["18. století", "19. století", "16. století"]
+    }
   },
   {
     "id": "his-1093",
@@ -18422,7 +18901,16 @@
       "right": "In the 19th",
       "wrong": ["In the 18th", "In the 17th", "In the 16th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Henri Matisse?", "right": "U 19.", "wrong": ["U 18.", "U 17.", "U 16."] }
+    "hr": {
+      "text": "U kojem je stoljeću rođen Henri Matisse?",
+      "right": "U 19.",
+      "wrong": ["U 18.", "U 17.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Henri Matisse?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
+    }
   },
   {
     "id": "his-1095",
@@ -18436,7 +18924,12 @@
       "right": "In the 19th",
       "wrong": ["In the 18th", "In the 17th", "In the 16th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Maksim Gorki?", "right": "U 19.", "wrong": ["U 18.", "U 17.", "U 16."] }
+    "hr": { "text": "U kojem je stoljeću rođen Maksim Gorki?", "right": "U 19.", "wrong": ["U 18.", "U 17.", "U 16."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Maxim Gorkij?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
+    }
   },
   {
     "id": "his-1096",
@@ -18454,6 +18947,11 @@
       "text": "U kojem je stoljeću rođen Michael Faraday?",
       "right": "U 18.",
       "wrong": ["U 17.", "U 15.", "U 19."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Michael Faraday?",
+      "right": "18. století",
+      "wrong": ["17. století", "15. století", "19. století"]
     }
   },
   {
@@ -18472,6 +18970,11 @@
       "text": "U kojem je stoljeću rođen Frank Lloyd Wright?",
       "right": "U 19.",
       "wrong": ["U 16.", "U 17.", "U 18."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Frank Lloyd Wright?",
+      "right": "19. století",
+      "wrong": ["16. století", "17. století", "18. století"]
     }
   },
   {
@@ -18506,6 +19009,11 @@
     },
     "hr": {
       "text": "Čiji je nasljednik u Bijeloj kući Herbert Hoover?",
+      "right": "Calvin Coolidge",
+      "wrong": ["Millard Fillmore", "Rutherford B. Hayes", "William McKinley"]
+    },
+    "cs": {
+      "text": "Herbert Hoover – kdo byl prezidentem USA těsně před ním?",
       "right": "Calvin Coolidge",
       "wrong": ["Millard Fillmore", "Rutherford B. Hayes", "William McKinley"]
     }
@@ -18562,6 +19070,11 @@
       "text": "U kojem je stoljeću rođen Charles Baudelaire?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 16.", "U 17."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Charles Baudelaire?",
+      "right": "19. století",
+      "wrong": ["18. století", "16. století", "17. století"]
     }
   },
   {
@@ -18580,6 +19093,11 @@
       "text": "U kojem je stoljeću rođen Honoré de Balzac?",
       "right": "U 18.",
       "wrong": ["U 15.", "U 19.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Honoré de Balzac?",
+      "right": "18. století",
+      "wrong": ["15. století", "19. století", "16. století"]
     }
   },
   {
@@ -18616,6 +19134,11 @@
       "text": "U kojem je stoljeću rođena Virginia Woolf?",
       "right": "U 19.",
       "wrong": ["U 16.", "U 18.", "U 17."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodila Virginia Woolf?",
+      "right": "19. století",
+      "wrong": ["16. století", "18. století", "17. století"]
     }
   },
   {
@@ -18662,7 +19185,12 @@
       "right": "In the 18th",
       "wrong": ["In the 17th", "In the 19th", "In the 16th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Hokusai?", "right": "U 18.", "wrong": ["U 17.", "U 19.", "U 16."] }
+    "hr": { "text": "U kojem je stoljeću rođen Hokusai?", "right": "U 18.", "wrong": ["U 17.", "U 19.", "U 16."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Kacušika Hokusai?",
+      "right": "18. století",
+      "wrong": ["17. století", "19. století", "16. století"]
+    }
   },
   {
     "id": "his-1109",
@@ -18694,7 +19222,12 @@
       "right": "In the 2nd",
       "wrong": ["In the 5th", "In the 4th", "In the 3rd"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Marko Aurelije?", "right": "U 2.", "wrong": ["U 5.", "U 4.", "U 3."] }
+    "hr": { "text": "U kojem je stoljeću rođen Marko Aurelije?", "right": "U 2.", "wrong": ["U 5.", "U 4.", "U 3."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Marcus Aurelius?",
+      "right": "2. století",
+      "wrong": ["5. století", "4. století", "3. století"]
+    }
   },
   {
     "id": "his-1111",
@@ -18708,7 +19241,16 @@
       "right": "In the 18th",
       "wrong": ["In the 17th", "In the 15th", "In the 19th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen James Madison?", "right": "U 18.", "wrong": ["U 17.", "U 15.", "U 19."] }
+    "hr": {
+      "text": "U kojem je stoljeću rođen James Madison?",
+      "right": "U 18.",
+      "wrong": ["U 17.", "U 15.", "U 19."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil James Madison?",
+      "right": "18. století",
+      "wrong": ["17. století", "15. století", "19. století"]
+    }
   },
   {
     "id": "his-1112",
@@ -18744,6 +19286,11 @@
       "text": "Čiji je nasljednik u Bijeloj kući Calvin Coolidge?",
       "right": "Warren G. Harding",
       "wrong": ["Millard Fillmore", "Rutherford B. Hayes", "Jimmy Carter"]
+    },
+    "cs": {
+      "text": "Calvin Coolidge – kdo byl prezidentem USA těsně před ním?",
+      "right": "Warren G. Harding",
+      "wrong": ["Millard Fillmore", "Rutherford B. Hayes", "Jimmy Carter"]
     }
   },
   {
@@ -18776,7 +19323,16 @@
       "right": "In the 18th",
       "wrong": ["In the 15th", "In the 19th", "In the 17th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Simón Bolívar?", "right": "U 18.", "wrong": ["U 15.", "U 19.", "U 17."] }
+    "hr": {
+      "text": "U kojem je stoljeću rođen Simón Bolívar?",
+      "right": "U 18.",
+      "wrong": ["U 15.", "U 19.", "U 17."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Simón Bolívar?",
+      "right": "18. století",
+      "wrong": ["15. století", "19. století", "17. století"]
+    }
   },
   {
     "id": "his-1116",
@@ -18794,6 +19350,11 @@
       "text": "U kojem je stoljeću rođen Peter Paul Rubens?",
       "right": "U 16.",
       "wrong": ["U 17.", "U 15.", "U 14."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Peter Paul Rubens?",
+      "right": "16. století",
+      "wrong": ["17. století", "15. století", "14. století"]
     }
   },
   {
@@ -18862,6 +19423,11 @@
       "text": "U kojem je stoljeću rođen Alexandre Dumas?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 17.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Alexandre Dumas?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
     }
   },
   {
@@ -18876,7 +19442,16 @@
       "right": "In the 15th",
       "wrong": ["In the 13th", "In the 14th", "In the 16th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Hernán Cortés?", "right": "U 15.", "wrong": ["U 13.", "U 14.", "U 16."] }
+    "hr": {
+      "text": "U kojem je stoljeću rođen Hernán Cortés?",
+      "right": "U 15.",
+      "wrong": ["U 13.", "U 14.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Hernán Cortés?",
+      "right": "15. století",
+      "wrong": ["13. století", "14. století", "16. století"]
+    }
   },
   {
     "id": "his-1122",
@@ -18894,6 +19469,11 @@
       "text": "U kojem je stoljeću rođen Søren Kierkegaard?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 17.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Søren Kierkegaard?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
     }
   },
   {
@@ -18908,7 +19488,12 @@
       "right": "In the 19th",
       "wrong": ["In the 18th", "In the 17th", "In the 16th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Henrik Ibsen?", "right": "U 19.", "wrong": ["U 18.", "U 17.", "U 16."] }
+    "hr": { "text": "U kojem je stoljeću rođen Henrik Ibsen?", "right": "U 19.", "wrong": ["U 18.", "U 17.", "U 16."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Henrik Ibsen?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
+    }
   },
   {
     "id": "his-1124",
@@ -18940,7 +19525,12 @@
       "right": "In the 19th",
       "wrong": ["In the 16th", "In the 18th", "In the 17th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen H. G. Wells?", "right": "U 19.", "wrong": ["U 16.", "U 18.", "U 17."] }
+    "hr": { "text": "U kojem je stoljeću rođen H. G. Wells?", "right": "U 19.", "wrong": ["U 16.", "U 18.", "U 17."] },
+    "cs": {
+      "text": "Ve kterém století se narodil H. G. Wells?",
+      "right": "19. století",
+      "wrong": ["16. století", "18. století", "17. století"]
+    }
   },
   {
     "id": "his-1126",
@@ -18958,6 +19548,11 @@
       "text": "Čiji je nasljednik u Bijeloj kući Ulysses S. Grant?",
       "right": "Andrew Johnson",
       "wrong": ["Jimmy Carter", "John Quincy Adams", "William Henry Harrison"]
+    },
+    "cs": {
+      "text": "Ulysses S. Grant – kdo byl prezidentem USA těsně před ním?",
+      "right": "Andrew Johnson",
+      "wrong": ["Jimmy Carter", "John Quincy Adams", "William Henry Harrison"]
     }
   },
   {
@@ -18972,7 +19567,16 @@
       "right": "In the 19th",
       "wrong": ["In the 18th", "In the 17th", "In the 16th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođena Helen Keller?", "right": "U 19.", "wrong": ["U 18.", "U 17.", "U 16."] }
+    "hr": {
+      "text": "U kojem je stoljeću rođena Helen Keller?",
+      "right": "U 19.",
+      "wrong": ["U 18.", "U 17.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodila Helen Keller?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
+    }
   },
   {
     "id": "his-1128",
@@ -19022,6 +19626,11 @@
       "text": "U kojem je stoljeću rođen Igor Stravinski?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 17.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Igor Stravinskij?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
     }
   },
   {
@@ -19076,6 +19685,11 @@
       "text": "U kojem je stoljeću rođen Diego Velázquez?",
       "right": "U 16.",
       "wrong": ["U 17.", "U 15.", "U 19."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Diego Velázquez?",
+      "right": "16. století",
+      "wrong": ["17. století", "15. století", "19. století"]
     }
   },
   {
@@ -19090,7 +19704,12 @@
       "right": "In the 16th",
       "wrong": ["In the 15th", "In the 19th", "In the 14th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Akbar Veliki?", "right": "U 16.", "wrong": ["U 15.", "U 19.", "U 14."] }
+    "hr": { "text": "U kojem je stoljeću rođen Akbar Veliki?", "right": "U 16.", "wrong": ["U 15.", "U 19.", "U 14."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Akbar Veliký?",
+      "right": "16. století",
+      "wrong": ["15. století", "19. století", "14. století"]
+    }
   },
   {
     "id": "his-1135",
@@ -19104,7 +19723,12 @@
       "right": "In the 19th",
       "wrong": ["In the 18th", "In the 17th", "In the 16th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Émile Zola?", "right": "U 19.", "wrong": ["U 18.", "U 17.", "U 16."] }
+    "hr": { "text": "U kojem je stoljeću rođen Émile Zola?", "right": "U 19.", "wrong": ["U 18.", "U 17.", "U 16."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Émile Zola?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
+    }
   },
   {
     "id": "his-1136",
@@ -19122,6 +19746,11 @@
       "text": "U kojem je stoljeću rođen John Quincy Adams?",
       "right": "U 18.",
       "wrong": ["U 19.", "U 15.", "U 17."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil John Quincy Adams?",
+      "right": "18. století",
+      "wrong": ["19. století", "15. století", "17. století"]
     }
   },
   {
@@ -19172,7 +19801,12 @@
       "right": "In the 19th",
       "wrong": ["In the 17th", "In the 16th", "In the 18th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Thomas Mann?", "right": "U 19.", "wrong": ["U 17.", "U 16.", "U 18."] }
+    "hr": { "text": "U kojem je stoljeću rođen Thomas Mann?", "right": "U 19.", "wrong": ["U 17.", "U 16.", "U 18."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Thomas Mann?",
+      "right": "19. století",
+      "wrong": ["17. století", "16. století", "18. století"]
+    }
   },
   {
     "id": "his-1140",
@@ -19244,6 +19878,11 @@
       "text": "U kojem je stoljeću rođen Andrew Jackson?",
       "right": "U 18.",
       "wrong": ["U 17.", "U 19.", "U 15."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Andrew Jackson?",
+      "right": "18. století",
+      "wrong": ["17. století", "19. století", "15. století"]
     }
   },
   {
@@ -19258,7 +19897,16 @@
       "right": "In the 19th",
       "wrong": ["In the 18th", "In the 17th", "In the 16th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Hermann Hesse?", "right": "U 19.", "wrong": ["U 18.", "U 17.", "U 16."] }
+    "hr": {
+      "text": "U kojem je stoljeću rođen Hermann Hesse?",
+      "right": "U 19.",
+      "wrong": ["U 18.", "U 17.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Hermann Hesse?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
+    }
   },
   {
     "id": "his-1145",
@@ -19312,6 +19960,11 @@
       "text": "U kojem je stoljeću rođen Herbert Hoover?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 16.", "U 17."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Herbert Hoover?",
+      "right": "19. století",
+      "wrong": ["18. století", "16. století", "17. století"]
     }
   },
   {
@@ -19344,7 +19997,16 @@
       "right": "In the 18th",
       "wrong": ["In the 17th", "In the 19th", "In the 15th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen William Blake?", "right": "U 18.", "wrong": ["U 17.", "U 19.", "U 15."] }
+    "hr": {
+      "text": "U kojem je stoljeću rođen William Blake?",
+      "right": "U 18.",
+      "wrong": ["U 17.", "U 19.", "U 15."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil William Blake?",
+      "right": "18. století",
+      "wrong": ["17. století", "19. století", "15. století"]
+    }
   },
   {
     "id": "his-1150",
@@ -19416,6 +20078,11 @@
       "text": "U kojem je stoljeću rođen Johannes Brahms?",
       "right": "U 19.",
       "wrong": ["U 16.", "U 18.", "U 17."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Johannes Brahms?",
+      "right": "19. století",
+      "wrong": ["16. století", "18. století", "17. století"]
     }
   },
   {
@@ -19470,6 +20137,11 @@
       "text": "Čiji je nasljednik u Bijeloj kući William Howard Taft?",
       "right": "Theodore Roosevelt",
       "wrong": ["Bill Clinton", "Martin Van Buren", "Lyndon B. Johnson"]
+    },
+    "cs": {
+      "text": "William Howard Taft – kdo byl prezidentem USA těsně před ním?",
+      "right": "Theodore Roosevelt",
+      "wrong": ["Bill Clinton", "Martin Van Buren", "Lyndon B. Johnson"]
     }
   },
   {
@@ -19506,6 +20178,11 @@
       "text": "U kojem je stoljeću rođen Georg Friedrich Händel?",
       "right": "U 17.",
       "wrong": ["U 16.", "U 15.", "U 18."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Georg Friedrich Händel?",
+      "right": "17. století",
+      "wrong": ["16. století", "15. století", "18. století"]
     }
   },
   {
@@ -19542,6 +20219,11 @@
       "text": "U kojem je stoljeću rođen Anatole France?",
       "right": "U 19.",
       "wrong": ["U 17.", "U 18.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Anatole France?",
+      "right": "19. století",
+      "wrong": ["17. století", "18. století", "16. století"]
     }
   },
   {
@@ -19596,6 +20278,11 @@
       "text": "U kojem je stoljeću rođen Ulysses S. Grant?",
       "right": "U 19.",
       "wrong": ["U 17.", "U 18.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Ulysses S. Grant?",
+      "right": "19. století",
+      "wrong": ["17. století", "18. století", "16. století"]
     }
   },
   {
@@ -19628,7 +20315,16 @@
       "right": "In the 3rd",
       "wrong": ["In the 4th", "In the 6th", "In the 5th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Konstantin Veliki?", "right": "U 3.", "wrong": ["U 4.", "U 6.", "U 5."] }
+    "hr": {
+      "text": "U kojem je stoljeću rođen Konstantin Veliki?",
+      "right": "U 3.",
+      "wrong": ["U 4.", "U 6.", "U 5."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Konstantin Veliký?",
+      "right": "3. století",
+      "wrong": ["4. století", "6. století", "5. století"]
+    }
   },
   {
     "id": "his-1166",
@@ -19664,6 +20360,11 @@
       "text": "U kojem je stoljeću rođen Gustave Flaubert?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 17.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Gustave Flaubert?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
     }
   },
   {
@@ -19678,7 +20379,12 @@
       "right": "In the 19th",
       "wrong": ["In the 18th", "In the 16th", "In the 17th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen T. S. Eliot?", "right": "U 19.", "wrong": ["U 18.", "U 16.", "U 17."] }
+    "hr": { "text": "U kojem je stoljeću rođen T. S. Eliot?", "right": "U 19.", "wrong": ["U 18.", "U 16.", "U 17."] },
+    "cs": {
+      "text": "Ve kterém století se narodil T. S. Eliot?",
+      "right": "19. století",
+      "wrong": ["18. století", "16. století", "17. století"]
+    }
   },
   {
     "id": "his-1169",
@@ -19710,7 +20416,12 @@
       "right": "In the 19th",
       "wrong": ["In the 18th", "In the 17th", "In the 16th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Claude Monet?", "right": "U 19.", "wrong": ["U 18.", "U 17.", "U 16."] }
+    "hr": { "text": "U kojem je stoljeću rođen Claude Monet?", "right": "U 19.", "wrong": ["U 18.", "U 17.", "U 16."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Claude Monet?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
+    }
   },
   {
     "id": "his-1171",
@@ -19760,7 +20471,12 @@
       "right": "In the 18th",
       "wrong": ["In the 19th", "In the 15th", "In the 17th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen James Monroe?", "right": "U 18.", "wrong": ["U 19.", "U 15.", "U 17."] }
+    "hr": { "text": "U kojem je stoljeću rođen James Monroe?", "right": "U 18.", "wrong": ["U 19.", "U 15.", "U 17."] },
+    "cs": {
+      "text": "Ve kterém století se narodil James Monroe?",
+      "right": "18. století",
+      "wrong": ["19. století", "15. století", "17. století"]
+    }
   },
   {
     "id": "his-1174",
@@ -19774,7 +20490,12 @@
       "right": "In the 18th",
       "wrong": ["In the 17th", "In the 15th", "In the 19th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen David Hume?", "right": "U 18.", "wrong": ["U 17.", "U 15.", "U 19."] }
+    "hr": { "text": "U kojem je stoljeću rođen David Hume?", "right": "U 18.", "wrong": ["U 17.", "U 15.", "U 19."] },
+    "cs": {
+      "text": "Ve kterém století se narodil David Hume?",
+      "right": "18. století",
+      "wrong": ["17. století", "15. století", "19. století"]
+    }
   },
   {
     "id": "his-1175",
@@ -19788,7 +20509,12 @@
       "right": "In the 12th",
       "wrong": ["In the 13th", "In the 11th", "In the 14th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Saladin?", "right": "U 12.", "wrong": ["U 13.", "U 11.", "U 14."] }
+    "hr": { "text": "U kojem je stoljeću rođen Saladin?", "right": "U 12.", "wrong": ["U 13.", "U 11.", "U 14."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Saladin?",
+      "right": "12. století",
+      "wrong": ["13. století", "11. století", "14. století"]
+    }
   },
   {
     "id": "his-1176",
@@ -19860,6 +20586,11 @@
       "text": "U kojem je stoljeću rođen Nikolaj Gogolj?",
       "right": "U 19.",
       "wrong": ["U 16.", "U 18.", "U 17."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Nikolaj Vasiljevič Gogol?",
+      "right": "19. století",
+      "wrong": ["16. století", "18. století", "17. století"]
     }
   },
   {
@@ -19896,6 +20627,11 @@
       "text": "U kojem je stoljeću rođen Guy de Maupassant?",
       "right": "U 19.",
       "wrong": ["U 16.", "U 18.", "U 17."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Guy de Maupassant?",
+      "right": "19. století",
+      "wrong": ["16. století", "18. století", "17. století"]
     }
   },
   {
@@ -19914,6 +20650,11 @@
       "text": "U kojem je stoljeću rođen Bertolt Brecht?",
       "right": "U 19.",
       "wrong": ["U 17.", "U 18.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Bertolt Brecht?",
+      "right": "19. století",
+      "wrong": ["17. století", "18. století", "16. století"]
     }
   },
   {
@@ -19968,6 +20709,11 @@
       "text": "U kojem je stoljeću rođena Selma Lagerlöf?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 16.", "U 17."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodila Selma Lagerlöf?",
+      "right": "19. století",
+      "wrong": ["18. století", "16. století", "17. století"]
     }
   },
   {
@@ -20004,6 +20750,11 @@
       "text": "U kojem je stoljeću rođen Ralph Waldo Emerson?",
       "right": "U 19.",
       "wrong": ["U 17.", "U 18.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Ralph Waldo Emerson?",
+      "right": "19. století",
+      "wrong": ["17. století", "18. století", "16. století"]
     }
   },
   {
@@ -20022,6 +20773,11 @@
       "text": "U kojem je stoljeću rođen Robert Louis Stevenson?",
       "right": "U 19.",
       "wrong": ["U 17.", "U 18.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Robert Louis Stevenson?",
+      "right": "19. století",
+      "wrong": ["17. století", "18. století", "16. století"]
     }
   },
   {
@@ -20058,6 +20814,11 @@
       "text": "U kojem je stoljeću rođen Sulejman Veličanstveni?",
       "right": "U 15.",
       "wrong": ["U 12.", "U 16.", "U 13."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Sulejman Nádherný?",
+      "right": "15. století",
+      "wrong": ["12. století", "16. století", "13. století"]
     }
   },
   {
@@ -20094,6 +20855,11 @@
       "text": "U kojem je stoljeću rođen Vladimir Nabokov?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 17.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Vladimir Nabokov?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
     }
   },
   {
@@ -20112,6 +20878,11 @@
       "text": "U kojem je stoljeću rođen Carl Gustav Jung?",
       "right": "U 19.",
       "wrong": ["U 17.", "U 16.", "U 18."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Carl Jung?",
+      "right": "19. století",
+      "wrong": ["17. století", "16. století", "18. století"]
     }
   },
   {
@@ -20148,6 +20919,11 @@
       "text": "U kojem je stoljeću rođena Katarina Velika?",
       "right": "U 18.",
       "wrong": ["U 17.", "U 16.", "U 19."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodila Kateřina Veliká?",
+      "right": "18. století",
+      "wrong": ["17. století", "16. století", "19. století"]
     }
   },
   {
@@ -20202,6 +20978,11 @@
       "text": "U kojem je stoljeću rođen Ivan Turgenjev?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 17.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Ivan Sergejevič Turgeněv?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
     }
   },
   {
@@ -20216,7 +20997,12 @@
       "right": "In the 19th",
       "wrong": ["In the 16th", "In the 18th", "In the 17th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Ho Ši Min?", "right": "U 19.", "wrong": ["U 16.", "U 18.", "U 17."] }
+    "hr": { "text": "U kojem je stoljeću rođen Ho Ši Min?", "right": "U 19.", "wrong": ["U 16.", "U 18.", "U 17."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Ho Či Min?",
+      "right": "19. století",
+      "wrong": ["16. století", "18. století", "17. století"]
+    }
   },
   {
     "id": "his-1200",
@@ -20284,7 +21070,12 @@
       "right": "In the 19th",
       "wrong": ["In the 18th", "In the 16th", "In the 17th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Walt Whitman?", "right": "U 19.", "wrong": ["U 18.", "U 16.", "U 17."] }
+    "hr": { "text": "U kojem je stoljeću rođen Walt Whitman?", "right": "U 19.", "wrong": ["U 18.", "U 16.", "U 17."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Walt Whitman?",
+      "right": "19. století",
+      "wrong": ["18. století", "16. století", "17. století"]
+    }
   },
   {
     "id": "his-1204",
@@ -20302,6 +21093,11 @@
       "text": "U kojem je stoljeću rođen John Stuart Mill?",
       "right": "U 19.",
       "wrong": ["U 17.", "U 18.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil John Stuart Mill?",
+      "right": "19. století",
+      "wrong": ["17. století", "18. století", "16. století"]
     }
   },
   {
@@ -20356,6 +21152,11 @@
       "text": "Čiji je nasljednik u Bijeloj kući Andrew Johnson?",
       "right": "Abraham Lincoln",
       "wrong": ["Ronald Reagan", "Joe Biden", "Rutherford B. Hayes"]
+    },
+    "cs": {
+      "text": "Andrew Johnson – kdo byl prezidentem USA těsně před ním?",
+      "right": "Abraham Lincoln",
+      "wrong": ["Ronald Reagan", "Joe Biden", "Rutherford B. Hayes"]
     }
   },
   {
@@ -20374,6 +21175,11 @@
       "text": "U kojem je stoljeću rođena Anna Eleanor Roosevelt?",
       "right": "U 19.",
       "wrong": ["U 17.", "U 18.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodila Eleanor Roosevelt?",
+      "right": "19. století",
+      "wrong": ["17. století", "18. století", "16. století"]
     }
   },
   {
@@ -20410,6 +21216,11 @@
       "text": "U kojem je stoljeću rođen Martin Heidegger?",
       "right": "U 19.",
       "wrong": ["U 17.", "U 18.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Martin Heidegger?",
+      "right": "19. století",
+      "wrong": ["17. století", "18. století", "16. století"]
     }
   },
   {
@@ -20446,6 +21257,11 @@
       "text": "U kojem je stoljeću rođen William Faulkner?",
       "right": "U 19.",
       "wrong": ["U 17.", "U 18.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil William Faulkner?",
+      "right": "19. století",
+      "wrong": ["17. století", "18. století", "16. století"]
     }
   },
   {
@@ -20518,6 +21334,11 @@
       "text": "U kojem je stoljeću rođen William Howard Taft?",
       "right": "U 19.",
       "wrong": ["U 17.", "U 18.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil William Howard Taft?",
+      "right": "19. století",
+      "wrong": ["17. století", "18. století", "16. století"]
     }
   },
   {
@@ -20536,6 +21357,11 @@
       "text": "U kojem je stoljeću rođen Henry David Thoreau?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 17.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Henry David Thoreau?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
     }
   },
   {
@@ -20572,6 +21398,11 @@
       "text": "U kojem je stoljeću rođen Giacomo Puccini?",
       "right": "U 19.",
       "wrong": ["U 16.", "U 17.", "U 18."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Giacomo Puccini?",
+      "right": "19. století",
+      "wrong": ["16. století", "17. století", "18. století"]
     }
   },
   {
@@ -20608,6 +21439,11 @@
       "text": "U kojem je stoljeću rođena Emily Dickinson?",
       "right": "U 19.",
       "wrong": ["U 16.", "U 17.", "U 18."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodila Emily Dickinson?",
+      "right": "19. století",
+      "wrong": ["16. století", "17. století", "18. století"]
     }
   },
   {
@@ -20712,7 +21548,12 @@
       "right": "In the 19th",
       "wrong": ["In the 16th", "In the 17th", "In the 18th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Jack London?", "right": "U 19.", "wrong": ["U 16.", "U 17.", "U 18."] }
+    "hr": { "text": "U kojem je stoljeću rođen Jack London?", "right": "U 19.", "wrong": ["U 16.", "U 17.", "U 18."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Jack London?",
+      "right": "19. století",
+      "wrong": ["16. století", "17. století", "18. století"]
+    }
   },
   {
     "id": "his-1228",
@@ -20726,7 +21567,12 @@
       "right": "In the 17th",
       "wrong": ["In the 14th", "In the 19th", "In the 18th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Daniel Defoe?", "right": "U 17.", "wrong": ["U 14.", "U 19.", "U 18."] }
+    "hr": { "text": "U kojem je stoljeću rođen Daniel Defoe?", "right": "U 17.", "wrong": ["U 14.", "U 19.", "U 18."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Daniel Defoe?",
+      "right": "17. století",
+      "wrong": ["14. století", "19. století", "18. století"]
+    }
   },
   {
     "id": "his-1229",
@@ -20780,6 +21626,11 @@
       "text": "U kojem je stoljeću rođen Arthur Rimbaud?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 17.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Arthur Rimbaud?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
     }
   },
   {
@@ -20826,7 +21677,12 @@
       "right": "In the 19th",
       "wrong": ["In the 18th", "In the 16th", "In the 17th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen André Gide?", "right": "U 19.", "wrong": ["U 18.", "U 16.", "U 17."] }
+    "hr": { "text": "U kojem je stoljeću rođen André Gide?", "right": "U 19.", "wrong": ["U 18.", "U 16.", "U 17."] },
+    "cs": {
+      "text": "Ve kterém století se narodil André Gide?",
+      "right": "19. století",
+      "wrong": ["18. století", "16. století", "17. století"]
+    }
   },
   {
     "id": "his-1235",
@@ -20880,6 +21736,11 @@
       "text": "U kojem je stoljeću rođen Mihail Bakunjin?",
       "right": "U 19.",
       "wrong": ["U 17.", "U 18.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Michail Bakunin?",
+      "right": "19. století",
+      "wrong": ["17. století", "18. století", "16. století"]
     }
   },
   {
@@ -20898,6 +21759,11 @@
       "text": "U kojem je stoljeću rođen Boris Pasternak?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 17.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Boris Pasternak?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
     }
   },
   {
@@ -20916,6 +21782,11 @@
       "text": "U kojem je stoljeću rođen Federico García Lorca?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 16.", "U 17."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Federico García Lorca?",
+      "right": "19. století",
+      "wrong": ["18. století", "16. století", "17. století"]
     }
   },
   {
@@ -20934,6 +21805,11 @@
       "text": "U kojem je stoljeću rođena Pearl S. Buck?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 17.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodila Pearl S. Buck?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
     }
   },
   {
@@ -20966,7 +21842,16 @@
       "right": "In the 19th",
       "wrong": ["In the 16th", "In the 18th", "In the 17th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Aldous Huxley?", "right": "U 19.", "wrong": ["U 16.", "U 18.", "U 17."] }
+    "hr": {
+      "text": "U kojem je stoljeću rođen Aldous Huxley?",
+      "right": "U 19.",
+      "wrong": ["U 16.", "U 18.", "U 17."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Aldous Huxley?",
+      "right": "19. století",
+      "wrong": ["16. století", "18. století", "17. století"]
+    }
   },
   {
     "id": "his-1243",
@@ -21020,6 +21905,11 @@
       "text": "U kojem je stoljeću rođen Percy Bysshe Shelley?",
       "right": "U 18.",
       "wrong": ["U 17.", "U 19.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Percy Bysshe Shelley?",
+      "right": "18. století",
+      "wrong": ["17. století", "19. století", "16. století"]
     }
   },
   {
@@ -21034,7 +21924,12 @@
       "right": "In the 19th",
       "wrong": ["In the 16th", "In the 18th", "In the 17th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Paul Cézanne?", "right": "U 19.", "wrong": ["U 16.", "U 18.", "U 17."] }
+    "hr": { "text": "U kojem je stoljeću rođen Paul Cézanne?", "right": "U 19.", "wrong": ["U 16.", "U 18.", "U 17."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Paul Cézanne?",
+      "right": "19. století",
+      "wrong": ["16. století", "18. století", "17. století"]
+    }
   },
   {
     "id": "his-1247",
@@ -21178,6 +22073,11 @@
       "text": "U kojem je stoljeću rođen William Wordsworth?",
       "right": "U 18.",
       "wrong": ["U 19.", "U 16.", "U 17."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil William Wordsworth?",
+      "right": "18. století",
+      "wrong": ["19. století", "16. století", "17. století"]
     }
   },
   {
@@ -21232,6 +22132,11 @@
       "text": "U kojem je stoljeću rođen Romain Rolland?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 17.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Romain Rolland?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
     }
   },
   {
@@ -21268,6 +22173,11 @@
       "text": "U kojem je stoljeću rođen L. L. Zamenhof?",
       "right": "U 19.",
       "wrong": ["U 17.", "U 16.", "U 18."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil L. L. Zamenhof?",
+      "right": "19. století",
+      "wrong": ["17. století", "16. století", "18. století"]
     }
   },
   {
@@ -21340,6 +22250,11 @@
       "text": "U kojem je stoljeću rođen Henryk Sienkiewicz?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 17.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Henryk Sienkiewicz?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
     }
   },
   {
@@ -21390,7 +22305,12 @@
       "right": "In the 19th",
       "wrong": ["In the 18th", "In the 17th", "In the 16th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođena George Sand?", "right": "U 19.", "wrong": ["U 18.", "U 17.", "U 16."] }
+    "hr": { "text": "U kojem je stoljeću rođena George Sand?", "right": "U 19.", "wrong": ["U 18.", "U 17.", "U 16."] },
+    "cs": {
+      "text": "Ve kterém století se narodila George Sand?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
+    }
   },
   {
     "id": "his-1267",
@@ -21404,7 +22324,16 @@
       "right": "In the 19th",
       "wrong": ["In the 18th", "In the 17th", "In the 16th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Henri Bergson?", "right": "U 19.", "wrong": ["U 18.", "U 17.", "U 16."] }
+    "hr": {
+      "text": "U kojem je stoljeću rođen Henri Bergson?",
+      "right": "U 19.",
+      "wrong": ["U 18.", "U 17.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Henri Bergson?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
+    }
   },
   {
     "id": "his-1268",
@@ -21418,7 +22347,12 @@
       "right": "In the 18th",
       "wrong": ["In the 19th", "In the 17th", "In the 15th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Walter Scott?", "right": "U 18.", "wrong": ["U 19.", "U 17.", "U 15."] }
+    "hr": { "text": "U kojem je stoljeću rođen Walter Scott?", "right": "U 18.", "wrong": ["U 19.", "U 17.", "U 15."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Walter Scott?",
+      "right": "18. století",
+      "wrong": ["19. století", "17. století", "15. století"]
+    }
   },
   {
     "id": "his-1269",
@@ -21468,6 +22402,11 @@
       "text": "U kojem je stoljeću rođen Taras Ševčenko?",
       "right": "U 19.",
       "wrong": ["U 16.", "U 18.", "U 17."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Taras Ševčenko?",
+      "right": "19. století",
+      "wrong": ["16. století", "18. století", "17. století"]
     }
   },
   {
@@ -21518,7 +22457,12 @@
       "right": "In the 19th",
       "wrong": ["In the 18th", "In the 16th", "In the 17th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Čang Kai-šek?", "right": "U 19.", "wrong": ["U 18.", "U 16.", "U 17."] }
+    "hr": { "text": "U kojem je stoljeću rođen Čang Kai-šek?", "right": "U 19.", "wrong": ["U 18.", "U 16.", "U 17."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Čankajšek?",
+      "right": "19. století",
+      "wrong": ["18. století", "16. století", "17. století"]
+    }
   },
   {
     "id": "his-1275",
@@ -21568,7 +22512,12 @@
       "right": "In the 19th",
       "wrong": ["In the 18th", "In the 16th", "In the 17th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Paul Gauguin?", "right": "U 19.", "wrong": ["U 18.", "U 16.", "U 17."] }
+    "hr": { "text": "U kojem je stoljeću rođen Paul Gauguin?", "right": "U 19.", "wrong": ["U 18.", "U 16.", "U 17."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Paul Gauguin?",
+      "right": "19. století",
+      "wrong": ["18. století", "16. století", "17. století"]
+    }
   },
   {
     "id": "his-1278",
@@ -21636,7 +22585,16 @@
       "right": "In the 18th",
       "wrong": ["In the 19th", "In the 17th", "In the 16th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođena Mary Shelley?", "right": "U 18.", "wrong": ["U 19.", "U 17.", "U 16."] }
+    "hr": {
+      "text": "U kojem je stoljeću rođena Mary Shelley?",
+      "right": "U 18.",
+      "wrong": ["U 19.", "U 17.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodila Mary Shelley?",
+      "right": "18. století",
+      "wrong": ["19. století", "17. století", "16. století"]
+    }
   },
   {
     "id": "his-1282",
@@ -21650,7 +22608,12 @@
       "right": "In the 18th",
       "wrong": ["In the 17th", "In the 15th", "In the 19th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Thomas Paine?", "right": "U 18.", "wrong": ["U 17.", "U 15.", "U 19."] }
+    "hr": { "text": "U kojem je stoljeću rođen Thomas Paine?", "right": "U 18.", "wrong": ["U 17.", "U 15.", "U 19."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Thomas Paine?",
+      "right": "18. století",
+      "wrong": ["17. století", "15. století", "19. století"]
+    }
   },
   {
     "id": "his-1283",
@@ -21686,6 +22649,11 @@
       "text": "U kojem je stoljeću rođen papa Ivan XXIII.?",
       "right": "U 19.",
       "wrong": ["U 17.", "U 18.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil papež Jan XXIII.?",
+      "right": "19. století",
+      "wrong": ["17. století", "18. století", "16. století"]
     }
   },
   {
@@ -21704,6 +22672,11 @@
       "text": "U kojem je stoljeću rođen ruski car Nikola II.?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 17.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Mikuláš II.?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
     }
   },
   {
@@ -21736,7 +22709,12 @@
       "right": "In the 18th",
       "wrong": ["In the 17th", "In the 16th", "In the 19th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Stendhal?", "right": "U 18.", "wrong": ["U 17.", "U 16.", "U 19."] }
+    "hr": { "text": "U kojem je stoljeću rođen Stendhal?", "right": "U 18.", "wrong": ["U 17.", "U 16.", "U 19."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Stendhal?",
+      "right": "18. století",
+      "wrong": ["17. století", "16. století", "19. století"]
+    }
   },
   {
     "id": "his-1288",
@@ -21790,6 +22768,11 @@
       "text": "U kojem je stoljeću rođena Marija Antoaneta?",
       "right": "U 18.",
       "wrong": ["U 19.", "U 17.", "U 15."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodila Marie Antoinetta?",
+      "right": "18. století",
+      "wrong": ["19. století", "17. století", "15. století"]
     }
   },
   {
@@ -21808,6 +22791,11 @@
       "text": "U kojem je stoljeću rođen Hector Berlioz?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 17.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Hector Berlioz?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
     }
   },
   {
@@ -21840,7 +22828,12 @@
       "right": "In the 19th",
       "wrong": ["In the 16th", "In the 18th", "In the 17th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Knut Hamsun?", "right": "U 19.", "wrong": ["U 16.", "U 18.", "U 17."] }
+    "hr": { "text": "U kojem je stoljeću rođen Knut Hamsun?", "right": "U 19.", "wrong": ["U 16.", "U 18.", "U 17."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Knut Hamsun?",
+      "right": "19. století",
+      "wrong": ["16. století", "18. století", "17. století"]
+    }
   },
   {
     "id": "his-1294",
@@ -21930,6 +22923,11 @@
       "text": "U kojem je stoljeću rođen Jean Auguste Dominique Ingres?",
       "right": "U 18.",
       "wrong": ["U 17.", "U 19.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Jean-Auguste-Dominique Ingres?",
+      "right": "18. století",
+      "wrong": ["17. století", "19. století", "16. století"]
     }
   },
   {
@@ -21948,6 +22946,11 @@
       "text": "U kojem je stoljeću rođen Francisco Franco?",
       "right": "U 19.",
       "wrong": ["U 17.", "U 18.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Francisco Franco?",
+      "right": "19. století",
+      "wrong": ["17. století", "18. století", "16. století"]
     }
   },
   {
@@ -22002,6 +23005,11 @@
       "text": "U kojem je stoljeću rođen Giuseppe Garibaldi?",
       "right": "U 19.",
       "wrong": ["U 16.", "U 17.", "U 18."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Giuseppe Garibaldi?",
+      "right": "19. století",
+      "wrong": ["16. století", "17. století", "18. století"]
     }
   },
   {
@@ -22034,7 +23042,16 @@
       "right": "In the 18th",
       "wrong": ["In the 17th", "In the 19th", "In the 15th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Auguste Comte?", "right": "U 18.", "wrong": ["U 17.", "U 19.", "U 15."] }
+    "hr": {
+      "text": "U kojem je stoljeću rođen Auguste Comte?",
+      "right": "U 18.",
+      "wrong": ["U 17.", "U 19.", "U 15."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Auguste Comte?",
+      "right": "18. století",
+      "wrong": ["17. století", "19. století", "15. století"]
+    }
   },
   {
     "id": "his-1305",
@@ -22066,7 +23083,16 @@
       "right": "In the 19th",
       "wrong": ["In the 18th", "In the 17th", "In the 16th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Joseph Conrad?", "right": "U 19.", "wrong": ["U 18.", "U 17.", "U 16."] }
+    "hr": {
+      "text": "U kojem je stoljeću rođen Joseph Conrad?",
+      "right": "U 19.",
+      "wrong": ["U 18.", "U 17.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Joseph Conrad?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
+    }
   },
   {
     "id": "his-1307",
@@ -22084,6 +23110,11 @@
       "text": "U kojem je stoljeću rođen David Ben-Gurion?",
       "right": "U 19.",
       "wrong": ["U 16.", "U 18.", "U 17."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil David Ben-Gurion?",
+      "right": "19. století",
+      "wrong": ["16. století", "18. století", "17. století"]
     }
   },
   {
@@ -22102,6 +23133,11 @@
       "text": "U kojem je stoljeću rođen Herman Melville?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 16.", "U 17."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Herman Melville?",
+      "right": "19. století",
+      "wrong": ["18. století", "16. století", "17. století"]
     }
   },
   {
@@ -22134,7 +23170,12 @@
       "right": "In the 19th",
       "wrong": ["In the 17th", "In the 18th", "In the 16th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen C. S. Lewis?", "right": "U 19.", "wrong": ["U 17.", "U 18.", "U 16."] }
+    "hr": { "text": "U kojem je stoljeću rođen C. S. Lewis?", "right": "U 19.", "wrong": ["U 17.", "U 18.", "U 16."] },
+    "cs": {
+      "text": "Ve kterém století se narodil C. S. Lewis?",
+      "right": "19. století",
+      "wrong": ["17. století", "18. století", "16. století"]
+    }
   },
   {
     "id": "his-1311",
@@ -22152,6 +23193,11 @@
       "text": "U kojem je stoljeću rođen Maurice Maeterlinck?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 17.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Maurice Maeterlinck?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
     }
   },
   {
@@ -22166,7 +23212,16 @@
       "right": "In the 19th",
       "wrong": ["In the 18th", "In the 16th", "In the 17th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođena Ana Ahmatova?", "right": "U 19.", "wrong": ["U 18.", "U 16.", "U 17."] }
+    "hr": {
+      "text": "U kojem je stoljeću rođena Ana Ahmatova?",
+      "right": "U 19.",
+      "wrong": ["U 18.", "U 16.", "U 17."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodila Anna Achmatovová?",
+      "right": "19. století",
+      "wrong": ["18. století", "16. století", "17. století"]
+    }
   },
   {
     "id": "his-1313",
@@ -22184,6 +23239,11 @@
       "text": "U kojem je stoljeću rođena Mary Wollstonecraft?",
       "right": "U 18.",
       "wrong": ["U 15.", "U 19.", "U 17."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodila Mary Wollstonecraft?",
+      "right": "18. století",
+      "wrong": ["15. století", "19. století", "17. století"]
     }
   },
   {
@@ -22202,6 +23262,11 @@
       "text": "U kojem je stoljeću rođen Claude Debussy?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 16.", "U 17."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Claude Debussy?",
+      "right": "19. století",
+      "wrong": ["18. století", "16. století", "17. století"]
     }
   },
   {
@@ -22220,6 +23285,11 @@
       "text": "U kojem je stoljeću rođen Henri Poincaré?",
       "right": "U 19.",
       "wrong": ["U 16.", "U 18.", "U 17."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Henri Poincaré?",
+      "right": "19. století",
+      "wrong": ["16. století", "18. století", "17. století"]
     }
   },
   {
@@ -22256,6 +23326,11 @@
       "text": "U kojem je stoljeću rođen Adam Mickiewicz?",
       "right": "U 18.",
       "wrong": ["U 15.", "U 19.", "U 17."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Adam Mickiewicz?",
+      "right": "18. století",
+      "wrong": ["15. století", "19. století", "17. století"]
     }
   },
   {
@@ -22270,7 +23345,16 @@
       "right": "In the 19th",
       "wrong": ["In the 17th", "In the 18th", "In the 16th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Auguste Rodin?", "right": "U 19.", "wrong": ["U 17.", "U 18.", "U 16."] }
+    "hr": {
+      "text": "U kojem je stoljeću rođen Auguste Rodin?",
+      "right": "U 19.",
+      "wrong": ["U 17.", "U 18.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Auguste Rodin?",
+      "right": "19. století",
+      "wrong": ["17. století", "18. století", "16. století"]
+    }
   },
   {
     "id": "his-1319",
@@ -22288,6 +23372,11 @@
       "text": "U kojem je stoljeću rođen njemački car Vilim II.?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 17.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil císař Vilém II.?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
     }
   },
   {
@@ -22306,6 +23395,11 @@
       "text": "U kojem je stoljeću rođen Josip Broz Tito?",
       "right": "U 19.",
       "wrong": ["U 16.", "U 17.", "U 18."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Josip Broz Tito?",
+      "right": "19. století",
+      "wrong": ["16. století", "17. století", "18. století"]
     }
   },
   {
@@ -22324,6 +23418,11 @@
       "text": "U kojem je stoljeću rođen Antoine Lavoisier?",
       "right": "U 18.",
       "wrong": ["U 17.", "U 16.", "U 15."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Antoine Lavoisier?",
+      "right": "18. století",
+      "wrong": ["17. století", "16. století", "15. století"]
     }
   },
   {
@@ -22342,6 +23441,11 @@
       "text": "U kojem je stoljeću rođen Mihail Ljermontov?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 16.", "U 17."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Michail Jurjevič Lermontov?",
+      "right": "19. století",
+      "wrong": ["18. století", "16. století", "17. století"]
     }
   },
   {
@@ -22356,7 +23460,12 @@
       "right": "In the 19th",
       "wrong": ["In the 18th", "In the 16th", "In the 17th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Robert Frost?", "right": "U 19.", "wrong": ["U 18.", "U 16.", "U 17."] }
+    "hr": { "text": "U kojem je stoljeću rođen Robert Frost?", "right": "U 19.", "wrong": ["U 18.", "U 16.", "U 17."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Robert Frost?",
+      "right": "19. století",
+      "wrong": ["18. století", "16. století", "17. století"]
+    }
   },
   {
     "id": "his-1324",
@@ -22370,7 +23479,16 @@
       "right": "In the 19th",
       "wrong": ["In the 16th", "In the 18th", "In the 17th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Napoleon III.?", "right": "U 19.", "wrong": ["U 16.", "U 18.", "U 17."] }
+    "hr": {
+      "text": "U kojem je stoljeću rođen Napoleon III.?",
+      "right": "U 19.",
+      "wrong": ["U 16.", "U 18.", "U 17."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Napoleon III.?",
+      "right": "19. století",
+      "wrong": ["16. století", "18. století", "17. století"]
+    }
   },
   {
     "id": "his-1325",
@@ -22388,6 +23506,11 @@
       "text": "U kojem je stoljeću rođen Pierre-Simon Laplace?",
       "right": "U 18.",
       "wrong": ["U 19.", "U 15.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Pierre-Simon Laplace?",
+      "right": "18. století",
+      "wrong": ["19. století", "15. století", "16. století"]
     }
   },
   {
@@ -22420,7 +23543,12 @@
       "right": "In the 19th",
       "wrong": ["In the 17th", "In the 18th", "In the 16th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Ivan Bunjin?", "right": "U 19.", "wrong": ["U 17.", "U 18.", "U 16."] }
+    "hr": { "text": "U kojem je stoljeću rođen Ivan Bunjin?", "right": "U 19.", "wrong": ["U 17.", "U 18.", "U 16."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Ivan Bunin?",
+      "right": "19. století",
+      "wrong": ["17. století", "18. století", "16. století"]
+    }
   },
   {
     "id": "his-1328",
@@ -22434,7 +23562,12 @@
       "right": "In the 19th",
       "wrong": ["In the 18th", "In the 17th", "In the 16th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Stefan Zweig?", "right": "U 19.", "wrong": ["U 18.", "U 17.", "U 16."] }
+    "hr": { "text": "U kojem je stoljeću rođen Stefan Zweig?", "right": "U 19.", "wrong": ["U 18.", "U 17.", "U 16."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Stefan Zweig?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
+    }
   },
   {
     "id": "his-1329",
@@ -22452,6 +23585,11 @@
       "text": "U kojem je stoljeću rođen Yasunari Kawabata?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 16.", "U 17."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Jasunari Kawabata?",
+      "right": "19. století",
+      "wrong": ["18. století", "16. století", "17. století"]
     }
   },
   {
@@ -22470,6 +23608,11 @@
       "text": "U kojem je stoljeću rođena Gabriela Mistral?",
       "right": "U 19.",
       "wrong": ["U 16.", "U 17.", "U 18."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodila Gabriela Mistral?",
+      "right": "19. století",
+      "wrong": ["16. století", "17. století", "18. století"]
     }
   },
   {
@@ -22488,6 +23631,11 @@
       "text": "U kojem je stoljeću rođen Erich Maria Remarque?",
       "right": "U 19.",
       "wrong": ["U 17.", "U 18.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Erich Maria Remarque?",
+      "right": "19. století",
+      "wrong": ["17. století", "18. století", "16. století"]
     }
   },
   {
@@ -22506,6 +23654,11 @@
       "text": "U kojem je stoljeću rođen Vladimir Majakovski?",
       "right": "U 19.",
       "wrong": ["U 17.", "U 18.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Vladimir Majakovskij?",
+      "right": "19. století",
+      "wrong": ["17. století", "18. století", "16. století"]
     }
   },
   {
@@ -22520,7 +23673,12 @@
       "right": "In the 16th",
       "wrong": ["In the 19th", "In the 13th", "In the 18th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Lope de Vega?", "right": "U 16.", "wrong": ["U 19.", "U 13.", "U 18."] }
+    "hr": { "text": "U kojem je stoljeću rođen Lope de Vega?", "right": "U 16.", "wrong": ["U 19.", "U 13.", "U 18."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Lope de Vega?",
+      "right": "16. století",
+      "wrong": ["19. století", "13. století", "18. století"]
+    }
   },
   {
     "id": "his-1334",
@@ -22538,6 +23696,11 @@
       "text": "U kojem je stoljeću rođen papa Pavao VI.?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 16.", "U 17."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil papež Pavel VI.?",
+      "right": "19. století",
+      "wrong": ["18. století", "16. století", "17. století"]
     }
   },
   {
@@ -22552,7 +23715,12 @@
       "right": "In the 19th",
       "wrong": ["In the 17th", "In the 18th", "In the 16th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Jean Cocteau?", "right": "U 19.", "wrong": ["U 17.", "U 18.", "U 16."] }
+    "hr": { "text": "U kojem je stoljeću rođen Jean Cocteau?", "right": "U 19.", "wrong": ["U 17.", "U 18.", "U 16."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Jean Cocteau?",
+      "right": "19. století",
+      "wrong": ["17. století", "18. století", "16. století"]
+    }
   },
   {
     "id": "his-1336",
@@ -22566,7 +23734,12 @@
       "right": "In the 18th",
       "wrong": ["In the 19th", "In the 17th", "In the 16th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Robert Burns?", "right": "U 18.", "wrong": ["U 19.", "U 17.", "U 16."] }
+    "hr": { "text": "U kojem je stoljeću rođen Robert Burns?", "right": "U 18.", "wrong": ["U 19.", "U 17.", "U 16."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Robert Burns?",
+      "right": "18. století",
+      "wrong": ["19. století", "17. století", "16. století"]
+    }
   },
   {
     "id": "his-1337",
@@ -22602,6 +23775,11 @@
       "text": "U kojem je stoljeću rođen F. Scott Fitzgerald?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 16.", "U 17."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil F. Scott Fitzgerald?",
+      "right": "19. století",
+      "wrong": ["18. století", "16. století", "17. století"]
     }
   },
   {
@@ -22620,6 +23798,11 @@
       "text": "U kojem je stoljeću rođen Eugène Delacroix?",
       "right": "U 18.",
       "wrong": ["U 15.", "U 19.", "U 17."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Eugène Delacroix?",
+      "right": "18. století",
+      "wrong": ["15. století", "19. století", "17. století"]
     }
   },
   {
@@ -22638,6 +23821,11 @@
       "text": "U kojem je stoljeću rođen Fridrik Veliki?",
       "right": "U 18.",
       "wrong": ["U 19.", "U 17.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Fridrich II. Veliký?",
+      "right": "18. století",
+      "wrong": ["19. století", "17. století", "16. století"]
     }
   },
   {
@@ -22652,7 +23840,12 @@
       "right": "In the 18th",
       "wrong": ["In the 19th", "In the 17th", "In the 16th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Edmund Burke?", "right": "U 18.", "wrong": ["U 19.", "U 17.", "U 16."] }
+    "hr": { "text": "U kojem je stoljeću rođen Edmund Burke?", "right": "U 18.", "wrong": ["U 19.", "U 17.", "U 16."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Edmund Burke?",
+      "right": "18. století",
+      "wrong": ["19. století", "17. století", "16. století"]
+    }
   },
   {
     "id": "his-1342",
@@ -22666,7 +23859,12 @@
       "right": "In the 16th",
       "wrong": ["In the 15th", "In the 14th", "In the 17th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Tycho Brahe?", "right": "U 16.", "wrong": ["U 15.", "U 14.", "U 17."] }
+    "hr": { "text": "U kojem je stoljeću rođen Tycho Brahe?", "right": "U 16.", "wrong": ["U 15.", "U 14.", "U 17."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Tycho Brahe?",
+      "right": "16. století",
+      "wrong": ["15. století", "14. století", "17. století"]
+    }
   },
   {
     "id": "his-1343",
@@ -22684,6 +23882,11 @@
       "text": "U kojem je stoljeću rođen Samuel Taylor Coleridge?",
       "right": "U 18.",
       "wrong": ["U 17.", "U 16.", "U 19."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Samuel Taylor Coleridge?",
+      "right": "18. století",
+      "wrong": ["17. století", "16. století", "19. století"]
     }
   },
   {
@@ -22720,6 +23923,11 @@
       "text": "U kojem je stoljeću rođen Alexander Pope?",
       "right": "U 17.",
       "wrong": ["U 14.", "U 15.", "U 19."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Alexander Pope?",
+      "right": "17. století",
+      "wrong": ["14. století", "15. století", "19. století"]
     }
   },
   {
@@ -22734,7 +23942,12 @@
       "right": "In the 15th",
       "wrong": ["In the 13th", "In the 14th", "In the 12th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Mehmed II.?", "right": "U 15.", "wrong": ["U 13.", "U 14.", "U 12."] }
+    "hr": { "text": "U kojem je stoljeću rođen Mehmed II.?", "right": "U 15.", "wrong": ["U 13.", "U 14.", "U 12."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Mehmed II.?",
+      "right": "15. století",
+      "wrong": ["13. století", "14. století", "12. století"]
+    }
   },
   {
     "id": "his-1347",
@@ -22748,7 +23961,12 @@
       "right": "In the 19th",
       "wrong": ["In the 16th", "In the 18th", "In the 17th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Edvard Munch?", "right": "U 19.", "wrong": ["U 16.", "U 18.", "U 17."] }
+    "hr": { "text": "U kojem je stoljeću rođen Edvard Munch?", "right": "U 19.", "wrong": ["U 16.", "U 18.", "U 17."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Edvard Munch?",
+      "right": "19. století",
+      "wrong": ["16. století", "18. století", "17. století"]
+    }
   },
   {
     "id": "his-1348",
@@ -22766,6 +23984,11 @@
       "text": "U kojem je stoljeću rođen Albert Schweitzer?",
       "right": "U 19.",
       "wrong": ["U 16.", "U 18.", "U 17."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Albert Schweitzer?",
+      "right": "19. století",
+      "wrong": ["16. století", "18. století", "17. století"]
     }
   },
   {
@@ -22780,7 +24003,12 @@
       "right": "In the 19th",
       "wrong": ["In the 18th", "In the 17th", "In the 16th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Pio XII.?", "right": "U 19.", "wrong": ["U 18.", "U 17.", "U 16."] }
+    "hr": { "text": "U kojem je stoljeću rođen Pio XII.?", "right": "U 19.", "wrong": ["U 18.", "U 17.", "U 16."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Pius XII.?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
+    }
   },
   {
     "id": "his-1350",
@@ -22794,7 +24022,12 @@
       "right": "In the 19th",
       "wrong": ["In the 17th", "In the 18th", "In the 16th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Đuro VI.?", "right": "U 19.", "wrong": ["U 17.", "U 18.", "U 16."] }
+    "hr": { "text": "U kojem je stoljeću rođen Đuro VI.?", "right": "U 19.", "wrong": ["U 17.", "U 18.", "U 16."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Jiří VI.?",
+      "right": "19. století",
+      "wrong": ["17. století", "18. století", "16. století"]
+    }
   },
   {
     "id": "his-1351",
@@ -22812,6 +24045,11 @@
       "text": "U kojem je stoljeću rođen Mihail Bulgakov?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 17.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Michail Bulgakov?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
     }
   },
   {
@@ -22830,6 +24068,11 @@
       "text": "U kojem je stoljeću rođena Harriet Beecher Stowe?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 17.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodila Harriet Beecher Stowe?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
     }
   },
   {
@@ -22844,7 +24087,12 @@
       "right": "In the 19th",
       "wrong": ["In the 18th", "In the 17th", "In the 16th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Edgar Degas?", "right": "U 19.", "wrong": ["U 18.", "U 17.", "U 16."] }
+    "hr": { "text": "U kojem je stoljeću rođen Edgar Degas?", "right": "U 19.", "wrong": ["U 18.", "U 17.", "U 16."] },
+    "cs": {
+      "text": "Ve kterém století se narodil Edgar Degas?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
+    }
   },
   {
     "id": "his-1354",
@@ -22862,6 +24110,11 @@
       "text": "U kojem je stoljeću rođen Justinijan I. Veliki?",
       "right": "U 5.",
       "wrong": ["U 4.", "U 6.", "U 7."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Justinián I.?",
+      "right": "5. století",
+      "wrong": ["4. století", "6. století", "7. století"]
     }
   },
   {
@@ -22880,6 +24133,11 @@
       "text": "U kojem je stoljeću rođen Humphrey Bogart?",
       "right": "U 19.",
       "wrong": ["U 16.", "U 17.", "U 18."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Humphrey Bogart?",
+      "right": "19. století",
+      "wrong": ["16. století", "17. století", "18. století"]
     }
   },
   {
@@ -22898,6 +24156,11 @@
       "text": "U kojem je stoljeću rođen Gilbert Keith Chesterton?",
       "right": "U 19.",
       "wrong": ["U 18.", "U 17.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil G. K. Chesterton?",
+      "right": "19. století",
+      "wrong": ["18. století", "17. století", "16. století"]
     }
   },
   {
@@ -22912,6 +24175,15 @@
       "right": "In the 19th",
       "wrong": ["In the 17th", "In the 18th", "In the 16th"]
     },
-    "hr": { "text": "U kojem je stoljeću rođen Édouard Manet?", "right": "U 19.", "wrong": ["U 17.", "U 18.", "U 16."] }
+    "hr": {
+      "text": "U kojem je stoljeću rođen Édouard Manet?",
+      "right": "U 19.",
+      "wrong": ["U 17.", "U 18.", "U 16."]
+    },
+    "cs": {
+      "text": "Ve kterém století se narodil Édouard Manet?",
+      "right": "19. století",
+      "wrong": ["17. století", "18. století", "16. století"]
+    }
   }
 ]

@@ -398,7 +398,7 @@ describe("the traps", () => {
       until(state, "ready");
       expect(new Set(state.traps.map((t) => t.rule)).size).toBe(count);
       const { words } = CATEGORIES.find((c) => c.id === state.categories[0]) as (typeof CATEGORIES)[number];
-      expect(isSolvable(table(words[lang]), state.traps, seats), `seed ${seed}`).toBe(true);
+      expect(isSolvable(table(words[lang], lang), state.traps, seats), `seed ${seed}`).toBe(true);
     }
   });
 
@@ -418,12 +418,25 @@ describe("the traps", () => {
     const seats = EASY[lang].map((_, i) => i);
     expect(seats).toHaveLength(8);
     for (const c of CATEGORIES)
-      expect(isSolvable(table(c.words[lang]), easyTraps(createRng(1), lang, seats), seats), c.id).toBe(true);
+      expect(isSolvable(table(c.words[lang], lang), easyTraps(createRng(1), lang, seats), seats), c.id).toBe(true);
   });
 });
 
 describe("the words", () => {
   it("have 30 categories", () => expect(CATEGORIES.length).toBeGreaterThanOrEqual(30));
+
+  it("restores Czech accents and counts Y and long vowels", () => {
+    expect(meant("Lzice", "cs", [])).toBe("lžíce");
+    expect(meant("Nuz", "cs", [])).toBe("nůž");
+    expect(breaks("V02", "motýli", null, "cs")).toBe(true);
+    expect(breaks("E01", "dobrý", null, "cs")).toBe(true);
+    expect(breaks("M01", "čaj", null, "cs")).toBe(true);
+  });
+  it("accepts words from other Czech categories and rejects unknown strings", () => {
+    expect(isWord("žirafa", "cs")).toBe(true);
+    expect(isWord("ěščřž", "cs")).toBe(false);
+    expect(meant("zirafa", "cs", ["lžíce"])).toBe("žirafa");
+  });
 
   it("hold everyday English, in British and American spelling", () => {
     for (const w of ["colour", "color", "aubergine", "frisbee", "zebra", "aardvark", "zoos", "cafe"])
@@ -450,6 +463,16 @@ describe("the words", () => {
     expect(meant("lonač", "hr", [])).toBe("lonač");
     expect(meant("Café", "en", [])).toBe("cafe");
   });
+});
+
+it("plays Czech words on phones with different menu languages", () => {
+  const state = match(CORA, ["M01", "V03", "A02"], "full", "cs");
+  expect(game.controls(state, CORA, "en")).toMatchObject({ placeholder: "One Czech word" });
+  expect(game.controls(state, CORA, "cs")).toMatchObject({ placeholder: "Jedno české slovo" });
+  play(state, "spoon");
+  expect(state.refused).toBe("unknown");
+  judged(state, "nuz");
+  expect([state.word, state.count]).toEqual(["nůž", 2]);
 });
 
 describe("a match in Croatian", () => {

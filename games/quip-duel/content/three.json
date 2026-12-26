@@ -2288,5 +2288,177 @@
     "lang": "hr",
     "text": "Tri stvari koje svjetioničar kaže brodu",
     "ready": [["Lijevo!", "Drugo lijevo!", "Dobro došli na kopno"], ["Zdravo", "Zbogom", "Joj, to boli"]]
+  },
+  {
+    "id": "cs-s001",
+    "kind": "three",
+    "lang": "cs",
+    "text": "Tři fáze stavění stanu",
+    "ready": [["Nadšení", "Hledání tyček", "Hotel"], ["Tady je rovina", "Co je to za zvuk?", "Přesun"]]
+  },
+  {
+    "id": "cs-s002",
+    "kind": "three",
+    "lang": "cs",
+    "text": "Tři jména pro draka se třemi hlavami",
+    "ready": [["Pálí", "Kouří", "Dusí"], ["Karel", "Taky Karel", "Vedoucí"]]
+  },
+  {
+    "id": "cs-s003",
+    "kind": "three",
+    "lang": "cs",
+    "text": "Tři věci, které neříkat při řízení",
+    "ready": [["To je spojka?", "Koukej, bez rukou!", "Kam zmizel most?"], ["Vidíš to taky?", "Zavři oči", "Jsme tam"]]
+  },
+  {
+    "id": "cs-s004",
+    "kind": "three",
+    "lang": "cs",
+    "text": "Tři stupně ranního probouzení",
+    "ready": [["Ještě spím", "Už nadávám", "Dejte mi kafe"], ["Budík", "Druhý budík", "Ledová sprcha"]]
+  },
+  {
+    "id": "cs-s005",
+    "kind": "three",
+    "lang": "cs",
+    "text": "Tři položky na nákupním seznamu upíra",
+    "ready": [["Brčko", "Zatemňovací závěsy", "Pláštěnka"], ["Rajčatový džus", "Dentální nit", "Černý lak"]]
+  },
+  {
+    "id": "cs-s006",
+    "kind": "three",
+    "lang": "cs",
+    "text": "Tři názvy pro kapelu učitelů",
+    "ready": [["Důtka", "Pět mínus", "Třídní kniha"], ["Zvoní", "Ticho vzadu", "Přestávka"]]
+  },
+  {
+    "id": "cs-s007",
+    "kind": "three",
+    "lang": "cs",
+    "text": "Tři výmluvy pro prázdnou lednici",
+    "ready": [
+      ["Byl tu brácha", "Všechno vyrostlo", "Je po Vánocích"],
+      ["Dneska je půst", "Přišla návštěva", "Zítra nakoupím"]
+    ]
+  },
+  {
+    "id": "cs-s008",
+    "kind": "three",
+    "lang": "cs",
+    "text": "Tři věci, které strašidlo dělá před spaním",
+    "ready": [["Vrzne", "Zachřestí", "Vypere prostěradlo"], ["Zaleze pod postel", "Spočítá děti", "Rozsvítí"]]
+  },
+  {
+    "id": "cs-s009",
+    "kind": "three",
+    "lang": "cs",
+    "text": "Tři varovné nápisy v kouzelném lese",
+    "ready": [
+      ["Pozor na perník", "Vlci mají hlad", "Nekrmit chaloupku"],
+      ["Stromy slyší", "Muchomůrky koušou", "Zkratka je delší"]
+    ]
+  },
+  {
+    "id": "cs-s010",
+    "kind": "three",
+    "lang": "cs",
+    "text": "Tři přání rozmazleného kocoura",
+    "ready": [["Vlastní gauč", "Soukromá myš", "Druhý gauč"], ["Větší krabice", "Menší pes", "Neomezený tuňák"]]
+  },
+  {
+    "id": "cs-s011",
+    "kind": "three",
+    "lang": "cs",
+    "text": "Tři úkoly pro nového krále",
+    "ready": [
+      ["Najít korunu", "Odvolat šaška", "Najmout šaška"],
+      ["Zrušit pondělky", "Zavést středy navíc", "Zdřímnout si"]
+    ]
+  },
+  {
+    "id": "cs-s012",
+    "kind": "three",
+    "lang": "cs",
+    "text": "Tři jména pro závodní šneky",
+    "ready": [["Blesk", "Tryskáč", "Zítra"], ["Turbo", "Rakouš", "Poslední"]]
+  },
+  {
+    "id": "cs-s013",
+    "kind": "three",
+    "lang": "cs",
+    "text": "Tři věty, které nechceš slyšet ve výtahu",
+    "ready": [["Zase?", "Máš svačinu?", "Zazpíváme si?"], ["To křuplo kde?", "Znáš opraváře?", "Tady není signál"]]
+  },
+  {
+    "id": "cs-s014",
+    "kind": "three",
+    "lang": "cs",
+    "text": "Tři důvody, proč zapomenout na dietu",
+    "ready": [["Svatba", "Dort", "Zbylý dort"], ["Babička", "Druhá babička", "Neděle"]]
+  },
+  {
+    "id": "cs-s015",
+    "kind": "three",
+    "lang": "cs",
+    "text": "Tři nápisy na dveřích tajné laboratoře",
+    "ready": [["Neklepat", "Nečichat", "Neutíkat"], ["Vstup jen v páru", "Výstup po jednom", "Pozor na klony"]]
+  },
+  {
+    "id": "cs-s016",
+    "kind": "three",
+    "lang": "cs",
+    "text": "Tři nové barvy semaforu a co znamenají",
+    "ready": [["Růžová sní", "Hnědá brzdí", "Modrá plave"], ["Zlatá vítězí", "Šedá váhá", "Fialová couvá"]]
+  },
+  {
+    "id": "cs-s017",
+    "kind": "three",
+    "lang": "cs",
+    "text": "Tři známky nepovedeného pikniku",
+    "ready": [["Mravenci", "Déšť", "Hořčice v botě"], ["Prázdný koš", "Mokrý pes", "Plná pohotovost"]]
+  },
+  {
+    "id": "cs-s018",
+    "kind": "three",
+    "lang": "cs",
+    "text": "Tři slova, která vystihují rodinnou dovolenou",
+    "ready": [["Kde", "Je", "Pas"], ["Ještě", "Tam", "Nejsme"]]
+  },
+  {
+    "id": "cs-s019",
+    "kind": "three",
+    "lang": "cs",
+    "text": "Tři věci, které vymyslel líný vynálezce",
+    "ready": [
+      ["Postel na kolech", "Dálkový kartáček", "Automatické výmluvy"],
+      ["Létající gauč", "Chodící boty", "Samomíchací hrnek"]
+    ]
+  },
+  {
+    "id": "cs-s020",
+    "kind": "three",
+    "lang": "cs",
+    "text": "Tři disciplíny olympiády duchů",
+    "ready": [
+      ["Průchod zdí", "Vytí na čas", "Vrzání ve dvojici"],
+      ["Hod řetězem", "Úprk před úsvitem", "Skok do skříně"]
+    ]
+  },
+  {
+    "id": "cs-s021",
+    "kind": "three",
+    "lang": "cs",
+    "text": "Tři názvy pro velmi levný hotel",
+    "ready": [["U Jedné deky", "Pod mostem", "Bez snídaně"], ["Na stojáka", "V průvanu", "Do rána dobrý"]]
+  },
+  {
+    "id": "cs-s022",
+    "kind": "three",
+    "lang": "cs",
+    "text": "Tři pravidla pro cestování časem",
+    "ready": [
+      ["Nesahej na nic", "Nemluv s dědou", "Vrať se včas"],
+      ["Pozor na pravěk", "Nefoť se s králem", "Vezmi drobné"]
+    ]
   }
 ]

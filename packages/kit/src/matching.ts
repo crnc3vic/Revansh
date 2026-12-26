@@ -18,6 +18,7 @@ export function plainText(text: string): string {
 /** Whether two answers are the same, apart from capitals, accents, punctuation, articles and plural or case. */
 export function sameText(a: string, b: string, lang: Lang): boolean {
   if (lang === "en") return englishKey(a) === englishKey(b);
+  if (lang === "cs") return plainText(a) === plainText(b);
   const [left, right] = [plainText(a).split(" "), plainText(b).split(" ")];
   return left.length === right.length && left.every((word, i) => sameCroatianWord(word, right[i] as string));
 }

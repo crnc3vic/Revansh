@@ -74,7 +74,8 @@
     "source": "https://en.wikipedia.org/wiki/Seine",
     "checked": "2026-12-23",
     "en": { "text": "Which river flows through Paris?", "right": "Seine", "wrong": ["Rhine", "Tiber", "Danube"] },
-    "hr": { "text": "Koja rijeka teče kroz Pariz?", "right": "Seine", "wrong": ["Rajna", "Tiber", "Dunav"] }
+    "hr": { "text": "Koja rijeka teče kroz Pariz?", "right": "Seine", "wrong": ["Rajna", "Tiber", "Dunav"] },
+    "cs": { "text": "Která řeka protéká Paříží?", "right": "Seina", "wrong": ["Rýn", "Tibera", "Dunaj"] }
   },
   {
     "id": "geo-006",
@@ -355,7 +356,8 @@
       "text": "U kojem se gradu nalazi Koloseum?",
       "right": "U Rimu",
       "wrong": ["U Ateni", "U Madridu", "U Istanbulu"]
-    }
+    },
+    "cs": { "text": "Ve kterém městě stojí Koloseum?", "right": "Řím", "wrong": ["Atény", "Madrid", "Istanbul"] }
   },
   {
     "id": "geo-023",
@@ -381,7 +383,12 @@
     "source": "https://en.wikipedia.org/wiki/New_7_Wonders_of_the_World",
     "checked": "2026-12-23",
     "en": { "text": "In which country is the Taj Mahal?", "right": "India", "wrong": ["Turkey", "Iran", "Egypt"] },
-    "hr": { "text": "U kojoj je državi Taj Mahal?", "right": "U Indiji", "wrong": ["U Turskoj", "U Iranu", "U Egiptu"] }
+    "hr": {
+      "text": "U kojoj je državi Taj Mahal?",
+      "right": "U Indiji",
+      "wrong": ["U Turskoj", "U Iranu", "U Egiptu"]
+    },
+    "cs": { "text": "Kde stojí Tádž Mahal?", "right": "V Indii", "wrong": ["V Turecku", "V Íránu", "V Egyptě"] }
   },
   {
     "id": "geo-025",
@@ -849,7 +856,8 @@
       "right": "Canberra",
       "wrong": ["Sydney", "Melbourne", "Perth"]
     },
-    "hr": { "text": "Koji je glavni grad Australije?", "right": "Canberra", "wrong": ["Sydney", "Melbourne", "Perth"] }
+    "hr": { "text": "Koji je glavni grad Australije?", "right": "Canberra", "wrong": ["Sydney", "Melbourne", "Perth"] },
+    "cs": { "text": "Jaké je hlavní město Austrálie?", "right": "Canberra", "wrong": ["Sydney", "Melbourne", "Perth"] }
   },
   {
     "id": "geo-053",
@@ -1015,7 +1023,8 @@
       "right": "Four",
       "wrong": ["One", "Two", "Six"]
     },
-    "hr": { "text": "Koliko nacionalnih jezika ima Švicarska?", "right": "Četiri", "wrong": ["Jedan", "Dva", "Šest"] }
+    "hr": { "text": "Koliko nacionalnih jezika ima Švicarska?", "right": "Četiri", "wrong": ["Jedan", "Dva", "Šest"] },
+    "cs": { "text": "Kolik národních jazyků má Švýcarsko?", "right": "Čtyři", "wrong": ["Jeden", "Dva", "Šest"] }
   },
   {
     "id": "geo-063",
@@ -1283,7 +1292,8 @@
       "text": "Po kojem je metalu Argentina dobila ime?",
       "right": "Po srebru",
       "wrong": ["Po zlatu", "Po bakru", "Po željezu"]
-    }
+    },
+    "cs": { "text": "Který kov dal jméno Argentině?", "right": "Stříbro", "wrong": ["Zlato", "Měď", "Železo"] }
   },
   {
     "id": "geo-080",
@@ -1300,6 +1310,11 @@
       "text": "Po kojim je životinjama Kamerun dobio ime?",
       "right": "Po račićima",
       "wrong": ["Po lavovima", "Po papigama", "Po slonovima"]
+    },
+    "cs": {
+      "text": "Podle kterého zvířete se jmenuje Kamerun?",
+      "right": "Podle krevety",
+      "wrong": ["Podle lva", "Podle papouška", "Podle slona"]
     }
   },
   {
@@ -1385,6 +1400,11 @@
       "text": "Iz kojeg se jezika razvio malteški?",
       "right": "Iz arapskog",
       "wrong": ["Iz grčkog", "Iz turskog", "Iz španjolskog"]
+    },
+    "cs": {
+      "text": "Ze kterého jazyka se vyvinula maltština?",
+      "right": "Z arabštiny",
+      "wrong": ["Z řečtiny", "Z turečtiny", "Ze španělštiny"]
     }
   },
   {
@@ -1453,7 +1473,8 @@
       "text": "Koja velika rijeka dvaput prelazi ekvator?",
       "right": "Kongo",
       "wrong": ["Nil", "Amazona", "Mekong"]
-    }
+    },
+    "cs": { "text": "Která řeka dvakrát protíná rovník?", "right": "Kongo", "wrong": ["Nil", "Amazonka", "Mekong"] }
   },
   {
     "id": "geo-090",
@@ -2202,7 +2223,8 @@
     "source": "https://en.wikipedia.org/wiki/Vexillology",
     "checked": "2026-12-24",
     "en": { "text": "What does a vexillologist study?", "right": "Flags", "wrong": ["Coins", "Bells", "Borders"] },
-    "hr": { "text": "Što proučava veksilologija?", "right": "Zastave", "wrong": ["Kovanice", "Zvona", "Granice"] }
+    "hr": { "text": "Što proučava veksilologija?", "right": "Zastave", "wrong": ["Kovanice", "Zvona", "Granice"] },
+    "cs": { "text": "Co zkoumá vexilolog?", "right": "Vlajky", "wrong": ["Mince", "Zvony", "Hranice"] }
   },
   {
     "id": "geo-135",
@@ -2253,6 +2275,11 @@
       "text": "S koliko zemalja Njemačka ima kopnenu granicu?",
       "right": "S devet",
       "wrong": ["S pet", "Sa sedam", "S dvanaest"]
+    },
+    "cs": {
+      "text": "S kolika zeměmi sousedí Německo?",
+      "right": "S devíti",
+      "wrong": ["S pěti", "Se sedmi", "S dvanácti"]
     }
   },
   {
@@ -2606,7 +2633,8 @@
       "right": "Three",
       "wrong": ["One", "Two", "Five"]
     },
-    "hr": { "text": "Koliko država dijeli otok Borneo?", "right": "Tri", "wrong": ["Jedna", "Dvije", "Pet"] }
+    "hr": { "text": "Koliko država dijeli otok Borneo?", "right": "Tri", "wrong": ["Jedna", "Dvije", "Pet"] },
+    "cs": { "text": "Kolik států se dělí o ostrov Borneo?", "right": "Tři", "wrong": ["Jeden", "Dva", "Pět"] }
   },
   {
     "id": "geo-159",
@@ -3550,7 +3578,8 @@
       "right": "Oak",
       "wrong": ["Pine", "Olive", "Beech"]
     },
-    "hr": { "text": "Koje se drvo krije u imenu Dubrovnika?", "right": "Hrast", "wrong": ["Bor", "Maslina", "Bukva"] }
+    "hr": { "text": "Koje se drvo krije u imenu Dubrovnika?", "right": "Hrast", "wrong": ["Bor", "Maslina", "Bukva"] },
+    "cs": { "text": "Který strom dal jméno Dubrovníku?", "right": "Dub", "wrong": ["Borovice", "Olivovník", "Buk"] }
   },
   {
     "id": "geo-215",
@@ -5255,7 +5284,8 @@
     "source": "https://en.wikipedia.org/wiki/Ethiopian_calendar",
     "checked": "2026-12-24",
     "en": { "text": "How many months does the Ethiopian calendar have?", "right": "13", "wrong": ["10", "12", "24"] },
-    "hr": { "text": "Koliko mjeseci ima etiopski kalendar?", "right": "13", "wrong": ["10", "12", "24"] }
+    "hr": { "text": "Koliko mjeseci ima etiopski kalendar?", "right": "13", "wrong": ["10", "12", "24"] },
+    "cs": { "text": "Kolik měsíců má etiopský kalendář?", "right": "13", "wrong": ["10", "12", "24"] }
   },
   {
     "id": "geo-316",
@@ -8154,6 +8184,11 @@
       "text": "Po čemu je nazvana Moskva?",
       "right": "Po rijeci",
       "wrong": ["Po caru", "Po svecu", "Po medvjedu"]
+    },
+    "cs": {
+      "text": "Podle čeho se jmenuje Moskva?",
+      "right": "Podle řeky",
+      "wrong": ["Podle cara", "Podle světce", "Podle medvěda"]
     }
   },
   {
@@ -10604,7 +10639,8 @@
     "source": "https://en.wikipedia.org/wiki/Auto_rickshaw",
     "checked": "2026-12-24",
     "en": { "text": "How many wheels does a tuk-tuk have?", "right": "Three", "wrong": ["Two", "Four", "Six"] },
-    "hr": { "text": "Koliko kotača ima tuk-tuk?", "right": "Tri", "wrong": ["Dva", "Četiri", "Šest"] }
+    "hr": { "text": "Koliko kotača ima tuk-tuk?", "right": "Tri", "wrong": ["Dva", "Četiri", "Šest"] },
+    "cs": { "text": "Kolik kol má klasický tuk-tuk?", "right": "Tři", "wrong": ["Dvě", "Čtyři", "Šest"] }
   },
   {
     "id": "geo-633",
@@ -10668,7 +10704,8 @@
       "right": "A person",
       "wrong": ["A donkey", "An ox", "A big dog"]
     },
-    "hr": { "text": "Tko je vukao prve rikše?", "right": "Čovjek", "wrong": ["Magarac", "Vol", "Veliki pas"] }
+    "hr": { "text": "Tko je vukao prve rikše?", "right": "Čovjek", "wrong": ["Magarac", "Vol", "Veliki pas"] },
+    "cs": { "text": "Kdo táhl první rikši?", "right": "Člověk", "wrong": ["Osel", "Vůl", "Velký pes"] }
   },
   {
     "id": "geo-637",
@@ -10966,7 +11003,8 @@
       "right": "An airport",
       "wrong": ["A castle", "A prince", "A river"]
     },
-    "hr": { "text": "Čega nema u Lihtenštajnu?", "right": "Zračne luke", "wrong": ["Dvorca", "Kneza", "Rijeke"] }
+    "hr": { "text": "Čega nema u Lihtenštajnu?", "right": "Zračne luke", "wrong": ["Dvorca", "Kneza", "Rijeke"] },
+    "cs": { "text": "Co v Lichtenštejnsku nenajdeš?", "right": "Letiště", "wrong": ["Hrad", "Knížete", "Řeku"] }
   },
   {
     "id": "geo-655",
@@ -11005,7 +11043,12 @@
     "source": "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Germany",
     "checked": "2026-12-24",
     "en": { "text": "Which letter stands for Germany on a car?", "right": "D", "wrong": ["G", "N", "B"] },
-    "hr": { "text": "Koje slovo na autu označava Njemačku?", "right": "D", "wrong": ["G", "N", "B"] }
+    "hr": { "text": "Koje slovo na autu označava Njemačku?", "right": "D", "wrong": ["G", "N", "B"] },
+    "cs": {
+      "text": "Jaké písmeno označuje Německo na mezinárodní poznávací značce auta?",
+      "right": "D",
+      "wrong": ["G", "N", "B"]
+    }
   },
   {
     "id": "geo-658",
@@ -12438,7 +12481,8 @@
       "text": "Čega na Malti uopće nema?",
       "right": "Stalnih rijeka",
       "wrong": ["Pješčanih plaža", "Litica", "Gradova"]
-    }
+    },
+    "cs": { "text": "Co na Maltě nenajdeš?", "right": "Stálé řeky", "wrong": ["Písečné pláže", "Útesy", "Města"] }
   },
   {
     "id": "geo-743",
@@ -14290,6 +14334,11 @@
       "text": "Koja država ima internetske adrese na .tr?",
       "right": "Turska",
       "wrong": ["Tajland", "Grčka", "Armenija"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .tr?",
+      "right": "Turecko",
+      "wrong": ["Thajsko", "Řecko", "Arménie"]
     }
   },
   {
@@ -14548,6 +14597,11 @@
       "text": "Koja država ima internetske adrese na .fr?",
       "right": "Francuska",
       "wrong": ["Italija", "Tuvalu", "Monako"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .fr?",
+      "right": "Francie",
+      "wrong": ["Itálie", "Tuvalu", "Monako"]
     }
   },
   {
@@ -14924,6 +14978,11 @@
       "text": "Koja država ima internetske adrese na .us?",
       "right": "SAD",
       "wrong": ["Kanada", "Argentina", "Komori"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .us?",
+      "right": "USA",
+      "wrong": ["Kanada", "Argentina", "Komory"]
     }
   },
   {
@@ -15294,6 +15353,11 @@
       "text": "Koja država ima internetske adrese na .jp?",
       "right": "Japan",
       "wrong": ["Azerbajdžan", "Čile", "Rumunjska"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .jp?",
+      "right": "Japonsko",
+      "wrong": ["Ázerbájdžán", "Chile", "Rumunsko"]
     }
   },
   {
@@ -15710,6 +15774,11 @@
       "text": "Koja država ima internetske adrese na .it?",
       "right": "Italija",
       "wrong": ["Švedska", "Lihtenštajn", "Senegal"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .it?",
+      "right": "Itálie",
+      "wrong": ["Švédsko", "Lichtenštejnsko", "Senegal"]
     }
   },
   {
@@ -15958,6 +16027,11 @@
       "text": "Koja država ima internetske adrese na .de?",
       "right": "Njemačka",
       "wrong": ["Kirgistan", "Španjolska", "Benin"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .de?",
+      "right": "Německo",
+      "wrong": ["Kyrgyzstán", "Španělsko", "Benin"]
     }
   },
   {
@@ -16332,6 +16406,11 @@
       "text": "Koja država ima internetske adrese na .fi?",
       "right": "Finska",
       "wrong": ["Francuska", "Gvineja", "Rusija"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .fi?",
+      "right": "Finsko",
+      "wrong": ["Francie", "Guinea", "Rusko"]
     }
   },
   {
@@ -16618,6 +16697,11 @@
       "text": "Koja država ima internetske adrese na .mx?",
       "right": "Meksiko",
       "wrong": ["Švedska", "Kostarika", "Izrael"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .mx?",
+      "right": "Mexiko",
+      "wrong": ["Švédsko", "Kostarika", "Izrael"]
     }
   },
   {
@@ -16894,6 +16978,11 @@
       "text": "Koja država ima internetske adrese na .au?",
       "right": "Australija",
       "wrong": ["Ukrajina", "Obala Bjelokosti", "Angola"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .au?",
+      "right": "Austrálie",
+      "wrong": ["Ukrajina", "Pobřeží slonoviny", "Angola"]
     }
   },
   {
@@ -17260,6 +17349,11 @@
       "text": "Koja država ima internetske adrese na .ca?",
       "right": "Kanada",
       "wrong": ["SAD", "Vijetnam", "Somalija"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .ca?",
+      "right": "Kanada",
+      "wrong": ["USA", "Vietnam", "Somálsko"]
     }
   },
   {
@@ -17574,6 +17668,11 @@
       "text": "Koja država ima internetske adrese na .uk?",
       "right": "Ujedinjeno Kraljevstvo",
       "wrong": ["Irska", "Švicarska", "Turkmenistan"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .uk?",
+      "right": "Spojené království",
+      "wrong": ["Irsko", "Švýcarsko", "Turkmenistán"]
     }
   },
   {
@@ -17900,6 +17999,11 @@
       "text": "Koja država ima internetske adrese na .es?",
       "right": "Španjolska",
       "wrong": ["Švedska", "Cipar", "Portugal"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .es?",
+      "right": "Španělsko",
+      "wrong": ["Švédsko", "Kypr", "Portugalsko"]
     }
   },
   {
@@ -18550,6 +18654,11 @@
       "text": "Koja država ima internetske adrese na .pl?",
       "right": "Poljska",
       "wrong": ["Bahrein", "Slovačka", "Niger"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .pl?",
+      "right": "Polsko",
+      "wrong": ["Bahrajn", "Slovensko", "Niger"]
     }
   },
   {
@@ -18844,6 +18953,11 @@
       "text": "Koja država ima internetske adrese na .ua?",
       "right": "Ukrajina",
       "wrong": ["Emirati", "Bjelorusija", "Ujedinjeno Kraljevstvo"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .ua?",
+      "right": "Ukrajina",
+      "wrong": ["Spojené arabské emiráty", "Bělorusko", "Spojené království"]
     }
   },
   {
@@ -19200,6 +19314,11 @@
       "text": "Koja država ima internetske adrese na .al?",
       "right": "Albanija",
       "wrong": ["Afganistan", "Sjeverna Makedonija", "Novi Zeland"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .al?",
+      "right": "Albánie",
+      "wrong": ["Afghánistán", "Severní Makedonie", "Nový Zéland"]
     }
   },
   {
@@ -19542,6 +19661,11 @@
       "text": "Koja država ima internetske adrese na .br?",
       "right": "Brazil",
       "wrong": ["Haiti", "Surinam", "Bolivija"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .br?",
+      "right": "Brazílie",
+      "wrong": ["Haiti", "Surinam", "Bolívie"]
     }
   },
   {
@@ -19808,6 +19932,11 @@
       "text": "Koja država ima internetske adrese na .be?",
       "right": "Belgija",
       "wrong": ["Barbados", "Ujedinjeno Kraljevstvo", "Francuska"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .be?",
+      "right": "Belgie",
+      "wrong": ["Barbados", "Spojené království", "Francie"]
     }
   },
   {
@@ -20236,7 +20365,8 @@
       "text": "Koja država ima internetske adrese na .cl?",
       "right": "Čile",
       "wrong": ["Nigerija", "Čad", "Kina"]
-    }
+    },
+    "cs": { "text": "Které zemi patří internetová doména .cl?", "right": "Chile", "wrong": ["Nigérie", "Čad", "Čína"] }
   },
   {
     "id": "geo-1196",
@@ -20610,6 +20740,11 @@
       "text": "Koja država ima internetske adrese na .dz?",
       "right": "Alžir",
       "wrong": ["Sudan", "Gana", "Niger"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .dz?",
+      "right": "Alžírsko",
+      "wrong": ["Súdán", "Ghana", "Niger"]
     }
   },
   {
@@ -20958,6 +21093,11 @@
       "text": "Koja država ima internetske adrese na .ar?",
       "right": "Argentina",
       "wrong": ["Peru", "Paragvaj", "Urugvaj"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .ar?",
+      "right": "Argentina",
+      "wrong": ["Peru", "Paraguay", "Uruguay"]
     }
   },
   {
@@ -21226,6 +21366,11 @@
       "text": "Koja država ima internetske adrese na .at?",
       "right": "Austrija",
       "wrong": ["Hrvatska", "Lihtenštajn", "Libanon"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .at?",
+      "right": "Rakousko",
+      "wrong": ["Chorvatsko", "Lichtenštejnsko", "Libanon"]
     }
   },
   {
@@ -21631,6 +21776,11 @@
     "hr": {
       "text": "Koja država ima internetske adrese na .pt?",
       "right": "Portugal",
+      "wrong": ["Fidži", "Malta", "Ukrajina"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .pt?",
+      "right": "Portugalsko",
       "wrong": ["Fidži", "Malta", "Ukrajina"]
     }
   },
@@ -22056,6 +22206,11 @@
       "text": "Koja država ima internetske adrese na .vn?",
       "right": "Vijetnam",
       "wrong": ["Lesoto", "Japan", "Laos"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .vn?",
+      "right": "Vietnam",
+      "wrong": ["Lesotho", "Japonsko", "Laos"]
     }
   },
   {
@@ -22498,6 +22653,11 @@
       "text": "Koja država ima internetske adrese na .za?",
       "right": "Južna Afrika",
       "wrong": ["Sudan", "Zimbabve", "Uganda"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .za?",
+      "right": "Jihoafrická republika",
+      "wrong": ["Súdán", "Zimbabwe", "Uganda"]
     }
   },
   {
@@ -22860,6 +23020,11 @@
       "text": "Koja država ima internetske adrese na .se?",
       "right": "Švedska",
       "wrong": ["Norveška", "Dominika", "Finska"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .se?",
+      "right": "Švédsko",
+      "wrong": ["Norsko", "Dominika", "Finsko"]
     }
   },
   {
@@ -23632,6 +23797,11 @@
       "text": "Koja država ima internetske adrese na .id?",
       "right": "Indonezija",
       "wrong": ["Mikronezija", "Sijera Leone", "Irak"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .id?",
+      "right": "Indonésie",
+      "wrong": ["Mikronésie", "Sierra Leone", "Irák"]
     }
   },
   {
@@ -25306,6 +25476,11 @@
       "text": "Koja država ima internetske adrese na .az?",
       "right": "Azerbajdžan",
       "wrong": ["Armenija", "Afganistan", "Jamajka"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .az?",
+      "right": "Ázerbájdžán",
+      "wrong": ["Arménie", "Afghánistán", "Jamajka"]
     }
   },
   {
@@ -25342,6 +25517,11 @@
       "text": "Koja država ima internetske adrese na .hu?",
       "right": "Mađarska",
       "wrong": ["Malta", "Tonga", "Afganistan"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .hu?",
+      "right": "Maďarsko",
+      "wrong": ["Malta", "Tonga", "Afghánistán"]
     }
   },
   {
@@ -25360,6 +25540,11 @@
       "text": "Koja država ima internetske adrese na .pk?",
       "right": "Pakistan",
       "wrong": ["Ukrajina", "Fidži", "Uzbekistan"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .pk?",
+      "right": "Pákistán",
+      "wrong": ["Ukrajina", "Fidži", "Uzbekistán"]
     }
   },
   {
@@ -25378,6 +25563,11 @@
       "text": "Koja država ima internetske adrese na .is?",
       "right": "Island",
       "wrong": ["Belgija", "Poljska", "SAD"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .is?",
+      "right": "Island",
+      "wrong": ["Belgie", "Polsko", "USA"]
     }
   },
   {
@@ -25396,6 +25586,11 @@
       "text": "Koja država ima internetske adrese na .th?",
       "right": "Tajland",
       "wrong": ["Turska", "Singapur", "Dominikanska Republika"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .th?",
+      "right": "Thajsko",
+      "wrong": ["Turecko", "Singapur", "Dominikánská republika"]
     }
   },
   {
@@ -25414,6 +25609,11 @@
       "text": "Koja država ima internetske adrese na .cz?",
       "right": "Češka",
       "wrong": ["Bjelorusija", "Poljska", "Slovenija"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .cz?",
+      "right": "Česko",
+      "wrong": ["Bělorusko", "Polsko", "Slovinsko"]
     }
   },
   {
@@ -25432,6 +25632,11 @@
       "text": "Koja država ima internetske adrese na .nz?",
       "right": "Novi Zeland",
       "wrong": ["Namibija", "Sjeverna Koreja", "Vanuatu"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .nz?",
+      "right": "Nový Zéland",
+      "wrong": ["Namibie", "Severní Korea", "Vanuatu"]
     }
   },
   {
@@ -25450,6 +25655,11 @@
       "text": "Koja država ima internetske adrese na .ee?",
       "right": "Estonija",
       "wrong": ["Latvija", "Kuvajt", "Eritreja"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .ee?",
+      "right": "Estonsko",
+      "wrong": ["Lotyšsko", "Kuvajt", "Eritrea"]
     }
   },
   {
@@ -25468,6 +25678,11 @@
       "text": "Koja država ima internetske adrese na .lt?",
       "right": "Litva",
       "wrong": ["Lesoto", "Srbija", "Mali"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .lt?",
+      "right": "Litva",
+      "wrong": ["Lesotho", "Srbsko", "Mali"]
     }
   },
   {
@@ -25486,6 +25701,11 @@
       "text": "Koja država ima internetske adrese na .iq?",
       "right": "Irak",
       "wrong": ["Kambodža", "Iran", "Barbados"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .iq?",
+      "right": "Irák",
+      "wrong": ["Kambodža", "Írán", "Barbados"]
     }
   },
   {
@@ -25504,6 +25724,11 @@
       "text": "Koja država ima internetske adrese na .ge?",
       "right": "Gruzija",
       "wrong": ["Indija", "Armenija", "Samoa"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .ge?",
+      "right": "Gruzie",
+      "wrong": ["Indie", "Arménie", "Samoa"]
     }
   },
   {
@@ -25522,6 +25747,11 @@
       "text": "Koja država ima internetske adrese na .ng?",
       "right": "Nigerija",
       "wrong": ["Zambija", "Malavi", "Namibija"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .ng?",
+      "right": "Nigérie",
+      "wrong": ["Zambie", "Malawi", "Namibie"]
     }
   },
   {
@@ -25540,6 +25770,11 @@
       "text": "Koja država ima internetske adrese na .et?",
       "right": "Etiopija",
       "wrong": ["Togo", "Libija", "Uganda"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .et?",
+      "right": "Etiopie",
+      "wrong": ["Togo", "Libye", "Uganda"]
     }
   },
   {
@@ -25558,6 +25793,11 @@
       "text": "Koja država ima internetske adrese na .ve?",
       "right": "Venezuela",
       "wrong": ["Somalija", "Urugvaj", "Kolumbija"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .ve?",
+      "right": "Venezuela",
+      "wrong": ["Somálsko", "Uruguay", "Kolumbie"]
     }
   },
   {
@@ -25576,6 +25816,11 @@
       "text": "Koja država ima internetske adrese na .ro?",
       "right": "Rumunjska",
       "wrong": ["Litva", "Kongo", "Rusija"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .ro?",
+      "right": "Rumunsko",
+      "wrong": ["Litva", "Konžská republika", "Rusko"]
     }
   },
   {
@@ -25594,6 +25839,11 @@
       "text": "Koja država ima internetske adrese na .va?",
       "right": "Vatikan",
       "wrong": ["Latvija", "Njemačka", "Gvineja"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .va?",
+      "right": "Vatikán",
+      "wrong": ["Lotyšsko", "Německo", "Guinea"]
     }
   },
   {
@@ -25612,6 +25862,11 @@
       "text": "Koja država ima internetske adrese na .ie?",
       "right": "Irska",
       "wrong": ["Portugal", "Libija", "Laos"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .ie?",
+      "right": "Irsko",
+      "wrong": ["Portugalsko", "Libye", "Laos"]
     }
   },
   {
@@ -25630,6 +25885,11 @@
       "text": "Koja država ima internetske adrese na .my?",
       "right": "Malezija",
       "wrong": ["Singapur", "Sjeverna Koreja", "Kina"]
+    },
+    "cs": {
+      "text": "Které zemi patří internetová doména .my?",
+      "right": "Malajsie",
+      "wrong": ["Singapur", "Severní Korea", "Čína"]
     }
   },
   {

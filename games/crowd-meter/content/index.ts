@@ -17,9 +17,10 @@ export default {
       family: true,
       en: "What percent of Americans say that chili is a stew?",
       hr: "Koliko posto Amerikanaca kaže da je chili varivo?",
+      cs: "Kolik procent Američanů považuje chilli za dušené maso?",
     },
   ],
-  longest: { en: 98, hr: 98 },
+  longest: { en: 98, hr: 98, cs: 98 },
   oneOf: {
     topic: [
       "bathroom",

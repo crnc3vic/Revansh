@@ -14,6 +14,11 @@
       "text": "Gdje je junak Ahilej imao jedino ranjivo mjesto?",
       "right": "Na peti",
       "wrong": ["Na laktu", "Na vratu", "Na koljenu"]
+    },
+    "cs": {
+      "text": "Kde měl bájný Achilles jediné zranitelné místo?",
+      "right": "Na patě",
+      "wrong": ["Na lokti", "Na krku", "Na koleni"]
     }
   },
   {
@@ -31,7 +36,8 @@
       "text": "Koliko očiju ima kiklop?",
       "right": "Jedno",
       "wrong": ["Dva", "Tri", "Sto"]
-    }
+    },
+    "cs": { "text": "Kolik očí má kyklop?", "right": "Jedno", "wrong": ["Dvě", "Tři", "Sto"] }
   },
   {
     "id": "art-014",
@@ -48,7 +54,8 @@
       "text": "Koji nordijski bog vitla moćnim čekićem?",
       "right": "Thor",
       "wrong": ["Loki", "Odin", "Balder"]
-    }
+    },
+    "cs": { "text": "Který severský bůh třímá mocné kladivo?", "right": "Thór", "wrong": ["Loki", "Ódin", "Baldr"] }
   },
   {
     "id": "art-003",
@@ -65,6 +72,11 @@
       "text": "Koja je golema drvena životinja nasamarila grad Troju?",
       "right": "Konj",
       "wrong": ["Bik", "Lav", "Slon"]
+    },
+    "cs": {
+      "text": "Jaké zvíře zpodobňovala obří dřevěná lest před branami Tróje?",
+      "right": "Koně",
+      "wrong": ["Býka", "Lva", "Slona"]
     }
   },
   {
@@ -80,6 +92,11 @@
     },
     "hr": {
       "text": "Tko je naslikao „Zvjezdanu noć“?",
+      "right": "Vincent van Gogh",
+      "wrong": ["Leonardo da Vinci", "Claude Monet", "Pablo Picasso"]
+    },
+    "cs": {
+      "text": "Kdo namaloval obraz Hvězdná noc?",
       "right": "Vincent van Gogh",
       "wrong": ["Leonardo da Vinci", "Claude Monet", "Pablo Picasso"]
     }
@@ -99,6 +116,11 @@
       "text": "U kojem gradu možeš vidjeti Mona Lisu?",
       "right": "U Parizu",
       "wrong": ["U Rimu", "U Firenci", "U Madridu"]
+    },
+    "cs": {
+      "text": "Ve kterém městě můžeš vidět Monu Lisu?",
+      "right": "V Paříži",
+      "wrong": ["V Římě", "Ve Florencii", "V Madridu"]
     }
   },
   {
@@ -116,6 +138,11 @@
       "text": "Što se dogodilo s Mona Lisom 1911. godine?",
       "right": "Ukradena je",
       "wrong": ["Prodana je", "Preslikana je", "Prerezana je napola"]
+    },
+    "cs": {
+      "text": "Co se v roce 1911 stalo s Monou Lisou?",
+      "right": "Ukradli ji",
+      "wrong": ["Prodali ji", "Přemalovali ji", "Rozřízli ji napůl"]
     }
   },
   {
@@ -133,6 +160,11 @@
       "text": "Iz koje zemlje dolazi medvjedić Paddington?",
       "right": "Iz Perua",
       "wrong": ["Iz Kanade", "Iz Indije", "Iz Rusije"]
+    },
+    "cs": {
+      "text": "Odkud pochází medvídek Paddington?",
+      "right": "Z Peru",
+      "wrong": ["Z Kanady", "Z Indie", "Z Ruska"]
     }
   },
   {
@@ -150,6 +182,11 @@
       "text": "U kojem se talijanskom gradu zaljubljuju Romeo i Julija?",
       "right": "U Veroni",
       "wrong": ["U Veneciji", "U Napulju", "U Torinu"]
+    },
+    "cs": {
+      "text": "Ve kterém italském městě se do sebe zamilují Romeo a Julie?",
+      "right": "Ve Veroně",
+      "wrong": ["V Benátkách", "V Neapoli", "V Turíně"]
     }
   },
   {
@@ -167,7 +204,8 @@
       "text": "Što Meduza ima umjesto kose?",
       "right": "Zmije",
       "wrong": ["Perje", "Plamen", "Morske alge"]
-    }
+    },
+    "cs": { "text": "Co má Medúza místo vlasů?", "right": "Hady", "wrong": ["Peří", "Plameny", "Mořské řasy"] }
   },
   {
     "id": "art-039",
@@ -813,7 +851,8 @@
       "text": "Što je Tintin po zanimanju?",
       "right": "Novinar",
       "wrong": ["Mornar", "Detektiv", "Pilot"]
-    }
+    },
+    "cs": { "text": "Jaké povolání má Tintin?", "right": "Reportér", "wrong": ["Námořník", "Detektiv", "Pilot"] }
   },
   {
     "id": "art-051",
@@ -1102,6 +1141,11 @@
       "text": "Od čega je sagrađena Velika džamija u Djennéu u Maliju?",
       "right": "Od blata",
       "wrong": ["Od mramora", "Od koralja", "Od drva"]
+    },
+    "cs": {
+      "text": "Z čeho je postavená Velká mešita v malijském Djenné?",
+      "right": "Z hlíny",
+      "wrong": ["Z mramoru", "Z korálů", "Ze dřeva"]
     }
   },
   {
@@ -1613,7 +1657,8 @@
     "source": "https://en.wikipedia.org/wiki/Moby-Dick",
     "checked": "2026-12-24",
     "en": { "text": "What colour is the whale Moby Dick?", "right": "White", "wrong": ["Black", "Blue", "Grey"] },
-    "hr": { "text": "Koje je boje kit Moby Dick?", "right": "Bijele", "wrong": ["Crne", "Plave", "Sive"] }
+    "hr": { "text": "Koje je boje kit Moby Dick?", "right": "Bijele", "wrong": ["Crne", "Plave", "Sive"] },
+    "cs": { "text": "Jakou barvu má velryba Moby Dick?", "right": "Bílou", "wrong": ["Černou", "Modrou", "Šedou"] }
   },
   {
     "id": "art-130",
@@ -2230,7 +2275,8 @@
     "source": "https://en.wikipedia.org/wiki/Inferno_(Dante)",
     "checked": "2026-12-24",
     "en": { "text": "How many circles does Dante's Hell have?", "right": "Nine", "wrong": ["Three", "Six", "Twelve"] },
-    "hr": { "text": "Koliko krugova ima Danteov pakao?", "right": "Devet", "wrong": ["Tri", "Šest", "Dvanaest"] }
+    "hr": { "text": "Koliko krugova ima Danteov pakao?", "right": "Devet", "wrong": ["Tri", "Šest", "Dvanaest"] },
+    "cs": { "text": "Kolik kruhů má Dantovo peklo?", "right": "Devět", "wrong": ["Tři", "Šest", "Dvanáct"] }
   },
   {
     "id": "art-167",
@@ -2247,6 +2293,11 @@
       "text": "Koji antički pjesnik vodi Dantea kroz pakao?",
       "right": "Vergilije",
       "wrong": ["Homer", "Ovidije", "Horacije"]
+    },
+    "cs": {
+      "text": "Který antický básník provází Danta peklem?",
+      "right": "Vergilius",
+      "wrong": ["Homér", "Ovidius", "Horatius"]
     }
   },
   {
@@ -3072,6 +3123,11 @@
       "text": "Koje životinje vuku Thorova kola po nebu?",
       "right": "Jarci",
       "wrong": ["Medvjedi", "Konji", "Sobovi"]
+    },
+    "cs": {
+      "text": "Která zvířata táhnou po obloze Thorův vůz?",
+      "right": "Kozli",
+      "wrong": ["Medvědi", "Koně", "Sobi"]
     }
   },
   {
@@ -4224,7 +4280,8 @@
       "right": "A mouth",
       "wrong": ["A nose", "Whiskers", "Eyes"]
     },
-    "hr": { "text": "Što nedostaje na licu Hello Kitty?", "right": "Usta", "wrong": ["Nos", "Brkovi", "Oči"] }
+    "hr": { "text": "Što nedostaje na licu Hello Kitty?", "right": "Usta", "wrong": ["Nos", "Brkovi", "Oči"] },
+    "cs": { "text": "Co chybí na obličeji Hello Kitty?", "right": "Pusa", "wrong": ["Nos", "Vousky", "Oči"] }
   },
   {
     "id": "art-285",
@@ -5975,6 +6032,11 @@
       "text": "Što Mumini inače rade cijelu zimu?",
       "right": "Spavaju",
       "wrong": ["Skijaju", "Pecaju pod ledom", "Putuju na jug"]
+    },
+    "cs": {
+      "text": "Co obvykle dělají mumínci celou zimu?",
+      "right": "Spí",
+      "wrong": ["Lyžují", "Rybaří na ledu", "Cestují na jih"]
     }
   },
   {
@@ -7123,7 +7185,12 @@
       "right": "Pan",
       "wrong": ["Ares", "Hermes", "Hades"]
     },
-    "hr": { "text": "Koji nam je grčki bog dao riječ „panika“?", "right": "Pan", "wrong": ["Ares", "Hermes", "Had"] }
+    "hr": { "text": "Koji nam je grčki bog dao riječ „panika“?", "right": "Pan", "wrong": ["Ares", "Hermes", "Had"] },
+    "cs": {
+      "text": "Od jména kterého řeckého boha pochází slovo panika?",
+      "right": "Pan",
+      "wrong": ["Árés", "Hermés", "Hádés"]
+    }
   },
   {
     "id": "art-456",
@@ -7327,6 +7394,11 @@
       "text": "S čim je povezana riječ „kaki“, kao naziv boje?",
       "right": "S prašinom",
       "wrong": ["S devama", "S čajem", "S lišćem"]
+    },
+    "cs": {
+      "text": "S čím původně souvisí název barvy khaki?",
+      "right": "S prachem",
+      "wrong": ["S velbloudy", "S čajem", "S listím"]
     }
   },
   {
@@ -9772,7 +9844,8 @@
     "source": "https://en.wikipedia.org/wiki/Wolverine_(character)",
     "checked": "2026-12-24",
     "en": { "text": "What shoots out of Wolverine's hands?", "right": "Claws", "wrong": ["Lasers", "Webs", "Ice"] },
-    "hr": { "text": "Što izlazi iz Wolverineovih šaka?", "right": "Kandže", "wrong": ["Laseri", "Mreže", "Led"] }
+    "hr": { "text": "Što izlazi iz Wolverineovih šaka?", "right": "Kandže", "wrong": ["Laseri", "Mreže", "Led"] },
+    "cs": { "text": "Co Wolverinovi vyjíždí z rukou?", "right": "Drápy", "wrong": ["Lasery", "Pavučiny", "Led"] }
   },
   {
     "id": "art-613",
@@ -9930,7 +10003,8 @@
     "source": "https://en.wikipedia.org/wiki/Huey,_Dewey,_and_Louie",
     "checked": "2026-12-24",
     "en": { "text": "How many nephews live with Donald Duck?", "right": "Three", "wrong": ["Two", "Four", "Five"] },
-    "hr": { "text": "Koliko nećaka živi s Paškom Patkom?", "right": "Tri", "wrong": ["Dva", "Četiri", "Pet"] }
+    "hr": { "text": "Koliko nećaka živi s Paškom Patkom?", "right": "Tri", "wrong": ["Dva", "Četiri", "Pet"] },
+    "cs": { "text": "Kolik synovců bydlí s kačerem Donaldem?", "right": "Tři", "wrong": ["Dva", "Čtyři", "Pět"] }
   },
   {
     "id": "art-623",
@@ -10568,7 +10642,8 @@
     "source": "https://en.wikipedia.org/wiki/English_alphabet",
     "checked": "2026-12-24",
     "en": { "text": "How many letters does the English alphabet have?", "right": "26", "wrong": ["22", "30", "33"] },
-    "hr": { "text": "Koliko slova ima engleska abeceda?", "right": "26", "wrong": ["22", "30", "33"] }
+    "hr": { "text": "Koliko slova ima engleska abeceda?", "right": "26", "wrong": ["22", "30", "33"] },
+    "cs": { "text": "Kolik písmen má anglická abeceda?", "right": "26", "wrong": ["22", "30", "33"] }
   },
   {
     "id": "art-661",
@@ -10696,7 +10771,8 @@
     "source": "https://en.wikipedia.org/wiki/Potter's_wheel",
     "checked": "2026-12-24",
     "en": { "text": "What is shaped on a potter's wheel?", "right": "Clay", "wrong": ["Glass", "Iron", "Leather"] },
-    "hr": { "text": "Što se oblikuje na lončarskom kolu?", "right": "Glina", "wrong": ["Staklo", "Željezo", "Koža"] }
+    "hr": { "text": "Što se oblikuje na lončarskom kolu?", "right": "Glina", "wrong": ["Staklo", "Željezo", "Koža"] },
+    "cs": { "text": "Co se tvaruje na hrnčířském kruhu?", "right": "Hlína", "wrong": ["Sklo", "Železo", "Kůže"] }
   },
   {
     "id": "art-669",
@@ -10833,7 +10909,12 @@
     "source": "https://en.wikipedia.org/wiki/Popeye",
     "checked": "2026-12-24",
     "en": { "text": "What is Popeye's job?", "right": "Sailor", "wrong": ["Farmer", "Cook", "Boxer"] },
-    "hr": { "text": "Što je Popaj po zanimanju?", "right": "Mornar", "wrong": ["Farmer", "Kuhar", "Boksač"] }
+    "hr": { "text": "Što je Popaj po zanimanju?", "right": "Mornar", "wrong": ["Farmer", "Kuhar", "Boksač"] },
+    "cs": {
+      "text": "Jaké povolání má Pepek, který sílí po špenátu?",
+      "right": "Námořník",
+      "wrong": ["Farmář", "Kuchař", "Boxer"]
+    }
   },
   {
     "id": "art-678",
@@ -11068,6 +11149,11 @@
       "text": "S kojim pićem Homer uspoređuje boju mora?",
       "right": "S vinom",
       "wrong": ["S mlijekom", "S pivom", "S medovinom"]
+    },
+    "cs": {
+      "text": "Ke kterému nápoji přirovnává Homér barvu moře?",
+      "right": "K vínu",
+      "wrong": ["K mléku", "K pivu", "K medovině"]
     }
   },
   {
@@ -11085,6 +11171,11 @@
       "text": "Pisači miješaju cijan, magentu, žutu i K. Što je K?",
       "right": "Crna",
       "wrong": ["Ružičasta", "Bijela", "Kaki"]
+    },
+    "cs": {
+      "text": "Kterou barvu označuje K v tiskovém modelu CMYK?",
+      "right": "Černou",
+      "wrong": ["Růžovou", "Bílou", "Khaki"]
     }
   },
   {

@@ -9,13 +9,14 @@ interface Entry {
   category: string;
   en: string;
   hr: string;
+  cs: string;
 }
 
 export default {
   title: en.title,
   about: "Things to draw, sorted by category. The outsider sees only the category and has to guess the word.",
-  examples: [{ category: "farm", en: "cow", hr: "krava" }],
-  longest: { en: 24, hr: 24 },
+  examples: [{ category: "farm", en: "cow", hr: "krava", cs: "kráva" }],
+  longest: { en: 24, hr: 24, cs: 24 },
   oneOf: { category: GROUPS.map((g) => g.id) },
   rules: [
     `The categories are: ${GROUPS.map((g) => `${g.id} (${g.en})`).join(", ")}.`,
