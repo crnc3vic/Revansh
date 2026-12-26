@@ -218,6 +218,8 @@ describe("languages", () => {
     ["hr", "en"],
     ["cs", "en"],
     ["cs", "hr"],
+    ["en", "cs"],
+    ["hr", "cs"],
   ] as const)("show the same answers at the same places on a TV in %s and a phone in %s", (tv, phone) => {
     for (let seed = 1; seed <= 30; seed++) {
       const state = answering(2, { seed, lang: tv });
