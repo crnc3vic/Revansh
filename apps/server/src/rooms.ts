@@ -65,6 +65,8 @@ const PHONE_LIMIT = { messages: 150, bytes: 20_000 };
 const TV_LIMIT = { messages: 1500, bytes: 2_000_000 };
 const BURST = 10;
 
+const isSeat = (seat: unknown) => Number.isInteger(seat) && (seat as number) >= 0 && (seat as number) < MAX_PHONES;
+
 const newToken = () => randomBytes(16).toString("base64url");
 
 /** Rooms, codes and seats. Passes game messages along without reading them. */
@@ -115,13 +117,24 @@ export class Rooms {
     }
     const { room, seat } = role;
     if (seat === "tv") {
-      if (message.t === "to") room.seats[message.seat]?.peer?.send({ t: "down", d: message.d });
+      // Another key than a seat's, such as "every", would replace a part of the array.
+      if ((message.t === "to" || message.t === "kick") && !isSeat(message.seat)) return;
+      if (message.t === "to") this.pass(peer, room.seats[message.seat]?.peer, { t: "down", d: message.d });
       else if (message.t === "kick") this.kick(room, message.seat);
       else if (message.t === "fill") this.fill(room);
     } else if (message.t === "up") {
-      room.tv?.send({ t: "from", seat, d: message.d });
+      this.pass(peer, room.tv, { t: "from", seat, d: message.d });
     } else if (message.t === "leave") {
       this.free(room, seat);
+    }
+  }
+
+  /** A message can be nested too deeply to write it again. That costs its sender the connection, not everybody. */
+  private pass(from: Peer, to: Peer | null | undefined, message: FromServer): void {
+    try {
+      to?.send(message);
+    } catch {
+      from.close();
     }
   }
 
