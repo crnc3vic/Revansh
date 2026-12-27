@@ -1,14 +1,16 @@
 import "../shared/base.css";
 import "./tv.css";
-import { type GameEvent, isLang, type Lang, type View } from "@gamerr/kit";
+import { CODE_LENGTH, cleanCode, type GameEvent, isLang, type Lang, type View } from "@gamerr/kit";
 import { Audio, type Music, type Recording } from "@gamerr/kit/audio";
 import { drawStats, Pace, QUALITY, rememberPace, savedQuality, takePace } from "@gamerr/kit/stage";
 import { h } from "../shared/dom.ts";
+import { Follower } from "./follower.ts";
 import { GAMES } from "./games.ts";
 import { keepRoom, takeKeptRoom } from "./kept-room.ts";
 import { Lobby } from "./lobby/lobby.ts";
+import type { Phase } from "./picture.ts";
 import { ScreenLayer } from "./screens.ts";
-import { type Phase, Session } from "./session.ts";
+import { Session } from "./session.ts";
 
 const query = new URLSearchParams(location.search);
 
@@ -63,9 +65,13 @@ const takeOver = (): number => {
 const LOBBY_MUSIC: Recording = { url: "/music", gain: 0.6, startAt: takeOver };
 const RESULTS_MUSIC: Recording = { url: "/music", gain: 1 };
 
-await takeKeptRoom();
-keepRoom();
-const session = new Session();
+/** The code of a room that another TV runs, or "" to ask for it. Null on a TV with a room of its own. */
+const watched = query.has("watch") ? cleanCode(query.get("watch") ?? "") : null;
+if (watched === null) {
+  await takeKeptRoom();
+  keepRoom();
+}
+const session = watched === null ? new Session() : new Follower(watched.length === CODE_LENGTH ? watched : "");
 const audio = new Audio();
 const stage = h("main", { class: "stage" });
 const gameRoot = h("div", { class: "game" });
@@ -96,12 +102,12 @@ for (const type of ["keydown", "pointerdown"]) {
 // The Android TV app allows sound without a key press.
 void soundOn();
 
-const hush = () => audio.pause(document.hidden || session.menuOpen);
+const hush = () => audio.pause(document.hidden || session.menuOpen || session.trouble !== null);
 document.addEventListener("visibilitychange", hush);
 
 // biome-ignore lint/suspicious/noExplicitAny: the state belongs to whichever game is running.
 let view: View<any> | null = null;
-let viewOf: Session["match"] = null;
+let viewOf: typeof session.match = null;
 let loading = 0;
 
 async function openView(): Promise<void> {
@@ -229,11 +235,13 @@ if ("wakeLock" in navigator) {
 /** Used by the playtest and by developers. Left out of public builds. */
 if (import.meta.env.DEV || import.meta.env.VITE_TEST_HOOKS) {
   const game = GAMES.find((g) => g.id === query.get("game"));
-  if (game) session.game = game;
-  if (isLang(query.get("lang"))) session.lang = query.get("lang") as Lang;
-  if (query.get("length") === "quick") session.length = "quick";
-  if (query.has("catchup")) session.catchUp = Number(query.get("catchup"));
-  if (query.has("autostart")) session.autostart = Number(query.get("autostart"));
+  if (session instanceof Session) {
+    if (game) session.game = game;
+    if (isLang(query.get("lang"))) session.lang = query.get("lang") as Lang;
+    if (query.get("length") === "quick") session.length = "quick";
+    if (query.has("catchup")) session.catchUp = Number(query.get("catchup"));
+    if (query.has("autostart")) session.autostart = Number(query.get("autostart"));
+  }
   Object.defineProperty(window, "__gamerr", {
     value: {
       get roomCode() {
@@ -275,6 +283,7 @@ if (import.meta.env.DEV || import.meta.env.VITE_TEST_HOOKS) {
         return view !== null;
       },
       get links() {
+        if (!(session instanceof Session)) return [];
         return session.players.map((p) => ({ seat: p.seat, delay: p.delay, direct: p.direct?.open === true }));
       },
       session,

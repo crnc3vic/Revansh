@@ -2,7 +2,17 @@
  * The same tests for every game. A new folder in `games/` is covered without any extra work.
  * `GAME=<id> pnpm test every-game` runs one game. `THOROUGH=1` plays more matches.
  */
-import { type AnyGame, createRng, type Input, type Layout, type Match, NO_INPUT } from "@gamerr/kit";
+import {
+  type AnyGame,
+  createRng,
+  fingerprint,
+  type Input,
+  InputReader,
+  InputWriter,
+  type Layout,
+  Match,
+  NO_INPUT,
+} from "@gamerr/kit";
 import { DOODLES, wordIn } from "@gamerr/kit/doodles";
 import type { Picture } from "@gamerr/kit/picture";
 import { findBadNumber, measureFairness, monkeyInput, playMatch, setup } from "@gamerr/kit/testing";
@@ -130,6 +140,38 @@ export function testShare(share: number, of: number): void {
       const play = (seed: number) => playMatch(game, { setup: setup(game.fillTo, seed) }).hash;
       expect(play(7)).toBe(play(7));
       expect(play(7)).not.toBe(play(8));
+    });
+
+    it("goes on in the same way on a second TV that joins in the middle", () => {
+      const wire = <T>(value: T): T => JSON.parse(JSON.stringify(value)) as T;
+      const rng = createRng(21);
+      const last: Input[] = [];
+      const writer = new InputWriter();
+      // Every few seconds one more TV joins, and all of them follow until the end.
+      const others: { match: Match<unknown>; reader: InputReader }[] = [];
+      // One nervous person among bots.
+      const { seats, ...rest } = setup(game.fillTo, 21, "full");
+      const { result } = playMatch(game, {
+        setup: { ...rest, seats: seats.map((s) => ({ ...s, bot: s.id !== 0 })) },
+        ...(game.audience ? { audience: [9] } : {}),
+        human: (match, seat) =>
+          (last[seat] = monkeyInput(match.game.controls(match.state, seat, "en"), rng, last[seat] ?? NO_INPUT)),
+        eachStep: (match) => {
+          const changes = wire(writer.write(match.inputs));
+          for (const { match, reader } of others) match.play(reader.read(changes), () => {});
+          if (match.steps % 600 === 0) {
+            const hash = fingerprint(match.state);
+            for (const other of others) expect(fingerprint(other.match.state), `step ${match.steps}`).toBe(hash);
+          }
+          if (match.steps % 1500 === 50 && others.length < 6 && !match.result) {
+            const copy = new Match<unknown>(game, match.setup, "normal", wire(match.state));
+            others.push({ match: copy, reader: new InputReader(wire(writer.held())) });
+          }
+        },
+      });
+      expect(result).not.toBeNull();
+      expect(others.length).toBeGreaterThan(0);
+      for (const { match } of others) expect(match.result).toEqual(result);
     });
 
     it("works when seats have gaps", () => {

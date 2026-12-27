@@ -39,6 +39,11 @@ export class Socket {
     return this.ws?.readyState === WebSocket.OPEN;
   }
 
+  /** The build that this page belongs to. */
+  get build(): string {
+    return ownVersion;
+  }
+
   /** Bytes that are waiting. Above zero for long means that the network cannot keep up. */
   get waiting(): number {
     return this.ws?.bufferedAmount ?? 0;

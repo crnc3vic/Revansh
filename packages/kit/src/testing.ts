@@ -5,6 +5,9 @@ import { STEP } from "./game.ts";
 import { Match } from "./match.ts";
 import { MAX_SEATS } from "./players.ts";
 import { type Rng, rand, randInt } from "./random.ts";
+import { fingerprint } from "./replay.ts";
+
+export { fingerprint };
 
 export function setup(count: number, seed = 1, length: MatchSetup["length"] = "quick"): MatchSetup {
   return {
@@ -113,19 +116,6 @@ function randomAction(layout: Exclude<Layout, { kind: "pad" | "wait" }>, rng: Rn
         return { type: "stroke", id, points: [rand(rng), rand(rng)], color: randInt(rng, 8) };
       return { type: "stroke", id, points: Array.from({ length: 2 * randInt(rng, 20) }, () => rand(rng)) };
   }
-}
-
-export function fingerprint(value: unknown): string {
-  let h = 2166136261;
-  const text = JSON.stringify(value, (_, v) =>
-    v instanceof Map || v instanceof Set
-      ? [...v]
-      : ArrayBuffer.isView(v)
-        ? Array.from(v as unknown as ArrayLike<number>)
-        : v,
-  );
-  for (let i = 0; i < text.length; i++) h = Math.imul(h ^ text.charCodeAt(i), 16777619);
-  return (h >>> 0).toString(16);
 }
 
 /** Path of the first number that is NaN or infinite, or null when all is well. */

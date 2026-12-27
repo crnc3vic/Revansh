@@ -19,6 +19,8 @@ const { values: args } = parseArgs({
     /** en, hr, cs, or mixed: the TV in Croatian and every second phone in English. */
     lang: { type: "string", default: "en" },
     "no-drop": { type: "boolean", default: false },
+    /** Another TV, as in the home of friends, joins in the middle of the match and follows it to the end. */
+    "second-tv": { type: "boolean", default: false },
     /** good, or bad: 60 to 260 ms each way, and one cut of several seconds. */
     network: { type: "string", default: "good" },
     /** More than 1 plays rematches at high speed and checks that memory does not grow. */
@@ -35,7 +37,7 @@ const seated = Math.min(8, playerCount + guests);
 const matchSeconds = Number(args.seconds);
 if (!args.game || !Number.isInteger(playerCount) || playerCount < 1 || !(matchSeconds > 0)) {
   console.error(
-    "Usage: playtest.mjs --game <id> [--players 4] [--audience 0] [--base URL] [--seconds 300] [--length quick|full] [--out DIR] [--lang en|hr|cs|mixed] [--no-drop] [--network good|bad] [--matches 1] [--slow]",
+    "Usage: playtest.mjs --game <id> [--players 4] [--audience 0] [--base URL] [--seconds 300] [--length quick|full] [--out DIR] [--lang en|hr|cs|mixed] [--no-drop] [--second-tv] [--network good|bad] [--matches 1] [--slow]",
   );
   process.exit(2);
 }
@@ -164,6 +166,7 @@ async function play() {
   check("The picture fits the screen", stage === "0 0 960 540", stage);
 
   await hostMenu(tv, phones[0].page);
+  const second = args["second-tv"] ? await secondTv(room) : null;
   if (!args["no-drop"] && playerCount > 1) await dropAndReturn(tv, phones[playerCount - 1]);
   if (args.network === "bad") await cutAll(tv);
   else {
@@ -183,6 +186,7 @@ async function play() {
     );
   }
   await snapshot(tv, phones, "later");
+  await second?.screenshot({ path: join(outDir, "tv2-later.png") });
 
   const secondsLeft = Math.max(1, (deadline - Date.now()) / 1000);
   const finished = await until(tv, () => window.__gamerr.phase === "results", secondsLeft);
@@ -191,6 +195,11 @@ async function play() {
   // Let the results finish building up.
   await tv.waitForTimeout(4500);
   await snapshot(tv, phones, "end");
+  if (second && finished) {
+    const [here, there] = await Promise.all([tv, second].map((p) => p.evaluate(() => window.__gamerr.result)));
+    check("The second TV has the same results", there !== null && JSON.stringify(here) === JSON.stringify(there));
+    await second.screenshot({ path: join(outDir, "tv2-end.png") });
+  }
 
   await saveTexts(tv, phones);
 
@@ -325,6 +334,17 @@ async function openPhone(context, name, url) {
   const page = await context.newPage();
   watch(page, name);
   await page.goto(url);
+  return page;
+}
+
+async function secondTv(room) {
+  const context = await browser.newContext({ viewport: { width: 960, height: 540 }, deviceScaleFactor: 2 });
+  const page = await context.newPage();
+  watch(page, "tv2");
+  await page.goto(new URL(`/?watch=${room}`, args.base).href);
+  const follows = await until(page, () => window.__gamerr?.phase === "playing" && window.__gamerr.ready, 30);
+  check("A second TV joined the match", follows);
+  await page.screenshot({ path: join(outDir, "tv2-early.png") });
   return page;
 }
 

@@ -10,6 +10,7 @@ export * from "./math.ts";
 export * from "./players.ts";
 export * from "./protocol.ts";
 export * from "./random.ts";
+export * from "./replay.ts";
 export * from "./stems.ts";
 export * from "./teams.ts";
 export * from "./words.ts";

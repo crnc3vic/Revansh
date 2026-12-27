@@ -181,8 +181,10 @@ class Office implements View<State> {
     switch (state.phase) {
       case "draw":
       case "guess":
+      // The text stays while the letters travel. A TV that joins just then has not seen it yet.
+      case "post":
         setText(this.head, text.step(state.step + 1, state.steps));
-        setText(this.task, state.phase === "draw" ? text.drawNow : text.guessNow);
+        setText(this.task, isDrawStep(state.step) ? text.drawNow : text.guessNow);
         this.drawRoute(state);
         return;
       case "show":

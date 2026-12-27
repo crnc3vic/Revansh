@@ -13,6 +13,8 @@ export const MAX_TEXT = 120;
 export const MAX_SDP = 8000;
 export const MAX_STROKE_NUMBERS = 256;
 export const MAX_MESSAGE_BYTES = 16 * 1024;
+/** Other TVs that may show the same room, for example in the homes of friends. */
+export const MAX_OTHER_TVS = 4;
 
 /** x, y, held buttons (1 = A, 2 = B), total A presses, total B presses, sequence number. */
 export type PadSample = [x: number, y: number, held: number, a: number, b: number, seq: number];
@@ -187,6 +189,15 @@ export type ToServer =
   | { t: "kick"; seat: number }
   /** From the TV, between two matches: free players' seats go to the audience. */
   | { t: "fill" }
+  /** This TV shows a room that another TV runs. */
+  | { t: "watch"; code: string }
+  /** From such a TV: it has lost track and needs everything once more. */
+  | { t: "again" }
+  /**
+   * From the TV that runs the room to all others, or to the one named in `tv`. A long text comes in parts, and all
+   * but the last have `more`.
+   */
+  | { t: "show"; d: string; more?: true; tv?: number }
   | { t: "up"; d: unknown };
 
 export type FromServer =
@@ -196,7 +207,13 @@ export type FromServer =
   | { t: "seat"; seat: number; name: string; state: "on" | "off" | "gone" }
   | { t: "from"; seat: number; d: unknown }
   | { t: "joined"; seat: number; token: string; name: string }
+  /** To phones and other TVs: whether the TV that runs the room is there. */
   | { t: "tv"; on: boolean }
+  /** To another TV: it now shows this room. */
+  | { t: "watching"; code: string }
+  /** To the TV that runs the room: another one is there and needs everything, or has gone. */
+  | { t: "screen"; tv: number; on: boolean }
+  | { t: "show"; d: string; more?: true }
   | { t: "down"; d: DownMessage }
   | { t: "error"; error: JoinError };
 

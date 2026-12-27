@@ -6,65 +6,47 @@ import {
   type DownMessage,
   type FromServer,
   type GameCard,
-  type GameEvent,
   InputBuffer,
   isLang,
   isRude,
   type Lang,
   type Layout,
-  MAX_PHONES,
   MAX_SEATS,
   Match,
   type MenuCommand,
-  type OptionRow,
-  type Outcome,
   otherSide,
   type PhoneScreen,
-  type Result,
   readUp,
   type Seat,
   type Skill,
   STEP,
   splitTeams,
-  type TeamList,
-  teamsReady,
   type UpMessage,
 } from "@gamerr/kit";
 import { Direct } from "../shared/direct.ts";
 import { Socket } from "../shared/socket.ts";
 import { pages } from "../shared/text/index.ts";
+import { Broadcast, type Scene } from "./broadcast.ts";
 import { GAMES } from "./games.ts";
 import { ROOM, ROOM_LANG } from "./kept-room.ts";
+import { type Figure, isSlow, type Phase, Picture } from "./picture.ts";
 import { Ratings } from "./ratings.ts";
 
-export interface Person {
-  seat: number;
+export interface Person extends Figure {
   /** What the player typed. */
   typed: string;
-  /** What everyone sees. The word filter may replace it. */
-  name: string;
   /** The language that the player picked. Without one the phone follows the TV. */
   lang: Lang | null;
-  connected: boolean;
   /** When the phone dropped, in milliseconds. */
   since: number;
   input: InputBuffer;
-  ready: boolean;
   /** When the figure in the lobby jumped last, in milliseconds. */
   hopped: number;
-  /** Points over the whole evening. */
-  points: number;
   sent: string;
-  /** Round trip between phone and TV in milliseconds, or null before the first measurement. */
-  delay: number | null;
   /** The shortcut past the server, when the network allows it. */
   direct: Direct | null;
 }
 
-export type Phase = "connecting" | "lobby" | "how" | "countdown" | "playing" | "results";
-
-/** Easy to understand, and good with two people as well as with eight. */
-const FIRST_GAME = "bumper-arena";
 const HOW_SECONDS = 10;
 /** For a game that is new to this evening, and for finding your team. Nobody has to wait: all ready means go. */
 const NEW_HOW_SECONDS = 20;
@@ -89,11 +71,6 @@ const seenIn = (game: string): string[] => JSON.parse(localStorage.getItem(SEEN 
 /** Thumbs that hammer make no more jumps than anybody can see. */
 const HOP_MS = 150;
 
-/** A round trip that players notice in an action game. */
-const SLOW_MS = 120;
-
-export const isSlow = (p: Person): boolean => p.connected && p.delay !== null && p.delay > SLOW_MS;
-
 /** What the host had chosen when the page had to load again. */
 interface Evening {
   game: string;
@@ -116,52 +93,25 @@ const isHere = (p: Person | null | undefined): p is Person =>
 const inMatch = (match: Match<unknown>, seat: number) => match.setup.seats.some((s) => s.id === seat);
 
 /** The evening on this TV: who is here, what is being played, and what each phone shows. */
-export class Session {
-  phase: Phase = "connecting";
-  code = "";
-  online = false;
-  /** By seat: first the players, then the audience. */
-  people: (Person | null)[] = Array.from({ length: MAX_PHONES }, () => null);
-  game: AnyGame = GAMES.find((g) => g.id === FIRST_GAME) as AnyGame;
-  /** By seat, the game that somebody would like to play next. */
-  readonly wishes = new Map<number, string>();
+export class Session extends Picture<Person> {
+  readonly follows = false;
   /** The games of this evening. */
   private readonly played = new Set<string>();
   /** Players take turns to pick the next game. Off, the host always picks. */
   turns = true;
-  bots = true;
-  length: "quick" | "full" = "full";
   skill: Skill = "normal";
-  muted = false;
   /** Rude words are refused in games in which people write. */
   filter = true;
-  /** The language of the TV: English, until somebody picks another. It stays the same from the start of a match to its end. */
-  lang: Lang = "en";
-  // biome-ignore lint/suspicious/noExplicitAny: the state belongs to whichever game is running.
-  match: Match<any> | null = null;
-  result: Result | null = null;
   readonly ratings = new Ratings();
-  /** Seconds left in the how-to and countdown phases. */
-  timer = 0;
   /** True when no person is connected, so the match waits. */
   paused = false;
-  /** True while the host has the menu open during a match. */
-  menuOpen = false;
-  events: GameEvent[] = [];
-  /** Time since the last simulation step, for smooth drawing. */
-  ahead = 0;
   autostart = 0;
   /** Most simulation steps in one picture. Tests raise it, because they draw very slowly. */
   catchUp = 5;
-  onChange: () => void = () => {};
-  /** A player did something in the lobby. True when it hit the beat, which the phone then feels. */
-  onHop: (seat: number) => boolean = () => false;
-
   /** The language that somebody chose for this TV. Without one the language of the room counts. */
   private chosenLang: Lang | null = null;
   /** Set by the first host. Later only a host who picks a language changes it, not one who just arrives. */
   private room: { lang: Lang; picked: boolean } | null = null;
-  private hostSeat = -1;
   /** Whoever opened the evening. They are the host again as soon as they return. */
   private ownerSeat = -1;
   /** Whose turn it is to pick, or -1 before the first turn, which is the host's. */
@@ -183,8 +133,10 @@ export class Session {
   /** The running match was started that way. */
   private resumed = false;
   private readonly socket: Socket;
+  private readonly broadcast = new Broadcast((message) => this.socket.send(message));
 
   constructor() {
+    super();
     const saved = localStorage.getItem(LANG);
     if (isLang(saved)) this.lang = this.chosenLang = saved;
     // The TV page loads again after an update, in the middle of an evening.
@@ -209,21 +161,12 @@ export class Session {
     return this.chosenLang ?? this.room?.lang ?? null;
   }
 
-  get connected(): Person[] {
-    return this.people.filter((p): p is Person => p?.connected === true);
+  get otherTvs(): number {
+    return this.broadcast.size;
   }
 
-  /** Without the audience. */
-  get players(): Person[] {
-    return this.connected.filter((p) => p.seat < MAX_SEATS);
-  }
-
-  get audience(): Person[] {
-    return this.connected.filter((p) => p.seat >= MAX_SEATS);
-  }
-
-  get host(): Person | null {
-    return this.people[this.hostSeat] ?? null;
+  protected get rules(): Readonly<Record<string, string>> {
+    return optionsOf(this.game);
   }
 
   /** Who picks the next game and starts it. The turn of somebody who is away goes to the next one. */
@@ -240,47 +183,6 @@ export class Session {
   private passTurn(): void {
     const { picker } = this;
     if (picker) this.turnSeat = (picker.seat + 1) % MAX_SEATS;
-  }
-
-  seatName(seat: number): string {
-    return this.match?.setup.seats.find((s) => s.id === seat)?.name ?? this.people[seat]?.name ?? "";
-  }
-
-  /** How a co-operative match ended, or null. */
-  get outcome(): Outcome | null {
-    return (this.result && this.match?.game.outcome?.(this.match.state)) ?? null;
-  }
-
-  /** Who won, for every screen. */
-  headline(lang: Lang): string {
-    const { outcome } = this;
-    const { outcomes, teams } = this.game.texts.in(lang);
-    if (outcome) return outcomes?.[outcome.id] ?? "";
-    const first = this.result?.[0];
-    if (!first) return "";
-    const text = pages.in(lang);
-    return first.team ? text.teamWins(teams?.[first.team.id] ?? "") : text.wins(this.seatName(first.seat));
-  }
-
-  /** Why a game cannot start, or null. */
-  blocked(lang: Lang, game = this.game): string | null {
-    const text = pages.in(lang);
-    const count = this.players.length;
-    const { min, max } = game.players;
-    if (count > max) return text.tooMany(game.texts.in(lang).title, max);
-    const { people = 1 } = game;
-    if (count < people) return text.needsPeople(people);
-    if (!this.bots && count < min) return text.tooFew(min);
-    return null;
-  }
-
-  /** A team is too small, so the match waits for the host. */
-  get uneven(): boolean {
-    return this.game.teams !== undefined && this.match !== null && !teamsReady(this.match.setup.seats);
-  }
-
-  get howSeconds(): number {
-    return this.game.teams || !this.played.has(this.game.id) ? NEW_HOW_SECONDS : HOW_SECONDS;
   }
 
   /** Runs once per picture. `hold` stops the clocks while a game is still loading. */
@@ -311,6 +213,28 @@ export class Session {
       this.phoneClock = 0;
       this.updatePhones();
     }
+    this.broadcast.update(() => this.scene(hold), this.timer);
+  }
+
+  /** What the other TVs need to know, apart from the match. */
+  private scene(hold: boolean): Omit<Scene, "match"> {
+    const { phase, lang, roomLang, bots, length, muted, menuOpen, howSeconds, result } = this;
+    return {
+      ...{ phase, lang, roomLang, bots, length, muted, menuOpen, howSeconds, result },
+      build: this.socket.build,
+      game: this.game.id,
+      held: hold || (phase === "playing" && this.paused),
+      host: this.hostSeat,
+      people: this.people.flatMap((p) => {
+        if (!p) return [];
+        const { seat, name, connected, ready, points } = p;
+        // Every measurement is a little different. Only a slow one shows.
+        return [{ seat, name, connected, ready, points, delay: isSlow(p) ? p.delay : null }];
+      }),
+      wishes: [...this.wishes],
+      picker: this.picker?.seat ?? -1,
+      turns: this.turns,
+    };
   }
 
   command(person: Person, m: MenuCommand): void {
@@ -423,6 +347,7 @@ export class Session {
     const now = Date.now();
     if (this.phase !== "lobby" || person.seat >= MAX_SEATS || now - person.hopped < HOP_MS) return;
     person.hopped = now;
+    this.broadcast.hop(person.seat);
     if (this.onHop(person.seat)) this.toPhone(person.seat, { k: "z", ms: 30 });
   }
 
@@ -434,11 +359,6 @@ export class Session {
     const person = this.people[seat];
     if (person) this.hop(person);
     this.onChange();
-  }
-
-  /** The seats that want the game of the last match again. */
-  get again(): number[] {
-    return [...this.wishes].flatMap(([seat, game]) => (game === this.game.id ? [seat] : []));
   }
 
   start(): void {
@@ -466,6 +386,7 @@ export class Session {
       p.ready = false;
       p.input.release();
     }
+    this.howSeconds = this.game.teams || !this.played.has(this.game.id) ? NEW_HOW_SECONDS : HOW_SECONDS;
     this.enter("how", this.howSeconds);
   }
 
@@ -483,6 +404,7 @@ export class Session {
       },
       this.skill,
     );
+    this.broadcast.play(this.match);
     this.result = null;
     this.events = [];
     this.ahead = 0;
@@ -499,48 +421,12 @@ export class Session {
     this.timer = Math.max(this.timer, HOW_SECONDS);
   }
 
-  /** The teams that the next match will have, or null. */
-  teamList(lang: Lang, seat?: number): TeamList | null {
-    const { teams, texts } = this.game;
-    if (!teams || !this.match) return null;
-    const names = texts.in(lang).teams;
-    const players = this.match.setup.seats.map(({ id, name, team }) => ({ seat: id, name, team: team ?? 0 }));
-    const mine = players.find((p) => p.seat === seat)?.team;
-    return {
-      teams: teams.map(({ id, color }) => ({ name: names?.[id] ?? "", color })),
-      players,
-      uneven: this.uneven,
-      ...(mine === undefined ? {} : { mine }),
-    };
-  }
-
-  /** The options that count in a match of the picked length, in words. */
-  private optionRows(lang: Lang): OptionRow[] {
-    const now = optionsOf(this.game);
-    const texts = this.game.texts.in(lang).options ?? {};
-    return (this.game.options ?? [])
-      .filter((o) => this.length === "full" || !o.onlyFull)
-      .map(({ id, values }) => ({
-        id,
-        name: texts[id]?.name ?? id,
-        value: now[id] as string,
-        values: values.map((v) => [v, texts[id]?.values[v] ?? v]),
-      }));
-  }
-
-  /** The rules that differ from the usual ones, for everybody to read before the match. */
-  get changedRules(): string[] {
-    const usual = new Map(this.game.options?.map((o) => [o.id, o.usual]));
-    return this.optionRows(this.lang)
-      .filter((o) => o.value !== usual.get(o.id))
-      .map((o) => `${o.name}: ${o.values.find(([v]) => v === o.value)?.[1]}`);
-  }
-
   /** From here somebody picks again, except when a rematch only goes through the lobby. */
   toLobby(rematch = false): void {
     this.remember();
     this.turnOpen = !rematch;
     this.match = null;
+    this.broadcast.play(null);
     this.result = null;
     this.menuOpen = false;
     this.phase = "lobby";
@@ -670,6 +556,7 @@ export class Session {
             this.toPhone(seat, { k: "z", ms: 15 + Math.round((event.power ?? 0.5) * 60) });
         },
       );
+      this.broadcast.step();
     }
     if (match.result) {
       this.result = match.result;
@@ -716,6 +603,7 @@ export class Session {
       case "room":
         this.code = message.code;
         sessionStorage.setItem(ROOM, JSON.stringify({ code: message.code, token: message.token }));
+        this.broadcast.forget();
         // The server now says who is here. After a restart that is nobody at first.
         for (const person of this.connected) {
           person.connected = false;
@@ -726,6 +614,11 @@ export class Session {
         return;
       case "seat":
         this.seat(message.seat, message.name, message.state);
+        return;
+      case "screen":
+        if (message.on) this.broadcast.arrive(message.tv, this.scene(false), this.timer);
+        else this.broadcast.leave(message.tv);
+        this.onChange();
         return;
       case "from": {
         const person = this.people[message.seat];

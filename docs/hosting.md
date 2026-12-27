@@ -55,6 +55,23 @@ Put it behind a proxy that provides HTTPS and passes WebSockets on. Then phones 
 - After an update, an open TV page loads the new version by itself as soon as it is in the lobby or the next match is started, and so do the phones. That match then starts by itself. The room, the seats and the picked settings stay, the points of the evening start again.
 - A restart does not end a match. The TV page runs it, and TV and phones come back to the same room by themselves.
 
+## Play from two homes
+
+Friends elsewhere can play along with a TV of their own:
+
+1. All TVs and phones need the same server, so use one that both homes reach: on the internet, or in a private network such as a VPN.
+2. Open the page on the first TV as usual. This one runs the games.
+3. On the other TV, open the page, choose "Join the room of another TV" and type the code of the first one. `/?watch=<code>` leads there directly.
+4. Everybody scans the code on the TV in front of them.
+
+Call each other as well, because many games are about talking.
+
+- Up to four other TVs can join, also in the middle of a match.
+- The first TV decides, so players elsewhere feel the way to it and back. Quizzes, cards and drawing do not mind. In fast games the home of the first TV has an advantage.
+- When the first TV closes, the others wait for it.
+- Whoever knows the code can follow the room, as with phones. The lobby of the first TV says how many other TVs there are.
+- If the first TV is in a home with its own server, the public page switches to that one, and nobody elsewhere can reach it. Choose "Go to the public server" there.
+
 ## Offer the Android TV app
 
 The lobby shows the address `/app`, a page that explains how to get the app onto a TV. `/app.apk` is the file itself. It leads to the newest release on GitHub, so there is nothing to set up. The server itself sends and fetches nothing for this.

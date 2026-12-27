@@ -303,3 +303,84 @@ describe("passing messages", () => {
     expect(rooms.allows(ana, 16_000)).toBe(true);
   });
 });
+
+describe("another TV that shows the same room", () => {
+  const watch = (address = "friends", as = code) => {
+    const peer = new FakePeer(address);
+    rooms.receive(peer, { t: "watch", code: as });
+    return peer;
+  };
+
+  it("gets what the first TV shows, and nothing from phones", () => {
+    const other = watch();
+    const late = watch("cousins");
+    expect(other.last("watching")).toEqual({ t: "watching", code });
+    expect(other.last("tv")?.on).toBe(true);
+    expect(tv.last("screen")).toEqual({ t: "screen", tv: 2, on: true });
+    rooms.receive(tv, { t: "show", d: "for all" });
+    rooms.receive(tv, { t: "show", d: "for one", more: true, tv: 2 });
+    expect(other.last("show")).toEqual({ t: "show", d: "for all" });
+    expect(late.last("show")).toEqual({ t: "show", d: "for one", more: true });
+    const ana = join("Ana");
+    rooms.receive(ana, { t: "show", d: "fake" });
+    rooms.receive(ana, { t: "up", d: "hello" });
+    expect(other.last("show")?.d).toBe("for all");
+    expect(other.last("from")).toBeUndefined();
+  });
+
+  it("cannot act as the TV or as a phone", () => {
+    const ana = join("Ana");
+    const other = watch();
+    for (const message of [
+      { t: "kick", seat: 0 },
+      { t: "to", seat: 0, d: { k: "z", ms: 5 } },
+      { t: "show", d: "fake" },
+      { t: "up", d: "fake" },
+      { t: "leave" },
+    ] as const)
+      rooms.receive(other, message);
+    expect(ana.last("down")).toBeUndefined();
+    expect(ana.last("error")).toBeUndefined();
+    expect(tv.last("from")).toBeUndefined();
+  });
+
+  it("asks for everything again, and learns when the first TV goes and returns", () => {
+    const other = watch();
+    const { token } = tv.last("room") as { token: string };
+    tv.got.length = 0;
+    rooms.receive(other, { t: "again" });
+    expect(tv.got).toEqual([{ t: "screen", tv: 1, on: true }]);
+    rooms.leave(tv);
+    expect(other.last("tv")?.on).toBe(false);
+    const back = new FakePeer("tv");
+    rooms.receive(back, { t: "host", code, token });
+    expect(other.last("tv")?.on).toBe(true);
+    expect(back.last("screen")).toEqual({ t: "screen", tv: 1, on: true });
+    rooms.leave(other);
+    expect(back.last("screen")).toEqual({ t: "screen", tv: 1, on: false });
+  });
+
+  it("needs a right code and a free place, and does not keep a room alive", () => {
+    expect(watch("friends", "ZZZZ").last("error")?.error).toBe("no-room");
+    const all = Array.from({ length: 5 }, (_, i) => watch(`home ${i}`));
+    expect(all[3]?.last("watching")).toBeDefined();
+    expect(all[4]?.last("error")?.error).toBe("full");
+    rooms.leave(tv);
+    now += 11 * 60_000;
+    rooms.sweep();
+    expect(rooms.size).toBe(0);
+    expect(all[0]?.closed).toBe(true);
+    expect(rooms.has(all[0] as FakePeer)).toBe(false);
+  });
+
+  it("keeps its home welcome when the host removes one player there", () => {
+    watch("friends");
+    join("Rude", undefined, "friends");
+    rooms.receive(tv, { t: "kick", seat: 0 });
+    expect(join("Ana", undefined, "friends").last("joined")?.seat).toBe(0);
+    join("Stranger", undefined, "elsewhere");
+    rooms.receive(tv, { t: "kick", seat: 1 });
+    expect(join("Again", undefined, "elsewhere").last("error")?.error).toBe("removed");
+    expect(watch("elsewhere").last("error")?.error).toBe("removed");
+  });
+});

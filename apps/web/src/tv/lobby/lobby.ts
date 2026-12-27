@@ -2,7 +2,7 @@ import { MAX_SEATS, seatLook } from "@gamerr/kit";
 import type { Audio, Recording } from "@gamerr/kit/audio";
 import { rememberPace, savedQuality } from "@gamerr/kit/stage";
 import { h } from "../../shared/dom.ts";
-import type { Session } from "../session.ts";
+import type { Picture } from "../picture.ts";
 import { Rhythm } from "./rhythm.ts";
 import type { Show } from "./show.ts";
 
@@ -21,7 +21,7 @@ const wasSlow = () => Date.now() - Number(localStorage.getItem(SLOW) ?? 0) < FOR
 export class Lobby {
   readonly root = h("div", { class: "dance-floor", "aria-hidden": "true" });
   readonly rhythm: Rhythm;
-  private readonly session: Session;
+  private readonly session: Picture;
   private readonly audio: Audio;
   private readonly calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
   private show: Show | null = null;
@@ -29,7 +29,7 @@ export class Lobby {
   private flat = wasSlow();
   private lastBeat = 0;
 
-  constructor(session: Session, audio: Audio, unknown: () => boolean) {
+  constructor(session: Picture, audio: Audio, unknown: () => boolean) {
     this.session = session;
     this.audio = audio;
     this.rhythm = new Rhythm(audio, unknown);

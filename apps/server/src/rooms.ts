@@ -6,6 +6,7 @@ import {
   cleanText,
   type FromServer,
   MAX_NAME,
+  MAX_OTHER_TVS,
   MAX_PHONES,
   MAX_SEATS,
   type ToServer,
@@ -34,11 +35,14 @@ interface Room {
   tv: Peer | null;
   /** Where the TV is. */
   address: string;
+  /** TVs elsewhere that show the same, by a number that is never used twice. */
+  others: Map<number, Peer>;
+  nextOther: number;
   /** First the players, then the audience. */
   seats: (SeatHolder | null)[];
   /** Since when nobody has been connected in each player's seat. */
   vacantSince: number[];
-  /** Tokens, and addresses away from the TV's, that the host has sent out. */
+  /** Tokens, and addresses away from every TV, that the host has sent out. */
   removed: Set<string>;
   /** The TV brought this room back after the server had lost it. */
   restored: boolean;
@@ -46,7 +50,8 @@ interface Room {
   emptySince: number | null;
 }
 
-type Role = { room: Room; seat: number | "tv" };
+/** `other` is the number of a TV that only shows the room. */
+type Role = { room: Room; seat: number | "tv" } | { room: Room; seat: "other"; other: number };
 
 const ROOM_LIFETIME = 10 * 60_000;
 /** A player whose phone is away for longer may lose the seat to somebody in the audience. */
@@ -85,7 +90,7 @@ export class Rooms {
     return this.rooms.size;
   }
 
-  /** Whether this connection hosts a room or sits in one. */
+  /** Whether this connection hosts a room, shows one or sits in one. */
   has(peer: Peer): boolean {
     return this.roles.has(peer);
   }
@@ -111,6 +116,7 @@ export class Rooms {
     if (!role) {
       if (message.t === "host") this.host(peer, message.code, message.token);
       else if (message.t === "join") this.join(peer, message);
+      else if (message.t === "watch") this.watch(peer, message.code);
       return;
     }
     const { room, seat } = role;
@@ -118,6 +124,9 @@ export class Rooms {
       if (message.t === "to") room.seats[message.seat]?.peer?.send({ t: "down", d: message.d });
       else if (message.t === "kick") this.kick(room, message.seat);
       else if (message.t === "fill") this.fill(room);
+      else if (message.t === "show") this.show(room, message);
+    } else if (seat === "other") {
+      if (message.t === "again") room.tv?.send({ t: "screen", tv: role.other, on: true });
     } else if (message.t === "up") {
       room.tv?.send({ t: "from", seat, d: message.d });
     } else if (message.t === "leave") {
@@ -135,6 +144,11 @@ export class Rooms {
       if (room.tv !== peer) return;
       room.tv = null;
       for (const holder of room.seats) holder?.peer?.send({ t: "tv", on: false });
+      for (const other of room.others.values()) other.send({ t: "tv", on: false });
+    } else if (seat === "other") {
+      room.others.delete(role.other);
+      room.tv?.send({ t: "screen", tv: role.other, on: false });
+      return;
     } else {
       const holder = room.seats[seat];
       if (holder?.peer !== peer) return;
@@ -149,7 +163,14 @@ export class Rooms {
   sweep(): void {
     const now = this.now();
     for (const [code, room] of this.rooms) {
-      if (room.emptySince !== null && now - room.emptySince > ROOM_LIFETIME) this.rooms.delete(code);
+      if (room.emptySince === null || now - room.emptySince <= ROOM_LIFETIME) continue;
+      this.rooms.delete(code);
+      // A TV that only shows the room does not keep it alive.
+      for (const other of room.others.values()) {
+        this.roles.delete(other);
+        this.budget.delete(other);
+        other.close();
+      }
     }
     for (const [key, entry] of this.recent) if (now - entry.since > 60_000) this.recent.delete(key);
   }
@@ -172,6 +193,10 @@ export class Rooms {
         peer.send({ t: "seat", seat, name: holder.name, state: holder.peer ? "on" : "off" });
         holder.peer?.send({ t: "tv", on: true });
       });
+      for (const [tv, other] of old.others) {
+        other.send({ t: "tv", on: true });
+        peer.send({ t: "screen", tv, on: true });
+      }
       return;
     }
     const full = this.rooms.size >= this.maxRooms || this.roomsOf(peer.address) >= ROOMS_PER_ADDRESS;
@@ -188,6 +213,8 @@ export class Rooms {
       restored,
       tv: peer,
       address: peer.address,
+      others: new Map(),
+      nextOther: 1,
       seats: Array.from({ length: MAX_PHONES }, () => null),
       vacantSince: Array.from({ length: MAX_SEATS }, () => this.now()),
       removed: new Set(),
@@ -202,17 +229,8 @@ export class Rooms {
     peer: Peer,
     { code: rawCode, name: rawName, token, seat: before }: Extract<ToServer, { t: "join" }>,
   ): void {
-    const guesses = `join ${peer.address}`;
-    if (this.count(guesses) >= WRONG_CODES_PER_MINUTE) {
-      peer.send({ t: "error", error: "slow-down" });
-      return;
-    }
-    const room = typeof rawCode === "string" ? this.rooms.get(cleanCode(rawCode)) : undefined;
-    if (!room) {
-      this.tooMany(guesses, WRONG_CODES_PER_MINUTE);
-      peer.send({ t: "error", error: "no-room" });
-      return;
-    }
+    const room = this.find(peer, rawCode);
+    if (!room) return;
     let seat = typeof token === "string" ? room.seats.findIndex((s) => s?.token === token) : -1;
     if (seat < 0 && ((typeof token === "string" && room.removed.has(token)) || room.removed.has(peer.address))) {
       peer.send({ t: "error", error: "removed" });
@@ -251,12 +269,51 @@ export class Rooms {
     room.tv?.send({ t: "seat", seat, name: holder.name, state: "on" });
   }
 
+  /** Lets another TV show this room. */
+  private watch(peer: Peer, code: unknown): void {
+    const room = this.find(peer, code);
+    if (!room) return;
+    if (room.removed.has(peer.address) || room.others.size >= MAX_OTHER_TVS) {
+      peer.send({ t: "error", error: room.removed.has(peer.address) ? "removed" : "full" });
+      return;
+    }
+    const other = room.nextOther++;
+    room.others.set(other, peer);
+    this.roles.set(peer, { room, seat: "other", other });
+    peer.send({ t: "watching", code: room.code });
+    peer.send({ t: "tv", on: room.tv !== null });
+    room.tv?.send({ t: "screen", tv: other, on: true });
+  }
+
+  /** Passes on what the TV shows. */
+  private show(room: Room, { d, more, tv }: Extract<ToServer, { t: "show" }>): void {
+    if (typeof d !== "string") return;
+    const message: FromServer = { t: "show", d, ...(more === true ? { more } : {}) };
+    if (tv === undefined) for (const other of room.others.values()) other.send(message);
+    else room.others.get(tv)?.send(message);
+  }
+
+  /** The room with this code. Without one, tells the other side why, and counts the wrong guess. */
+  private find(peer: Peer, code: unknown): Room | null {
+    const guesses = `join ${peer.address}`;
+    if (this.count(guesses) >= WRONG_CODES_PER_MINUTE) {
+      peer.send({ t: "error", error: "slow-down" });
+      return null;
+    }
+    const room = typeof code === "string" ? this.rooms.get(cleanCode(code)) : undefined;
+    if (room) return room;
+    this.tooMany(guesses, WRONG_CODES_PER_MINUTE);
+    peer.send({ t: "error", error: "no-room" });
+    return null;
+  }
+
   private kick(room: Room, seat: number): void {
     const holder = room.seats[seat];
     if (!holder) return;
     room.removed.add(holder.token);
-    // Whoever plays from elsewhere could come back with a new token. Phones in the TV's own home share its address.
-    if (holder.address !== room.address) room.removed.add(holder.address);
+    // Whoever plays from elsewhere could come back with a new token. Phones in the home of a TV share its address.
+    const homes = [room.address, ...[...room.others.values()].map((other) => other.address)];
+    if (!homes.includes(holder.address)) room.removed.add(holder.address);
     holder.peer?.send({ t: "error", error: "removed" });
     this.free(room, seat);
   }

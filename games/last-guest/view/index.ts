@@ -160,7 +160,8 @@ class Hotel implements View<State> {
     for (const { bubble } of this.guests.values()) bubble.replaceChildren();
     const asks = state.phase === "read" || state.phase === "answer" || state.phase === "right";
     this.board.classList.toggle("in", asks || state.phase === "walk");
-    if (placeOf(state) !== "danger") this.stage.replaceChildren();
+    if (placeOf(state) === "danger") setText(this.head, text.dangerTitle);
+    else this.stage.replaceChildren();
     if (inCorridor(state)) this.enterHall(state);
     switch (state.phase) {
       case "read":
@@ -169,7 +170,6 @@ class Hotel implements View<State> {
         this.ask(state);
         return;
       case "door":
-        setText(this.head, text.dangerTitle);
         this.stage.replaceChildren(
           el("h1", "", state.room === "keys" ? text.keysTitle : text.memoryTitle),
           el("p", "", text.enters(names(state.players.filter((p) => p.inDanger)))),

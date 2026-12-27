@@ -863,6 +863,64 @@ body {
   margin-top: 56px;
 }
 
+/* On a TV that follows another one, when there is nothing to show. */
+.trouble {
+  gap: 40px;
+  text-align: center;
+}
+
+.trouble h1 {
+  font-size: 110px;
+}
+
+.trouble form {
+  display: flex;
+  gap: 24px;
+}
+
+.trouble input {
+  width: 480px;
+  height: 160px;
+  padding: 0;
+  border: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  font-size: 110px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.trouble button {
+  height: 160px;
+  padding: 0 56px;
+  border: 0;
+  background: var(--signal);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 800;
+}
+
+.trouble :is(input, button, a) {
+  pointer-events: auto;
+}
+
+.trouble :is(input, button):focus {
+  outline: 8px solid var(--signal);
+  outline-offset: 6px;
+}
+
+.trouble a {
+  color: var(--quiet);
+  font-size: 32px;
+}
+
+.trouble a:is(:hover, :focus) {
+  color: var(--paper);
+}
+
 .toast {
   position: absolute;
   left: 50%;

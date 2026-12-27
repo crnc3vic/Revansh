@@ -78,6 +78,7 @@ Each phone shows the language its player picked, or else that of the room, which
 - The stage is always 1920 × 1080 and is scaled to fit, so pixel sizes are fixed numbers.
 - Add `velocity * ahead` to positions, so movement stays smooth when the screen and the simulation do not line up.
 - `events` holds everything since the last picture, including several steps.
+- Draw everything from the state, and use `events` only for effects and sounds. A TV elsewhere can join in the middle of any phase, and its view starts there. It never sees what an earlier phase has left on the screen.
 - `dispose` must free every geometry, material, texture and sound. TVs close pages that leak.
 
 ## Rooms and connections
@@ -94,10 +95,23 @@ Each phone shows the language its player picked, or else that of the room, which
 - After a server restart the TV brings its room back with the same code, and phones return to their seats. The match goes on.
 - On plain HTTP a phone has no motion sensors, no wake lock and no `crypto.randomUUID`.
 
+## More than one TV
+
+Up to four other TVs can show the same room, for example in the homes of friends: `/?watch=<code>`.
+
+- One TV runs the evening (`tv/session.ts`), as always. The others follow it (`tv/follower.ts`). Both are a `Picture`, which is all that the lobby, the screens and the views know.
+- The first TV sends what surrounds the match whenever it changes, and the inputs of every step, also those of bots (`tv/broadcast.ts`). The others run `step` with the same inputs, so they get the same match and draw it themselves. This takes about 16 KB a second for each of them.
+- A TV that joins, or that has lost a message, gets a copy of the whole state as JSON. So a state must survive `JSON.parse(JSON.stringify(state))`: no `Infinity`, no `undefined` in a list, no two names for one object that must stay one. The shared tests join every game in the middle and compare.
+- Every five seconds the first TV adds a fingerprint of its state. Browsers may round `Math.sin` differently. Where the fingerprint differs, the other TV takes a new copy and puts it into the objects it has, so that its view keeps them.
+- The others keep a few steps in reserve against an uneven network, at least 50 ms and at most 300 (`tv/pacer.ts`).
+- The state holds the secrets of all players. A TV never shows them, but somebody who follows a room with developer tools could read them.
+- When a first TV and a follower have different builds, the follower waits or loads the new page.
+
 ## Test hooks
 
 Only in development, or when built with `VITE_TEST_HOOKS=1`.
 
 - TV: `/?game=<id>&autostart=<phones>&length=quick&catchup=120`, and `window.__gamerr` with `roomCode`, `phase`, `players`, `audience`, `result`, `draw` and `session`. `hold(true)` stops the match and its picture.
 - Phone: `/play?room=<code>&name=<name>&bot=1` plays by itself through the real controls.
+- `pnpm playtest --game <id> --second-tv` lets another TV join in the middle and compares the results.
 - On a computer, a phone page takes arrow keys, space for A and shift for B.

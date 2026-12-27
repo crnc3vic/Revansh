@@ -212,6 +212,24 @@ export const en = {
     github: "The steps on GitHub",
   },
 
+  // A TV that shows the room of another one, such as in the home of friends
+  others: {
+    link: "Join the room of another TV",
+    title: "Two homes, one game",
+    own: "Open a room of my own",
+    follows: "Same room as another TV",
+    count: (n: number) => `Other TVs: ${n}`,
+    trouble: {
+      code: "Type the code that the other TV shows.",
+      "no-room": "No room has that code. Check the other TV.",
+      "slow-down": "Too many tries. Wait a minute.",
+      removed: "The host removed somebody from this home.",
+      full: "Enough other TVs show this room already.",
+      "tv-away": "The other TV is away. Waiting for it…",
+      "next-game": "This TV is back with the next game.",
+    },
+  },
+
   // TV
   soundHint: "Press OK on the remote for sound",
   scan: "Scan to play",

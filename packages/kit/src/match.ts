@@ -17,13 +17,15 @@ export class Match<State> {
   private readonly botRng: Rng[];
   /** Connected phones that do not play. They count only in games with an audience. */
   readonly audience = new Set<number>();
-  private readonly inputs: Input[] = [];
+  /** What every seat did in the last step. */
+  readonly inputs: Input[] = [];
 
-  constructor(game: Game<State>, setup: MatchSetup, skill: Skill = "normal") {
+  /** `state` continues a match that already runs on another TV. */
+  constructor(game: Game<State>, setup: MatchSetup, skill: Skill = "normal", state: State = game.create(setup)) {
     this.game = game;
     this.setup = setup;
     this.skill = skill;
-    this.state = game.create(setup);
+    this.state = state;
     this.botSeats = new Set(setup.seats.filter((s) => s.bot).map((s) => s.id));
     this.botRng = Array.from({ length: MAX_SEATS }, (_, i) => createRng(setup.seed * 31 + i * 7919 + 1));
   }
@@ -42,7 +44,13 @@ export class Match<State> {
         : human(id);
     }
     if (this.game.audience) for (const id of this.audience) this.inputs[id] = human(id);
-    this.game.step(this.state, this.inputs, emit);
+    this.play(this.inputs, emit);
+  }
+
+  /** One step with inputs that are already known, as on a TV that follows another one. */
+  play(inputs: readonly Input[], emit: Emit): void {
+    if (this.result) return;
+    this.game.step(this.state, inputs, emit);
     this.steps++;
     this.result = this.game.result(this.state);
   }

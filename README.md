@@ -10,6 +10,7 @@ Open a page on the TV, scan the code, and play. _Revansh_ comes from the Croatia
 - **Fast to join.** Scan the code or type four letters. The phone needs only its browser.
 - **Made for a sofa.** Everybody plays on one screen, and the phone shows what only you may see.
 - **Never too few people.** Bots fill the empty seats, except in the parts where people must talk.
+- **Two homes, one game.** A second TV elsewhere can [join the room](docs/hosting.md#play-from-two-homes), with its own phones.
 - **Many languages at one table.** It starts in English, and each player can switch their own phone. Croatian and Czech are available, and [yours can be next](CONTRIBUTING.md#add-a-language).
 - **Yours.** It runs on a computer at home, and after the setup it works without internet.
 
