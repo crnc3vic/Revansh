@@ -41,6 +41,7 @@ Only the owner decides. A low estimate alone is a reason to play a game, not to 
 | Fuse           | 79       | 8 8 8 8 7  | 78%           | A proven genre with a readable twist                                                   |
 | Shove          | 78       | 9 9 8 6 6  | 85%           | One button, big splashes                                                               |
 | Signal Words   | 78       | 8 6 9 8 8  | 70%           | One word for five others, and the wrong one ends it. Clue givers need a minute         |
+| Pigeonholed    | 77       | 8 9 9 6 6  | 83%           | About the people in the room. Not yet played with friends, and bots know nobody        |
 | Crowd Meter    | 77       | 7 9 9 7 7  | 68%           | Clear at once, and every answer starts a talk. 249 questions, most about Americans     |
 | Tall Tales     | 77       | 8 9 8 6 7  | 63%           | Strong idea, simple now. 256 facts last for about 30 matches                           |
 | Topple         | 77       | 8 9 8 6 7  | 75%           | One tower, and everybody shouts                                                        |

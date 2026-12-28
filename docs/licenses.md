@@ -21,6 +21,8 @@ The cards of `games/three-turns/content` were chosen for it, in each language on
 
 The word lists in `packages/kit/content/nouns` were chosen for Gamerr, in English and in Croatian. The clues beside each word are ours too, CC BY 4.0.
 
+The questions of `games/pigeonholed/content` were written for it. They are ours, CC BY 4.0.
+
 The categories of `games/word-traps/content` and their words were chosen for it. They are ours, CC BY 4.0.
 
 All shapes, landscapes, cars, sound effects and music so far are made by code in this repository.

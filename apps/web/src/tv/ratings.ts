@@ -27,6 +27,7 @@ export const ESTIMATES: Record<string, Rating["parts"]> = {
   "crowd-meter": [7, 9, 9, 7, 7],
   "number-bets": [7, 7, 9, 7, 7],
   "penalty-duel": [6, 6, 5, 3, 6],
+  pigeonholed: [8, 9, 9, 6, 6],
   "puck-league": [8, 9, 8, 5, 7],
   "quip-duel": [10, 9, 8, 6, 7],
   "rope-climbers": [9, 8, 7, 7, 8],

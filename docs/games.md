@@ -42,6 +42,7 @@ Original games in genres that groups already enjoy: the ones you can play, and t
 38. `crowd-meter` **Crowd Meter**: what do people do, 3–8 players. One player sets the needle to a percentage, the others say higher or lower, and a hundred wooden people hold up their cards. Phone: slider and answer buttons.
 39. `three-turns` **Three Turns**: talking and acting for two teams, 4–8 players, and later phones help. Everybody puts words into one hat. The same words come back three times: explained, in one word, and acted. It needs four people, because bots cannot talk. Phone: text and two buttons.
 40. `word-traps` **Loophole**: secret rules about words, 3–8 players. Everybody sets a trap, such as "no letter E", from a list that all can read. Players take turns to type a word, the others bet whether it is clean, and whoever sees the pattern accuses the owner. Phone: text, cards and the rule list.
+41. `pigeonholed` **Pigeonholed**: what your friends think of you, 3–8 players. Everybody votes in secret for whoever fits the question, then guesses the own share, and the votes land as pigeons on statues of the players. The players can write the questions themselves. Phone: answer buttons and text.
 
 ## What is playable
 

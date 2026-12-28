@@ -1,0 +1,762 @@
+[
+  {
+    "id": "q001",
+    "en": "Who would survive longest on a desert island?",
+    "hr": "Tko bi najdulje preživio na pustom otoku?"
+  },
+  {
+    "id": "q002",
+    "en": "Who would talk to a plant and expect an answer?",
+    "hr": "Tko bi razgovarao s biljkom i čekao odgovor?"
+  },
+  {
+    "id": "q003",
+    "en": "Who would get lost with a map in each hand?",
+    "hr": "Tko bi se izgubio s kartom u svakoj ruci?"
+  },
+  {
+    "id": "q004",
+    "en": "Who would adopt a pigeon and give it a full name?",
+    "hr": "Tko bi udomio goluba i dao mu ime i prezime?"
+  },
+  {
+    "id": "q005",
+    "en": "Who would laugh first in a contest of keeping quiet?",
+    "hr": "Tko bi se prvi nasmijao u natjecanju u šutnji?"
+  },
+  {
+    "id": "q006",
+    "en": "Who would pack for a weekend as if it were a year?",
+    "hr": "Tko bi se za vikend spakirao kao za godinu dana?"
+  },
+  {
+    "id": "q007",
+    "en": "Who would befriend the whole bus before the last stop?",
+    "hr": "Tko bi se do zadnje stanice sprijateljio s cijelim autobusom?"
+  },
+  {
+    "id": "q008",
+    "en": "Who would argue with a satnav, and win?",
+    "hr": "Tko bi se posvađao s navigacijom i pobijedio?"
+  },
+  {
+    "id": "q009",
+    "en": "Who would sleep through a brass band in the room?",
+    "hr": "Tko bi prespavao limenu glazbu u vlastitoj sobi?"
+  },
+  {
+    "id": "q010",
+    "en": "Who would turn a short story into a trilogy?",
+    "hr": "Tko bi od kratke priče napravio trilogiju?"
+  },
+  {
+    "id": "q011",
+    "en": "Who would eat the last slice and leave the empty box?",
+    "hr": "Tko bi pojeo zadnju krišku i ostavio praznu kutiju?"
+  },
+  {
+    "id": "q012",
+    "en": "Who would win an argument about something they made up?",
+    "hr": "Tko bi pobijedio u raspravi o nečemu što je sam izmislio?"
+  },
+  {
+    "id": "q013",
+    "en": "Who would bring a spreadsheet to a picnic?",
+    "hr": "Tko bi na piknik donio tablicu u Excelu?"
+  },
+  {
+    "id": "q014",
+    "en": "Who would cry at an advert for washing powder?",
+    "hr": "Tko bi zaplakao na reklamu za deterdžent?"
+  },
+  {
+    "id": "q015",
+    "en": "Who would be the first to wave back at a stranger by mistake?",
+    "hr": "Tko bi prvi odmahnuo neznancu koji maše nekom drugom?"
+  },
+  {
+    "id": "q016",
+    "en": "Who would read the instructions only after breaking it?",
+    "hr": "Tko bi upute pročitao tek kad je sve pokvareno?"
+  },
+  {
+    "id": "q017",
+    "en": "Who would start singing in a lift?",
+    "hr": "Tko bi zapjevao u liftu?"
+  },
+  {
+    "id": "q018",
+    "en": "Who would keep a secret until the end of time?",
+    "hr": "Tko bi čuvao tajnu do kraja svijeta?"
+  },
+  {
+    "id": "q019",
+    "en": "Who would keep a secret until about lunchtime?",
+    "hr": "Tko bi čuvao tajnu otprilike do ručka?"
+  },
+  {
+    "id": "q020",
+    "en": "Who would dance first at a wedding of strangers?",
+    "hr": "Tko bi prvi zaplesao na svadbi nepoznatih ljudi?"
+  },
+  {
+    "id": "q021",
+    "en": "Who would name every spider in the house?",
+    "hr": "Tko bi svakom pauku u kući dao ime?"
+  },
+  {
+    "id": "q022",
+    "en": "Who would apologise to a door after walking into it?",
+    "hr": "Tko bi se ispričao vratima u koja se zaletio?"
+  },
+  {
+    "id": "q023",
+    "en": "Who would arrive an hour early and wait around the corner?",
+    "hr": "Tko bi stigao sat ranije i čekao iza ugla?"
+  },
+  {
+    "id": "q024",
+    "en": "Who would say \"five minutes\" and mean an hour?",
+    "hr": "Tko bi rekao „pet minuta“, a mislio na sat vremena?"
+  },
+  {
+    "id": "q025",
+    "en": "Who would lead the group if the lights went out?",
+    "hr": "Tko bi preuzeo vodstvo kad bi nestalo struje?"
+  },
+  {
+    "id": "q026",
+    "en": "Who would find the snacks first if the lights went out?",
+    "hr": "Tko bi prvi pronašao grickalice kad bi nestalo struje?"
+  },
+  {
+    "id": "q027",
+    "en": "Who would be the best at being a ghost?",
+    "hr": "Tko bi bio najbolji duh?"
+  },
+  {
+    "id": "q028",
+    "en": "Who would haunt a bakery?",
+    "hr": "Tko bi kao duh opsjedao pekarnicu?"
+  },
+  {
+    "id": "q029",
+    "en": "Who would make friends with a dragon instead of fighting it?",
+    "hr": "Tko bi se sa zmajem sprijateljio umjesto da se bori?"
+  },
+  {
+    "id": "q030",
+    "en": "Who would lose a sword on the way to the battle?",
+    "hr": "Tko bi izgubio mač na putu do bitke?"
+  },
+  {
+    "id": "q031",
+    "en": "Who would rule a small country surprisingly well?",
+    "hr": "Tko bi iznenađujuće dobro vladao malom državom?"
+  },
+  {
+    "id": "q032",
+    "en": "Who would ban Mondays on the first day in power?",
+    "hr": "Tko bi prvog dana na vlasti ukinuo ponedjeljak?"
+  },
+  {
+    "id": "q033",
+    "en": "Who would order for the whole table without asking?",
+    "hr": "Tko bi naručio za cijeli stol, a da nikoga ne pita?"
+  },
+  {
+    "id": "q034",
+    "en": "Who would order last and still not know what they want?",
+    "hr": "Tko bi naručio zadnji i još ne bi znao što želi?"
+  },
+  {
+    "id": "q035",
+    "en": "Who would steal chips from every plate at the table?",
+    "hr": "Tko bi krao krumpiriće iz svakog tanjura za stolom?"
+  },
+  {
+    "id": "q036",
+    "en": "Who would send a postcard that arrives after the holiday?",
+    "hr": "Tko bi poslao razglednicu koja stigne nakon odmora?"
+  },
+  {
+    "id": "q037",
+    "en": "Who would take five hundred photos of one sunset?",
+    "hr": "Tko bi snimio petsto slika jednog zalaska sunca?"
+  },
+  {
+    "id": "q038",
+    "en": "Who would bring the dog a birthday cake?",
+    "hr": "Tko bi psu donio rođendansku tortu?"
+  },
+  {
+    "id": "q039",
+    "en": "Who would beat a champion by pure luck?",
+    "hr": "Tko bi pukom srećom pobijedio prvaka?"
+  },
+  {
+    "id": "q040",
+    "en": "Who would change the rules when losing?",
+    "hr": "Tko bi mijenjao pravila čim počne gubiti?"
+  },
+  {
+    "id": "q041",
+    "en": "Who would know all the rules and quote them?",
+    "hr": "Tko bi znao sva pravila i još ih citirao?"
+  },
+  {
+    "id": "q042",
+    "en": "Who would not let anybody win, not even a child?",
+    "hr": "Tko ni djetetu ne bi dao da pobijedi?"
+  },
+  {
+    "id": "q043",
+    "en": "Who would find a coin and tell the story for years?",
+    "hr": "Tko bi našao novčić i godinama to prepričavao?"
+  },
+  {
+    "id": "q044",
+    "en": "Who would answer a quiz question before it ends?",
+    "hr": "Tko bi odgovorio na kviz-pitanje prije nego što završi?"
+  },
+  {
+    "id": "q045",
+    "en": "Who would shout an answer that is completely wrong?",
+    "hr": "Tko bi samouvjereno viknuo potpuno krivi odgovor?"
+  },
+  {
+    "id": "q046",
+    "en": "Who would build the shelf without a single screw left over?",
+    "hr": "Tko bi složio policu i ne bi mu ostao nijedan vijak?"
+  },
+  {
+    "id": "q047",
+    "en": "Who would build the shelf upside down?",
+    "hr": "Tko bi policu složio naopako?"
+  },
+  {
+    "id": "q048",
+    "en": "Who would repair anything with tape?",
+    "hr": "Tko bi sve na svijetu popravio ljepljivom trakom?"
+  },
+  {
+    "id": "q049",
+    "en": "Who would own a tool for every occasion?",
+    "hr": "Tko bi imao alat za svaku priliku?"
+  },
+  {
+    "id": "q050",
+    "en": "Who would start ten hobbies in one month?",
+    "hr": "Tko bi u mjesec dana započeo deset hobija?"
+  },
+  {
+    "id": "q051",
+    "en": "Who would knit a scarf that never ends?",
+    "hr": "Tko bi pleo šal koji nikad ne završava?"
+  },
+  {
+    "id": "q052",
+    "en": "Who would bake a cake and forget the sugar?",
+    "hr": "Tko bi ispekao kolač i zaboravio šećer?"
+  },
+  {
+    "id": "q053",
+    "en": "Who would put ketchup on absolutely everything?",
+    "hr": "Tko bi stavio kečap na baš sve?"
+  },
+  {
+    "id": "q054",
+    "en": "Who would taste a leaf just to know?",
+    "hr": "Tko bi probao list s drveta čisto iz znatiželje?"
+  },
+  {
+    "id": "q055",
+    "en": "Who would eat dessert first?",
+    "hr": "Tko bi prvo pojeo desert?"
+  },
+  {
+    "id": "q056",
+    "en": "Who would drink the coffee cold because they forgot it?",
+    "hr": "Tko bi pio hladnu kavu jer je na nju zaboravio?"
+  },
+  {
+    "id": "q057",
+    "en": "Who would sleep until noon every day?",
+    "hr": "Tko bi svaki dan spavao do podneva?"
+  },
+  {
+    "id": "q058",
+    "en": "Who would be cheerful at five in the morning?",
+    "hr": "Tko bi bio veseo u pet ujutro?"
+  },
+  {
+    "id": "q059",
+    "en": "Who would be the best neighbour in the world?",
+    "hr": "Tko bi bio najbolji susjed na svijetu?"
+  },
+  {
+    "id": "q060",
+    "en": "Who would know everything about the neighbours?",
+    "hr": "Tko bi znao baš sve o susjedima?"
+  },
+  {
+    "id": "q061",
+    "en": "Who would become famous by accident?",
+    "hr": "Tko bi se slučajno proslavio?"
+  },
+  {
+    "id": "q062",
+    "en": "Who would refuse an autograph out of shyness?",
+    "hr": "Tko od srama ne bi dao autogram?"
+  },
+  {
+    "id": "q063",
+    "en": "Who would practise the speech for an award in the shower?",
+    "hr": "Tko bi pod tušem vježbao govor za dodjelu nagrada?"
+  },
+  {
+    "id": "q064",
+    "en": "Who would play the villain best?",
+    "hr": "Tko bi najbolje odglumio negativca?"
+  },
+  {
+    "id": "q065",
+    "en": "Who would give the villain a second chance?",
+    "hr": "Tko bi negativcu dao drugu priliku?"
+  },
+  {
+    "id": "q066",
+    "en": "Who would shout advice at the television?",
+    "hr": "Tko bi vikao savjete televizoru?"
+  },
+  {
+    "id": "q067",
+    "en": "Who would tell you the end of the film?",
+    "hr": "Tko bi ti otkrio kraj filma?"
+  },
+  {
+    "id": "q068",
+    "en": "Who would fall asleep ten minutes into the film?",
+    "hr": "Tko bi zaspao nakon deset minuta filma?"
+  },
+  {
+    "id": "q069",
+    "en": "Who would ask \"who is that?\" during the whole film?",
+    "hr": "Tko bi tijekom cijelog filma pitao „a tko je to“?"
+  },
+  {
+    "id": "q070",
+    "en": "Who would remember the birthday of everybody here?",
+    "hr": "Tko bi zapamtio rođendane svih ovdje?"
+  },
+  {
+    "id": "q071",
+    "en": "Who would forget their own birthday?",
+    "hr": "Tko bi zaboravio vlastiti rođendan?"
+  },
+  {
+    "id": "q072",
+    "en": "Who would give the perfect present?",
+    "hr": "Tko bi izabrao savršen poklon?"
+  },
+  {
+    "id": "q073",
+    "en": "Who would wrap a present with half a roll of tape?",
+    "hr": "Tko bi na jedan poklon potrošio pola role trake?"
+  },
+  {
+    "id": "q074",
+    "en": "Who would talk their way out of anything?",
+    "hr": "Tko bi se izvukao iz bilo čega samo pričom?"
+  },
+  {
+    "id": "q075",
+    "en": "Who would talk their way into trouble?",
+    "hr": "Tko bi se jednom rečenicom uvalio u nevolju?"
+  },
+  {
+    "id": "q076",
+    "en": "Who would press the button that says \"do not press\"?",
+    "hr": "Tko bi stisnuo gumb na kojem piše „ne diraj“?"
+  },
+  {
+    "id": "q077",
+    "en": "Who would open the door in a horror film?",
+    "hr": "Tko bi u filmu strave otvorio ona vrata?"
+  },
+  {
+    "id": "q078",
+    "en": "Who would be the last one standing in a horror film?",
+    "hr": "Tko bi zadnji ostao na nogama u filmu strave?"
+  },
+  {
+    "id": "q079",
+    "en": "Who would scream at a leaf?",
+    "hr": "Tko bi vrisnuo zbog lista koji je pao?"
+  },
+  {
+    "id": "q080",
+    "en": "Who would stay calm on a sinking ship?",
+    "hr": "Tko bi ostao miran na brodu koji tone?"
+  },
+  {
+    "id": "q081",
+    "en": "Who would steer the ship straight at the iceberg to see it better?",
+    "hr": "Tko bi skrenuo prema santi leda da je bolje vidi?"
+  },
+  {
+    "id": "q082",
+    "en": "Who would be the best pirate captain?",
+    "hr": "Tko bi bio najbolji gusarski kapetan?"
+  },
+  {
+    "id": "q083",
+    "en": "Who would hide the treasure and forget where?",
+    "hr": "Tko bi sakrio blago i zaboravio gdje?"
+  },
+  {
+    "id": "q084",
+    "en": "Who would sell sand in the desert?",
+    "hr": "Tko bi prodao pijesak u pustinji?"
+  },
+  {
+    "id": "q085",
+    "en": "Who would buy a boat after one good day at sea?",
+    "hr": "Tko bi kupio brod nakon jednog lijepog dana na moru?"
+  },
+  {
+    "id": "q086",
+    "en": "Who would come home from the shop without the one thing they needed?",
+    "hr": "Tko bi se vratio iz trgovine bez onoga po što je otišao?"
+  },
+  {
+    "id": "q087",
+    "en": "Who would shop with a list, a pen and a plan?",
+    "hr": "Tko bi u kupnju išao s popisom, olovkom i planom?"
+  },
+  {
+    "id": "q088",
+    "en": "Who would choose the slowest queue every time?",
+    "hr": "Tko bi svaki put izabrao najsporiji red?"
+  },
+  {
+    "id": "q089",
+    "en": "Who would make friends with everybody in the queue?",
+    "hr": "Tko bi se sprijateljio sa svima u redu?"
+  },
+  {
+    "id": "q090",
+    "en": "Who would hold a map upside down with full confidence?",
+    "hr": "Tko bi samouvjereno držao kartu naopako?"
+  },
+  {
+    "id": "q091",
+    "en": "Who would find the way home blindfolded?",
+    "hr": "Tko bi našao put kući zavezanih očiju?"
+  },
+  {
+    "id": "q092",
+    "en": "Who would miss the train while buying a sandwich?",
+    "hr": "Tko bi zakasnio na vlak zbog sendviča?"
+  },
+  {
+    "id": "q093",
+    "en": "Who would walk ten kilometres rather than ask the way?",
+    "hr": "Tko bi radije hodao deset kilometara nego pitao za put?"
+  },
+  {
+    "id": "q094",
+    "en": "Who would sing the loudest in the car?",
+    "hr": "Tko bi najglasnije pjevao u autu?"
+  },
+  {
+    "id": "q095",
+    "en": "Who would sing the wrong words without shame?",
+    "hr": "Tko bi bez srama pjevao krive riječi?"
+  },
+  {
+    "id": "q096",
+    "en": "Who would win at karaoke by courage alone?",
+    "hr": "Tko bi na karaokama pobijedio samo hrabrošću?"
+  },
+  {
+    "id": "q097",
+    "en": "Who would play the triangle with great passion?",
+    "hr": "Tko bi s najviše strasti svirao triangl?"
+  },
+  {
+    "id": "q098",
+    "en": "Who would conduct an orchestra with a wooden spoon?",
+    "hr": "Tko bi orkestrom dirigirao s pomoću kuhače?"
+  },
+  {
+    "id": "q099",
+    "en": "Who would invent a dance that everybody copies?",
+    "hr": "Tko bi izmislio ples koji svi oponašaju?"
+  },
+  {
+    "id": "q100",
+    "en": "Who would wear a costume when nobody else does?",
+    "hr": "Tko bi jedini došao u kostimu?"
+  },
+  {
+    "id": "q101",
+    "en": "Who would wear odd socks and call it a style?",
+    "hr": "Tko bi obukao različite čarape i to nazvao stilom?"
+  },
+  {
+    "id": "q102",
+    "en": "Who would keep a jumper for thirty years?",
+    "hr": "Tko bi trideset godina čuvao isti džemper?"
+  },
+  {
+    "id": "q103",
+    "en": "Who would come back from a walk with a stick?",
+    "hr": "Tko bi se iz šetnje vratio sa štapom?"
+  },
+  {
+    "id": "q104",
+    "en": "Who would bring home a cat that belongs to somebody else?",
+    "hr": "Tko bi kući doveo mačku koja već ima vlasnika?"
+  },
+  {
+    "id": "q105",
+    "en": "Who would be understood by every dog in the street?",
+    "hr": "Tko bi se razumio sa svakim psom u ulici?"
+  },
+  {
+    "id": "q106",
+    "en": "Who would lose a staring contest against a cat?",
+    "hr": "Tko bi izgubio od mačke u gledanju bez treptanja?"
+  },
+  {
+    "id": "q107",
+    "en": "Who would teach a parrot something embarrassing?",
+    "hr": "Tko bi papigu naučio nešto neugodno?"
+  },
+  {
+    "id": "q108",
+    "en": "Who would water the plants twice, just in case?",
+    "hr": "Tko bi biljke zalio dvaput, za svaki slučaj?"
+  },
+  {
+    "id": "q109",
+    "en": "Who would keep a cactus alive, but only just?",
+    "hr": "Tko bi kaktus održao na životu, ali jedva?"
+  },
+  {
+    "id": "q110",
+    "en": "Who would run a marathon without any training?",
+    "hr": "Tko bi bez treninga krenuo na maraton?"
+  },
+  {
+    "id": "q111",
+    "en": "Who would take the lift for one floor?",
+    "hr": "Tko bi se liftom vozio jedan jedini kat?"
+  },
+  {
+    "id": "q112",
+    "en": "Who would cheer the loudest for the other team by mistake?",
+    "hr": "Tko bi zabunom najglasnije navijao za krivu momčad?"
+  },
+  {
+    "id": "q113",
+    "en": "Who would score an own goal and celebrate it?",
+    "hr": "Tko bi zabio autogol i proslavio ga?"
+  },
+  {
+    "id": "q114",
+    "en": "Who would be picked first for a snowball fight?",
+    "hr": "Tko bi bio prvi izbor za grudanje?"
+  },
+  {
+    "id": "q115",
+    "en": "Who would build a snowman with the best personality?",
+    "hr": "Tko bi napravio snjegovića s najviše karaktera?"
+  },
+  {
+    "id": "q116",
+    "en": "Who would jump into cold water first?",
+    "hr": "Tko bi prvi skočio u hladnu vodu?"
+  },
+  {
+    "id": "q117",
+    "en": "Who would test the water with one toe for an hour?",
+    "hr": "Tko bi sat vremena nožnim prstom provjeravao vodu?"
+  },
+  {
+    "id": "q118",
+    "en": "Who would find shade on any beach?",
+    "hr": "Tko bi na svakoj plaži pronašao hlad?"
+  },
+  {
+    "id": "q119",
+    "en": "Who would pitch a tent in the dark without swearing?",
+    "hr": "Tko bi u mraku podigao šator bez ijedne psovke?"
+  },
+  {
+    "id": "q120",
+    "en": "Who would see a bear and ask for a photo?",
+    "hr": "Tko bi sreo medvjeda i tražio zajedničku sliku?"
+  },
+  {
+    "id": "q121",
+    "en": "Who would light a fire with two sticks?",
+    "hr": "Tko bi zapalio vatru s pomoću dva štapića?"
+  },
+  {
+    "id": "q122",
+    "en": "Who would tell the scariest story at the campfire?",
+    "hr": "Tko bi uz logorsku vatru ispričao najstrašniju priču?"
+  },
+  {
+    "id": "q123",
+    "en": "Who would explain the joke after telling it?",
+    "hr": "Tko bi ispričao vic, pa ga objasnio?"
+  },
+  {
+    "id": "q124",
+    "en": "Who would laugh at their own joke before the end?",
+    "hr": "Tko bi se vlastitom vicu smijao prije kraja?"
+  },
+  {
+    "id": "q125",
+    "en": "Who would forget the end of the joke?",
+    "hr": "Tko bi zaboravio kraj vica?"
+  },
+  {
+    "id": "q126",
+    "en": "Who would laugh in the most serious moment?",
+    "hr": "Tko bi se nasmijao u najozbiljnijem trenutku?"
+  },
+  {
+    "id": "q127",
+    "en": "Who would write a long message and answer \"ok\" to yours?",
+    "hr": "Tko bi na tvoju dugu poruku odgovorio samo „ok“?"
+  },
+  {
+    "id": "q128",
+    "en": "Who would send a voice message as long as a podcast?",
+    "hr": "Tko bi poslao glasovnu poruku dugu kao podcast?"
+  },
+  {
+    "id": "q129",
+    "en": "Who would reply to a message from last spring?",
+    "hr": "Tko bi danas odgovorio na poruku od proljetos?"
+  },
+  {
+    "id": "q130",
+    "en": "Who would have a thousand unread e-mails?",
+    "hr": "Tko bi imao tisuću nepročitanih e-mailova?"
+  },
+  {
+    "id": "q131",
+    "en": "Who would talk to a robot very politely, to be safe?",
+    "hr": "Tko bi s robotom razgovarao vrlo pristojno, za svaki slučaj?"
+  },
+  {
+    "id": "q132",
+    "en": "Who would beat a robot at small talk?",
+    "hr": "Tko bi robota pobijedio u čavrljanju?"
+  },
+  {
+    "id": "q133",
+    "en": "Who would fly to Mars tomorrow?",
+    "hr": "Tko bi sutra odletio na Mars?"
+  },
+  {
+    "id": "q134",
+    "en": "Who would ask for a window seat in a submarine?",
+    "hr": "Tko bi u podmornici tražio mjesto do prozora?"
+  },
+  {
+    "id": "q135",
+    "en": "Who would travel back in time to fix one sentence?",
+    "hr": "Tko bi se vratio kroz vrijeme zbog jedne rečenice?"
+  },
+  {
+    "id": "q136",
+    "en": "Who would confuse the whole Middle Ages with a lighter?",
+    "hr": "Tko bi upaljačem zbunio cijeli srednji vijek?"
+  },
+  {
+    "id": "q137",
+    "en": "Who would be the best detective?",
+    "hr": "Tko bi bio najbolji detektiv?"
+  },
+  {
+    "id": "q138",
+    "en": "Who would leave a trail of crumbs at the scene?",
+    "hr": "Tko bi na mjestu zločina ostavio mrvice?"
+  },
+  {
+    "id": "q139",
+    "en": "Who would solve the case while making tea?",
+    "hr": "Tko bi riješio slučaj dok kuha čaj?"
+  },
+  {
+    "id": "q140",
+    "en": "Who would return a lost wallet and refuse the reward?",
+    "hr": "Tko bi vratio izgubljeni novčanik i odbio nagradu?"
+  },
+  {
+    "id": "q141",
+    "en": "Who would share the last biscuit?",
+    "hr": "Tko bi podijelio zadnji keks?"
+  },
+  {
+    "id": "q142",
+    "en": "Who would hide the good biscuits?",
+    "hr": "Tko bi sakrio dobre kekse?"
+  },
+  {
+    "id": "q143",
+    "en": "Who would help you move house, and even be on time?",
+    "hr": "Tko bi ti pomogao u selidbi i još došao na vrijeme?"
+  },
+  {
+    "id": "q144",
+    "en": "Who would be busy on the day you move house?",
+    "hr": "Tko bi baš na dan tvoje selidbe imao posla?"
+  },
+  {
+    "id": "q145",
+    "en": "Who would give the best advice at three in the morning?",
+    "hr": "Tko bi u tri ujutro dao najbolji savjet?"
+  },
+  {
+    "id": "q146",
+    "en": "Who would plan the holiday down to the minute?",
+    "hr": "Tko bi odmor isplanirao u minutu?"
+  },
+  {
+    "id": "q147",
+    "en": "Who would book the wrong month?",
+    "hr": "Tko bi rezervirao krivi mjesec?"
+  },
+  {
+    "id": "q148",
+    "en": "Who would open a restaurant with only one dish?",
+    "hr": "Tko bi otvorio restoran s jednim jedinim jelom?"
+  },
+  {
+    "id": "q149",
+    "en": "Who would write a bad review of a mountain?",
+    "hr": "Tko bi planini dao jednu zvjezdicu?"
+  },
+  {
+    "id": "q150",
+    "en": "Who would become mayor by handing out cake?",
+    "hr": "Tko bi postao gradonačelnik dijeleći kolače?"
+  },
+  {
+    "id": "q151",
+    "en": "Who would get a statue in this town first?",
+    "hr": "Tko bi prvi dobio kip u ovom gradu?"
+  },
+  {
+    "id": "q152",
+    "en": "Who would feed the pigeons although a sign forbids it?",
+    "hr": "Tko bi hranio golubove iako je zabranjeno?"
+  }
+]
