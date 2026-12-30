@@ -45,6 +45,7 @@ Original games in genres that groups already enjoy: the ones you can play, and t
 41. `torn-map` **Torn Map**: a co-op maze, 2–8 players. The TV shows everybody but no walls. Each phone has a different piece of the map, so people have to shout each other to their keys. Phone: stick and a private map.
 42. `dodge-pins` **Pin Drop**: one bowls, the others are the pins, 2–8 players. Each pin chooses in secret to hop left, hop right or stay, and two pins on one spot knock each other over. Phone: three cards, or a flick for the bowler.
 43. `out-of-context` **Out of Context**: secret questions, 3–8 players. Each phone asks something else, the answers go onto the TV without their questions, and the others find the right one of three. An author earns only when some are fooled, but not all. Phone: text and three cards.
+44. `pigeonholed` **Pigeonholed**: what your friends think of you, 3–8 players. Everybody votes in secret for whoever fits the question, then guesses the own share, and the votes land as pigeons on statues of the players. The players can write the questions themselves. Phone: answer buttons and text.
 
 ## What is playable
 

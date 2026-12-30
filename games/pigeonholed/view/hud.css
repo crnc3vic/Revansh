@@ -1,0 +1,327 @@
+.ph-hud {
+  --night: #24323e;
+  --paper: #fff8e8;
+  --gold: #ffcf4a;
+  --red: #b93a2f;
+  position: absolute;
+  inset: 0;
+  color: var(--paper);
+}
+
+.ph-board {
+  position: absolute;
+  left: 270px;
+  width: 1380px;
+  top: 54px;
+  height: 164px;
+  display: none;
+  align-content: center;
+  padding: 0 40px 8px;
+  background: var(--night);
+  border-bottom: 8px solid var(--gold);
+  text-align: center;
+}
+
+.ph-board small,
+.ph-middle small {
+  display: block;
+  color: var(--gold);
+  font-size: 30px;
+  line-height: 1.2;
+  font-weight: 800;
+}
+
+.ph-board p {
+  font-size: 56px;
+  line-height: 1.04;
+  font-weight: 850;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+
+.ph-board.long p {
+  font-size: 48px;
+}
+
+[data-phase="read"] .ph-board,
+[data-phase="vote"] .ph-board,
+[data-phase="reveal"] .ph-board {
+  display: grid;
+}
+
+/* The question comes alone and large, then makes room. */
+[data-phase="read"] .ph-board {
+  animation: ph-question 2.6s cubic-bezier(0.5, 0, 0.2, 1);
+}
+
+.ph-clock {
+  position: absolute;
+  right: 96px;
+  top: 54px;
+  width: 140px;
+  text-align: center;
+  background: var(--red);
+  font-size: 96px;
+  line-height: 1.05;
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+  opacity: 0;
+}
+
+.ph-clock.show {
+  opacity: 1;
+}
+
+.ph-bar {
+  position: absolute;
+  left: 96px;
+  right: 96px;
+  top: 910px;
+  height: 14px;
+  background: var(--gold);
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+}
+
+.ph-middle {
+  position: absolute;
+  left: 50%;
+  top: 246px;
+  translate: -50% 0;
+  padding: 8px 36px 12px;
+  background: var(--gold);
+  color: var(--night);
+  white-space: nowrap;
+  text-align: center;
+}
+
+.ph-middle:empty {
+  display: none;
+}
+
+.ph-middle p {
+  font-size: 44px;
+  line-height: 1.15;
+  font-weight: 850;
+}
+
+[data-phase="write"] .ph-middle {
+  top: 96px;
+  padding: 26px 64px 32px;
+  background: var(--night);
+  color: var(--paper);
+}
+
+.ph-middle h2 {
+  max-width: 1500px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 88px;
+  line-height: 1.15;
+  font-weight: 900;
+  font-stretch: 112%;
+}
+
+/* Above each statue: how many pigeons, what the player said, and in the last round the name they gave. */
+.ph-sign {
+  position: absolute;
+  left: calc(var(--plate) / -2);
+  top: 230px;
+  width: var(--plate);
+  display: none;
+  justify-items: center;
+  gap: 4px;
+}
+
+[data-phase="reveal"] .ph-sign {
+  display: grid;
+}
+
+.ph-sign strong {
+  min-width: 96px;
+  padding: 0 14px 6px;
+  background: var(--night);
+  text-align: center;
+  font-size: 66px;
+  line-height: 1;
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+}
+
+.ph-guess,
+.ph-tip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 14px 3px;
+  background: var(--paper);
+  color: var(--night);
+  white-space: nowrap;
+  font-size: 34px;
+  line-height: 1.25;
+  font-weight: 850;
+  visibility: hidden;
+}
+
+.ph-tip svg {
+  width: 34px;
+}
+
+.ph-tip:empty {
+  display: none;
+}
+
+/* Drawn, because not every TV has a letter for a tick. */
+.ph-hud b {
+  display: block;
+  width: 28px;
+  height: 28px;
+  background: currentColor;
+  clip-path: polygon(0 56%, 15% 41%, 37% 63%, 84% 14%, 100% 29%, 37% 93%);
+}
+
+.ph-sign b {
+  display: none;
+}
+
+.ph-sign .wrong b {
+  clip-path: polygon(
+    14% 0,
+    50% 36%,
+    86% 0,
+    100% 14%,
+    64% 50%,
+    100% 86%,
+    86% 100%,
+    50% 64%,
+    14% 100%,
+    0 86%,
+    36% 50%,
+    0 14%
+  );
+}
+
+.guessed :is(.ph-guess, .ph-tip) {
+  visibility: visible;
+  animation: ph-pop 0.35s cubic-bezier(0.2, 1.6, 0.4, 1);
+}
+
+.paid .ph-sign b {
+  display: block;
+}
+
+.paid .ph-sign .right {
+  background: var(--gold);
+}
+
+.paid .ph-sign .wrong {
+  background: #c9c0b2;
+  color: #5a4f46;
+}
+
+.ph-plate {
+  position: absolute;
+  left: calc(var(--plate) / -2);
+  bottom: 54px;
+  width: var(--plate);
+  height: 92px;
+  display: grid;
+  grid-template: 42px 1fr / 48px 1fr;
+  align-items: center;
+  column-gap: 10px;
+  padding: 0 12px 4px;
+  background: var(--night);
+  border-top: 8px solid var(--c);
+}
+
+.ph-plate svg {
+  grid-row: 1 / 3;
+  width: 48px;
+}
+
+.ph-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 30px;
+  font-weight: 760;
+}
+
+/* With many players the name needs the whole width, and the shape moves down beside the points. */
+.crowded .ph-plate svg {
+  grid-area: 2 / 1;
+  width: 38px;
+}
+
+.crowded .ph-name {
+  grid-area: 1 / 1 / 2 / 3;
+  font-size: 28px;
+  font-stretch: 82%;
+}
+
+.ph-plate strong {
+  font-size: 40px;
+  line-height: 1;
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+}
+
+.ph-plate i,
+.ph-plate em {
+  position: absolute;
+  right: 10px;
+  bottom: 6px;
+  padding: 0 12px 2px;
+  background: var(--gold);
+  color: var(--night);
+  font-size: 34px;
+  line-height: 1.2;
+  font-weight: 900;
+  font-style: normal;
+  opacity: 0;
+}
+
+.ph-plate i {
+  padding: 7px 12px;
+}
+
+.crowded .ph-plate em {
+  right: 6px;
+  padding: 0 7px 2px;
+  font-size: 30px;
+}
+
+.crowded .ph-plate strong {
+  font-size: 36px;
+}
+
+.ph-plate.done i,
+.ph-plate.plus em {
+  opacity: 1;
+  animation: ph-pop 0.35s cubic-bezier(0.2, 1.6, 0.4, 1);
+}
+
+@keyframes ph-question {
+  0% {
+    transform: translateY(260px) scale(0.7);
+    opacity: 0;
+  }
+  15%,
+  76% {
+    transform: translateY(260px) scale(1.18);
+    opacity: 1;
+  }
+}
+
+@keyframes ph-pop {
+  from {
+    transform: scale(0.3);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ph-hud * {
+    animation: none !important;
+  }
+}

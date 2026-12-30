@@ -101,6 +101,8 @@ importers:
 
   games/penalty-duel: {}
 
+  games/pigeonholed: {}
+
   games/puck-league: {}
 
   games/quip-duel: {}
