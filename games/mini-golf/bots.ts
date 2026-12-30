@@ -6,9 +6,9 @@ import { RULES } from "./sim/rules.ts";
 
 /** `sway` is the error of the thumb in radians, `force` the error in finger speed, `pause` seconds of thinking. */
 const SKILL = {
-  easy: { sway: 0.17, force: 0.28, pause: 1.6, gold: 0.35, chase: 0.2 },
-  normal: { sway: 0.1, force: 0.17, pause: 0.9, gold: 0.5, chase: 0.35 },
-  hard: { sway: 0.055, force: 0.09, pause: 0.45, gold: 0.6, chase: 0.4 },
+  easy: { sway: 0.26, force: 0.42, pause: 2.2, gold: 0.2, chase: 0.1 },
+  normal: { sway: 0.24, force: 0.39, pause: 2, gold: 0.28, chase: 0.15 },
+  hard: { sway: 0.14, force: 0.23, pause: 1.2, gold: 0.42, chase: 0.28 },
 } as const;
 
 export function bot(state: Readonly<State>, seat: number, skill: Skill, rng: Rng): Input {

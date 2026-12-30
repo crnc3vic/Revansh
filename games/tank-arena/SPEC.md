@@ -39,7 +39,7 @@ Every player gets the three kinds in an own random order, each once before one r
 
 **Weaker, eliminated and late players:** nobody is out for more than 2.4 seconds, and even then steers the crane. Crates land far from everyone, so they are no reward for the strongest. The crown makes the leader the best target. A dropped phone is played by a bot, and gets its seat and points back.
 
-**Bots:** they drive to crates, rivals and free places, look for a shot along straight and bounced lines, and step aside for shells. Levels differ in reaction (500, 300 and 180 ms), error, how far they aim ahead and how many bounces they think of (0, 1 and 2). They do not look at which special shell a rival has.
+**Bots:** they drive to crates, rivals and free places, look for a shot along straight and bounced lines, and step aside for shells. Levels differ in reaction (750, 620 and 400 ms), error, how far they aim ahead and how many bounces they think of (0, 0 and 1). They do not look at which special shell a rival has.
 
 **Look and sound:** heavy, sunny, toy-like. Concrete and faded steel under a low sun, so that only tanks and shells have strong colour. A bounce rings, and each further bounce rings higher. A stubborn bass with hammers on steel, joined by a horn line in the rush.
 

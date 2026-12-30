@@ -2,7 +2,7 @@ import { input, mix, type Rng, randInt, type Skill } from "@gamerr/kit";
 import { choicesFor, duelNow, playerAt, type State, taskOf, voteId, voteOf } from "./sim/index.ts";
 
 /** How often a bot takes the reheated joke, for half the points. */
-const LAZY: Record<Skill, number> = { easy: 0.6, normal: 0.2, hard: 0 };
+const LAZY: Record<Skill, number> = { easy: 0.85, normal: 0.7, hard: 0.4 };
 
 /** A bot has no humour of its own. It tells the jokes from the pack, and it laughs by chance. */
 export function bot(state: Readonly<State>, seat: number, skill: Skill, rng: Rng) {

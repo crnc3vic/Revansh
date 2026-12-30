@@ -30,9 +30,9 @@ interface Habits {
 }
 
 const HABITS: Record<Skill, Habits> = {
-  easy: { react: 0.5, slip: 0.2, look: 0.35, hand: 0.6 },
-  normal: { react: 0.3, slip: 0.1, look: 0.65, hand: 0.75 },
-  hard: { react: 0.18, slip: 0.035, look: 0.93, hand: 0.95 },
+  easy: { react: 0.75, slip: 0.32, look: 0.15, hand: 0.45 },
+  normal: { react: 0.62, slip: 0.26, look: 0.25, hand: 0.53 },
+  hard: { react: 0.4, slip: 0.15, look: 0.5, hand: 0.68 },
 };
 
 /** What a bot has worked out. It follows from the state alone and is only kept to save time. */

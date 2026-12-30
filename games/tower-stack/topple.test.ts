@@ -411,7 +411,7 @@ describe("a match", () => {
       const mixed = {
         ...game,
         bot: (state: Readonly<State>, seat: number) =>
-          bot(state, player(state as State, seat), seat === star ? "hard" : "easy"),
+          bot(state, player(state as State, seat), seat === star ? "hard" : "normal"),
       };
       const match = new Match(mixed, setup(4, seed, "full"));
       while (!match.result)

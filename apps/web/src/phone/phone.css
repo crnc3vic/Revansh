@@ -260,6 +260,40 @@ body {
   font-size: 19px;
 }
 
+/* One below the other, as large as the page allows: `--rest` is what everything else needs. */
+.on-how .how-pictures {
+  --rest: 280px;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.on-how .wait:has(.picture) .how-pictures {
+  --rest: 380px;
+}
+
+/* Ready takes the whole row, and the two lesser buttons share the next one. */
+.on-how .stack {
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+}
+
+.on-how .stack .big,
+.on-how .stack .big + .small:last-child {
+  grid-column: 1 / -1;
+}
+
+.on-how .how-pictures img {
+  width: min(100%, 400px, (100vh - var(--rest)) * 0.75);
+}
+
+.on-how:has(.sides) .how-pictures {
+  flex-direction: row;
+}
+
+.on-how:has(.sides) .how-pictures img {
+  width: calc(50% - 4px);
+}
+
 /* With the list of teams the page can be longer than the phone. Ready stays in sight. */
 .on-how .sides {
   margin-top: 16px;
@@ -279,6 +313,10 @@ body {
 
   .on-how .picture .phone {
     display: none;
+  }
+
+  .on-how .wait:has(.picture) .how-pictures {
+    --rest: 280px;
   }
 }
 
@@ -430,21 +468,18 @@ body {
 .finder {
   flex: none;
   display: flex;
+  align-items: center;
+  justify-content: space-between;
   gap: 6px;
 }
 
-.finder .pick {
-  flex: 1;
-  min-height: 46px;
-}
-
-.finder .pick button {
-  padding: 0 4px;
-  font-size: 15px;
+.games h2 {
+  font-size: 20px;
 }
 
 .surprise {
-  flex: 0.6;
+  min-height: 46px;
+  padding: 0 14px;
   background: var(--signal);
   color: var(--ink);
   font-weight: 800;
@@ -464,7 +499,6 @@ body {
   flex-shrink: 0;
   background: var(--ground);
   color: var(--paper);
-  border-left: 12px solid var(--g);
 }
 
 .game strong {
@@ -507,8 +541,7 @@ body {
   opacity: 0.6;
 }
 
-.game > .small,
-.game summary {
+.game > .small {
   min-height: 44px;
   padding: 0 14px;
   font-size: 17px;
@@ -519,7 +552,7 @@ body {
 
 .game-pick {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-columns: auto minmax(0, 1fr);
   gap: 2px 14px;
   width: 100%;
   padding: 10px 14px;
@@ -527,61 +560,21 @@ body {
 }
 
 .game-pick > * {
-  grid-column: 1;
+  grid-column: 2;
 }
 
-.game-pick > .score {
-  grid-area: 1 / 2 / 4 / 3;
+.game-pick > .game-icon {
+  grid-area: 1 / 1 / 4 / 2;
   align-self: center;
-  display: grid;
-  justify-items: center;
-  max-width: 84px;
-  text-align: center;
+  width: 60px;
+  height: 60px;
+  padding: 5px;
 }
 
-.score b {
-  font-size: 36px;
-  line-height: 1;
-  font-weight: 900;
-  font-variant-numeric: tabular-nums;
-}
-
-/* How much of the way to 100. */
-.meter {
-  position: relative;
-  height: 8px;
-}
-
-.meter::before,
-.meter::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: currentColor;
-}
-
-.meter::before {
-  opacity: 0.2;
-}
-
-.meter::after {
-  transform: scaleX(var(--share));
-  transform-origin: 0 50%;
-}
-
-.parts {
-  display: grid;
-  gap: 8px;
-  padding: 4px 18px 14px;
-  list-style: none;
-  font-size: 16px;
-}
-
-.parts li {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  align-items: center;
-  gap: 12px;
+.wanted .game-icon {
+  width: 28px;
+  height: 28px;
+  padding: 2px;
 }
 
 /* One vote for a game */
@@ -707,8 +700,27 @@ body {
   color: var(--ink);
 }
 
-.people summary {
+.people summary,
+.ratings summary {
   padding: 12px 0;
+}
+
+.ratings p {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  padding: 6px 0;
+  font-size: 17px;
+}
+
+.ratings b {
+  width: 28px;
+  font-variant-numeric: tabular-nums;
+}
+
+.ratings small {
+  margin-left: auto;
+  font-size: 15px;
 }
 
 .person {
@@ -753,6 +765,11 @@ body {
   .wanted,
   .kinds {
     margin-right: 0;
+  }
+
+  /* The name of the colour would push the settings under the list. */
+  .me > span {
+    font-size: 17px;
   }
 }
 
@@ -816,8 +833,9 @@ body {
 /* How to play: a picture of the pad */
 
 .picture {
-  width: min(100%, 380px);
-  margin: 6px auto 12px;
+  width: 230px;
+  margin: 0 auto 8px;
+  font-size: 13px;
 }
 
 /* Pad */
@@ -1754,12 +1772,36 @@ body {
     grid-area: 2 / 1;
   }
 
-  .on-how .wait:has(.picture) .how-to {
+  .on-how .how-pictures {
+    flex-direction: row;
+    justify-content: center;
+    align-self: stretch;
+  }
+
+  .on-how .how-pictures img {
+    width: min(50% - 4px, (100vh - 190px) * 1.5);
+  }
+
+  /* The teams follow below, so some of them is in sight. */
+  .on-how:has(.sides) .how-pictures img {
+    width: 170px;
+  }
+
+  .on-how .stack .big,
+  .on-how .stack .big + .small:last-child {
+    grid-column: auto;
+  }
+
+  .app.on-how > .stack {
+    grid-template-columns: 2fr;
+  }
+
+  .on-how .wait:has(.picture) .how-pictures {
     grid-area: 3 / 1;
-    font-size: 16px;
   }
 
   .on-how .picture {
+    font-size: inherit;
     grid-area: 1 / 2 / 5 / 3;
     align-self: center;
     width: min(100%, 300px);

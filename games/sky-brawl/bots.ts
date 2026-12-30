@@ -14,9 +14,9 @@ export interface Habits {
 }
 
 export const HABITS: Record<Skill, Habits> = {
-  easy: { aim: 1, notice: 2.2, react: 0.5, sense: 0.25 },
-  normal: { aim: 0.6, notice: 4.5, react: 0.3, sense: 0.6 },
-  hard: { aim: 0.25, notice: 9, react: 0.18, sense: 1 },
+  easy: { aim: 1.5, notice: 1.2, react: 0.75, sense: 0.1 },
+  normal: { aim: 1.2, notice: 1.7, react: 0.62, sense: 0.17 },
+  hard: { aim: 0.8, notice: 3.4, react: 0.4, sense: 0.42 },
 };
 
 const under = (roof: Roof, x: number, y: number, slack = 0): Ledge | null =>

@@ -139,17 +139,18 @@ describe("a shove", () => {
     expect(b.x).toBe(1.05);
   });
 
-  it("carries you across one missing tile, while walking does not", () => {
-    for (const [speed, mode] of [
-      [RULES.fullSpeed, "dry"],
-      [RULES.walk, "wet"],
+  it("carries you across one missing tile, while walking stops in front of it", () => {
+    for (const [speed, crosses] of [
+      [RULES.fullSpeed, true],
+      [RULES.walk, false],
     ] as const) {
       const state = open(2);
       state.tiles[tileAt(0, 0)] = GONE;
       const p = state.players[0] as Player;
       Object.assign(p, { x: -1.3, y: 0, vx: speed, dash: speed > RULES.walk ? RULES.dashTime : 0 });
       wait(state, 0.9, [input({ x: 1 })]);
-      expect(p.mode).toBe(mode);
+      expect(p.mode).toBe("dry");
+      expect(p.x > 0).toBe(crosses);
     }
   });
 });
@@ -342,7 +343,7 @@ describe("the end", () => {
       const rng = createRng(seed);
       const { result } = playMatch(game, {
         setup: { ...all, seats: all.seats.map((s) => ({ ...s, bot: s.id !== skilled })) },
-        skill: "easy",
+        skill: "normal",
         human: (match, seat) => game.bot(match.state, seat, "hard", rng),
       });
       if (result?.[0]?.seat === skilled) wins++;

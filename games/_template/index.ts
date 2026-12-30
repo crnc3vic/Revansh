@@ -2,7 +2,7 @@ import { defineGame, input, rand } from "@gamerr/kit";
 import { create, type Player, result, type State, step } from "./sim.ts";
 import { texts } from "./text/index.ts";
 
-const SKILL = { easy: 0.55, normal: 0.75, hard: 1 };
+const SKILL = { easy: 0.35, normal: 0.45, hard: 0.65 };
 
 export default defineGame<State>({
   id: "template",

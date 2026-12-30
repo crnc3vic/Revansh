@@ -23,6 +23,8 @@ const { values: args } = parseArgs({
     network: { type: "string", default: "good" },
     /** More than 1 plays rematches at high speed and checks that memory does not grow. */
     matches: { type: "string", default: "1" },
+    /** For machines that draw slowly without a GPU, such as those of GitHub: simple pictures, and four times the patience. */
+    slow: { type: "boolean", default: false },
   },
 });
 
@@ -33,13 +35,15 @@ const seated = Math.min(8, playerCount + guests);
 const matchSeconds = Number(args.seconds);
 if (!args.game || !Number.isInteger(playerCount) || playerCount < 1 || !(matchSeconds > 0)) {
   console.error(
-    "Usage: playtest.mjs --game <id> [--players 4] [--audience 0] [--base URL] [--seconds 300] [--length quick|full] [--out DIR] [--lang en|hr|cs|mixed] [--no-drop] [--network good|bad] [--matches 1]",
+    "Usage: playtest.mjs --game <id> [--players 4] [--audience 0] [--base URL] [--seconds 300] [--length quick|full] [--out DIR] [--lang en|hr|cs|mixed] [--no-drop] [--network good|bad] [--matches 1] [--slow]",
   );
   process.exit(2);
 }
 
 const outDir = resolve(args.out ?? join("playtest-output", args.game));
 const { chromium, devices } = await loadPlaywright();
+/** For screenshots. Without a GPU the first pictures of a game can take a minute. */
+const PATIENCE = { timeout: 120_000 };
 
 const checks = [];
 const errors = [];
@@ -92,6 +96,14 @@ async function play() {
     isMobile: true,
   });
   await tvContext.addInitScript(collectTexts);
+  if (args.slow) {
+    // As if every level above had failed on this TV before.
+    const learned = { quality: "low", fails: { best: 9, high: 9, medium: 9 }, good: 0 };
+    await tvContext.addInitScript(
+      ([game, level]) => localStorage.setItem(`gamerr:level:${game}`, level),
+      [args.game, JSON.stringify(learned)],
+    );
+  }
   const tv = await tvContext.newPage();
   watch(tv, "tv");
 
@@ -108,7 +120,7 @@ async function play() {
   const hasRoom = await until(tv, () => Boolean(window.__gamerr?.roomCode), 15);
   if (!check("TV opened a room", hasRoom, hasRoom ? "" : "window.__gamerr.roomCode never appeared")) return;
   const room = await tv.evaluate(() => window.__gamerr.roomCode);
-  await tv.screenshot({ path: join(outDir, "tv-lobby.png") });
+  await still(tv, () => tv.screenshot({ ...PATIENCE, path: join(outDir, "tv-lobby.png") }));
 
   const phones = [];
   const addPhone = async (i) => {
@@ -157,10 +169,11 @@ async function play() {
   else {
     const direct = await until(
       tv,
-      (n) => window.__gamerr.links.filter((l) => l.direct).length === n,
+      (n) => window.__gamerr.links.filter((l) => l.direct).length >= n,
       10,
-      // The audience has nothing urgent to say, so it stays on the relay.
-      seated,
+      // The audience has nothing urgent to say, so it stays on the relay. A phone tries only once, and a slow machine
+      // can miss that moment. The relay carries it then, so one direct phone shows that the path works.
+      args.slow ? 1 : seated,
     );
     const links = await tv.evaluate(() => window.__gamerr.links);
     check(
@@ -319,7 +332,7 @@ async function openPhone(context, name, url) {
 async function hostMenu(tv, phone) {
   await phone.locator(".open-menu").click();
   const held = await until(tv, () => window.__gamerr.session.menuOpen, 5);
-  await tv.screenshot({ path: join(outDir, "tv-paused.png") });
+  await still(tv, () => tv.screenshot({ ...PATIENCE, path: join(outDir, "tv-paused.png") }));
   await phone.locator(".cover .big").first().click();
   const back = await until(tv, () => !window.__gamerr.session.menuOpen, 5);
   check("Host can pause and go on", held && back);
@@ -344,10 +357,19 @@ async function dropAndReturn(tv, phone) {
 }
 
 async function snapshot(tv, phones, label) {
-  await tv.screenshot({ path: join(outDir, `tv-${label}.png`) });
-  for (const { page, name } of phones) {
-    await page.screenshot({ path: join(outDir, `${name.toLowerCase()}-${label}.png`) });
-  }
+  await still(tv, async () => {
+    await tv.screenshot({ ...PATIENCE, path: join(outDir, `tv-${label}.png`) });
+    for (const { page, name } of phones) {
+      await page.screenshot({ ...PATIENCE, path: join(outDir, `${name.toLowerCase()}-${label}.png`) });
+    }
+  });
+}
+
+/** Without a GPU a screenshot of a running match can take half a minute, and the match would be over before the next check. */
+async function still(tv, work) {
+  await tv.evaluate(() => window.__gamerr.hold(true));
+  await work();
+  await tv.evaluate(() => window.__gamerr.hold(false));
 }
 
 async function measureFrames(page, durationMs) {
@@ -380,7 +402,7 @@ async function measureFrames(page, durationMs) {
 
 async function until(page, predicate, seconds, arg) {
   try {
-    await page.waitForFunction(predicate, arg, { timeout: seconds * 1000 });
+    await page.waitForFunction(predicate, arg, { timeout: seconds * (args.slow ? 4000 : 1000) });
     return true;
   } catch (error) {
     if (error.name === "TimeoutError") return false;

@@ -44,7 +44,7 @@ When all have answered, a part ends at once. When only one is missing, the clock
 
 **Weaker, eliminated and late players:** nobody is eliminated, because the two free chips come back every time. Late players join the next match, as in every game.
 
-**Bots:** a bot's guess is the truth with an error (easy up to 2.5 times too high or low, normal 1.8, hard 1.5; for years up to 81, 54 and 36 years). For its bets it also listens to the middle guess, the easy ones most. At the end the leader is careful, and the others are not.
+**Bots:** a bot's guess is the truth with an error (easy up to 5.5 times too high or low, normal 3.7, hard 2.1; for years up to 153, 117 and 68 years). For its bets it also listens to the middle guess, the hard ones least. At the end the leader is careful, and the others are not.
 
 **Questions:** `content/numbers.json`, each with the number, its sign, the page on which it was checked, and words in both languages. Numbers that change every year carry their year in the question.
 

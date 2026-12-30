@@ -17,9 +17,9 @@ import {
 } from "./sim/index.ts";
 
 const SKILL = {
-  easy: { knows: [0.65, 0.4, 0.2], slow: 4, judges: 0.25 },
-  normal: { knows: [0.8, 0.55, 0.33], slow: 2.5, judges: 0.13 },
-  hard: { knows: [0.92, 0.75, 0.5], slow: 1.5, judges: 0.05 },
+  easy: { knows: [0.48, 0.27, 0.1], slow: 5.5, judges: 0.35 },
+  normal: { knows: [0.56, 0.34, 0.15], slow: 4.8, judges: 0.3 },
+  hard: { knows: [0.73, 0.48, 0.27], slow: 3.2, judges: 0.19 },
 } as const;
 
 /** How often people are wrong on each level, before a bot has seen anyone play. */

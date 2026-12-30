@@ -49,7 +49,8 @@ export const RULES = {
   /** For this long a push into the water counts as a hit. */
   pushCredit: 1.2,
 
-  grace: 0.1,
+  /** Time over water before a fall. Long enough to turn back after a dash that was a little too long. */
+  grace: 0.2,
   outsideTime: 1.5,
   /** When the dotted line starts to close, is small, and is gone. */
   lineStart: 6.5,

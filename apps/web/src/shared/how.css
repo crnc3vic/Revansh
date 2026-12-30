@@ -22,3 +22,15 @@
   margin: 0;
   text-wrap: pretty;
 }
+
+.how-pictures {
+  display: flex;
+  gap: 0.6em;
+}
+
+.how-pictures img {
+  display: block;
+  min-width: 0;
+  aspect-ratio: 3 / 2;
+  background: var(--ground-2);
+}

@@ -8,9 +8,9 @@ const THINK_EVERY = 6;
 
 const SKILL = {
   /** `react`: seconds before a new charge is noticed. `dawdle`: share of the time spent ignoring late fuses. */
-  easy: { react: 0.5, dawdle: 0.45, hunt: 3, leads: false, traps: false, drops: 0.3 },
-  normal: { react: 0.3, dawdle: 0.2, hunt: 6, leads: false, traps: true, drops: 0.6 },
-  hard: { react: 0.18, dawdle: 0.03, hunt: 9, leads: true, traps: true, drops: 1 },
+  easy: { react: 1.3, dawdle: 0.8, hunt: 1.5, leads: false, traps: false, drops: 0.2 },
+  normal: { react: 0.9, dawdle: 0.62, hunt: 2.2, leads: false, traps: false, drops: 0.25 },
+  hard: { react: 0.4, dawdle: 0.33, hunt: 4.5, leads: true, traps: true, drops: 0.45 },
 } as const;
 
 type Plan = (typeof SKILL)[Skill];

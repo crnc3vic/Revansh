@@ -16,9 +16,9 @@ import { BUILDS, KINDS, RULES } from "./sim/rules.ts";
 
 /** Seconds before the first order and between orders, and how far off a bot judges a hex. */
 const MIND: Record<Skill, { first: number; gap: number; error: number }> = {
-  easy: { first: 4.5, gap: 2.6, error: 7 },
-  normal: { first: 3.2, gap: 1.9, error: 3 },
-  hard: { first: 2.4, gap: 1.4, error: 0.2 },
+  easy: { first: 6, gap: 3.2, error: 18 },
+  normal: { first: 5.2, gap: 2.9, error: 12.5 },
+  hard: { first: 3.9, gap: 2.2, error: 5 },
 };
 
 /** Plays by the taps that a person would make, and looks only at the lawn and its own secret. */

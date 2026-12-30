@@ -12,7 +12,7 @@ export interface Change {
 
 const TEST = /\.test\.ts$|^tests\//;
 /** What no unit test can judge: drawings, styles, texts and content, which has its own checks. */
-const SEEN_ONLY = /\/(view|text|content|words)\/|\/(view|poster)\.ts$|^apps\/tv-android\//;
+const SEEN_ONLY = /\/(view|text|content|words)\/|\/(view|poster|picture)\.ts$|^apps\/tv-android\//;
 const CODE = /^(apps|games|packages|tools)\/.*\.(ts|mjs)$/;
 const SHOWN = /^(games|apps\/web|packages\/kit)\/.*\.(ts|css|html|svg)$/;
 const SWITCHED_OFF = /\b(it|test|describe)\.(skip|only|todo|fails|skipIf|runIf)\b|\bx(it|describe)\(/;

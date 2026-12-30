@@ -6,7 +6,8 @@
     "useIgnoreFile": true
   },
   "files": {
-    "includes": ["**", "!games/word-traps/words"]
+    "includes": ["**", "!games/word-traps/words"],
+    "maxSize": 4194304
   },
   "formatter": {
     "indentStyle": "space",
@@ -24,5 +25,11 @@
         "useMathMinMax": "off"
       }
     }
-  }
+  },
+  "overrides": [
+    {
+      "includes": ["games/*/icon.svg"],
+      "linter": { "rules": { "a11y": { "noSvgWithoutTitle": "off" } } }
+    }
+  ]
 }

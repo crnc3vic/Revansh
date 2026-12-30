@@ -29,9 +29,9 @@ import { WORDS, wordOf } from "./sim/words.ts";
 
 /** How far shapes are bent, points drawn in a second, how blurred the picture looks, and how often a vote is right. */
 const SKILL: Record<Skill, { bend: number; pace: number; blur: number; nose: number }> = {
-  easy: { bend: 0.05, pace: 9, blur: 0.5, nose: 0.15 },
-  normal: { bend: 0.03, pace: 12, blur: 0.28, nose: 0.35 },
-  hard: { bend: 0.015, pace: 15, blur: 0.1, nose: 0.6 },
+  easy: { bend: 0.05, pace: 9, blur: 0.8, nose: 0.05 },
+  normal: { bend: 0.03, pace: 12, blur: 0.65, nose: 0.1 },
+  hard: { bend: 0.015, pace: 15, blur: 0.4, nose: 0.25 },
 };
 
 /** Points that a bot sends at once. */

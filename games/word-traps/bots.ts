@@ -36,9 +36,9 @@ interface Mind {
 }
 
 const MINDS: Record<Skill, Mind> = {
-  easy: { thoughts: 60, sure: 0.5, words: 2, hasty: 0.45 },
-  normal: { thoughts: 250, sure: 0.4, words: 4, hasty: 0.2 },
-  hard: { thoughts: 900, sure: 0.3, words: 12, hasty: 0 },
+  easy: { thoughts: 25, sure: 0.6, words: 1, hasty: 0.65 },
+  normal: { thoughts: 40, sure: 0.55, words: 2, hasty: 0.55 },
+  hard: { thoughts: 150, sure: 0.45, words: 3, hasty: 0.33 },
 };
 
 /** How often a bot plays a sabotage card when it could. */

@@ -43,7 +43,7 @@
 
 **Weaker, eliminated and late players:** nobody is eliminated. Drawing well does not matter. Everybody can suspect somebody at any time, so nobody only waits. Late players join the next match, and a bot goes on for a dropped phone.
 
-**Bots:** a bot that knows the word adds the part of its doodle that is missing most. A bot as the outsider compares the picture with the doodles of the category and goes on with what it takes it for. It guesses in the same way and is never told the word. Bots do not judge lines: a vote is right with a chance of 15, 35 or 60 % by skill, and otherwise random. In 40 matches of normal bots the outsider was caught in about half of all rounds and won about 6 of 10. With bots in the match the word is one that has a doodle.
+**Bots:** a bot that knows the word adds the part of its doodle that is missing most. A bot as the outsider compares the picture with the doodles of the category and goes on with what it takes it for. It guesses in the same way and is never told the word. Bots do not judge lines: a vote is right with a chance of 5, 10 or 25 % by skill, and otherwise random. In 40 matches of stronger bots than today's normal ones the outsider was caught in about half of all rounds and won about 6 of 10. With bots in the match the word is one that has a doodle.
 
 **Look and sound:** a warm red barn in a blue-green night, lanterns, chalk with grain. Dyed wool in the colours of the players. Plucked bass, banjo and crickets, a "baa" for each turn, and a howl for the wolf.
 

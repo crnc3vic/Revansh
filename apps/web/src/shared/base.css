@@ -42,3 +42,9 @@ h3 {
   line-height: 0.98;
   letter-spacing: -0.015em;
 }
+
+/* The picture of a game, on a tile in its colour. */
+.game-icon {
+  flex: none;
+  background: var(--g);
+}

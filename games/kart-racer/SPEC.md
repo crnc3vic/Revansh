@@ -56,9 +56,9 @@ They look for a kart to follow, leave the wake before a gate and boost. The leve
 
 | Level  | Error in the start of a sprint | Sees a ram coming | Uses its slipstream |
 | ------ | ------------------------------ | ----------------- | ------------------- |
-| easy   | up to 55 units                 | 10%               | half of the time    |
-| normal | up to 25 units                 | 35%               | most of the time    |
-| hard   | up to 10 units                 | 70%               | always              |
+| easy   | up to 120 units                | never             | hardly ever         |
+| normal | up to 88 units                 | 5%                | a third of the time |
+| hard   | up to 40 units                 | 22%               | most of the time    |
 
 ## Look and sound
 

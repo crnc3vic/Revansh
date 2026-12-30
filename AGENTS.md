@@ -50,7 +50,7 @@ If the first `pnpm check` is red, stop and find out why. Do not build on it.
 - **You can explain every line.** What you cannot explain gets deleted.
 - **A bug:** find the cause, write a test that fails because of it, then fix the cause. Do not hide the symptom.
 - **Nothing left over:** no dead code, no commented-out code, no debug output, no notes or plans as files, no `TODO`.
-- **Text in both languages.** Every game has `text/en.ts` and `text/hr.ts`. Follow [docs/croatian.md](docs/croatian.md), and say in the pull request when no Croatian speaker has read it.
+- **Text in every language.** Every game has `text/en.ts`, `text/hr.ts` and `text/cs.ts`, and a new text goes into all three. Follow [docs/croatian.md](docs/croatian.md) and [docs/czech.md](docs/czech.md), and say in the pull request when no Croatian or Czech speaker has read it.
 - **Documents stay true.** When a rule of a game changes, change its `SPEC.md` too. When a command or setting changes, change its document.
 
 Rules that the design depends on:
@@ -99,7 +99,7 @@ pnpm dev                                # keeps running, so start it in the back
 pnpm playtest --game <id> --players 4   # in a second terminal
 ```
 
-This plays a whole match with a TV page and simulated phones, drops a phone and brings it back. `FAIL` in the output means that you are not done. It leaves these files in `playtest-output/<id>`. Read them all:
+This plays a whole match with a TV page and simulated phones, drops a phone and brings it back. When it only runs out of time on a slow computer, add `--slow`: simpler pictures and more patience. `FAIL` in the output means that you are not done. It leaves these files in `playtest-output/<id>`. Read them all:
 
 - **the screenshots of the TV:** find each player within a second. Nothing overlaps, is cut off or is too small to read from a sofa. It is clear who is winning;
 - **the screenshots of the phones:** each shows the right controls for that moment, and no secret of another player;

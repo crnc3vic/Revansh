@@ -35,7 +35,9 @@
 - A `text` layout can have one extra `button`, such as a ready-made answer. It arrives as a `card` action with the card "".
 - **Options for the host:** list at most four in `options`, each with two to twelve presets and a usual one, and give them short words under `options` in the texts. Read them in `create` with `chosen(OPTIONS, setup.options)` and keep the numbers in the state, for the simulation and the bots alike. The menu, storage and the TV's line about changed rules are done for you, and the shared tests play a match with every value. `games/trap-builders` has four.
 - `word` in a layout is what the screen is about: the secret word, the clue, the question. The phone shows it large under a small `title`. Never build it into the title, where it gets lost in a sentence.
+- `picture.ts` explains the game when it opens, in two frames without words: what a player does, and what wins. Draw them with `@gamerr/kit/picture`, whose shapes and colours are the same for every game. Show the button that the frame is about pressed on its `pad`, one idea per frame, and nothing that the rules do not say. The three lines of `how` appear when somebody taps "Read the rules" on the phone, and while the menu is open.
 - `kind` puts the game into a group of the picker.
+- `icon.svg` stands beside the title on phones and on the TV, on a tile in the `color` of the game. Draw one thing that only this game has, in a box of 48 × 48 with about 4 free on each side: flat shapes in `#1d0a29` and `#fff1de`, gold `#ffc43d` for one small detail, no letters and no background. Look at it at 28 pixels.
 - A person can become a bot in the middle of a match and return. Keep nothing outside the state.
 
 ## Languages
@@ -94,6 +96,6 @@ Each phone shows the language its player picked, or else that of the room, which
 
 Only in development, or when built with `VITE_TEST_HOOKS=1`.
 
-- TV: `/?game=<id>&autostart=<phones>&length=quick&catchup=120`, and `window.__gamerr` with `roomCode`, `phase`, `players`, `audience`, `result`, `draw` and `session`.
+- TV: `/?game=<id>&autostart=<phones>&length=quick&catchup=120`, and `window.__gamerr` with `roomCode`, `phase`, `players`, `audience`, `result`, `draw` and `session`. `hold(true)` stops the match and its picture.
 - Phone: `/play?room=<code>&name=<name>&bot=1` plays by itself through the real controls.
 - On a computer, a phone page takes arrow keys, space for A and shift for B.

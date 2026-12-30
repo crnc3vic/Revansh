@@ -82,19 +82,19 @@ Two attackers on opposite sides of a gnome do 1 extra damage together.
 
 ## Balance
 
-Bots only, measured on 2026-12-23. Chance alone moves each share by a few points.
+Bots only, measured on 2026-12-23. The last row was measured on 2026-12-27, the rest with stronger bots than today's normal ones. Chance alone moves each share by a few points.
 
-| What                                                             | Result                                                                     |
-| ---------------------------------------------------------------- | -------------------------------------------------------------------------- |
-| Wins per seat, 800 full matches with 4                           | 23.8 to 26.0%                                                              |
-| Wins per seat, 800 full matches with 6                           | 13.3 to 18.9%, chance allows 11.7 to 21.7%                                 |
-| Length of a full match between bots with 2, 4 and 6              | 2:16, 2:40 and 2:42. People take longer: at most 5:40 without extra rounds |
-| The leader after four rounds wins, with 2, 3, 4 and 6            | 76, 63, 58 and 47%, 400 matches each                                       |
-| Knocked out gnomes in a match with 2, 4 and 6                    | 5, 14 and 20                                                               |
-| Matches with an extra round                                      | 2 to 7%                                                                    |
-| Secrets done with 4 players: grudge, admirer                     | 53%, 49%                                                                   |
-| Secrets done with 6 players: grudge, admirer                     | 26%, 52%                                                                   |
-| One hard bot against 3 easy, against 3 normal (400 matches each) | wins 66%, 39%                                                              |
+| What                                                  | Result                                                                     |
+| ----------------------------------------------------- | -------------------------------------------------------------------------- |
+| Wins per seat, 800 full matches with 4                | 23.8 to 26.0%                                                              |
+| Wins per seat, 800 full matches with 6                | 13.3 to 18.9%, chance allows 11.7 to 21.7%                                 |
+| Length of a full match between bots with 2, 4 and 6   | 2:16, 2:40 and 2:42. People take longer: at most 5:40 without extra rounds |
+| The leader after four rounds wins, with 2, 3, 4 and 6 | 76, 63, 58 and 47%, 400 matches each                                       |
+| Knocked out gnomes in a match with 2, 4 and 6         | 5, 14 and 20                                                               |
+| Matches with an extra round                           | 2 to 7%                                                                    |
+| Secrets done with 4 players: grudge, admirer          | 53%, 49%                                                                   |
+| Secrets done with 6 players: grudge, admirer          | 26%, 52%                                                                   |
+| One hard bot against 3 easy, against 3 normal         | wins 62%, 48% (100 matches each)                                           |
 
 With two players the leader holds on more often than we want. A grudge is harder in a large garden.
 

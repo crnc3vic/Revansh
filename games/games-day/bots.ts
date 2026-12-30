@@ -9,9 +9,9 @@ import { strength, type Tower, topple } from "./sim/tower.ts";
 
 const SKILL = {
   /** `late` is the usual timing error in seconds, `slip` the chance of a real mistake. */
-  easy: { late: 0.075, slip: 0.2, aim: 1.7, react: 0.34, greed: 3 },
-  normal: { late: 0.05, slip: 0.1, aim: 1, react: 0.24, greed: 6 },
-  hard: { late: 0.028, slip: 0.04, aim: 0.55, react: 0.16, greed: 9 },
+  easy: { late: 0.11, slip: 0.32, aim: 2.5, react: 0.45, greed: 2 },
+  normal: { late: 0.092, slip: 0.26, aim: 2.1, react: 0.4, greed: 2.5 },
+  hard: { late: 0.062, slip: 0.15, aim: 1.4, react: 0.29, greed: 4.5 },
 } as const;
 
 type Level = (typeof SKILL)[Skill];

@@ -20,7 +20,7 @@ Your part is what the tool cannot do: play the change yourself, look at the scre
 
 1. `pnpm install`, then `pnpm new-game <id> "Title"`. Play it with `pnpm dev`.
 2. Fill in `SPEC.md`. Half a page is enough. What is the one action, and what is new about it?
-3. Change the rules in `sim.ts`, the phone controls in `index.ts`, and the picture in `view.ts`.
+3. Change the rules in `sim.ts`, the phone controls in `index.ts`, and the picture in `view.ts`. Then draw the two frames that explain the game in `picture.ts`. Draw its [icon](docs/game-kit.md) in `icon.svg`.
 4. Read [docs/game-kit.md](docs/game-kit.md) when you want to know what the kit can do.
 5. Test as you go: `GAME=<id> pnpm test every-game`. It plays hundreds of matches with bots and checks that they end, that every seat has the same chance, and that nonsense from phones breaks nothing.
 6. Play it with people. This is the test that counts.
@@ -58,16 +58,16 @@ Open an issue first. The kit grows when a second game needs something. If your c
 
 ## Where things are
 
-| Path                 | Holds                                                                   |
-| -------------------- | ----------------------------------------------------------------------- |
-| `packages/kit`       | everything a game may import: input, phone layouts, stage, audio, tests |
-| `apps/server`        | rooms, codes, seats, message relay, serves the pages                    |
-| `apps/web/src/tv`    | lobby, how to play, results, runs the match                             |
-| `apps/web/src/phone` | join page, menus, controls                                              |
-| `apps/tv-android`    | Android TV app around the TV page, with its own build and README        |
-| `games/<id>`         | one game: `index.ts`, simulation, bots, `view/`, `SPEC.md`, tests       |
-| `tests`              | the tests that every game gets                                          |
-| `docs`               | how the kit works, hosting, content, licences                           |
+| Path                 | Holds                                                                         |
+| -------------------- | ----------------------------------------------------------------------------- |
+| `packages/kit`       | everything a game may import: input, phone layouts, stage, audio, tests       |
+| `apps/server`        | rooms, codes, seats, message relay, serves the pages                          |
+| `apps/web/src/tv`    | lobby, how to play, results, runs the match                                   |
+| `apps/web/src/phone` | join page, menus, controls                                                    |
+| `apps/tv-android`    | Android TV app around the TV page, with its own build and README              |
+| `games/<id>`         | one game: `index.ts`, simulation, bots, `view/`, `icon.svg`, `SPEC.md`, tests |
+| `tests`              | the tests that every game gets                                                |
+| `docs`               | how the kit works, hosting, content, licences                                 |
 
 ## Rules for code
 

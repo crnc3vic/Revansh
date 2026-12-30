@@ -52,7 +52,7 @@ A working title. It has not been checked for trademarks. The catalogue called th
 
 **Weaker, eliminated and late players:** nobody is out before the deal ends. A player who just taps any card still plays, because a ready card waits until it fits. Late players join the next match, as in every game.
 
-**Bots:** they see what a person in their seat sees. They differ in how soon they react (0.9 to 2, 0.7 to 1.5 and 0.45 to 1 s), how often they notice a knock (35, 60 and 85%, and 65, 85 and 97% for a last card), and whether they choose the nearest card. Hard bots count pegs, keep the safest card for last, and hold back a card that can stop a rival.
+**Bots:** they see what a person in their seat sees. They differ in how soon they react (1.2 to 2.6, 1.1 to 2.3 and 0.8 to 1.8 s), how often they notice a knock (20, 28 and 47%, and 45, 55 and 75% for a last card), and whether they choose the nearest card. Hard bots count pegs, keep the safest card for last, and hold back a card that can stop a rival.
 
 **Look and sound:** carved, painted, wide awake. A workshop wall of painted boards, lacquered birds, brass, and a dial with twelve skies from midnight over sunrise and noon to sunset. Palette: `#27505a`, `#4b2617`, `#c98f35`, `#fff3d8`, `#1b1626`. The ticking of the clock is the drum, a music box plays over it, each hour has its bell and each bird its own two notes. A last card stops the ticking and starts a heartbeat.
 
@@ -62,22 +62,22 @@ A working title. It has not been checked for trademarks. The catalogue called th
 
 ## Balance
 
-Bots only, measured on 2026-12-23. Chance alone moves each share by a few points.
+Bots only, measured on 2026-12-23. The rows about hard bots against others were measured on 2026-12-27, the rest with stronger bots than today's normal ones. Chance alone moves each share by a few points.
 
-| What                                                                                              | Result                           |
-| ------------------------------------------------------------------------------------------------- | -------------------------------- |
-| Wins per seat, 2,000 full matches with 4                                                          | 23.1 to 26.9%                    |
-| Wins per seat, 2,000 quick matches with 8                                                         | 11.3 to 13.4%                    |
-| Length of a full match with 2, 4 and 8                                                            | 3:17, 3:30 and 3:58 on average   |
-| Deals that end with a last card standing                                                          | all, in 200 matches of each size |
-| Last cards played per deal with 2, 4 and 8                                                        | 1.3, 1.8 and 3.1                 |
-| Matches with a play-off for 2, 4 and 8                                                            | 10, 7 and 4%                     |
-| One hard bot against 3 normal, against 3 easy (400 matches each)                                  | wins 43%, 80%                    |
-| One player who looks for matches, and one who tries cards, against 3 hard bots (800 matches each) | win 26%, 22%                     |
-| One hard bot against 1 normal                                                                     | wins 76%                         |
+| What                                                                                                | Result                           |
+| --------------------------------------------------------------------------------------------------- | -------------------------------- |
+| Wins per seat, 2,000 full matches with 4                                                            | 23.1 to 26.9%                    |
+| Wins per seat, 2,000 quick matches with 8                                                           | 11.3 to 13.4%                    |
+| Length of a full match with 2, 4 and 8                                                              | 3:17, 3:30 and 3:58 on average   |
+| Deals that end with a last card standing                                                            | all, in 200 matches of each size |
+| Last cards played per deal with 2, 4 and 8                                                          | 1.3, 1.8 and 3.1                 |
+| Matches with a play-off for 2, 4 and 8                                                              | 10, 7 and 4%                     |
+| One hard bot against 3 normal, against 3 easy (400 matches each)                                    | wins 80%, 97%                    |
+| One player who looks for matches, and one who tries cards, against 3 strong bots (800 matches each) | win 26%, 22%                     |
+| One hard bot against 1 normal                                                                       | wins 98%                         |
 
 Up to nine extra cards for the leader changed the share of the hard bot by 4 points at most, in 200 matches each. That is within chance, so there is no such handicap.
 
-Before a knocked card became dizzy, two players could hit each other with the same two cards again and again. With eight normal bots only 37% of the deals then ended with a last card.
+Before a knocked card became dizzy, two players could hit each other with the same two cards again and again. With eight bots only 37% of the deals then ended with a last card.
 
 **Riskiest assumption, and how we test it:** that people look up from their cards often enough to see a knock. Only a real group can show that. Count the knocks in the first deals: fewer than two per deal with four people means that the phone has to help more.

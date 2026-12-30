@@ -25,11 +25,15 @@ export type MenuCommand =
   /** A rule of the picked game, one of its `options`. */
   | { do: "option"; id: string; value: string }
   | { do: "start" }
+  /** Players take turns to pick the next game. Off, the host always picks. */
+  | { do: "turns"; on: boolean }
+  /** Gives the turn to pick to the next player. For whoever has it, and for the host when that player dawdles. */
+  | { do: "pass" }
   | { do: "ready" }
   | { do: "lobby" }
   /** In the lobby, the figure of this player jumps on the TV. */
   | { do: "hop" }
-  /** Everybody may ask for a game, also for the same one again. The host sees who wants what, and decides. */
+  /** Everybody may ask for a game, also for the same one again. Whoever picks sees who wants what, and decides. */
   | { do: "wish"; game: string }
   /** The host opens or closes the menu during a match. The match waits meanwhile. */
   | { do: "pause"; on: boolean }
@@ -63,8 +67,6 @@ export interface Rating {
   score: number;
   /** How many phones have voted. With none, the score is an estimate. */
   votes: number;
-  /** The estimate in parts, 0 to 10: together, easy to learn, controls, variety, close to the end. */
-  parts?: [number, number, number, number, number];
 }
 
 export interface GameCard {
@@ -79,7 +81,7 @@ export interface GameCard {
   played?: true;
   /** Why it cannot start with the people who are here. */
   blocked?: string;
-  /** Missing while nobody knows anything about the game. */
+  /** Decides which games the list offers first. Missing while nobody knows anything about the game. */
   rating?: Rating;
   /** Set when the game does not speak the language of this player, and is shown in this one. */
   lang?: Lang;
@@ -115,7 +117,12 @@ export type PhoneScreen =
   | {
       on: "lobby";
       host: boolean;
-      hostName: string;
+      /** This player's turn to pick the game and start it. */
+      picks: boolean;
+      /** Who picks. */
+      picker: string;
+      /** Players take turns to pick. */
+      turns: boolean;
       games: GameCard[];
       picked: string;
       bots: boolean;
@@ -124,19 +131,32 @@ export type PhoneScreen =
       muted: boolean;
       filter: boolean;
       tvLang: Lang;
-      /** Of the picked game. Only for the host. */
+      /** Of the picked game. Only for the host and for whoever picks. */
       options?: OptionRow[];
       /** Why the match cannot start yet. */
       blocked?: string;
       others: { seat: number; name: string }[];
       wishes: Wish[];
     }
-  | { on: "how"; title: string; how: How; layout: Layout; ready: boolean; host: boolean; teams?: TeamList }
+  | {
+      on: "how";
+      game: string;
+      title: string;
+      how: How;
+      layout: Layout;
+      ready: boolean;
+      host: boolean;
+      picks: boolean;
+      teams?: TeamList;
+    }
   /** `paused` is the name of the host who has the menu open. */
   | { on: "game"; layout: Layout; host: boolean; paused?: string }
   | {
       on: "results";
       host: boolean;
+      /** This player picks the next game, unless the group wants a rematch. */
+      picks: boolean;
+      picker: string;
       game: string;
       title: string;
       place: number;
@@ -285,11 +305,13 @@ function readMenu(raw: unknown): MenuCommand | null {
     case "ready":
     case "lobby":
     case "hop":
+    case "pass":
       return { do: raw.do };
     case "bots":
     case "mute":
     case "filter":
     case "pause":
+    case "turns":
       return typeof raw.on === "boolean" ? { do: raw.do, on: raw.on } : null;
     case "lang":
       return isLang(raw.lang) && (raw.from === "before" || raw.from === "now")

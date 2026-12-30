@@ -3,9 +3,9 @@ import { type Car, type State, trackOf } from "./sim/index.ts";
 import { ROAD_HALF } from "./sim/tracks.ts";
 
 const SKILL = {
-  easy: { wander: 0.85, wobble: 0.55, looks: 5, drifts: false },
-  normal: { wander: 0.5, wobble: 0.25, looks: 6, drifts: true },
-  hard: { wander: 0.25, wobble: 0.08, looks: 7, drifts: true },
+  easy: { wander: 1, wobble: 0.9, looks: 4, drifts: false },
+  normal: { wander: 0.93, wobble: 0.73, looks: 4.5, drifts: false },
+  hard: { wander: 0.68, wobble: 0.4, looks: 5.5, drifts: true },
 } as const;
 
 export function bot(state: Readonly<State>, seat: number, skill: Skill, rng: Rng): Input {

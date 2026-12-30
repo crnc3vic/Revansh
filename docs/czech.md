@@ -15,31 +15,31 @@ Write the way you would talk to friends playing on the sofa. Give the joke a Cze
 
 ## Shared words
 
-| English                      | Czech                                  |
-| ---------------------------- | -------------------------------------- |
-| point, points                | bod, body, bodů                        |
-| player, players              | hráč, hráči, hráčů                     |
-| vote, votes                  | hlas, hlasy, hlasů                     |
-| round, last round            | kolo, poslední kolo                    |
-| match, rematch               | hra, odveta                            |
-| double points                | dvojnásobné body                       |
-| room code                    | kód místnosti                          |
-| Join                         | Připojit se                            |
-| Ready (button)               | Jdu na to!                             |
-| Watching                     | Sleduješ hru                           |
-| Eyes on the TV, Watch the TV | Sleduj televizi                        |
-| Your turn                    | Jsi na řadě!                           |
-| You win!                     | Vyhráváš!                              |
-| … wins                       | Vítězí …                               |
+| English                      | Czech                                   |
+| ---------------------------- | --------------------------------------- |
+| point, points                | bod, body, bodů                         |
+| player, players              | hráč, hráči, hráčů                      |
+| vote, votes                  | hlas, hlasy, hlasů                      |
+| round, last round            | kolo, poslední kolo                     |
+| match, rematch               | hra, odveta                             |
+| double points                | dvojnásobné body                        |
+| room code                    | kód místnosti                           |
+| Join                         | Připojit se                             |
+| Ready (button)               | Jdu na to!                              |
+| Watching                     | Sleduješ hru                            |
+| Eyes on the TV, Watch the TV | Sleduj televizi                         |
+| Your turn                    | Jsi na řadě!                            |
+| You win!                     | Vyhráváš!                               |
+| … wins                       | Vítězí …                                |
 | Go!                          | Start! or a game-specific cue like Pal! |
-| Time is up!                  | Čas vypršel!                           |
-| play-off, decider            | rozstřel, rozhodující kolo             |
-| tie                          | remíza                                 |
-| Too late!                    | Pozdě!                                 |
-| out, eliminated              | Jsi ze hry, vypadáváš                  |
-| bot, bots                    | bot, boti, botů                        |
-| hold, release                | podrž, pusť                            |
-| dash, shoot, jump            | Sprint or Úskok, Střela, Skok          |
-| Good sport (award)           | Fér hra                                |
+| Time is up!                  | Čas vypršel!                            |
+| play-off, decider            | rozstřel, rozhodující kolo              |
+| tie                          | remíza                                  |
+| Too late!                    | Pozdě!                                  |
+| out, eliminated              | Jsi ze hry, vypadáváš                   |
+| bot, bots                    | bot, boti, botů                         |
+| hold, release                | podrž, pusť                             |
+| dash, shoot, jump            | Sprint or Úskok, Střela, Skok           |
+| Good sport (award)           | Fér hra                                 |
 
 Name awards after a feat, a trait or a funny moment. „Čich na pravdu“, „Publikum jásá“ and „Zvoní ostošest“ work for anyone.

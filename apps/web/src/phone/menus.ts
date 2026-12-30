@@ -13,23 +13,29 @@ import {
   type TeamList,
 } from "@gamerr/kit";
 import { badge, h } from "../shared/dom.ts";
-import { howTo } from "../shared/how.ts";
+import { howPictures, howTo } from "../shared/how.ts";
+import { gameIcon } from "../shared/icons.ts";
 import { padPicture } from "../shared/pad.ts";
 import { phoneLang, text } from "./language.ts";
 import { fillScreen } from "./screen.ts";
 
 /** The host has the settings open instead of the list of games. */
 let settingsOpen = false;
-/** The chosen game shows what its rating is made of. */
-let partsOpen = false;
-type Order = "best" | "worst" | "name";
-let order: Order = "best";
+/** The host has unfolded the ratings in the settings. */
+let ratingsOpen = false;
+/** The page before a match explains the game in words instead of pictures. */
+let inWords = false;
 /** Only games of this kind are listed. */
 let kind: GameKind | "all" = "all";
-/** The game on top of the list, whatever the order: the one that was picked when the list opened. */
+/** The game on top of the list: the one that was picked when the list opened. */
 let first = "";
-/** The games as they are listed. It stays when a vote changes a score, so that no card jumps away. */
-let listed: string[] = [];
+/** The games that the list offers first. They stay when a vote changes a score, so that no card jumps away. */
+let tips: string[] = [];
+/** The kind and the number of blocked games that `tips` were chosen for. */
+let tipsFor = "";
+const TIPS = 5;
+/** Of one kind, so that the tips are not five quizzes. */
+const TIPS_OF_A_KIND = 2;
 /** When the present kind of screen appeared. */
 let since = 0;
 const SETTLE_MS = 700;
@@ -88,7 +94,8 @@ export function menu(
 ): void {
   if (!app.classList.contains(`on-${screen.on}`)) {
     since = performance.now();
-    listed = [];
+    tipsFor = "";
+    inWords = false;
     if (screen.on === "lobby") first = screen.picked;
   }
   // The settings start at their top, wherever the list of games stood.
@@ -111,8 +118,10 @@ export function menu(
           "div",
           { class: "wait" },
           h("h1", {}, screen.title),
-          howTo(screen.how, text().howTo),
-          screen.layout.kind === "pad" && h("div", { class: "picture" }, padPicture(screen.layout, text().stick)),
+          inWords ? howTo(screen.how, text().howTo) : howPictures(screen.game, screen.how, text().howTo),
+          !inWords &&
+            screen.layout.kind === "pad" &&
+            h("div", { class: "picture" }, padPicture(screen.layout, text().stick)),
         ),
         ...(screen.teams ? [teams(screen.teams, screen.host, send)] : []),
         h(
@@ -130,13 +139,26 @@ export function menu(
             },
             screen.teams?.uneven ? text().twoEach : screen.ready ? text().waitingForOthers : text().ready,
           ),
-          screen.host && h("button", { class: "small", click: () => send({ do: "lobby" }) }, text().otherGame),
+          h(
+            "button",
+            {
+              class: "small",
+              click: () => {
+                inWords = !inWords;
+                menu(app, screen, seat, send, leave, setLang);
+              },
+            },
+            inWords ? text().seePictures : text().readRules,
+          ),
+          (screen.host || screen.picks) &&
+            h("button", { class: "small", click: () => send({ do: "lobby" }) }, text().otherGame),
         ),
       );
       return;
     case "results": {
       // Thumbs still hammer on the buttons of the match when it ends.
       const calm = (act: () => void) => () => performance.now() - since > SETTLE_MS && act();
+      const next = screen.picks ? text().yourPick : text().nextPick(screen.picker);
       app.replaceChildren(
         h(
           "div",
@@ -146,13 +168,13 @@ export function menu(
           screen.award && h("p", {}, screen.award),
         ),
         rateRow(screen.game, screen.title, send, calm),
-        screen.host
+        screen.host || screen.picks
           ? h(
               "div",
               { class: "stack" },
               screen.again.length > 0 && h("p", { class: "again" }, text().wantAgain, ...badges(screen.again)),
               h("button", { class: "big", click: calm(() => send({ do: "start" })) }, text().rematch),
-              h("button", { class: "small", click: calm(() => send({ do: "lobby" })) }, text().otherGame),
+              h("button", { class: "small", click: calm(() => send({ do: "lobby" })) }, next),
               h("button", { class: "small", click: calm(leave) }, text().leave),
             )
           : h(
@@ -167,7 +189,7 @@ export function menu(
                 },
                 `${screen.again.includes(seat) ? "✓ " : ""}${text().rematch}`,
               ),
-              h("p", { class: "foot" }, text().hostStartsNext),
+              h("p", { class: "foot" }, next),
             ),
       );
       return;
@@ -238,7 +260,7 @@ export const languages = (label: string, now: Lang, choose: (lang: Lang) => void
     choose,
   );
 
-/** The host picks a game here, and everybody else says what they would like to play. */
+/** One player picks a game here, and everybody else says what they would like to play. */
 function lobby(
   s: Lobby,
   seat: number,
@@ -268,7 +290,7 @@ function lobby(
             text().jump,
           )
         : (badge(seat) as unknown as Node),
-      h("span", {}, settingsOpen ? text().settings : s.host ? text().pickGame : own),
+      h("span", {}, settingsOpen ? text().settings : s.picks ? text().pickGame : own),
       h("button", { class: "small", click: settings }, settingsOpen ? text().done : text().settings),
     ),
     ...(settingsOpen
@@ -276,25 +298,33 @@ function lobby(
           h(
             "div",
             { class: "games settings" },
-            ...(s.host ? hostSettings(s, send) : []),
+            ...(s.host || s.picks ? matchSettings(s, send) : []),
+            ...(s.host ? roomSettings(s, send) : []),
             languages(text().phoneLanguage, phoneLang(), setLang),
             ...(s.host ? hostOnly(s, send) : []),
             h("button", { class: "small", click: leave }, text().leave),
           ),
         ]
       : gameList(s, seat, send, settings, redraw)),
-    s.host
+    s.picks
       ? h(
           "button",
           { class: "big", disabled: s.blocked !== undefined, click: () => send({ do: "start" }) },
           s.blocked ?? text().start,
           !s.blocked && h("small", {}, picked),
         )
-      : h("p", { class: "foot" }, seat < MAX_SEATS ? text().next(picked, s.hostName) : text().whenSeatOpens),
+      : h(
+          "div",
+          { class: "foot" },
+          h("p", {}, seat < MAX_SEATS ? text().next(picked, s.picker) : text().whenSeatOpens),
+          // Somebody may have the turn and no wish to pick.
+          s.host && h("button", { class: "small", click: () => send({ do: "pass" }) }, text().skipTurn),
+        ),
   );
 }
 
-function hostSettings(s: Lobby, send: Send): HTMLElement[] {
+/** How the next match is played. */
+function matchSettings(s: Lobby, send: Send): HTMLElement[] {
   return [
     ...((s.options ?? []).length > 0 ? [rules(s, s.options ?? [], send)] : []),
     pick(
@@ -319,6 +349,20 @@ function hostSettings(s: Lobby, send: Send): HTMLElement[] {
         send({ do: "bots", on: value !== "off" });
         if (value !== "off") send({ do: "skill", skill: value });
       },
+    ),
+  ];
+}
+
+function roomSettings(s: Lobby, send: Send): HTMLElement[] {
+  return [
+    pick(
+      text().whoPicks,
+      s.turns ? "turns" : "host",
+      [
+        ["turns", text().takeTurns],
+        ["host", text().onlyHost],
+      ],
+      (value) => send({ do: "turns", on: value === "turns" }),
     ),
     pick(
       text().sound,
@@ -359,32 +403,55 @@ function hostOnly(s: Lobby, send: Send): HTMLElement[] {
   return [
     languages(text().tvLanguage, s.tvLang, (lang) => send({ do: "tv-lang", lang })),
     ...(s.others.length > 0 ? [people] : []),
+    ratings(s.games),
   ];
 }
 
-/** Finding one game among many: what the others want, one kind of game, or a surprise. */
+/** The weakest first, for a host who wonders which game to drop. Players find no scores in the list of games. */
+function ratings(games: GameCard[]): HTMLElement {
+  const rated = games.flatMap(({ title, rating }) => (rating ? [{ title, ...rating }] : []));
+  return h(
+    "details",
+    {
+      class: "ratings",
+      open: ratingsOpen,
+      toggle: (event: Event) => {
+        ratingsOpen = (event.target as HTMLDetailsElement).open;
+      },
+    },
+    h("summary", {}, text().ratings),
+    h("p", {}, text().aboutRatings),
+    ...rated
+      .sort((a, b) => a.score - b.score)
+      .map((g) =>
+        h("p", {}, h("b", {}, String(g.score)), h("span", {}, g.title), h("small", {}, text().votes(g.votes))),
+      ),
+  );
+}
+
+/** Finding one game among many: what the others want, a few good ones, one kind of game, or a surprise. */
 function gameList(s: Lobby, seat: number, send: Send, settings: () => void, redraw: () => void): HTMLElement[] {
-  const choose = (game: string) => send({ do: s.host ? "pick" : "wish", game });
-  const again = () => {
-    listed = [];
-    redraw();
-    document.querySelector(".games")?.scrollTo(0, 0);
-  };
+  const choose = (game: string) => send({ do: s.picks ? "pick" : "wish", game });
   const seatsFor = (game: string) => s.wishes.filter((w) => w.game === game).map((w) => w.seat);
   const wanted = [...new Set(s.wishes.map((w) => w.game))].sort((a, b) => seatsFor(b).length - seatsFor(a).length);
-  const shown = inOrder(s.games).filter((g) => kind === "all" || g.kind === kind);
+  const { picked, top, rest } = inOrder(s);
+  const card = (g: GameCard) => {
+    const on = s.picks ? g.id === s.picked : s.wishes.some((w) => w.seat === seat && w.game === g.id);
+    return gameCard(g, on, seatsFor(g.id), () => choose(g.id), send, s.picks ? s.options : undefined, settings);
+  };
   const surprise = () => {
-    const open = shown.filter((g) => !g.blocked && g.id !== s.picked);
+    const open = [...top, ...rest].filter((g) => !g.blocked && g.id !== s.picked);
     const fresh = open.filter((g) => !g.played);
     const from = fresh.length > 0 ? fresh : open;
     const game = from[Math.floor(Math.random() * from.length)];
     if (!game) return;
     first = game.id;
     choose(game.id);
-    again();
+    redraw();
+    document.querySelector(".games")?.scrollTo(0, 0);
   };
   return [
-    ...(s.host ? [] : [h("p", { class: "hint" }, text().tapWish(s.hostName))]),
+    ...(s.picks ? [] : [h("p", { class: "hint" }, text().tapWish(s.picker))]),
     ...(wanted.length > 0
       ? [
           h(
@@ -394,8 +461,9 @@ function gameList(s: Lobby, seat: number, send: Send, settings: () => void, redr
             ...wanted.map((id) =>
               h(
                 "button",
-                { "aria-pressed": String(s.host && id === s.picked), click: () => choose(id) },
+                { "aria-pressed": String(s.picks && id === s.picked), click: () => choose(id) },
                 ...badges(seatsFor(id)),
+                icon(s.games.find((g) => g.id === id)),
                 s.games.find((g) => g.id === id)?.title,
               ),
             ),
@@ -424,24 +492,16 @@ function gameList(s: Lobby, seat: number, send: Send, settings: () => void, redr
     h(
       "div",
       { class: "games" },
+      picked && card(picked),
       h(
         "div",
         { class: "finder" },
-        s.host && h("button", { class: "surprise", click: surprise }, text().surprise),
-        pick(
-          "",
-          order,
-          (["best", "worst", "name"] as const).map((o) => [o, text().sort[o]]),
-          (o) => {
-            order = o;
-            again();
-          },
-        ),
+        h("h2", {}, top.length > 0 ? text().tips : text().allGames),
+        s.picks && h("button", { class: "surprise", click: surprise }, text().surprise),
       ),
-      ...shown.map((g) => {
-        const on = s.host ? g.id === s.picked : s.wishes.some((w) => w.seat === seat && w.game === g.id);
-        return gameCard(g, on, seatsFor(g.id), () => choose(g.id), send, s.host ? s.options : undefined, settings);
-      }),
+      ...top.map(card),
+      top.length > 0 && rest.length > 0 && h("h2", {}, text().allGames),
+      ...rest.map(card),
     ),
   ];
 }
@@ -455,25 +515,41 @@ const rules = (s: Lobby, options: OptionRow[], send: Send) =>
     ...options.map((o) => pick(o.name, o.value, o.values, (value) => send({ do: "option", id: o.id, value }))),
   );
 
-function inOrder(games: GameCard[]): GameCard[] {
-  if (listed.length !== games.length) {
-    const score = (g: GameCard) => g.rating?.score ?? -1;
-    const byName = (a: GameCard, b: GameCard) => a.title.localeCompare(b.title, phoneLang());
-    const down = order === "worst" ? -1 : 1;
-    listed = [...games]
-      .sort(
-        (a, b) =>
-          Number(b.id === first) - Number(a.id === first) ||
-          Number(a.blocked !== undefined) - Number(b.blocked !== undefined) ||
-          (order === "name" ? 0 : (score(b) - score(a)) * down) ||
-          byName(a, b),
-      )
-      .map((g) => g.id);
+/** The picked game unless it was just played, the tips, and then everything else by name, with what cannot start at the end. */
+function inOrder({ games }: Lobby): { picked: GameCard | undefined; top: GameCard[]; rest: GameCard[] } {
+  const shown = games.filter((g) => kind === "all" || g.kind === kind);
+  const now = `${kind} ${shown.filter((g) => g.blocked).length}`;
+  if (tipsFor !== now) {
+    tipsFor = now;
+    tips = bestOf(shown);
   }
-  return listed.flatMap((id) => games.find((g) => g.id === id) ?? []);
+  const picked = tips.includes(first) ? undefined : shown.find((g) => g.id === first && !g.played);
+  const top = tips.flatMap((id) => shown.find((g) => g.id === id) ?? []);
+  const rest = shown
+    .filter((g) => g !== picked && !top.includes(g))
+    .sort(
+      (a, b) =>
+        Number(a.blocked !== undefined) - Number(b.blocked !== undefined) ||
+        a.title.localeCompare(b.title, phoneLang()),
+    );
+  return { picked, top, rest };
 }
 
-/** A game with its rating. The chosen one opens and shows more. */
+/** The best games that can start now and that nobody has played on this evening. */
+function bestOf(games: GameCard[]): string[] {
+  const score = (g: GameCard) => g.rating?.score ?? 0;
+  const found: GameCard[] = [];
+  for (const g of games.filter((g) => !g.blocked && !g.played).sort((a, b) => score(b) - score(a))) {
+    if (found.length === TIPS) break;
+    if (kind === "all" && found.filter((f) => f.kind === g.kind).length === TIPS_OF_A_KIND) continue;
+    found.push(g);
+  }
+  return found.map((g) => g.id);
+}
+
+const icon = (g: GameCard | undefined) => g && gameIcon(g.id, g.color);
+
+/** A game with its icon. The chosen one opens and shows more. */
 function gameCard(
   g: GameCard,
   on: boolean,
@@ -483,7 +559,6 @@ function gameCard(
   options: OptionRow[] | undefined,
   changeRules: () => void,
 ): HTMLElement {
-  const { rating } = g;
   const facts = [
     g.blocked ?? text().gameFacts(g.players, g.minutes),
     g.lang && text().onlyIn(LANGUAGES[g.lang]),
@@ -495,16 +570,10 @@ function gameCard(
     h(
       "button",
       { class: "game-pick", "aria-pressed": String(on), click: choose },
+      icon(g),
       h("strong", {}, g.title, ...badges(wishes)),
       h("span", {}, g.tagline),
       h("small", {}, facts.filter(Boolean).join(", ")),
-      rating &&
-        h(
-          "span",
-          { class: "score", "aria-label": text().outOf100(rating.score) },
-          h("b", {}, String(rating.score)),
-          h("small", {}, rating.votes > 0 ? text().votes(rating.votes) : text().estimate),
-        ),
     ),
     on &&
       options &&
@@ -514,25 +583,6 @@ function gameCard(
         { class: "small", click: changeRules },
         text().changeRules,
         h("small", {}, options.map((o) => `${o.name}: ${o.values.find(([v]) => v === o.value)?.[1]}`).join(" · ")),
-      ),
-    on &&
-      rating?.parts &&
-      h(
-        "details",
-        {
-          open: partsOpen,
-          toggle: (event: Event) => {
-            partsOpen = (event.target as HTMLDetailsElement).open;
-          },
-        },
-        h("summary", {}, text().aboutRating),
-        h(
-          "ul",
-          { class: "parts" },
-          ...rating.parts.map((part, i) =>
-            h("li", {}, text().ratingParts[i], h("i", { class: "meter", "--share": String(part / 10) })),
-          ),
-        ),
       ),
     on && g.played && rateRow(g.id, g.title, send),
   );

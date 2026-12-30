@@ -18,9 +18,9 @@ import {
 } from "./sim/index.ts";
 
 /** How often a bot guesses without thinking. */
-const CARELESS: Record<Skill, number> = { easy: 0.3, normal: 0.12, hard: 0 };
+const CARELESS: Record<Skill, number> = { easy: 0.5, normal: 0.4, hard: 0.2 };
 /** How many of the five clues of a word a bot can think of. */
-const KNOWS: Record<Skill, number> = { easy: 3, normal: 4, hard: 5 };
+const KNOWS: Record<Skill, number> = { easy: 2, normal: 3, hard: 4 };
 
 const byId = new Map<string, Noun>();
 const nounOf = (id: string, lang: Lang): Noun => {

@@ -14,10 +14,10 @@ import {
 import { RULES } from "./sim/rules.ts";
 
 /** How far a bot's idea of a number is off: 0.7 means that it is often half or double. */
-const DOUBT: Record<Skill, number> = { easy: 0.9, normal: 0.6, hard: 0.4 };
+const DOUBT: Record<Skill, number> = { easy: 1.7, normal: 1.3, hard: 0.75 };
 
 /** How much a bot trusts the middle guess more than its own idea when it bets. */
-const FOLLOWS: Record<Skill, number> = { easy: 0.6, normal: 0.4, hard: 0.15 };
+const FOLLOWS: Record<Skill, number> = { easy: 0.6, normal: 0.6, hard: 0.5 };
 
 /**
  * A bot cannot know a number. It has an idea, which is the answer with an error that depends on its skill. It

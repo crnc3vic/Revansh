@@ -23,6 +23,8 @@ describe("the word filter", () => {
     "Šupak",
     "pizdarija",
     "a55hole",
+    "Čurák",
+    "hovno!",
   ])("stops %s", (text) => expect(isRude(text)).toBe(true));
 
   it.each([
@@ -67,5 +69,7 @@ describe("the word filter", () => {
     "pussy cat",
     "weather cock",
     "snot",
+    "prádelna",
+    "hodná kunhuta",
   ])("lets %s pass", (text) => expect(isRude(text)).toBe(false));
 });

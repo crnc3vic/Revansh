@@ -42,7 +42,7 @@ All in `RULES` in `sim/rules.ts`. A tile is 2 units, an island 22 by 12 tiles.
 | Two slippers meet | both drop                                                                                                                                                                |
 | Dash              | 0.17 seconds at 27 units a second, over water and gaps. Ready again after 1.1 seconds. It pushes whoever it meets and stops there. A push into the water counts as a hit |
 | Hit area          | a player 0.72, a slipper 0.42. Less than they look                                                                                                                       |
-| Water, edge       | 0.1 seconds of grace                                                                                                                                                     |
+| Water, edge       | Walking stops at the edge. A dash or a push carries over it, then 0.2 seconds of grace                                                                                   |
 | Dotted line       | starts to close after 6.5 seconds, small after 14.5, gone at 17. Outside it for 1.5 seconds in a row is out                                                              |
 | Early press       | counts for 0.12 seconds                                                                                                                                                  |
 
@@ -77,7 +77,7 @@ So nobody who is out waits longer than 20 seconds. In golden slipper it is less 
 
 ## Arenas
 
-34, drawn as letters in `sim/islands.ts`: 8 stone yards, 9 harbours, 8 cliffs and 9 gardens. Each is the same for both sides, connected on foot, and has ground inside the smallest line. The tests check all three.
+34, drawn as letters in `sim/islands.ts`: 8 stone yards, 9 harbours, 8 cliffs and 9 gardens. Each is the same for both sides, connected on foot, has ground inside the smallest line, and beside water or a drop the ground is at least two tiles wide. The tests check all four.
 
 ## TV picture
 
@@ -85,7 +85,7 @@ A fixed camera over the whole island. It stands nearer for small groups. Grandma
 
 **Weaker, eliminated and late players:** out means out for the rest of a round of about 8 seconds. Players who are behind by two or more points can get a tray, when the group votes for it. A dropped phone is played by a bot and gets its seat back.
 
-**Bots:** they walk around water along the shortest way, take jars, throw when the line is free, call the slipper when a rival stands in its way home or it lies on the floor, dodge with a dash, and stay inside the line. Levels differ in reaction (500, 300 and 180 ms), aim and how often they dodge. They cannot see through a disguise, and they fall for copies.
+**Bots:** they walk around water along the shortest way, take jars, throw when the line is free, call the slipper when a rival stands in its way home or it lies on the floor, dodge with a dash, and stay inside the line. Levels differ in reaction (750, 620 and 400 ms), aim and how often they dodge. They cannot see through a disguise, and they fall for copies.
 
 **Look and sound:** sunny, stony, cheeky. Pale limestone, turquoise sea, pots of oleander, all muted beside the players' colours. A plucked tamburica-like loop that gets a bass and claps when two are left. A slipper flaps in the air and smacks when it lands.
 

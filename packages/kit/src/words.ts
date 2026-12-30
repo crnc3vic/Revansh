@@ -21,7 +21,12 @@ const RUDE = new Set(
     "jebiga jeben jebena jebeni jebeno jebo jebote kurac kurca kurcem kurcu kurcina kurcine kurva kurve kurvo kurvu kurvin " +
     "kurvini najebati odjebi peder pederi pederu pedera pederko pickin picka picke picko pickica picku " +
     "pizda pizde pizdo pizdu pizdarija serem seronja seronje seronjo sisa sise sisurina sranja sranje srati " +
-    "supak supci supku supcina usrati zajebancija zajebati zajeb"
+    "supak supci supku supcina usrati zajebancija zajebati zajeb " +
+    // Czech
+    "buzerant buzeranti buzna buzny curak curaci curaka curaku hajzl hajzle hajzlu hovno hovna hovnem chcanky chcat " +
+    "chcije jebat kunda kundo kundu kundy mrdat mrdej mrdka mrdky nasrany nasrat negr negri picovina picoviny picus " +
+    "posrany prdel prdele prdeli srac sracka sracky srat sukat vyjebany vymrdat vysrat zajebany zasrany zmrd zmrde " +
+    "zmrdi zmrdu"
   ).split(" "),
 );
 

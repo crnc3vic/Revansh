@@ -102,9 +102,16 @@ interface Evening {
   skill: Skill;
   muted: boolean;
   filter: boolean;
+  turns: boolean;
+  turnSeat: number;
+  turnOpen: boolean;
   /** The match that was about to start waits for this many players. 0 when none was. */
   start: number;
 }
+
+/** Somebody who has just dropped out keeps their role for a moment. */
+const isHere = (p: Person | null | undefined): p is Person =>
+  p != null && (p.connected || Date.now() - p.since < HOST_AFTER);
 
 const inMatch = (match: Match<unknown>, seat: number) => match.setup.seats.some((s) => s.id === seat);
 
@@ -120,6 +127,8 @@ export class Session {
   readonly wishes = new Map<number, string>();
   /** The games of this evening. */
   private readonly played = new Set<string>();
+  /** Players take turns to pick the next game. Off, the host always picks. */
+  turns = true;
   bots = true;
   length: "quick" | "full" = "full";
   skill: Skill = "normal";
@@ -155,6 +164,12 @@ export class Session {
   private hostSeat = -1;
   /** Whoever opened the evening. They are the host again as soon as they return. */
   private ownerSeat = -1;
+  /** Whose turn it is to pick, or -1 before the first turn, which is the host's. */
+  private turnSeat = -1;
+  /** The turn still counts. The end of the match that was picked closes it, so a rematch takes no turn from anybody. */
+  private turnOpen = true;
+  /** Who picked at the last look, because an absence moves the turn without any message. */
+  private lastPicker = -1;
   private seed = (Math.random() * 2 ** 31) | 0;
   private phoneClock = 0;
   private fillClock = 0;
@@ -211,6 +226,22 @@ export class Session {
     return this.people[this.hostSeat] ?? null;
   }
 
+  /** Who picks the next game and starts it. The turn of somebody who is away goes to the next one. */
+  get picker(): Person | null {
+    if (!this.turns || this.turnSeat < 0) return this.host;
+    for (let i = 0; i < MAX_SEATS; i++) {
+      const person = this.people[(this.turnSeat + i) % MAX_SEATS];
+      if (isHere(person)) return person;
+    }
+    return this.host;
+  }
+
+  /** The turn goes round by seat, in the order in which people joined. */
+  private passTurn(): void {
+    const { picker } = this;
+    if (picker) this.turnSeat = (picker.seat + 1) % MAX_SEATS;
+  }
+
   seatName(seat: number): string {
     return this.match?.setup.seats.find((s) => s.id === seat)?.name ?? this.people[seat]?.name ?? "";
   }
@@ -255,6 +286,7 @@ export class Session {
   /** Runs once per picture. `hold` stops the clocks while a game is still loading. */
   tick(dt: number, hold = false): void {
     this.chooseHost();
+    this.watchTurn();
     if (this.phase === "lobby" && this.autostart > 0 && this.players.length >= this.autostart) {
       this.autostart = 0;
       this.start();
@@ -306,12 +338,19 @@ export class Session {
       this.wish(person.seat, m.game);
       return;
     }
-    if (person !== this.host) return;
+    if (!this.may(person, m)) return;
     this.resume = null;
     switch (m.do) {
       case "pick":
         this.game = GAMES.find((g) => g.id === m.game) ?? this.game;
         this.hop(person);
+        break;
+      case "turns":
+        this.turns = m.on;
+        this.turnSeat = -1;
+        break;
+      case "pass":
+        if (this.turns) this.passTurn();
         break;
       case "bots":
         this.bots = m.on;
@@ -355,6 +394,29 @@ export class Session {
         break;
     }
     this.onChange();
+  }
+
+  /** The host runs the room. Whoever picks chooses the game and its rules, and the host leaves that to them. */
+  private may(person: Person, m: MenuCommand): boolean {
+    const host = person === this.host;
+    const picks = person === this.picker;
+    switch (m.do) {
+      case "pick":
+        return picks && (this.phase === "lobby" || this.phase === "results");
+      case "start":
+        // A rematch needs no turn.
+        return picks || (host && this.phase === "results");
+      case "lobby":
+        return host || (picks && (this.phase === "how" || this.phase === "results"));
+      case "pass":
+      case "option":
+      case "length":
+      case "bots":
+      case "skill":
+        return host || picks;
+      default:
+        return host;
+    }
   }
 
   private hop(person: Person): void {
@@ -474,8 +536,10 @@ export class Session {
       .map((o) => `${o.name}: ${o.values.find(([v]) => v === o.value)?.[1]}`);
   }
 
-  toLobby(): void {
+  /** From here somebody picks again, except when a rematch only goes through the lobby. */
+  toLobby(rematch = false): void {
     this.remember();
+    this.turnOpen = !rematch;
     this.match = null;
     this.result = null;
     this.menuOpen = false;
@@ -532,15 +596,16 @@ export class Session {
    */
   private renew(): void {
     if (this.phase !== "lobby" || !this.online || !(this.socket.outdated || this.incomplete)) return;
-    const { bots, length, skill, muted, filter } = this;
-    const evening: Evening = { game: this.game.id, bots, length, skill, muted, filter, start: this.startAfter };
+    const { bots, length, skill, muted, filter, turns, turnSeat, turnOpen } = this;
+    const settings = { bots, length, skill, muted, filter, turns, turnSeat, turnOpen };
+    const evening: Evening = { game: this.game.id, ...settings, start: this.startAfter };
     sessionStorage.setItem(EVENING, JSON.stringify(evening));
     location.reload();
   }
 
   private startOnNewPage(): void {
     this.startAfter = this.players.length;
-    this.toLobby();
+    this.toLobby(!this.turnOpen);
   }
 
   /**
@@ -612,6 +677,8 @@ export class Session {
         const person = this.people[seat];
         if (person) person.points += this.outcome?.stars ?? Math.max(0, match.result.length - place);
       }
+      if (this.turnOpen) this.passTurn();
+      this.turnOpen = false;
       this.enter("results");
     }
   }
@@ -628,13 +695,19 @@ export class Session {
   private chooseHost(): void {
     const first = this.players[0];
     if (!this.people[this.ownerSeat]) this.ownerSeat = first?.seat ?? -1;
-    const here = (p: Person | null | undefined) => p && (p.connected || Date.now() - p.since < HOST_AFTER);
-    const next = ([this.people[this.ownerSeat], this.host].find(here) ?? first)?.seat ?? -1;
+    const next = ([this.people[this.ownerSeat], this.host].find(isHere) ?? first)?.seat ?? -1;
     if (next === this.hostSeat) return;
     this.hostSeat = next;
     // The new host did not open it.
     this.menuOpen = false;
     this.chooseLang();
+    this.onChange();
+  }
+
+  private watchTurn(): void {
+    const seat = this.picker?.seat ?? -1;
+    if (seat === this.lastPicker) return;
+    this.lastPicker = seat;
     this.onChange();
   }
 
@@ -722,6 +795,7 @@ export class Session {
       if (seat === this.ownerSeat) this.ownerSeat = -1;
       // Everybody has left, so the next one to come may bring another language.
       if (this.room && this.people.every((p) => p === null)) this.setRoom({ ...this.room, picked: false });
+      if (this.people.every((p) => p === null)) this.turnSeat = -1;
       if (seat === this.hostSeat) {
         // Whoever sits here next is somebody else, and did not open the menu.
         this.hostSeat = -1;
@@ -779,6 +853,8 @@ export class Session {
 
   private screenFor(person: Person): PhoneScreen {
     const host = person === this.host;
+    const picks = person === this.picker;
+    const picker = this.picker?.name ?? "";
     const match = this.match;
     const lang = person.lang ?? this.lang;
     const text = pages.in(lang);
@@ -806,11 +882,13 @@ export class Session {
       const teams = this.teamList(lang, person.seat);
       return {
         on: "how",
+        game: this.game.id,
         title: game.title,
         how: game.how,
         layout: this.game.controls(match.state, person.seat, lang),
         ready: person.ready,
         host,
+        picks,
         ...(teams ? { teams } : {}),
       };
     }
@@ -822,6 +900,8 @@ export class Session {
       return {
         on: "results",
         host,
+        picks,
+        picker,
         game: this.game.id,
         title: game.title,
         // In a team the result of the team is what counts.
@@ -840,7 +920,9 @@ export class Session {
     return {
       on: "lobby",
       host,
-      hostName: this.host?.name ?? "",
+      picks,
+      picker,
+      turns: this.turns,
       games: GAMES.map((game) => this.card(game, lang)),
       picked: this.game.id,
       bots: this.bots,
@@ -849,7 +931,7 @@ export class Session {
       muted: this.muted,
       filter: this.filter,
       tvLang: this.chosenLang ?? this.lang,
-      ...(host && this.game.options ? { options: this.optionRows(lang) } : {}),
+      ...((host || picks) && this.game.options ? { options: this.optionRows(lang) } : {}),
       others: this.people
         .filter((p): p is Person => p !== null && p !== person)
         .map(({ seat, name }) => ({ seat, name })),

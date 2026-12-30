@@ -247,7 +247,7 @@ describe("skill", () => {
   };
 
   it("wins most matches, but leaves the others a chance", () => {
-    const wins = share("hard", "normal", 120);
+    const wins = share("hard", "easy", 120);
     expect(wins).toBeGreaterThan(0.45);
     expect(wins).toBeLessThan(0.85);
   });

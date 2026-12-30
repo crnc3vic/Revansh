@@ -78,12 +78,30 @@ export function act(state: State, p: Player, input: Input, out: Out): void {
     p.vx += (x * speed - p.vx) * grip;
     p.vy += (y * speed - p.vy) * grip;
   }
+  const from = { x: p.x, y: p.y };
   p.x += p.vx * STEP;
   p.y += p.vy * STEP;
   const pace = Math.hypot(p.vx, p.vy);
   p.stats.walked += pace * STEP;
   p.still = pace < 0.6 && p.slap === 0 && p.tap === 0 && p.dash === 0 ? p.still + STEP : 0;
   pushOut(islandOf(state), p, RULES.body);
+  keepOn(state, p, from);
+}
+
+/** Nobody walks off the ground, only along its edge. A dash and a push still carry over it. */
+function keepOn(state: Readonly<State>, p: Player, from: Spot): void {
+  if (p.dash > 0 || p.pushed > 0 || holds(state, p.x, p.y) || !holds(state, from.x, from.y)) return;
+  if (holds(state, p.x, from.y)) {
+    p.y = from.y;
+    p.vy = 0;
+  } else if (holds(state, from.x, p.y)) {
+    p.x = from.x;
+    p.vx = 0;
+  } else {
+    p.x = from.x;
+    p.y = from.y;
+    p.vx = p.vy = 0;
+  }
 }
 
 /** Bends the flight of a slipper on a string. She stands still meanwhile. */
@@ -291,9 +309,11 @@ export function separate(state: State, out: Out): void {
   players.forEach((p, i) => {
     const m = moves[i] as (typeof moves)[0];
     if (m.x === 0 && m.y === 0) return;
+    const from = { x: p.x, y: p.y };
     p.x += m.x;
     p.y += m.y;
     pushOut(island, p, RULES.body);
+    if (m.by < 0) keepOn(state, p, from);
     // The one who pushes stops there, and does not follow into the water.
     if (m.stops) {
       p.dash = 0;

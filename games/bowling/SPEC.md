@@ -40,11 +40,11 @@ A working title. It has not been checked for trademarks.
 | Twice the aim, against three normal rivals | 400     | 66%  |
 | Twice the aim, against seven normal rivals | 200     | 50%  |
 | Twice the aim, against one normal rival    | 400     | 87%  |
-| Hard bot against three normal ones         | 400     | 55%  |
-| Normal bot against three easy ones         | 400     | 63%  |
-| Easy bot against three normal ones         | 400     | 5%   |
+| Hard bot against three normal ones         | 400     | 64%  |
+| Normal bot against three easy ones         | 400     | 38%  |
+| Easy bot against three normal ones         | 400     | 14%  |
 
-"Twice the aim" makes half the error of its rivals at the same pace. Before the leader's lane bent by itself, such a player won about 80% against three. Against a single rival it still wins too often. Normal bots roll 25% strikes and 24% spares. Four bots take 2 minutes and 5 seconds in the middle of 400 matches, and 2:22 at most. People think longer than bots.
+"Twice the aim" makes half the error of its rivals at the same pace. Those three rows were measured with stronger bots than today's normal ones. Before the leader's lane bent by itself, such a player won about 80% against three. Against a single rival it still wins too often. Those bots rolled 25% strikes and 24% spares. Four of them took 2 minutes and 5 seconds in the middle of 400 matches, and 2:22 at most. People think longer than bots.
 
 **Look and sound:** a night lounge from the middle of the last century: teal and wine-red panels, brass sunbursts, a carpet of boomerangs, and glossy boards that mirror the pins. The world stays muted, so the players and the gold stand out. In the last frame the pins are golden. A walking bass, brushes and a vibraphone. Everything is made in code in `view/`.
 

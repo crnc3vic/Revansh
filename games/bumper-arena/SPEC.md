@@ -32,6 +32,7 @@ The only player with the most points wears the crown, so everyone can see who to
 - Only a launched hit hurts the floor. From 50% power it cracks a tile, and a cracked tile breaks at the next one. From 80% it breaks a whole tile at once and cracks the tiles next to it.
 - After a launch you need 1 second before the next charge.
 - A breaking tile shakes for 0.7 seconds before it falls. That is time to leave it.
+- Walking stops at the edge. Only a launch, a hit or a tile that breaks puts a hippo in the water.
 - Nobody falls before their middle has been over water for 0.14 seconds. A full launch therefore crosses a gap of one tile.
 - After climbing out nobody can touch you for 1.5 seconds, or until you charge.
 - The floor grows with the group: 2 to 3, 4 to 5, and 6 to 8 players.
@@ -42,7 +43,7 @@ The only player with the most points wears the crown, so everyone can see who to
 
 **Weaker, eliminated and late players:** in the open bath a fall costs about three seconds, and the swimmer steers to pick where to climb out. In the last stand the first one out swims freely for at most 14 seconds. A weaker player can stay near the middle, wait for others to charge and step aside. Bots fill up to five and take over a dropped phone.
 
-**Bots:** they aim with the stick like people, with an error of up to about 24, 15 and 5 degrees for easy, normal and hard. Better ones lead a moving target, step aside from a charge, look where a shove would send a rival, and wait for a fuller charge.
+**Bots:** they aim with the stick like people, with an error of up to about 37, 31 and 19 degrees for easy, normal and hard. Better ones lead a moving target, step aside from a charge, look where a shove would send a rival, and wait for a fuller charge.
 
 **Look and sound:** steamy, glazed and silly. A bathhouse at dusk: cream and blue tiles with brass, over deep green water that throws light on everything. Colours of the room stay muted, so the hippos stand out. Rubber squeaks, cracking crockery, big splashes, an attendant's whistle and a cheeky brass band.
 

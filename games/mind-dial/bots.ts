@@ -3,7 +3,7 @@ import { betId, clueId, dialId, giverOf, guessersOf, LEFT, playerAt, RIGHT, type
 import { placeOf } from "./sim/pairs.ts";
 
 /** How far a bot may be off, in both directions. */
-const BLUR: Record<Skill, number> = { easy: 22, normal: 14, hard: 7 };
+const BLUR: Record<Skill, number> = { easy: 32, normal: 27, hard: 18 };
 
 export function bot(state: Readonly<State>, seat: number, skill: Skill, _rng: Rng): Input {
   const me = playerAt(state, seat);

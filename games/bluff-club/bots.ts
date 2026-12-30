@@ -15,9 +15,9 @@ import { RULES } from "./sim/rules.ts";
 
 /** The chance to know the truth of a level 1 fact, and the chance to read the writer's face. */
 const SKILL: Record<Skill, { knows: number; reads: number }> = {
-  easy: { knows: 0.15, reads: 0.05 },
-  normal: { knows: 0.3, reads: 0.15 },
-  hard: { knows: 0.5, reads: 0.3 },
+  easy: { knows: 0.05, reads: 0 },
+  normal: { knows: 0.1, reads: 0.025 },
+  hard: { knows: 0.22, reads: 0.1 },
 };
 const BY_LEVEL = [1, 1, 0.8, 0.6];
 

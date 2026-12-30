@@ -1,0 +1,65 @@
+import {
+  area,
+  bubble,
+  frame,
+  HUE,
+  line,
+  type Picture,
+  phone,
+  player,
+  put,
+  rect,
+  star,
+  THINGS,
+  text,
+} from "@gamerr/kit/picture";
+
+const actor = (x: number, y: number, up = false) =>
+  line(
+    up ? `M${x - 40} ${y}l-34-46M${x + 40} ${y}l34-46` : `M${x - 40} ${y + 4}l-26 22M${x + 40} ${y + 4}l26 22`,
+    "#fff",
+    12,
+  );
+
+export const picture: Picture = [
+  frame(
+    "#7a1f33",
+    area("M0 0H90Q80 200 30 400H0zM600 0H510Q520 200 570 400H600z", HUE.coral),
+    phone(
+      160,
+      150,
+      0.95,
+      -8,
+      rect(-47, -84, 94, 100, HUE.gold, 6),
+      put(0, -34, 1, 0, THINGS.fish()),
+      rect(-47, 34, 94, 44, HUE.mint, 6),
+      line("M-12 56l9 9l16-18", HUE.ink, 7),
+    ),
+    actor(290, 165),
+    player(0, 290, 160, { size: 1.3 }),
+    bubble(440, 80, 130, 90, [345, 140]),
+    text(440, 80, 90, 3),
+    player(2, 200, 335, { look: [0.3, -0.9] }),
+    player(4, 400, 335, { look: [-0.3, -0.9], mood: "happy" }),
+    bubble(505, 275, 110, 76, [440, 320]),
+    put(505, 275, 0.85, 0, THINGS.fish()),
+  ),
+  frame(
+    "#7a1f33",
+    ...[0, 1, 2].map((i) => rect(18 + i * 194, 24, 176, 270, HUE.ink, 12)),
+    actor(106, 230),
+    player(0, 106, 225),
+    bubble(106, 95, 140, 96, [106, 172]),
+    text(106, 95, 100, 3),
+    actor(300, 230),
+    player(0, 300, 225),
+    bubble(300, 105, 100, 60, [300, 172]),
+    text(300, 105, 56, 1),
+    actor(494, 230, true),
+    player(0, 494, 225, { mood: "happy" }),
+    line("M450 120q-16-16 0-32M538 120q16-16 0-32", HUE.gold, 9),
+    star(210, 345, 1.1),
+    star(300, 345, 1.1),
+    star(390, 345, 1.1),
+  ),
+];

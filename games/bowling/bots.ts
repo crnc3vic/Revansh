@@ -14,9 +14,9 @@ export interface BotSkill {
 }
 
 export const SKILL: Record<Skill, BotSkill> = {
-  easy: { sway: 0.34, warp: 0.26, reads: 0.6, pause: 1.8 },
-  normal: { sway: 0.23, warp: 0.18, reads: 0.85, pause: 1.3 },
-  hard: { sway: 0.14, warp: 0.11, reads: 1, pause: 0.9 },
+  easy: { sway: 0.5, warp: 0.38, reads: 0.35, pause: 2.4 },
+  normal: { sway: 0.42, warp: 0.32, reads: 0.47, pause: 2.1 },
+  hard: { sway: 0.29, warp: 0.22, reads: 0.72, pause: 1.6 },
 };
 
 export const bot = (state: Readonly<State>, seat: number, skill: Skill, rng: Rng) =>

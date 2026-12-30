@@ -394,8 +394,27 @@ function move(state: State, p: Player, input: Input, emit: Emit): void {
   const grip = damp(p.dash > 0 ? RULES.dashGrip : p.stun > 0 ? RULES.stunGrip : RULES.grip, STEP);
   p.vx += (x * walk - p.vx) * grip;
   p.vy += (y * walk - p.vy) * grip;
+  const from = { x: p.x, y: p.y };
   p.x += p.vx * STEP;
   p.y += p.vy * STEP;
+  keepOn(state, p, from);
+}
+
+/** Nobody walks off the floor, only along its edge. A launch and a hit still carry over it. */
+function keepOn(state: Readonly<State>, p: Player, from: Spot): void {
+  if (p.dash > 0 || p.stun > 0 || Math.hypot(p.vx, p.vy) > RULES.edgeSpeed) return;
+  if (isFloor(state, p.x, p.y) || !isFloor(state, from.x, from.y)) return;
+  if (isFloor(state, p.x, from.y)) {
+    p.y = from.y;
+    p.vy = 0;
+  } else if (isFloor(state, from.x, p.y)) {
+    p.x = from.x;
+    p.vx = 0;
+  } else {
+    p.x = from.x;
+    p.y = from.y;
+    p.vx = p.vy = 0;
+  }
 }
 
 /** Works out every hit from the same moment, then applies them together, so that no seat goes first. */

@@ -47,6 +47,9 @@ export const en = {
   otherGame: "Pick another game",
   leave: "Leave the room",
   hasMenuOpen: (name: string) => `${name} has the menu open`,
+  /** Turns the pictures on the phone into the three lines, and back. */
+  readRules: "Read the rules",
+  seePictures: "Show the pictures",
   /** Before the lines that explain a game. */
   howTo: { goal: "Goal", play: "Play", tip: "Tip" },
   /** Under the stick in the picture of the controls. */
@@ -58,10 +61,16 @@ export const en = {
   twoEach: "Each team needs two players",
   place: (n: number): string => `${n}${n === 1 ? "st" : n === 2 ? "nd" : n === 3 ? "rd" : "th"}`,
   rematch: "Revansh!",
-  hostStartsNext: "The host starts the next one",
+  /** On the button that goes back to the list of games, and as a line for everybody else. */
+  nextPick: (name: string) => `Next to pick: ${name}`,
+  yourPick: "Your turn: pick a game",
+  skipTurn: "Skip this turn",
+  whoPicks: "Who picks",
+  takeTurns: "Take turns",
+  onlyHost: "Only the host",
   settings: "Settings",
   pickGame: "Pick a game",
-  tapWish: (host: string) => `Tap what you want to play. ${host} picks.`,
+  tapWish: (name: string) => `Tap what you want to play. ${name} picks.`,
   wanted: "Wanted",
   kinds: {
     all: "All",
@@ -72,6 +81,9 @@ export const en = {
     coop: "Together",
     table: "Tactics",
   },
+  /** Above the few games that the list offers first. */
+  tips: "Good picks",
+  allGames: "All games",
   surprise: "Surprise me",
   played: "played",
   changeRules: "Change the rules",
@@ -94,13 +106,9 @@ export const en = {
   removePlayer: "Remove a player",
   remove: "Remove",
   gameFacts: (players: string, minutes: number) => `${players} players, ${minutes} min`,
-  sort: { best: "Best", worst: "Weakest", name: "A–Z" },
-  estimate: "estimate",
   votes: (n: number) => `${n} ${n === 1 ? "vote" : "votes"}`,
-  outOf100: (n: number) => `Rating: ${n} of 100`,
-  aboutRating: "About the rating",
-  /** What the estimate looks at, in the order of `Rating.parts`. */
-  ratingParts: ["Fun together", "Easy to learn", "Controls", "Variety", "Close to the end"],
+  ratings: "Ratings of the games",
+  aboutRatings: "0 to 100, the weakest first. A guess until people vote.",
   howFun: (game: string) => `How much fun is ${game}?`,
   boring: "Boring",
   great: "Again!",
@@ -109,7 +117,7 @@ export const en = {
   /** On a button with the player's shape. The figure on the TV jumps. */
   jump: "Jump!",
   youAre: (color: string) => `You are ${color}`,
-  next: (game: string, host: string) => `${host} starts: ${game}`,
+  next: (game: string, name: string) => `${name} starts: ${game}`,
 
   // Phone: controls
   send: "Send",
@@ -189,7 +197,7 @@ export const en = {
   noBots: "no bots",
   connecting: "Connecting…",
   firstPhonePicks: "The first phone picks the game",
-  hostPicks: (name: string) => `${name} picks the game and starts`,
+  picks: (name: string) => `${name} picks the game and starts`,
   audience: (n: number) => `Audience: ${n}`,
   slowWifi: "slow Wi-Fi",
   points: (n: number) => `${n} pts`,

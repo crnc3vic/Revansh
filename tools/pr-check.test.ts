@@ -32,6 +32,7 @@ describe("tests that belong to a change", () => {
     const files = [
       "games/bowling/view/index.ts",
       "games/bowling/poster.ts",
+      "games/bowling/picture.ts",
       "games/bowling/text/en.ts",
       "games/bluff-club/content/facts.json",
       "apps/web/src/shared/text/en.ts",

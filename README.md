@@ -39,7 +39,7 @@ You need a computer with [Docker](https://docs.docker.com/get-started/get-docker
    | Linux   | `hostname -I`, first number |
 
 3. Open `http://<that address>:5173` in the browser of the TV, for example `http://192.168.1.20:5173`. Not `localhost`: phones cannot open that. Android TV and Google TV have no browser and [use an app](#android-tv-and-google-tv).
-4. Scan the code on the TV with each phone. The first phone picks the game.
+4. Scan the code on the TV with each phone. The first phone picks the game, and after each match it is the next player's turn.
 
 If the TV finds nothing, allow port 5173 in the firewall of the computer. A guest Wi-Fi often keeps devices apart, so use the normal one.
 

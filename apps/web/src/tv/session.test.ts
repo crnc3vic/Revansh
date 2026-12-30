@@ -588,3 +588,100 @@ it("lets people jump in the lobby, and tells the phone when that was on the beat
   tap(1, { do: "hop" });
   expect(hops).toEqual([]);
 });
+
+/** Plays the running match to its end. */
+const finish = () => {
+  for (let i = 0; i < 20_000 && session.phase === "playing"; i++) session.tick(0.08);
+  expect(session.phase).toBe("results");
+};
+const start = (id: number) => {
+  tap(id, { do: "start" });
+  expect(session.phase).toBe("how");
+  tap(0, { do: "ready" });
+  tap(1, { do: "ready" });
+  wait(4);
+  expect(session.phase).toBe("playing");
+};
+
+it("lets players take turns to pick, and a rematch takes no turn from anybody", () => {
+  session.length = "quick";
+  expect(phone(0)).toMatchObject({ on: "lobby", picks: true, picker: "Ana", turns: true });
+  expect(phone(1)).toMatchObject({ on: "lobby", picks: false, picker: "Ana" });
+  tap(1, { do: "pick", game: "bowling" });
+  tap(1, { do: "start" });
+  expect([session.game.id, session.phase]).toEqual(["bumper-arena", "lobby"]);
+
+  start(0);
+  expect(session.picker?.name, "until the match is over").toBe("Ana");
+  tap(1, { do: "lobby" });
+  expect(session.phase, "only the host ends a match").toBe("playing");
+  finish();
+  expect(phone(0)).toMatchObject({ on: "results", host: true, picks: false, picker: "Ivo" });
+  expect(phone(1)).toMatchObject({ on: "results", host: false, picks: true });
+  start(0);
+  finish();
+  expect(session.picker?.name).toBe("Ivo");
+
+  tap(1, { do: "lobby" });
+  tap(0, { do: "pick", game: "bowling" });
+  tap(0, { do: "start" });
+  expect([session.game.id, session.phase]).toEqual(["bumper-arena", "lobby"]);
+  tap(1, { do: "pick", game: "bowling" });
+  tap(1, { do: "skill", skill: "easy" });
+  tap(1, { do: "mute", on: true });
+  expect([session.game.id, session.skill, session.muted]).toEqual(["bowling", "easy", false]);
+  start(1);
+  tap(0, { do: "lobby" });
+  expect(session.picker?.name, "a match that was left is no turn").toBe("Ivo");
+});
+
+it("gives the turn on when somebody skips it, is away or leaves", () => {
+  tap(1, { do: "pass" });
+  expect(session.picker?.name, "not theirs to give").toBe("Ana");
+  tap(0, { do: "pass" });
+  expect(session.picker?.name).toBe("Ivo");
+  seat(1, "Ivo", "off");
+  away(5000);
+  expect(session.picker?.name).toBe("Ivo");
+  const changed = vi.fn();
+  session.onChange = changed;
+  away(6000);
+  expect(session.picker?.name).toBe("Ana");
+  expect(changed, "the TV says so").toHaveBeenCalled();
+  seat(1);
+  expect(session.picker?.name).toBe("Ivo");
+  tap(0, { do: "pass" });
+  expect(session.picker?.name, "the host can skip somebody who dawdles").toBe("Ana");
+  tap(0, { do: "pass" });
+  seat(1, "Ivo", "gone");
+  expect(session.picker?.name).toBe("Ana");
+});
+
+it("lets only the host pick when the host wants that", () => {
+  tap(0, { do: "pass" });
+  tap(1, { do: "turns", on: false });
+  expect(session.picker?.name).toBe("Ivo");
+  tap(0, { do: "turns", on: false });
+  expect(session.picker?.name).toBe("Ana");
+  tap(0, { do: "pass" });
+  expect(session.picker?.name).toBe("Ana");
+});
+
+it("remembers whose turn it is when the TV page loads again", () => {
+  FakeSocket.last.onopen();
+  FakeSocket.last.receive({ t: "version", version: "old" });
+  session.length = "quick";
+  start(0);
+  finish();
+  FakeSocket.last.receive({ t: "version", version: "new" });
+  tap(0, { do: "start" });
+  expect(reload).toHaveBeenCalledTimes(1);
+  nextPage();
+  wait(2.2);
+  expect([session.phase, session.picker?.name]).toEqual(["how", "Ivo"]);
+  tap(0, { do: "ready" });
+  tap(1, { do: "ready" });
+  wait(4);
+  finish();
+  expect(session.picker?.name, "it was a rematch").toBe("Ivo");
+});

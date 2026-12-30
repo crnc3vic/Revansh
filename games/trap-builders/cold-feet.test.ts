@@ -451,7 +451,7 @@ describe("the end", () => {
 
   it("lets better bots win more often", () => {
     let won = 0;
-    const matches = 40;
+    const matches = 80;
     for (let seed = 1; seed <= matches; seed++) {
       const { result } = playMatch(game, {
         setup: { ...setup(4, seed, "full"), seats: setup(4).seats.map((s) => ({ ...s, bot: s.id !== seed % 4 })) },

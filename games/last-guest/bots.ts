@@ -5,9 +5,9 @@ import { RULES } from "./sim/rules.ts";
 
 /** Chance to know an answer by level, seconds to think, and chance to remember a symbol. */
 const SKILL: Record<Skill, { knows: readonly number[]; slow: number; recalls: number }> = {
-  easy: { knows: [0.62, 0.4, 0.2], slow: 4.5, recalls: 0.72 },
-  normal: { knows: [0.8, 0.55, 0.33], slow: 3, recalls: 0.86 },
-  hard: { knows: [0.92, 0.75, 0.5], slow: 1.8, recalls: 0.95 },
+  easy: { knows: [0.45, 0.25, 0.1], slow: 6, recalls: 0.58 },
+  normal: { knows: [0.54, 0.33, 0.15], slow: 5.2, recalls: 0.65 },
+  hard: { knows: [0.71, 0.48, 0.27], slow: 3.8, recalls: 0.79 },
 };
 
 type Luck = (what: number) => number;

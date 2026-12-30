@@ -50,7 +50,7 @@ A tie for first place is played out, because every match on this platform has on
 
 **Weaker, eliminated and late players:** nobody is eliminated. Children and slow writers have "Lie for me". Late players join the next match, as in every game.
 
-**Bots:** they write a lie from the pack. Each has a chance to know the truth (easy 15%, normal 30%, hard 50%, less for harder questions) and a chance to read the writer's face (5%, 15%, 30%). Otherwise they guess among what is on their screen. They take 5 to 16 seconds to write and 4 to 11 to choose.
+**Bots:** they write a lie from the pack. Each has a chance to know the truth (easy 5%, normal 10%, hard 22%, less for harder questions) and a chance to read the writer's face (0%, 2.5%, 10%). Otherwise they guess among what is on their screen. They take 5 to 16 seconds to write and 4 to 11 to choose.
 
 **Facts:** each has its text with one gap, the truth, other spellings of it, eight lies and a source that was opened and read. The Croatian ones are written for Croatian.
 

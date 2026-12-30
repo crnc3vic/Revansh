@@ -281,7 +281,7 @@ describe("a match", () => {
 
   // Pure chance would give 25%.
   it("is won more often by better players, but not always", () => {
-    const share = winRate(SKILL.hard, "easy", 40);
+    const share = winRate(SKILL.hard, "normal", 40);
     expect(share).toBeGreaterThan(0.36);
     expect(share).toBeLessThan(0.85);
   });

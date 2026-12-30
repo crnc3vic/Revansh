@@ -4,9 +4,9 @@ import type { Piece } from "./sim/pieces.ts";
 
 export const SKILL = {
   /** `miss`: error of the aim in units. `think`: seconds before the hook moves. `care`: weight of a safe place. `watch`: patience. */
-  easy: { miss: 0.9, think: 0.7, care: 0.7, watch: 0.4, pace: 0.7 },
-  normal: { miss: 0.5, think: 0.45, care: 0.7, watch: 0.4, pace: 0.85 },
-  hard: { miss: 0.2, think: 0.25, care: 0.7, watch: 0.4, pace: 1 },
+  easy: { miss: 1.5, think: 1.1, care: 0.7, watch: 0.4, pace: 0.55 },
+  normal: { miss: 1.2, think: 0.9, care: 0.7, watch: 0.4, pace: 0.62 },
+  hard: { miss: 0.7, think: 0.57, care: 0.7, watch: 0.4, pace: 0.77 },
 };
 
 /** Plays one hook. It sees the outline of the tower, as everybody does on the TV. */

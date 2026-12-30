@@ -1,11 +1,13 @@
 import type { Rating } from "@gamerr/kit";
 
+/** 0 to 10 for: together, easy to learn, controls, variety, close to the end. */
+type Parts = [number, number, number, number, number];
+
 /**
- * What we expect of each game before anybody has voted, 0 to 10 for: together, easy to learn, controls,
- * variety, close to the end. `docs/ratings.md` says how to judge them. A game that is missing here shows no
- * rating until its first vote.
+ * What we expect of each game before anybody has voted. `docs/ratings.md` says how to judge it. A game that is
+ * missing here has no rating until its first vote.
  */
-export const ESTIMATES: Record<string, Rating["parts"]> = {
+export const ESTIMATES: Record<string, Parts> = {
   "axe-throw": [4, 7, 5, 4, 3],
   "block-builders": [8, 5, 7, 6, 5],
   "bluff-club": [8, 9, 8, 6, 7],
@@ -73,10 +75,6 @@ export class Ratings {
     const estimate = parts ? parts.reduce((sum, part, i) => sum + part * (WEIGHTS[i] as number), 0) : 0;
     const weight = parts ? ESTIMATE_VOTES : 0;
     const sum = votes.reduce((all, vote) => all + (vote - 1) * 25, 0);
-    return {
-      score: Math.round((estimate * weight + sum) / (weight + votes.length)),
-      votes: votes.length,
-      ...(parts ? { parts } : {}),
-    };
+    return { score: Math.round((estimate * weight + sum) / (weight + votes.length)), votes: votes.length };
   }
 }

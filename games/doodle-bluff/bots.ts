@@ -20,9 +20,9 @@ import { RULES } from "./sim/rules.ts";
 
 /** The chance to recognise a finished drawing, how far shapes are bent, and points drawn in a second. */
 const SKILL: Record<Skill, { sees: number; bend: number; pace: number }> = {
-  easy: { sees: 0.2, bend: 0.05, pace: 9 },
-  normal: { sees: 0.35, bend: 0.03, pace: 12 },
-  hard: { sees: 0.55, bend: 0.015, pace: 16 },
+  easy: { sees: 0.08, bend: 0.05, pace: 9 },
+  normal: { sees: 0.14, bend: 0.03, pace: 12 },
+  hard: { sees: 0.28, bend: 0.015, pace: 16 },
 };
 
 /** Below this much ink nobody can recognise much. */

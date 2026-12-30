@@ -130,61 +130,21 @@ body {
   height: 96px;
 }
 
-.rating {
-  position: absolute;
-  right: 0;
-  top: 0;
-  width: 420px;
+.poster-name {
   display: flex;
-  align-items: baseline;
-  gap: 8px;
-  padding-bottom: 22px;
-  font-size: 34px;
+  align-items: center;
+  gap: 24px;
+  margin-top: 20px;
 }
 
-.rating b {
-  font-size: 104px;
-  line-height: 0.8;
-  font-weight: 900;
-  font-stretch: 112%;
-  color: var(--game);
-}
-
-.rating small {
-  margin-left: auto;
-  font-size: 32px;
-  color: var(--quiet);
-}
-
-.rating i {
-  position: absolute;
-  inset: auto 0 0;
-  height: 12px;
-  background: var(--ground-3);
-}
-
-.rating i::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: var(--game);
-  transform: scaleX(var(--share));
-  transform-origin: 0 50%;
-}
-
-.rating.fresh i::after {
-  animation: fill 0.6s cubic-bezier(0.2, 1, 0.3, 1);
-}
-
-@keyframes fill {
-  from {
-    transform: scaleX(0);
-  }
+.poster-name .game-icon {
+  width: 112px;
+  height: 112px;
+  padding: 10px;
 }
 
 .poster-title {
-  margin-top: 20px;
-  width: 652px;
+  width: 516px;
   font-size: 148px;
   font-weight: 900;
   font-stretch: 122%;
@@ -251,6 +211,12 @@ body {
 
 .wishes small {
   font-size: 30px;
+}
+
+.wishes .game-icon {
+  width: 44px;
+  height: 44px;
+  padding: 4px;
 }
 
 .wishes p {
@@ -422,14 +388,18 @@ body {
 }
 
 .how h1 {
-  font-size: 110px;
+  font-size: 96px;
   color: var(--game);
 }
 
-.how .how-to {
-  margin-top: 36px;
-  max-width: 1500px;
-  font-size: 56px;
+/* Large enough to be read from the sofa, and small enough for the row below. */
+.how .how-pictures {
+  gap: 32px;
+  margin-top: 32px;
+}
+
+.how-pictures img {
+  width: 784px;
 }
 
 .how-to dt {
@@ -446,7 +416,7 @@ body {
 .how-seats {
   display: flex;
   gap: 24px;
-  margin-top: 72px;
+  margin-top: 40px;
 }
 
 .how-seats .badge {
@@ -463,33 +433,44 @@ body {
   opacity: 1;
 }
 
-.with-pad > :not(.phone, .how-time) {
-  max-width: 940px;
+.with-pad .how-pictures img {
+  width: 740px;
 }
 
-.with-pad .how-to {
-  font-size: 46px;
+/* The pad stands beside the players, under the pictures. */
+.with-pad > :is(.how-seats, .how-ready, .how-rules) {
+  max-width: 1000px;
 }
 
 .with-pad .phone {
   position: absolute;
-  right: 120px;
-  top: 50%;
-  width: 640px;
-  transform: translateY(-50%);
+  right: 248px;
+  bottom: 56px;
+  width: 500px;
   background: var(--ground-2);
-  font-size: 40px;
+  font-size: 31px;
+}
+
+/* The pictures one below the other, and the teams beside them. */
+.with-teams {
+  padding-left: 800px;
 }
 
 .with-teams h1 {
   font-size: 84px;
 }
 
-.with-teams .how-to {
-  margin-top: 20px;
-  max-width: none;
-  font-size: 40px;
-  row-gap: 0.3em;
+.with-teams .how-pictures {
+  position: absolute;
+  left: 96px;
+  top: 78px;
+  flex-direction: column;
+  gap: 24px;
+  margin: 0;
+}
+
+.with-teams .how-pictures img {
+  width: 660px;
 }
 
 .how-teams {
@@ -802,7 +783,6 @@ body {
   .winner,
   .row,
   .stars .on,
-  .rating.fresh i::after,
   .count {
     animation: none;
   }

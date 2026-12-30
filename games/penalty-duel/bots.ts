@@ -18,9 +18,9 @@ interface Level {
 }
 
 export const LEVELS: Record<Skill, Level> = {
-  easy: { aim: 1.7, nerve: 0.4, timing: 0.42, reaction: 0.5, reads: 0, waits: 0.1 },
-  normal: { aim: 1.05, nerve: 0.65, timing: 0.26, reaction: 0.36, reads: 0.35, waits: 0.35 },
-  hard: { aim: 0.5, nerve: 1, timing: 0.12, reaction: 0.24, reads: 0.7, waits: 0.75 },
+  easy: { aim: 3.2, nerve: 0.25, timing: 0.8, reaction: 0.8, reads: 0, waits: 0 },
+  normal: { aim: 2.5, nerve: 0.33, timing: 0.61, reaction: 0.65, reads: 0, waits: 0.05 },
+  hard: { aim: 1.4, nerve: 0.53, timing: 0.34, reaction: 0.43, reads: 0.17, waits: 0.22 },
 };
 
 const SIDES: Side[] = [-1, 0, 1];

@@ -31,9 +31,9 @@ export interface Level {
 }
 
 export const LEVELS: Record<Skill, Level> = {
-  easy: { react: 0.5, miss: 0.2, look: 0.05, lead: 0, dodge: 0.3, bank: 0 },
-  normal: { react: 0.3, miss: 0.1, look: 0.12, lead: 0.6, dodge: 0.6, bank: 1 },
-  hard: { react: 0.18, miss: 0.04, look: 0.3, lead: 0.95, dodge: 0.9, bank: 2 },
+  easy: { react: 0.75, miss: 0.32, look: 0.025, lead: 0, dodge: 0.12, bank: 0 },
+  normal: { react: 0.62, miss: 0.26, look: 0.038, lead: 0, dodge: 0.21, bank: 0 },
+  hard: { react: 0.4, miss: 0.15, look: 0.085, lead: 0.3, dodge: 0.45, bank: 1 },
 };
 
 export const bot = (state: Readonly<State>, seat: number, skill: Skill, rng: Rng): Input =>

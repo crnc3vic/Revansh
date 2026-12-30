@@ -1,0 +1,86 @@
+import {
+  area,
+  bubble,
+  burst,
+  frame,
+  HUE,
+  hand,
+  line,
+  no,
+  type Picture,
+  phone,
+  player,
+  put,
+  rect,
+  sign,
+  star,
+  THINGS,
+  yes,
+} from "@gamerr/kit/picture";
+
+const word = (x: number, y: number, fill: string, thing: string, w = 124) =>
+  rect(x - w / 2, y - 42, w, 84, fill, 8) + put(x, y, 0.85, 0, thing);
+const RED = "#ff8a75";
+
+export const picture: Picture = [
+  frame(
+    "#34506b",
+    phone(
+      130,
+      200,
+      1.5,
+      0,
+      ...[
+        [RED, 0],
+        [HUE.haze, 1],
+        ["#7fb0ff", 2],
+        [RED, 3],
+        ["#000", 4],
+        ["#7fb0ff", 5],
+        [HUE.haze, 6],
+        [RED, 7],
+      ].map(([fill, i]) =>
+        rect(-46 + (Number(i) % 2) * 48, -84 + Math.floor(Number(i) / 2) * 43, 44, 38, String(fill), 5),
+      ),
+    ),
+    player(0, 290, 300, { size: 1.4 }),
+    bubble(400, 95, 230, 110, [320, 235]),
+    line("M330 105q18-28 36 0t36 0t36 0", HUE.water, 11),
+    line("M330 78q18-28 36 0t36 0t36 0", HUE.water, 11),
+    sign(480, 95, "2", 62, HUE.ink),
+    player(2, 440, 315, { look: [-0.7, -0.5] }),
+    player(4, 540, 315, { look: [-0.7, -0.5] }),
+  ),
+  frame(
+    "#34506b",
+    word(110, 70, RED, THINGS.fish("#fff")),
+    word(300, 70, HUE.paper, THINGS.sun()),
+    word(
+      490,
+      70,
+      RED,
+      put(
+        0,
+        0,
+        1,
+        0,
+        area("M-38 8H38L24 30H-24z", HUE.bark),
+        rect(-3, -36, 6, 44, HUE.bark),
+        area("M6-34L34 2H6z", "#fff"),
+      ),
+    ),
+    word(110, 185, HUE.paper, THINGS.house()),
+    word(300, 185, HUE.ink, burst(0, 0, 42, HUE.coral)),
+    word(490, 185, HUE.paper, THINGS.tree()),
+    yes(168, 32),
+    yes(548, 32),
+    no(358, 147),
+    hand(118, 88, -20, 0.8),
+    hand(480, 88, 20, 0.8),
+    player(2, 130, 310, { mood: "happy" }),
+    player(4, 240, 310, { mood: "happy" }),
+    player(0, 350, 310, { mood: "happy" }),
+    star(440, 315, 1.2),
+    star(515, 315, 1.2),
+  ),
+];

@@ -43,12 +43,12 @@ jobs:
   playtest:
     if: ${{ !github.event.repository.private }}
     runs-on: ubuntu-latest
-    timeout-minutes: 20
-    # The machines of GitHub are slow. With three games at once the pages stopped answering, so each plays one at a time.
+    timeout-minutes: 40
+    # The machines of GitHub are slow, so each plays only a few games, one at a time.
     strategy:
       fail-fast: false
       matrix:
-        share: [1, 2, 3, 4, 5, 6, 7, 8]
+        share: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
     steps:
       - uses: actions/checkout@v4
       - uses: pnpm/action-setup@v4
@@ -62,10 +62,10 @@ jobs:
         run: |
           pnpm dev &
           timeout 60 sh -c 'until curl -sf http://localhost:5173/health; do sleep 1; done'
-          pnpm playtest:all --players 4 --matches 5 --share ${{ matrix.share }}/8
+          pnpm playtest:all --players 4 --matches 5 --slow --share ${{ matrix.share }}/12
       - name: Play one match on a bad network
         if: ${{ matrix.share == 1 }}
-        run: pnpm playtest --game micro-racers --players 4 --network bad --out playtest-output/bad-network
+        run: pnpm playtest --game micro-racers --players 4 --network bad --slow --out playtest-output/bad-network
       - uses: actions/upload-artifact@v4
         if: always()
         with:

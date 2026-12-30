@@ -43,7 +43,7 @@ Most points win. If the best scores are equal, only those players play a decider
 
 **Weaker, eliminated and late players:** a weak player returns after 2.5 seconds, always, and can win the bonus by simply staying away from trouble in the last 13 seconds. The crown sends hunters to the leader. A dropped phone is played by a bot, and gets its seat and points back.
 
-**Bots:** they walk to parcels, boxes and rivals, and drop a charge only if they see a way out. Levels differ in how late they notice a new charge (500, 300 and 180 ms), how often they dawdle, and whether they read where a rival is going.
+**Bots:** they walk to parcels, boxes and rivals, and drop a charge only if they see a way out. Levels differ in how late they notice a new charge (1.3, 0.9 and 0.4 s), how often they dawdle, and whether they read where a rival is going.
 
 **Look and sound:** dark, warm, sparkling. A wooden table at night, muted walls and cardboard, so that only players, charges and fire have strong colour. Fire is a burst of paper stars in its owner's colour. Plucked bass and a tick like a burning cord, with drums added at lights out.
 

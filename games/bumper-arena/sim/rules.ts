@@ -35,6 +35,8 @@ export const RULES = {
   breakPower: 0.8,
   shakeTime: 0.7,
 
+  /** The edge stops a hippo that is slower than this. A little more than walking. */
+  edgeSpeed: 10,
   /** Time over water before a fall. Lets a full launch cross one missing tile. */
   grace: 0.14,
   fallTime: 0.4,

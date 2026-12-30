@@ -3,13 +3,16 @@
  * `GAME=<id> pnpm test every-game` runs one game. `THOROUGH=1` plays more matches.
  */
 import { type AnyGame, createRng, type Input, type Layout, type Match, NO_INPUT } from "@gamerr/kit";
+import type { Picture } from "@gamerr/kit/picture";
 import { findBadNumber, measureFairness, monkeyInput, playMatch, setup } from "@gamerr/kit/testing";
 import { describe, expect, it } from "vitest";
 
 const only = process.env.GAME;
 const thorough = process.env.THOROUGH === "1";
 const folders = import.meta.glob<{ default: AnyGame }>("../games/*/index.ts", { eager: true });
+const icons = import.meta.glob<string>("../games/*/icon.svg", { eager: true, query: "?raw", import: "default" });
 const posters = import.meta.glob("../games/*/poster.ts");
+const pictures = import.meta.glob<{ picture: Picture }>("../games/*/picture.ts");
 const games = Object.entries(folders)
   .map(([path, module]) => ({ folder: path.split("/").at(-2) as string, game: module.default }))
   .filter(({ folder }) => !only || folder === only);
@@ -37,11 +40,26 @@ export function testShare(share: number, of: number): void {
         }
       }
       expect(posters, "the lobby shows its figures").toHaveProperty([`../games/${folder}/poster.ts`]);
+      const icon = icons[`../games/${folder}/icon.svg`] ?? "";
+      expect(icon, "a picture for a tile in the colour of the game").toContain('viewBox="0 0 48 48"');
+      expect(icon, "shapes only").not.toMatch(/<(text|image|script|style)|href|\son\w+=/);
+      expect(icon.length, "small enough to be part of the page").toBeLessThan(2000);
       expect(min).toBeGreaterThanOrEqual(1);
       expect(max).toBeLessThanOrEqual(8);
       expect(game.fillTo).toBeGreaterThanOrEqual(min);
       expect(game.fillTo).toBeLessThanOrEqual(max);
       expect(game.color).toMatch(/^#[0-9a-f]{6}$/i);
+    });
+
+    it("explains itself in two pictures", async () => {
+      const file = pictures[`../games/${folder}/picture.ts`];
+      expect(file, "picture.ts is missing").toBeDefined();
+      const { picture } = (await file?.()) ?? { picture: [] };
+      expect(picture).toHaveLength(2);
+      for (const drawing of picture) {
+        expect(drawing).toMatch(/^<svg [^>]*viewBox="0 0 600 400"/);
+        expect(drawing).not.toMatch(/NaN|undefined|null/);
+      }
     });
 
     it.each([...new Set([min, Math.max(2, min), game.fillTo, max])])(

@@ -2,7 +2,8 @@ import { type GameText, MAX_SEATS, type Outcome, type Result, SEAT_LOOKS, seatLo
 import type { Audio } from "@gamerr/kit/audio";
 import { type AppInfo, appOffer, findApp, isApp } from "../shared/app.ts";
 import { badge, h } from "../shared/dom.ts";
-import { howTo } from "../shared/how.ts";
+import { howPictures, howTo } from "../shared/how.ts";
+import { gameIcon } from "../shared/icons.ts";
 import { padPicture } from "../shared/pad.ts";
 import { qr } from "../shared/qr.ts";
 import type { Text } from "../shared/text/en.ts";
@@ -35,8 +36,6 @@ export class ScreenLayer {
   private server: Server | null = null;
   private lastCount = 0;
   private toastFor = 0;
-  /** The game whose rating is on the screen. */
-  private rated = "";
 
   constructor(session: Session, audio: Audio) {
     this.session = session;
@@ -200,12 +199,13 @@ export class ScreenLayer {
     this.seated = now;
   }
 
-  /** As large as it can be in two lines, beside the turntable. */
+  /** As large as it can be in two lines, beside the turntable. A long word gets narrow letters before it gets small. */
   private fitTitle(): void {
     const title = this.page.querySelector<HTMLElement>(".poster-title");
     if (!title) return;
     for (let size = 148; size >= 60; size -= 8) {
       title.style.fontSize = `${size}px`;
+      title.style.fontStretch = size < 76 ? "100%" : "";
       if (title.scrollWidth <= title.clientWidth && title.clientHeight <= 264) return;
     }
   }
@@ -214,7 +214,7 @@ export class ScreenLayer {
     const { session } = this;
     const { game } = session;
     const { text } = this;
-    const host = session.host;
+    const { picker } = session;
     const link = `${this.address}/play?room=${session.code}${session.roomLang ? `&lang=${session.roomLang}` : ""}`;
     const { min, max } = game.players;
     return h(
@@ -236,8 +236,12 @@ export class ScreenLayer {
         "section",
         { class: "poster" },
         h("img", { class: "brand", src: wordmark, alt: "Revansh" }),
-        this.rating(),
-        h("h1", { class: "poster-title" }, this.game.title),
+        h(
+          "div",
+          { class: "poster-name" },
+          gameIcon(game.id, game.color),
+          h("h1", { class: "poster-title" }, this.game.title),
+        ),
         h("p", { class: "poster-line" }, this.game.tagline),
         h(
           "p",
@@ -256,9 +260,9 @@ export class ScreenLayer {
             { class: "poster-do" },
             !session.online
               ? text.connecting
-              : !host
+              : !picker
                 ? text.firstPhonePicks
-                : (session.blocked(session.lang) ?? text.hostPicks(host.name)),
+                : (session.blocked(session.lang) ?? text.picks(picker.name)),
           ),
         ),
         h(
@@ -288,23 +292,6 @@ export class ScreenLayer {
     );
   }
 
-  /** How good the picked game is. The bar grows when another game is picked. */
-  private rating(): HTMLElement | null {
-    const { game, ratings } = this.session;
-    const rating = ratings.of(game.id);
-    if (!rating) return null;
-    const fresh = this.rated !== game.id;
-    this.rated = game.id;
-    return h(
-      "div",
-      { class: `rating${fresh ? " fresh" : ""}`, "--share": String(rating.score / 100) },
-      h("b", {}, String(rating.score)),
-      h("span", {}, "/100"),
-      h("small", {}, rating.votes > 0 ? this.text.votes(rating.votes) : this.text.estimate),
-      h("i"),
-    );
-  }
-
   private how(): HTMLElement {
     const { session } = this;
     const list = session.teamList(session.lang);
@@ -317,7 +304,7 @@ export class ScreenLayer {
       "div",
       { class: `how${list ? " with-teams" : pad ? " with-pad" : ""}` },
       h("h1", {}, this.game.title),
-      howTo(this.game.how, this.text.howTo),
+      howPictures(session.game.id, this.game.how, this.text.howTo),
       session.changedRules.length > 0 && h("p", { class: "how-rules" }, session.changedRules.join(" · ")),
       list
         ? h(
@@ -356,11 +343,12 @@ export class ScreenLayer {
   }
 
   private again(): HTMLElement {
-    const { host, again } = this.session;
+    const { host, picker, again, turns } = this.session;
     return h(
       "p",
       { class: "again" },
       host && h("span", {}, this.text.canRematch(host.name)),
+      turns && picker && h("span", {}, this.text.nextPick(picker.name)),
       again.length > 0 && h("strong", {}, this.text.wantAgain, ...again.map((seat) => badge(seat) as unknown as Node)),
     );
   }
@@ -378,7 +366,13 @@ export class ScreenLayer {
       { class: "wishes" },
       h("small", {}, this.text.wanted),
       ...lines.map(({ game, seats }) =>
-        h("p", {}, ...seats.map((seat) => badge(seat) as unknown as Node), game.texts.in(lang).title),
+        h(
+          "p",
+          {},
+          ...seats.map((seat) => badge(seat) as unknown as Node),
+          gameIcon(game.id, game.color),
+          game.texts.in(lang).title,
+        ),
       ),
     );
   }

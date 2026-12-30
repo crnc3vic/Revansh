@@ -10,9 +10,9 @@ import { plain } from "./sim/words.ts";
  * its shapes are off, `pace` points a second.
  */
 const SKILL = {
-  easy: { quiet: 0.3, think: 7.5, doubt: 0.95, sure: 0.8, shake: 0.007, bend: 0.085, pace: 9 },
-  normal: { quiet: 0.2, think: 5.5, doubt: 0.56, sure: 0.68, shake: 0.005, bend: 0.05, pace: 12 },
-  hard: { quiet: 0.1, think: 4, doubt: 0.36, sure: 0.68, shake: 0.003, bend: 0.02, pace: 16 },
+  easy: { quiet: 0.42, think: 10, doubt: 1.4, sure: 0.8, shake: 0.007, bend: 0.085, pace: 9 },
+  normal: { quiet: 0.38, think: 9.5, doubt: 1.3, sure: 0.8, shake: 0.005, bend: 0.05, pace: 12 },
+  hard: { quiet: 0.25, think: 6.5, doubt: 0.75, sure: 0.74, shake: 0.003, bend: 0.02, pace: 16 },
 } as const;
 
 const PIECE = 5;
@@ -85,6 +85,8 @@ function guess(state: Readonly<State>, me: Player, skill: Skill, rng: Rng): Inpu
   const { quiet, think, doubt, sure } = SKILL[skill];
   const beat = (t: number) => Math.floor(t / think + mix(state.salt, me.seat, 20));
   if (beat(state.elapsed) === beat(state.elapsed - STEP) || state.elapsed < quiet * state.drawSeconds) return NO_INPUT;
+  // Nothing is drawn yet, so there is nothing to blurt about.
+  if (state.pages.every((p) => p.ink === 0)) return NO_INPUT;
   const [left, right] = state.pages.map(resemblance) as [number[], number[]];
   const pattern = clue(state);
   let best = "";

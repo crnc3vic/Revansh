@@ -46,14 +46,14 @@ A working title. It has not been checked for trademarks.
 | Match                                      | Matches | Wins |
 | ------------------------------------------ | ------- | ---- |
 | Hard bot against three normal ones         | 200     | 60%  |
-| Hard bot against one normal one            | 150     | 67%  |
-| Hard bot against seven normal ones         | 150     | 36%  |
-| Normal bot against three easy ones         | 200     | 65%  |
+| Hard bot against one normal one            | 150     | 80%  |
+| Hard bot against seven normal ones         | 150     | 35%  |
+| Normal bot against three easy ones         | 200     | 32%  |
 | Twice the aim, against three normal rivals | 200     | 43%  |
 
-Hard bots make about half the error of normal ones and think half as long. Under earlier rules without the crown they won 86% of 100 four-player matches.
+Hard bots make about 60% of the error of normal ones and think 60% as long. Under earlier rules without the crown a bot with half the error of its rivals won 86% of 100 four-player matches.
 
-"Twice the aim" makes half the error of its rivals at the same pace. It wins less often than hoped, because pace and traffic matter as much as aim. No single skill runs away with the match.
+"Twice the aim" makes half the error of its rivals at the same pace. That row was measured with stronger bots than today's normal ones. It wins less often than hoped, because pace and traffic matter as much as aim. No single skill runs away with the match.
 
 **Look and sound:** felt, cord and thread on a cutting mat, under a warm lamp. The world stays muted, so the players and the gold stand out. A lazy plucked tune, with the rattle of a sewing machine in the last seconds. Everything is made in code in `view/`.
 

@@ -194,11 +194,14 @@ void fetch("/music", { method: "HEAD" })
 
 let last = performance.now();
 const NOTHING: GameEvent[] = [];
+/** Only the playtest sets it: the match and its picture stand still. */
+let held = false;
 
 function frame(now: number): void {
   requestAnimationFrame(frame);
   const dt = Math.min((now - last) / 1000, 1);
   last = now;
+  if (held) return;
   try {
     // Do not start the clock before there is a picture to look at.
     const waiting = session.match !== null && view === null && session.phase !== "results";
@@ -247,6 +250,10 @@ if (import.meta.env.DEV || import.meta.env.VITE_TEST_HOOKS) {
       },
       get result() {
         return session.result;
+      },
+      /** Stops the match and the drawing while screenshots are taken. */
+      hold(on: boolean) {
+        held = on;
       },
       /** For measurements on a TV: change a level, or stop it from adapting. */
       QUALITY,

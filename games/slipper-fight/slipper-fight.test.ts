@@ -91,6 +91,22 @@ describe.each(ISLANDS)("island $id", (island) => {
     expect(seen.size).toBe(island.floor.length);
   });
 
+  it("has no path beside water or a drop that is only one tile wide", () => {
+    const tile = (c: number, r: number) =>
+      c < 0 || r < 0 || c >= COLUMNS || r >= ROWS ? "" : (island.tiles[r * COLUMNS + c] as string);
+    const floor = (c: number, r: number) => tile(c, r) === "." || tile(c, r) === "=";
+    const square = (c: number, r: number) => floor(c, r) && floor(c + 1, r) && floor(c, r + 1) && floor(c + 1, r + 1);
+    const around = [-1, 0, 1].flatMap((dc) => [-1, 0, 1].map((dr) => [dc, dr] as const));
+    const narrow = [...island.tiles].flatMap((_, i) => {
+      const c = i % COLUMNS;
+      const r = Math.floor(i / COLUMNS);
+      const wet = around.some(([dc, dr]) => "~_".includes(tile(c + dc, r + dr) || "."));
+      const wide = square(c, r) || square(c - 1, r) || square(c, r - 1) || square(c - 1, r - 1);
+      return floor(c, r) && wet && !wide ? [[c, r]] : [];
+    });
+    expect(narrow).toEqual([]);
+  });
+
   it("has ground inside the smallest line", () => {
     const inside = island.floor.filter((s) => Math.abs(s.x) < RULES.lineSmallX && Math.abs(s.y) < RULES.lineSmallY);
     expect(inside.length).toBeGreaterThanOrEqual(6);
@@ -225,6 +241,21 @@ describe("water, cliffs and the line", () => {
     const state = fight(3, [[0, 0]]);
     expect(outs(run(state, 0.3))).toEqual([[0, "water"]]);
     expect(who(state, 0).stats.own).toBe(1);
+  });
+
+  it("walking stops at the edge, and goes along it", () => {
+    const state = fight(3, [[0, 3]]);
+    expect(outs(run(state, 0.8, [input({ x: 0.3, y: -1 })]))).toEqual([]);
+    const p = who(state, 0);
+    expect(p.y).toBeGreaterThan(2);
+    expect(p.y).toBeLessThan(2.3);
+    expect(p.x).toBeGreaterThan(1);
+  });
+
+  it("a dash over the edge still ends in the water", () => {
+    const state = fight(3, [[0, 3]], { island: "oldPier" });
+    Object.assign(who(state, 0), { x: -12, y: -7, dir: -Math.PI / 2 });
+    expect(outs(run(state, 0.8, [input({ y: -1, b: true, pressedB: true })]))).toEqual([[0, "water"]]);
   });
 
   it("a cliff has an edge", () => {

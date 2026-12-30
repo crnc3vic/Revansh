@@ -7,9 +7,9 @@ import { type Card, RULES } from "./sim/rules.ts";
  * something else than its best idea. `tap` is the usual error of a leap in the decider, in seconds.
  */
 const SKILL = {
-  easy: { depth: 0, heat: 2.2, from: 3, to: 9, tap: 0.22 },
-  normal: { depth: 1, heat: 1, from: 2.2, to: 6.5, tap: 0.12 },
-  hard: { depth: 8, heat: 0.6, from: 1.6, to: 5, tap: 0.06 },
+  easy: { depth: 0, heat: 7, from: 4, to: 11, tap: 0.45 },
+  normal: { depth: 0, heat: 4.6, from: 3.5, to: 10, tap: 0.34 },
+  hard: { depth: 1, heat: 1.6, from: 2.6, to: 7.8, tap: 0.17 },
 } as const;
 
 export function bot(state: Readonly<State>, seat: number, skill: Skill, rng: Rng): Input {

@@ -4,9 +4,9 @@ import { RULES } from "./sim/rules.ts";
 
 /** `sway` is the error in radians, `force` the error in finger speed, `pause` seconds of thinking. */
 const SKILL = {
-  easy: { sway: 0.16, force: 0.26, pause: 2.2, leads: 0.3, content: 3 },
-  normal: { sway: 0.1, force: 0.16, pause: 1.3, leads: 0.8, content: 3 },
-  hard: { sway: 0.055, force: 0.09, pause: 0.6, leads: 1, content: 4 },
+  easy: { sway: 0.25, force: 0.4, pause: 3.2, leads: 0, content: 3 },
+  normal: { sway: 0.21, force: 0.33, pause: 2.7, leads: 0.15, content: 3 },
+  hard: { sway: 0.13, force: 0.21, pause: 1.8, leads: 0.55, content: 3 },
 } as const;
 
 export function bot(state: Readonly<State>, seat: number, skill: Skill, rng: Rng): Input {

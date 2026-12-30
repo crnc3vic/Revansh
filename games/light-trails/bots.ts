@@ -15,9 +15,9 @@ export interface BotSkill {
 }
 
 export const SKILL: Record<Skill, BotSkill> = {
-  easy: { reaction: 0.5, look: 11, lapse: 0.16, wobble: 0.5, nerve: 0.35 },
-  normal: { reaction: 0.3, look: 17, lapse: 0.07, wobble: 0.25, nerve: 0.6 },
-  hard: { reaction: 0.18, look: 24, lapse: 0.02, wobble: 0.1, nerve: 0.8 },
+  easy: { reaction: 1, look: 5, lapse: 0.45, wobble: 0.9, nerve: 0.15 },
+  normal: { reaction: 0.75, look: 8, lapse: 0.3, wobble: 0.7, nerve: 0.25 },
+  hard: { reaction: 0.4, look: 14, lapse: 0.12, wobble: 0.38, nerve: 0.47 },
 };
 
 /** Ways to go: turn this many radians at full steer, then straight on. The last two keep turning. */

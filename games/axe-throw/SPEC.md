@@ -41,12 +41,12 @@ A working title. It has not been checked for trademarks.
 
 | Match                                         | Wins |
 | --------------------------------------------- | ---- |
-| Hard bot against three normal ones            | 83%  |
-| Normal bot against three easy ones            | 82%  |
-| Hard bot against seven normal ones            | 63%  |
+| Hard bot against three normal ones            | 81%  |
+| Normal bot against three easy ones            | 53%  |
+| Hard bot against seven normal ones            | 53%  |
 | A quarter less error than three normal rivals | 56%  |
 
-Hard bots make about half the error of normal ones. Before the crown loosened the leader's axes, they won 98% of four-player matches. The last row was measured once while tuning, with a bot that is no longer in the code.
+Hard bots make about two thirds of the error of normal ones. Before the crown loosened the leader's axes, a bot with half the error of its rivals won 98% of four-player matches. The last row was measured once while tuning, with a bot that is no longer in the code.
 
 **Look and sound:** a timber yard at night: a wall of blue-green logs, warm lamps, pale wood and burnt numbers. The world stays muted, so the only strong colours are the players and the gold. Stomps, a plucked bass and a thin fiddle, with claps in the last seconds before a bell. Everything is made in code in `view/`.
 

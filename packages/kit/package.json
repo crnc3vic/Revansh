@@ -8,6 +8,7 @@
     "./testing": "./src/testing.ts",
     "./stage": "./src/stage.ts",
     "./clay": "./src/clay.ts",
+    "./picture": "./src/picture.ts",
     "./audio": "./src/audio.ts",
     "./ink": "./src/ink.ts",
     "./questions": "./src/questions.ts",

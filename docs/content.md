@@ -31,6 +31,10 @@ Use your own words. Never copy questions from other games, books or websites.
 
 Write what a friend would say, and not a word-for-word translation. Use č, ć, đ, š and ž, and speak to one player as "ti". Check names in the Croatian Wikipedia. The full rules are in [croatian.md](croatian.md).
 
+## Czech
+
+The same holds for Czech, with its own accents and "ty" for one player. The full rules are in [czech.md](czech.md).
+
 ## JSON
 
 - A comma stands between two entries, and none after the last one.

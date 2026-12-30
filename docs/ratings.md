@@ -1,6 +1,8 @@
 # Ratings
 
-Every game has a rating from 0 to 100 in the game picker. It starts as an estimate, and the votes of players take over.
+Every game has a rating from 0 to 100. It starts as an estimate, and the votes of players take over.
+
+Players never meet the number in the list of games. The list opens with up to five good picks: the best rated games that the group can start and has not played on this evening, at most two of a kind. Everything else follows by name. The host finds all ratings of this TV at the end of the settings, the weakest first.
 
 ## How it is made
 
@@ -26,7 +28,7 @@ Only the owner decides. A low estimate alone is a reason to play a game, not to 
 
 ## Estimates
 
-"Best bot wins" is how often one hard bot beat three easy ones in 40 full matches with four players. 25% is chance. Near 100% means that a mixed group may always see the same winner. For co-operative games it is how often a team of four easy bots won. Measured on 2026-12-23 on a cloud machine.
+"Best bot wins" is how often one hard bot beat three easy ones in 40 full matches with four players. 25% is chance. Near 100% means that a mixed group may always see the same winner. For co-operative games it is how often a team of four easy bots won. Measured on 2026-12-23 on a cloud machine, with stronger bots than today's.
 
 | Game           | Estimate | Parts      | Best bot wins | Why                                                                                    |
 | -------------- | -------- | ---------- | ------------- | -------------------------------------------------------------------------------------- |

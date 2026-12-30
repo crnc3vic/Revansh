@@ -25,7 +25,7 @@
 | Last light                             | from second 28 nothing can be stolen               | A crowd would otherwise keep refilling its shields for ever |
 | Shore, rocks, mist, other boats        | slow you down, never sink you                      | Only light sinks a boat. One rule to learn                  |
 
-Everybody left at 45 seconds shares the round. Bots never got there in 48 matches.
+Everybody left at 45 seconds shares the round. Bots stronger than today's normal ones never got there in 48 matches.
 
 **Phone:** a stick that steers left and right, and Burst. The boat sails by itself. A ghost keeps the same controls, so no thumb is dropped. Between rounds the phone shows your points. Nothing is secret.
 
@@ -33,7 +33,7 @@ Everybody left at 45 seconds shares the round. Bots never got there in 48 matche
 
 **Weaker, eliminated and late players:** a boat that sinks becomes a ghost, which passes through everything and keeps stealing light. A trap set by a ghost pays the same 2 points. So nobody waits, and somebody who sank first can still win points. Bots take over a dropped phone.
 
-**Bots:** they pick from eleven ways to turn by how far each stays clear, then lean towards light to steal or a bow to cut. Levels differ in reaction (500, 300, 180 ms), how far they look, how often they do not look at all, and nerve.
+**Bots:** they pick from eleven ways to turn by how far each stays clear, then lean towards light to steal or a bow to cut. Levels differ in reaction (1, 0.75 and 0.4 s), how far they look, how often they do not look at all, and nerve.
 
 **Look and sound:** warm, wet and quiet, then suddenly not. Dark teal water, the last orange of the sunset, muted pines, and only the players in full colour. Plucked chords, with a beat for the last light. Each player has their own note.
 

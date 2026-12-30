@@ -31,7 +31,7 @@
 - Every lane of the Chase has the same obstacles, drawn anew for each match.
 - When the winner is home, the others have 8 seconds.
 
-With six equal bots the toy that starts the Chase first wins about 54% of 120 full matches, and one better bot among three normal ones wins 81% of 150. A match takes about 3:10.
+With six equal bots, stronger bots than today's normal ones, the toy that starts the Chase first wins about 54% of 120 full matches, and one hard bot among three normal ones wins 89% of 150. A match takes about 3:10.
 
 **Tie-break:** within an event, whoever reached the mark first is ahead, and in Stones the closest stone. In the Chase the crossing is measured between two steps of the simulation. If even that is equal, a lot drawn at the start decides.
 

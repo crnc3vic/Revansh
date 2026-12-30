@@ -3,7 +3,7 @@ import { active, duelOpen, playerAt, questionNow, type State, sideId, slideId } 
 import { RULES } from "./sim/rules.ts";
 
 /** How many points a bot's idea is off at most. Small errors are more likely than large ones. */
-const DOUBT: Record<Skill, number> = { easy: 45, normal: 32, hard: 22 };
+const DOUBT: Record<Skill, number> = { easy: 60, normal: 52, hard: 38 };
 
 /**
  * A bot has an idea of the number, which is the truth with an error that depends on its skill. It sets the needle

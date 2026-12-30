@@ -70,7 +70,7 @@ A jinx needs three clean words with that letter. The phone offers every letter w
 
 **Options:** time usual or double, sabotage on or off.
 
-**Measured** on 2026-12-24, on a cloud machine, 40 full matches of normal bots each:
+**Measured** on 2026-12-24, on a cloud machine, 40 full matches each, of stronger bots than today's normal ones:
 
 | Players | Middle length | Longest | Traps cracked |
 | ------- | ------------- | ------- | ------------- |
@@ -81,7 +81,7 @@ A jinx needs three clean words with that letter. The phone offers every letter w
 
 With Croatian words the same matches took 5:41, 7:17, 8:55 and 9:18, the longest 9:40, and the bots cracked 30%, 50%, 60% and 43% of the traps.
 
-People think longer than bots, so expect 10 to 15 minutes. One hard bot beat three easy ones in 60% of 40 matches.
+People think longer than bots, so expect 10 to 15 minutes. One hard bot beat three easy ones in 63% of 40 matches.
 
 **Out of scope for the first version:** rules written by players, words in more languages, voice.
 

@@ -197,7 +197,7 @@ describe("the road", () => {
 });
 
 describe("a match", () => {
-  /** Share of matches that one player wins against three normal bots. */
+  /** Share of matches that one player wins against three bots. */
   function share(play: (state: State, seat: number, rng: ReturnType<typeof createRng>) => Input, skill: Skill): number {
     const matches = 60;
     let wins = 0;
@@ -221,12 +221,8 @@ describe("a match", () => {
   });
 
   it("is not won by burning every piece at once, or by never boosting", () => {
-    expect(share((s, seat, rng) => ({ ...game.bot(s, seat, "hard", rng), pressedA: true }), "normal")).toBeLessThan(
-      0.15,
-    );
-    expect(share((s, seat, rng) => ({ ...game.bot(s, seat, "hard", rng), pressedA: false }), "normal")).toBeLessThan(
-      0.1,
-    );
+    expect(share((s, seat, rng) => ({ ...game.bot(s, seat, "hard", rng), pressedA: true }), "hard")).toBeLessThan(0.15);
+    expect(share((s, seat, rng) => ({ ...game.bot(s, seat, "hard", rng), pressedA: false }), "hard")).toBeLessThan(0.1);
   });
 
   it("is not won by a phone in a pocket", () => {

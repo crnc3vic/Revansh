@@ -63,7 +63,7 @@ Every trap wears the badge of its owner. Nothing can be put on the start or in f
 
 Bad means 60 to 260 ms each way. The rooms alone never ask for more than a gap of 4 or a step of 2. A room is finished in about 4 s when it is empty.
 
-**How matches go** with normal bots, on a laptop:
+**How matches go** with stronger bots than today's normal ones, on a laptop:
 
 | Players        | Median length | Rounds that paid |
 | -------------- | ------------- | ---------------- |
@@ -88,7 +88,7 @@ Bots take 5 to 9 s of the 25 s for picking and placing. People need more, so exp
 - After two failed runs a finish pays 2 more.
 - A phone that drops is played by a bot, and gets its sock back.
 
-**Bots:** they look for a way through the room as it really is, with the same jumps as people, and run it with their own delay. They put traps next to the way that others will take, but keep a way for themselves, and help when nobody got home. `easy` reacts late and jumps badly, `hard` runs clean.
+**Bots:** they look for a way through the room as it really is, with the same jumps as people, and run it with their own delay. They put traps next to the way that others will take, but keep a way for themselves, and help when nobody got home. `easy` reacts late and jumps badly, `hard` runs cleaner.
 
 **Options for the host:** besides the full or quick match.
 

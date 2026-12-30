@@ -47,7 +47,7 @@ In the last round everybody votes for one set that is not their own. Only the vo
 
 **Weaker, eliminated and late players:** nobody is eliminated. A slow writer has the ready answer, and all votes count the same. All rounds after the first count double, so the match stays open.
 
-**Bots:** they tell the ready jokes. Easy ones reheat 60% of them, normal ones 20%, hard ones none. They vote by chance, because nothing they could know makes a joke funny.
+**Bots:** they tell the ready jokes. Easy ones reheat 85% of them, normal ones 70%, hard ones 40%. They vote by chance, because nothing they could know makes a joke funny.
 
 **Look and sound:** a harbour after sunset with a low sun, a lighthouse, and eight gulls with better hats than manners. Palette: `#131a33`, `#d8635f`, `#ffb066`, `#ffb93a`, `#fff4dc`. Music: a squeezebox polka, which is only a bass line while people write.
 

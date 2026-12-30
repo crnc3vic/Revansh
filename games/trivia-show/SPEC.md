@@ -66,7 +66,7 @@ The board with the question and answers fills the top half. The bulbs stand in s
 
 ## Balance
 
-Measured with equal normal bots, 300 full matches for each size:
+Measured with equal bots, stronger bots than today's normal ones, 300 full matches for each size:
 
 | Players | Middle length | Longest | Tie-breaks | Leader after 6 questions wins |
 | ------- | ------------- | ------- | ---------- | ----------------------------- |
@@ -74,11 +74,11 @@ Measured with equal normal bots, 300 full matches for each size:
 | 4       | 279 s         | 302 s   | 3%         | 38%                           |
 | 8       | 293 s         | 310 s   | 1%         | 33%                           |
 
-One hard bot beats three normal ones in 44% of 400 full matches, where chance gives 25%.
+One hard bot beats three normal ones in 37% of 400 full matches, where chance gives 25%.
 
 ## Bots
 
-A bot has a chance of knowing an answer that depends on level and skill, and a favourite and a weak topic in each match. It judges rivals only by their record in this match. It never looks at their locked answers, and most of its calls are bad, so people can profit from it. Skill levels: easy knows 65, 40 and 20% of the three levels, normal 80, 55 and 33%, hard 92, 75 and 50%. When it does not know, it guesses.
+A bot has a chance of knowing an answer that depends on level and skill, and a favourite and a weak topic in each match. It judges rivals only by their record in this match. It never looks at their locked answers, and most of its calls are bad, so people can profit from it. Skill levels: easy knows 48, 27 and 10% of the three levels, normal 56, 34 and 15%, hard 73, 48 and 27%. When it does not know, it guesses.
 
 ## Questions
 

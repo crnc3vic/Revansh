@@ -47,9 +47,9 @@ A tie is played out. The tied frogs jump to the lily, a firefly crosses it, and 
 
 **Weaker, eliminated and late players:** nobody is eliminated. The last frog gets a card at the start of each round while it is at least 9 stones behind the first. Everyone sees that. Frogs behind can push the leader back, and Tongue only works from behind. Late players join the next match, as in every game.
 
-**Bots:** they see only what a person in that seat sees. They weigh every die and card by where it leads and by how likely the others are to take the same die. Easy ones think that others choose at random, and often take something else than their best idea. Hard ones think eight steps of "they think that I think".
+**Bots:** they see only what a person in that seat sees. They weigh every die and card by where it leads and by how likely the others are to take the same die. Easy ones think that others choose at random, and often take something else than their best idea. Hard ones think one step of "they think that I think".
 
-**Balance, measured with bots only:** in 1,000 full matches with four equal bots, seats won between 21.9% and 27.5%. The leader at half of the way won about half of the matches. One hard bot won 50.5% against three easy ones (600 matches). A player who knows everybody's choice in one round of four won 62%, and in one of three 71% (400 matches each).
+**Balance, measured with bots only:** in 1,000 full matches with four equal bots, stronger bots than today's normal ones, seats won between 21.9% and 27.5%. The leader at half of the way won about half of the matches. One hard bot won 47% against three easy ones (300 matches). A player who knows everybody's choice in one round of four won 62%, and in one of three 71% (400 matches each).
 
 **Look and sound:** glossy, quiet, moonlit. Glazed ceramic frogs on pale stones in dark moss, with lanterns as the only warm light. The night turns into a peach-coloured morning as the race goes on, so the light tells how close the end is. Crickets, a plucked tune and a croak for every hop, in a different pitch for each player.
 

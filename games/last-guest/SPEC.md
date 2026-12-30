@@ -31,7 +31,7 @@
 
 **Points**, all in `sim/rules.ts`: a right answer pays 500, and up to 500 more for speed, falling evenly with the time. The results show steps, because steps win.
 
-**Why ghosts start on step 2:** with a start on step 0, normal bots took a life in fewer than one of ten matches with 4 players, so a dead player had almost no chance. From step 2 a match with 4 has about one swap, and in 80 matches each with 2, 4 and 8 normal bots a third of the winners had been a ghost. In a quick match it is one in twenty with 4 players.
+**Why ghosts start on step 2:** with a start on step 0, bots took a life in fewer than one of ten matches with 4 players, so a dead player had almost no chance. From step 2 a match with 4 has about one swap, and in 80 matches each with 2, 4 and 8 bots a third of the winners had been a ghost. In a quick match it is one in twenty with 4 players. Those were stronger bots than today's normal ones.
 
 **Clocks:** a part ends one second after the last player has chosen. The host can choose long timers, which double the time to answer, choose a key and enter symbols.
 
@@ -41,7 +41,7 @@
 
 **Weaker, eliminated and late players:** ghosts answer all questions and can win. Late players join the next match, and a bot goes on for a dropped phone.
 
-**Bots:** a bot knows an answer with a chance that depends on level and skill (normal: 80, 55 and 33 %), has one strong and one weak topic, and otherwise guesses. It picks keys at random and remembers each symbol with a chance of 72, 86 or 95 %.
+**Bots:** a bot knows an answer with a chance that depends on level and skill (normal: 54, 33 and 15 %), has one strong and one weak topic, and otherwise guesses. It picks keys at random and remembers each symbol with a chance of 58, 65 or 79 %.
 
 **Content:** the questions in `packages/kit/content/questions`, which `trivia-show` asks too. Each names the page that proves it. The TV remembers for each game which questions it has asked, so a question from Buzzkill can come up here once more.
 

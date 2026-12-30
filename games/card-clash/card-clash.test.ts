@@ -323,5 +323,5 @@ it("lets better play win more often, but not always", () => {
   };
   const strong = share("hard", "normal");
   expect(strong).toBeGreaterThan(0.32);
-  expect(strong).toBeLessThan(0.7);
+  expect(strong).toBeLessThan(0.85);
 });

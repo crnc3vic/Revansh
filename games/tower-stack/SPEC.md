@@ -35,7 +35,7 @@ A piece that touches the platform is lost at once, also when it still leans on t
 
 - The belt has a steady beat because haste won before: a bot that never waited won 55% of 60 matches against three equal ones.
 - Settled pieces hold on to each other because about 70% of all luggage fell before, whoever had placed it, and good aim made no difference.
-- With both, and with pay on settling, a `hard` bot wins 67% of 36 matches against three `easy` ones, and 39% against three `normal` ones.
+- With both, and with pay on settling, a `hard` bot wins 75% of 36 matches against three `easy` ones, and 72% against three `normal` ones.
 
 **Phone:** the stick moves the hook, A is "Turn" by a quarter, B is "Drop". The line above shows what comes next. A drop into another falling piece waits until the way is free, for at most half a second.
 

@@ -61,7 +61,7 @@ export class Fire {
     this.outer = this.many(star(9, 0.72, 0.42), MAX_FIRE, new MeshBasicMaterial());
     this.inner = this.many(star(7, 0.44, 0.22), MAX_FIRE, new MeshBasicMaterial());
     this.lights = Array.from({ length: lights }, () => new PointLight("#ffffff", 0, 7, 1.4));
-    this.group.add(...this.lights);
+    for (const light of this.lights) this.group.add(light);
   }
 
   update(state: Readonly<State>, time: number, camera: Camera): void {

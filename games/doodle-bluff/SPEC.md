@@ -48,7 +48,7 @@ With 6 players Draw lasts 34 seconds, and with 7 or 8 it lasts 30. In a quick ma
 
 **Weaker, eliminated and late players:** nobody is eliminated. A bad drawer earns as a voter, and a bad drawing makes good lies easy. Whoever writes nothing gets a title from the pack that pays half. Late players join the next match, as in every game.
 
-**Bots:** they draw the doodle of the secret, crooked, and keep its last two lines for the vote. They write a title from the pack. They cannot see, so each has a chance to recognise a drawing (easy 20%, normal 35%, hard 55%, a third of that while the wall is nearly empty) and otherwise guesses among the titles on its own phone. They write after 8 to 20 seconds and vote after 5 to 12.
+**Bots:** they draw the doodle of the secret, crooked, and keep its last two lines for the vote. They write a title from the pack. They cannot see, so each has a chance to recognise a drawing (easy 8%, normal 14%, hard 28%, a third of that while the wall is nearly empty) and otherwise guesses among the titles on its own phone. They write after 8 to 20 seconds and vote after 5 to 12.
 
 **Languages:** titles are in the language of the TV, because everyone reads them. The artist reads the secret in the language of their own phone.
 

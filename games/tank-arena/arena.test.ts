@@ -411,9 +411,10 @@ it("is won more often by a better player, but not always", () => {
     const all = setup(4, seed);
     const skilled = seed % 4;
     const rng = createRng(seed);
-    const twiceAsAccurate = { ...LEVELS.normal, miss: LEVELS.normal.miss / 2 };
+    const twiceAsAccurate = { ...LEVELS.hard, miss: LEVELS.hard.miss / 2 };
     const { result: table } = playMatch(game, {
       setup: { ...all, seats: all.seats.map((s) => ({ ...s, bot: s.id !== skilled })) },
+      skill: "hard",
       human: ({ state }, seat) => play(state, seat, twiceAsAccurate, rng),
     });
     if (table?.[0]?.seat === skilled) wins++;

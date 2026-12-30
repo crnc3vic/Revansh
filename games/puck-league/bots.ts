@@ -4,9 +4,9 @@ import { RULES } from "./sim/rules.ts";
 
 const SKILL = {
   /** `aim`: error in radians. `notice`: chance per second to use an opening. `react`: seconds of old habits. */
-  easy: { aim: 0.34, notice: 1.6, pace: 0.8, react: 0.5, reads: 0.25 },
-  normal: { aim: 0.17, notice: 3.5, pace: 0.93, react: 0.3, reads: 0.6 },
-  hard: { aim: 0.06, notice: 8, pace: 1, react: 0.18, reads: 1 },
+  easy: { aim: 0.55, notice: 0.8, pace: 0.65, react: 0.7, reads: 0.1 },
+  normal: { aim: 0.45, notice: 1.2, pace: 0.73, react: 0.6, reads: 0.17 },
+  hard: { aim: 0.26, notice: 2.5, pace: 0.86, react: 0.4, reads: 0.42 },
 } as const;
 
 interface Spot {

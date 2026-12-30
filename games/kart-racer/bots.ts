@@ -4,9 +4,9 @@ import { sample } from "./sim/roads.ts";
 import { RULES } from "./sim/rules.ts";
 
 const SKILL = {
-  easy: { early: 10, error: 55, sees: 0.1, follows: 0.5, wander: 0.55, wobble: 0.5, hops: 0.3, waits: 0 },
-  normal: { early: 30, error: 25, sees: 0.35, follows: 0.85, wander: 0.35, wobble: 0.25, hops: 0.6, waits: 0.4 },
-  hard: { early: 50, error: 10, sees: 0.7, follows: 1, wander: 0.15, wobble: 0.1, hops: 0.95, waits: 0.8 },
+  easy: { early: 0, error: 120, sees: 0, follows: 0.1, wander: 1, wobble: 1.2, hops: 0.1, waits: 0 },
+  normal: { early: 5, error: 88, sees: 0.05, follows: 0.3, wander: 0.78, wobble: 0.85, hops: 0.2, waits: 0 },
+  hard: { early: 20, error: 40, sees: 0.22, follows: 0.68, wander: 0.45, wobble: 0.38, hops: 0.45, waits: 0.2 },
 } as const;
 
 /** Way that one piece of scarf wins against a kart without boost, and way that it covers. */
