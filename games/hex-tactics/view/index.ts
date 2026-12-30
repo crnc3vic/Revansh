@@ -192,7 +192,8 @@ class GardenView implements View<State> {
       const from = this.spot(state, gnome.from < 0 ? at : gnome.from, this.point2);
       if (state.phase !== "act" || state.beat === "hit" || state.beat === "score") figure.at.copy(to);
       else if (state.beat === "walk") {
-        if (at !== gnome.from) {
+        // A gnome that is already off the lawn has no way to walk, only a blow that the picture still has to show.
+        if (gnome.from >= 0 && at !== gnome.from) {
           const t = share * share * (3 - 2 * share);
           figure.face(to.x - from.x, to.z - from.z);
           const far = distance(grid(state.garden.radius), gnome.from, at);
