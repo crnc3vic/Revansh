@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { colorName, decimal, eachLang, grouped, inLang, LANGS, plural, translations } from "./language.ts";
+import { colorName, decimal, eachLang, grouped, inLang, LANGS, type Lang, plural, translations } from "./language.ts";
 
 describe("languages", () => {
   it("formats Czech scores and numbers", () => {
@@ -7,6 +7,16 @@ describe("languages", () => {
     expect([1, 2, 4, 5, 21].map((n) => plural("cs", n, forms))).toEqual(["bod", "body", "body", "bodů", "bodů"]);
     expect(decimal("cs", 1.5)).toBe("1,5");
     expect(grouped("cs", 12000)).toBe("12\u00a0000");
+  });
+
+  it("puts the marks of a new language between the thousands", () => {
+    const marks = (lang: string) => grouped(lang as Lang, 1234567.4);
+    expect(["en", "hr", "fr", "ru"].map(marks)).toEqual([
+      "1,234,567",
+      "1.234.567",
+      "1\u202f234\u202f567",
+      "1\u00a0234\u00a0567",
+    ]);
   });
 
   it("counts in Croatian", () => {

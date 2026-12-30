@@ -92,9 +92,17 @@ export function plural(lang: Lang, n: number, forms: Forms): string {
 export const decimal = (lang: Lang, n: number, digits = 1): string =>
   lang === "en" ? n.toFixed(digits) : n.toFixed(digits).replace(".", ",");
 
+const thousands = new Map<string, Intl.NumberFormat>();
+
 /** A whole number with the language's own mark between the thousands: 12,500 or 12.500. Not for years. */
-export const grouped = (lang: Lang, n: number): string =>
-  String(Math.round(n)).replace(/\B(?=(\d{3})+$)/g, lang === "en" ? "," : lang === "cs" ? "\u00a0" : ".");
+export function grouped(lang: Lang, n: number): string {
+  let format = thousands.get(lang);
+  if (!format) {
+    format = new Intl.NumberFormat(lang, { maximumFractionDigits: 0 });
+    thousands.set(lang, format);
+  }
+  return format.format(Math.round(n));
+}
 
 const COLORS: Record<Lang, readonly string[]> = {
   en: ["Red", "Blue", "Yellow", "Green", "Pink", "Cyan", "Violet", "White"],
