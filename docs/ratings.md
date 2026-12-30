@@ -39,6 +39,7 @@ Only the owner decides. A low estimate alone is a reason to play a game, not to 
 | Three Turns    | 82       | 10 7 9 7 7 | 68%           | The same words three times. Needs four people, and a shy one may dislike the stage     |
 | Bad Sketch     | 80       | 9 9 7 7 7  | 75%           | Bad drawings are funny. 137 words                                                      |
 | Blame the Goat | 80       | 9 8 7 7 8  | team won 57%  | Everyone is tied together, and somebody gets the blame                                 |
+| Out of Context | 79       | 9 7 9 7 7  | not measured  | Every answer is a riddle about a friend. Only 48 cards so far                          |
 | Buzzkill       | 79       | 7 9 9 8 7  | 63%           | A quiz in which knowing your friends counts. 10,904 questions                          |
 | Fuse           | 79       | 8 8 8 8 7  | 78%           | A proven genre with a readable twist                                                   |
 | Shove          | 78       | 9 9 8 6 6  | 85%           | One button, big splashes                                                               |
@@ -49,6 +50,8 @@ Only the owner decides. A low estimate alone is a reason to play a game, not to 
 | Cold Feet      | 76       | 9 6 6 8 8  | 53%           | The players make their own chaos. Exact jumps on glass are the risk                    |
 | Mammoth Lie    | 76       | 9 7 7 6 8  | 30%           | Drawing and lying at once. 71 prompts                                                  |
 | Overtime       | 75       | 8 9 8 5 7  | 85%           | Clear at once, with teams. One table only                                              |
+| Pin Drop       | 76       | 9 8 8 5 7  | not measured  | Funny at once, and everybody talks. The rounds are alike                               |
+| Torn Map       | 76       | 9 7 7 7 7  | team won 74%  | Everybody shouts at once. Useless without talking, and bots cannot talk                |
 | Loophole       | 74       | 8 5 8 9 7  | 60%           | Friends work each other out, and new rules every round. Many buttons for a first match |
 | Bet the Number | 73       | 7 7 9 7 7  | 35%           | You can win by knowing who knows. 314 questions. The betting needs one round to learn  |
 | Updraft        | 70       | 8 7 6 7 6  | 85%           | Funny knockouts. Two buttons, jumps and wind are a lot for a thumb                     |

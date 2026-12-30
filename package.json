@@ -21,6 +21,7 @@
     "check": "pnpm types && pnpm lint && pnpm test && pnpm build && pnpm image",
     "pr-check": "node tools/pr-check.ts",
     "playtest": "node tools/playtest.mjs",
+    "photos": "node tools/photos.mjs",
     "playtest:all": "node tools/playtest-all.mjs"
   },
   "dependencies": {

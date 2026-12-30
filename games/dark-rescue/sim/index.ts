@@ -584,19 +584,25 @@ function putDown(state: State, p: Player): void {
   item.y = p.y;
 }
 
+/** The nearest thing that somebody could take from where they stand, or -1. */
+export function inReach(state: Readonly<State>, p: Readonly<Spot>): number {
+  let best = -1;
+  let least: number = RULES.reach;
+  state.items.forEach((item, n) => {
+    if (item.holder >= 0 || item.fly || far(item, p) >= least) return;
+    least = far(item, p);
+    best = n;
+  });
+  return best;
+}
+
 function takeAndDrop(state: State, m: Mine, emit: Emit): void {
   const wants = state.players.filter((p) => p.wantsTake > 0 && standing(p) && !p.pull);
   if (wants.length === 0) return;
   // Everybody first says what they reach for. Whoever is nearest gets it.
   const claims = wants.map((p) => {
-    let best = -1;
-    let least: number = RULES.reach;
-    state.items.forEach((item, n) => {
-      if (item.holder >= 0 || item.fly || far(item, p) >= least) return;
-      least = far(item, p);
-      best = n;
-    });
-    return { p, item: best, least };
+    const item = inReach(state, p);
+    return { p, item, least: item < 0 ? RULES.reach : far(state.items[item] as Item, p) };
   });
   for (const { p, item: n, least } of claims) {
     if (claims.some((c) => c.p !== p && c.item === n && n >= 0 && c.least < least)) continue;

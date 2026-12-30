@@ -9,6 +9,7 @@ import type {
   Layout,
   PadLayout,
   PadSample,
+  Picture,
   SliderLayout,
   TextLayout,
   UpMessage,
@@ -167,10 +168,12 @@ export class Controls {
     const note = h("p", { class: "note" });
     const labels = ids.map((id) => ({ id, label: h("span") }));
     const buttons = labels.map(({ id, label }) => h("div", { class: `button ${id}`, "data-control": id }, label));
+    const picture = seen();
     const update: Update = (next) => {
       if (next.kind !== "pad" || next.stick !== layout.stick) return false;
       if ((["a", "b"] as const).some((id) => (next[id] === undefined) !== (layout[id] === undefined))) return false;
       note.textContent = next.note ?? "";
+      picture.show(next.picture);
       labels.forEach(({ id, label }, i) => {
         const name = next[id] ?? "";
         label.textContent = name;
@@ -182,6 +185,7 @@ export class Controls {
     update(layout);
     app.replaceChildren(
       h("div", { class: "who" }, badge(seat) as unknown as Node, note),
+      picture.canvas,
       h(
         "div",
         { class: "pad" },
@@ -465,6 +469,24 @@ function hand(app: HTMLElement, layout: HandLayout, act: (a: Action) => void): U
 }
 
 const SVG = "http://www.w3.org/2000/svg";
+/** A drawing that only this player may see. */
+function seen(): { canvas: HTMLCanvasElement; show(picture: Picture | undefined): void } {
+  const canvas = h("canvas", { class: "paper seen", width: PAGE, height: PAGE }) as HTMLCanvasElement;
+  let drawn = "";
+  return {
+    canvas,
+    show(picture) {
+      canvas.hidden = !picture;
+      const { ink = "", colors = [] } = picture ?? {};
+      if (ink === drawn) return;
+      drawn = ink;
+      const c = canvas.getContext("2d") as CanvasRenderingContext2D;
+      c.clearRect(0, 0, PAGE, PAGE);
+      paintDrawing(c, unpackDrawing(ink), PAGE, colors);
+    },
+  };
+}
+
 /** Size of a hexagon in the picture, corner to centre, for a width of 100. */
 const CORNER = 100 / Math.sqrt(3);
 
@@ -696,8 +718,7 @@ function text(app: HTMLElement, first: TextLayout, act: (a: Action) => void): Up
   const low = h("span");
   const high = h("span");
   const scale = h("div", { class: "scale" }, h("i"), h("div", { class: "slider-ends" }, low, high));
-  const picture = h("canvas", { class: "paper seen", width: PAGE, height: PAGE }) as HTMLCanvasElement;
-  let drawn = "";
+  const picture = seen();
   const write = () => {
     cards.hidden = !layout.cards;
     cards.replaceChildren(
@@ -707,14 +728,7 @@ function text(app: HTMLElement, first: TextLayout, act: (a: Action) => void): Up
     low.textContent = layout.scale?.low ?? "";
     high.textContent = layout.scale?.high ?? "";
     scale.style.setProperty("--at", `${layout.scale?.at ?? 0}%`);
-    const { ink = "", colors = [] } = layout.picture ?? {};
-    picture.hidden = !layout.picture;
-    if (ink !== drawn) {
-      drawn = ink;
-      const c = picture.getContext("2d") as CanvasRenderingContext2D;
-      c.clearRect(0, 0, PAGE, PAGE);
-      paintDrawing(c, unpackDrawing(ink), PAGE, colors);
-    }
+    picture.show(layout.picture);
     extra.textContent = layout.button ?? "";
     extra.hidden = !layout.button;
     headline(title, layout);
@@ -747,7 +761,7 @@ function text(app: HTMLElement, first: TextLayout, act: (a: Action) => void): Up
       title,
       cards,
       scale,
-      picture,
+      picture.canvas,
       h(
         "div",
         { class: "line" },

@@ -3,6 +3,7 @@ import { wordIn } from "@gamerr/kit/doodles";
 import { clue, isFinal, type Player, type State, secret, sideOf } from "../sim/index.ts";
 import type { Text } from "../text/en.ts";
 import { FRAMES } from "./gallery.ts";
+import { Wall } from "./wall.ts";
 import "./hud.css";
 
 const BUBBLE_SECONDS = 3.5;
@@ -32,6 +33,7 @@ export class Hud {
   private readonly news = el("div", "bs-news");
   private readonly tags = [el("div", "bs-tag"), el("div", "bs-tag")] as const;
   private readonly places = new Map<number, Place>();
+  private readonly wall: Wall;
   private clueKey = "";
   private phaseKey = "";
   private callFor = 0;
@@ -49,7 +51,8 @@ export class Hud {
     }
     this.ring = svg.lastElementChild as SVGCircleElement;
     this.clock.append(svg, this.time);
-    this.root.append(this.clue, this.clock, this.round, ...this.tags);
+    this.wall = new Wall(this.names, text);
+    this.root.append(this.clue, this.clock, this.round, ...this.tags, this.wall.root);
     this.tags.forEach((tag, i) => {
       tag.style.left = `${(FRAMES[i as 0 | 1] as { x: number }).x}px`;
     });
@@ -92,6 +95,7 @@ export class Hud {
       this.turnPage(state);
     }
     this.showClue(state);
+    this.wall.update(state);
     const running = state.phase === "draw";
     const left = Math.max(0, state.left);
     setText(this.time, running ? `${Math.ceil(left)}` : "");
@@ -161,7 +165,7 @@ export class Hud {
     place.plate.classList.toggle("leads", p.score > 0 && state.players.every((q) => q.score <= p.score));
     const artist = sideOf(state, p.seat) !== null;
     place.plate.classList.toggle("draws", artist && (state.phase === "draw" || state.phase === "ready"));
-    const reveal = state.phase === "reveal";
+    const reveal = state.phase === "reveal" || state.phase === "prizes";
     place.gain.classList.toggle("show", reveal && p.gained > 0);
     if (reveal) setText(place.gain, `+${p.gained}`);
     const solved = p.solvedAt !== null && (state.phase === "draw" || state.phase === "votes");

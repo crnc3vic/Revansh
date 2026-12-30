@@ -295,8 +295,8 @@ export const goalOf = (p: Readonly<Player>, g: Readonly<Gnome>): number =>
 
 function countVotes(state: State): void {
   const votes = state.players.filter((p) => p.person && p.answer >= 0);
-  const plain = votes.filter((p) => p.answer === 1).length;
-  state.secrets = plain * 2 <= votes.length;
+  // A tie means no: the plain game is the easier one to learn.
+  state.secrets = votes.filter((p) => p.answer === 1).length * 2 > votes.length;
   if (state.secrets) {
     // A ring: everybody is the mark of exactly one other player.
     const ring = shuffle(state.rng, state.players);

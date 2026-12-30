@@ -1,7 +1,19 @@
-import { type Input, input, mix, NO_INPUT, type Rng, rand, readDoodle, type Skill, STEP } from "@gamerr/kit";
+import {
+  type Drawing,
+  type Input,
+  input,
+  mix,
+  NO_INPUT,
+  type Rng,
+  rand,
+  readDoodle,
+  type Skill,
+  STEP,
+} from "@gamerr/kit";
 import { DOODLES, resemblance, wordIn } from "@gamerr/kit/doodles";
 import { clue, drawId, guessId, type Player, type Side, type State, secret, sideOf, voteId } from "./sim/index.ts";
 import { RULES } from "./sim/rules.ts";
+import { hasVoted, judgeId, others, paintId, type Sheet, type Show, showWords } from "./sim/show.ts";
 import { plain } from "./sim/words.ts";
 
 /**
@@ -18,6 +30,8 @@ const SKILL = {
 const PIECE = 5;
 
 export function bot(state: Readonly<State>, seat: number, skill: Skill, rng: Rng): Input {
+  if (state.phase === "paint") return paint(state, seat, skill);
+  if (state.phase === "judge") return judge(state, seat, rng);
   if (state.phase !== "draw" && state.phase !== "votes") return NO_INPUT;
   const side = sideOf(state, seat);
   if (side !== null) return state.phase === "draw" ? draw(state, seat, side, skill) : NO_INPUT;
@@ -26,15 +40,43 @@ export function bot(state: Readonly<State>, seat: number, skill: Skill, rng: Rng
   return state.phase === "draw" ? guess(state, me, skill, rng) : NO_INPUT;
 }
 
-/** Draws the doodle of the word: its own size, place, direction and order, with a human hand. */
-function draw(state: Readonly<State>, seat: number, side: Side, skill: Skill): Input {
+const draw = (state: Readonly<State>, seat: number, side: Side, skill: Skill): Input =>
+  sketch(state, seat, skill, state.pages[side], drawId(state), readDoodle(secret(state).doodle));
+
+/** Both things of the show, one beside the other. */
+function paint(state: Readonly<State>, seat: number, skill: Skill): Input {
+  const show = state.show as Show;
+  const sheet = show.sheets.find((s) => s.seat === seat) as Sheet;
+  const strokes = showWords(show).flatMap((word, i) =>
+    readDoodle(word.doodle).map((line) => line.map((v, k) => (k % 2 === 0 ? v * 0.56 + i * 0.44 : v * 0.56 + 0.22))),
+  );
+  return sketch(state, seat, skill, sheet, paintId(show), strokes);
+}
+
+/** Bots have no taste, so they take any picture that has something on it. */
+function judge(state: Readonly<State>, seat: number, rng: Rng): Input {
+  const show = state.show as Show;
+  if (hasVoted(show, seat) || RULES.show.judgeSeconds - state.left < 3 + mix(state.salt, seat, 31) * 5) return NO_INPUT;
+  const options = others(show, seat).flatMap((s, value) => (s.ink > 0 ? [value] : []));
+  const value = options[Math.floor(rand(rng) * options.length)] ?? 0;
+  return input({ actions: [{ type: "choice", id: judgeId(show), value }] });
+}
+
+/** Draws doodles with their own size, place, direction and order, with a human hand. */
+function sketch(
+  state: Readonly<State>,
+  seat: number,
+  skill: Skill,
+  page: Readonly<Drawing>,
+  id: string,
+  doodle: number[][],
+): Input {
   const { shake, bend, pace } = SKILL[skill];
   const mood = (n: number) => mix(state.salt, seat, n);
-  const page = state.pages[side];
   const time = state.elapsed - 1.2 - mood(1) * 1.8;
   const due = Math.floor((time * pace * (0.8 + mood(2) * 0.4)) / PIECE);
   if (page.pieces >= due) return NO_INPUT;
-  let strokes = readDoodle(secret(state).doodle);
+  let strokes = doodle;
   // Some begin with the last detail.
   if (mood(3) < 0.35) strokes = strokes.reverse();
   // Some forget a detail, but never a big line.
@@ -59,7 +101,7 @@ function draw(state: Readonly<State>, seat: number, side: Side, skill: Skill): I
   const [x0, y0] = place(first[0] as number, first[1] as number, 0);
   const ink = page.strokes[0];
   if (ink && (ink[0] !== x0 || ink[1] !== y0))
-    return page.ink < 60 ? input({ actions: [{ type: "stroke", id: drawId(state), points: [] }] }) : NO_INPUT;
+    return page.ink < 60 ? input({ actions: [{ type: "stroke", id, points: [] }] }) : NO_INPUT;
   // Piece number `page.pieces` comes next. Pieces of one stroke overlap by a point, as from a phone.
   let skip = page.pieces;
   let n = 0;
@@ -75,7 +117,7 @@ function draw(state: Readonly<State>, seat: number, side: Side, skill: Skill): I
     const points: number[] = [];
     for (let i = from; i <= Math.min(count - 1, from + PIECE); i++)
       points.push(...place(line[i * 2] as number, line[i * 2 + 1] as number, n + i));
-    return input({ actions: [{ type: "stroke", id: drawId(state), points }] });
+    return input({ actions: [{ type: "stroke", id, points }] });
   }
   return NO_INPUT;
 }

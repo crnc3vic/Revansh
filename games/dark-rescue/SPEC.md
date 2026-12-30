@@ -36,7 +36,7 @@
 
 From five players on there are always two badgers. Two players meet only one.
 
-**Phone:** the pad, with a stick and two buttons. The first says what it does with the thing in your hands: Whistle, Light, Throw, Pull or Listen. It is dim while it rests. The second is Take, or Put down with full hands. The line above names the thing.
+**Phone:** the pad, with a stick and two buttons. The first says what it does with the thing in your hands: Whistle, Light, Throw, Pull or Listen. It is dim while it rests. The second is Take, or Put down with full hands. The line above says what the thing in your hands does. With empty hands it says what to do next, or what the thing at your feet does, and Take lights up only beside a thing.
 
 **TV:** a fixed camera that shows the whole mine, so nobody runs off the picture. What has been seen stays faintly visible in blue. Everyone glows a little and carries their shape above the head. Oil top left, who carries what in the middle, name of the mine top right.
 

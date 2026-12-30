@@ -1,3 +1,10 @@
+import type { GameOption } from "@gamerr/kit";
+
+/** How often everybody draws at once in a full match. */
+export const OPTIONS = [
+  { id: "shows", values: ["0", "1", "3"], usual: "1", onlyFull: true },
+] as const satisfies readonly GameOption[];
+
 /** Every number that affects play. */
 export const RULES = {
   /** Two people are named and everyone looks up. No secret yet. */
@@ -15,6 +22,9 @@ export const RULES = {
   /** What an artist gets for each guesser their page convinced, by number of players. Few guessers pay more. */
   credit: { 3: 5, 4: 4, 5: 3, 6: 2, 7: 2, 8: 1 } as Record<number, number>,
   finalRound: 2,
+
+  /** When everybody draws at once. `vote` is what each vote pays. */
+  show: { callSeconds: 4.5, paintSeconds: 35, judgeSeconds: 15, prizeSeconds: 8, vote: 2 },
 
   /** Share of the drawing time after which a letter appears, for words of at least that many letters. */
   letters: [

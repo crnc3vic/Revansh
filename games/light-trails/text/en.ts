@@ -28,6 +28,8 @@ export const en = {
   gained: (n: number) => `+${n} in this round.`,
   gainedNothing: "Nothing in this round.",
   burst: "Burst",
+  noShield: "Ride beside their light: get a shield",
+  shield: "Shield: you survive one hit",
   ghost: "Ghost: keep stealing light",
 
   // TV

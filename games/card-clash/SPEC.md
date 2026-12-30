@@ -46,7 +46,7 @@ A working title. It has not been checked for trademarks. The catalogue called th
 - When time runs out, a last card on the clock may finish its count.
 - When nobody can draw, the played cards are shuffled into a new deck.
 
-**Phone:** the kit's `hand`. Cards that fit now are bright. The title says which hours fit. While a last card stands, only a match is bright. The phone does not point out other knocks: seeing them on the TV is the skill.
+**Phone:** the kit's `hand`. Cards that fit now are bright, and the others say "Later". A chosen card says whether it is next or waits. The title says which hours fit. While a last card stands, only a match is bright. The phone does not point out other knocks: seeing them on the TV is the skill.
 
 **TV:** the clock in the middle, with the hours in reach raised and lit. The card on it carries the shape of its owner. A ring shows the time to the next strike, and is red for a last card. The small pegs beside each hour are the cards of that hour: a dark one has been played. So a good player knows which last card nobody can match. Each player has a cuckoo clock in their colour with their shape, name, points, number of cards, and the backs of their cards. Known cards lie face up. The bird leans out when its player is ready, which says nothing about the card. The backs lie in random order for the same reason.
 

@@ -112,7 +112,9 @@ export class Lobby {
   private fill(): void {
     const { show, session } = this;
     if (!show) return;
-    show.pick(session.game.id, session.game.color);
+    // Before the first phone, a picture of a game stands where the figures would be.
+    if (session.people.some(Boolean)) show.pick(session.game.id, session.game.color);
+    else show.pick("", "#ff6b3d");
     show.seat(
       session.people.slice(0, MAX_SEATS).map((p, seat) => p && { color: seatLook(seat).color, connected: p.connected }),
     );

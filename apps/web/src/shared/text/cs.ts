@@ -8,6 +8,7 @@ export const cs: Text = {
   roomCode: "Kód místnosti",
   codeHint: "KÓD",
   codeOnTv: "Kód z televize",
+  openFirst: (a) => `Nejdřív otevři ${a} na televizi nebo počítači. Ukáže se tam kód.`,
   yourName: "Tvoje jméno",
   join: "Připojit se",
   joining: "Připojuji…",
@@ -131,6 +132,26 @@ export const cs: Text = {
   tooMany: (game, max) => `${game} – nejvýš ${max} ${players(max)}`,
   needsPeople: (n) => `Potřeba: ${n} ${players(n)} s telefonem`,
   tooFew: (n) => `Minimum: ${n} ${players(n)}. Nebo zapni boty.`,
+  tour: {
+    title: "Tvůj telefon je ovladač",
+    steps: ["Naskenuj kód foťákem v telefonu.", "Vyber hru v telefonu.", "Hraj tady, na velké obrazovce."],
+    allGames: "Ukázat všechny hry",
+    beController: "Ovládat hru z tohoto zařízení",
+  },
+
+  games: {
+    title: "Hry v Revanshi",
+    about: (n) =>
+      `${n} ${plural("cs", n, { one: "hra", few: "hry", other: "her" })} pro partu u jedné velké obrazovky. Ovladače jsou vaše telefony. Zdarma, bez účtu a bez instalace.`,
+    steps: (a) => [
+      `Otevři ${a} na televizi nebo počítači.`,
+      "Naskenuj tam kód telefonem.",
+      "Vyber hru v telefonu a hraj na velké obrazovce.",
+    ],
+    film: "Všechny hry za minutu",
+    join: "Mám kód",
+    bigScreen: "Spustit na této obrazovce",
+  },
   app: {
     update: (a) => `Novou verzi aplikace najdeš na ${a}`,
     link: "Stáhnout pro Android TV",
@@ -144,6 +165,8 @@ export const cs: Text = {
       "Spusť Downloader a zadej tuhle adresu.",
       "Pokud tě televize vyzve, povol Downloaderu instalaci aplikací. Pak vyber Instalovat.",
     ],
+    stuck:
+      "Downloader zůstává na „Connecting“? Aktualizuj ho v Obchodě Play a zkontroluj každé písmeno adresy. Nebo si soubor stáhni do telefonu a pošli ho do televize aplikací Send files to TV, je zdarma.",
     again: "Při aktualizaci postupuj stejně.",
     others:
       "Na jiných televizích, třeba Samsung nebo LG, aplikaci nepotřebuješ. V prohlížeči na televizi otevři tuhle adresu.",
@@ -178,10 +201,9 @@ export const cs: Text = {
   playerRange: (min, max) => range(`${min}–${max}`),
   roundCount: "1 kolo",
   minutes: (n) => `${n} min`,
-  botsFillIn: "volná místa doplní boti",
+  botsFillIn: "doplní vás boti",
   noBots: "bez botů",
   connecting: "Připojuji…",
-  firstPhonePicks: "Kdo se připojí první, vybírá hru",
   picks: (name) => `${name} vybírá a spouští hru`,
   audience: (n) => `V publiku: ${n}`,
   slowWifi: "pomalá Wi-Fi",

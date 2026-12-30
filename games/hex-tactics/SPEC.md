@@ -16,7 +16,7 @@ A working title. A quick web search on 2026-12-23 found no game with this name, 
 
 **Before the first round**
 
-1. With three or more players, everyone votes on secrets. Only people count, and a tie means yes.
+1. With three or more players, everyone votes on secrets. Only people count, and a tie means no, because the plain game is easier to learn. Each answer says what it means.
 2. Everyone chooses which of the four gnomes stays at home. The other three play.
 
 **One round**

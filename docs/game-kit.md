@@ -38,6 +38,7 @@
 - `picture.ts` explains the game when it opens, in two frames without words: what a player does, and what wins. Draw them with `@gamerr/kit/picture`, whose shapes and colours are the same for every game. Show the button that the frame is about pressed on its `pad`, one idea per frame, and nothing that the rules do not say. The three lines of `how` appear when somebody taps "Read the rules" on the phone, and while the menu is open.
 - `kind` puts the game into a group of the picker.
 - `icon.svg` stands beside the title on phones and on the TV, on a tile in the `color` of the game. Draw one thing that only this game has, in a box of 48 × 48 with about 4 free on each side: flat shapes in `#1d0a29` and `#fff1de`, gold `#ffc43d` for one small detail, no letters and no background. Look at it at 28 pixels.
+- `photo.jpg` shows the game before anybody has joined: in the empty lobby, on the page `/games` and in the first pictures of a visitor. It is 800 by 450 and comes from a real match. With `pnpm dev` running, `pnpm photos --game <id> --base http://localhost:5173` plays one and saves a picture every four seconds in `playtest-output/photos/<id>`. Choose a moment in which something happens, then `pnpm photos --game <id> --keep <second>`. It needs [ffmpeg](https://ffmpeg.org/download.html). A game without a photo is listed with its icon.
 - A person can become a bot in the middle of a match and return. Keep nothing outside the state.
 
 ## Languages
@@ -62,7 +63,7 @@ Each phone shows the language its player picked, or else that of the room, which
 ## Phones
 
 - `controls` runs 20 times a second for each phone. The result is sent only when it changes.
-- On a `pad`, labels, `aOff`, `bOff` and `note` may change freely, so let a button say what it does right now, and dim it when it does nothing. Another `stick`, or a button that comes or goes, rebuilds the pad and drops a held thumb.
+- On a `pad`, labels, `aOff`, `bOff` and `note` may change freely, so let a button say what it does right now, and dim it when it does nothing. Another `stick`, or a button that comes or goes, rebuilds the pad and drops a held thumb. `picture` puts a private drawing above the thumbs, such as a piece of a map.
 - `flick`, `text`, `draw` and `hand` keep the finger, the typed text, the drawing and the place of every card while their `id` stays. Titles and hints may change.
 - An option of `choices` that is a player gets its `seat`, so the phone shows the colour and shape. A rule or explanation goes into `detail`.
 - A `choices`, `flick`, `text` or `draw` layout needs a new `id` for each new question.

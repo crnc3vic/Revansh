@@ -33,6 +33,7 @@ import {
   voteId,
 } from "./sim/index.ts";
 import { RULES } from "./sim/rules.ts";
+import { judgeId, others, paintId, type Show } from "./sim/show.ts";
 import { isRight, plain } from "./sim/words.ts";
 
 /** Plays one step in which some seats do something. Returns what happened. */
@@ -334,6 +335,64 @@ describe("a match", () => {
     }
     // Pure chance would give 25%.
     expect(wins / matches).toBeGreaterThan(0.45);
+  });
+});
+
+describe("when everybody draws", () => {
+  const showing = (count: number, options?: Record<string, string>): State => {
+    const state = create({ ...setup(count, 3, "full"), ...(options ? { options } : {}) });
+    until(state, "call", 600);
+    return state;
+  };
+
+  it("comes as often as the host chose, never in a quick match, and never as the last round", () => {
+    const shows = (value: string, length: "quick" | "full" = "full") =>
+      create({ ...setup(6, 1, length), options: { shows: value } });
+    expect(shows("0").showsAfter).toEqual([]);
+    expect(shows("1").showsAfter).toEqual([3]);
+    expect(shows("3").showsAfter).toHaveLength(3);
+    expect(shows("3", "quick").showsAfter).toEqual([]);
+    for (const n of [3, 4, 5, 6, 7, 8]) {
+      const state = create({ ...setup(n, 1, "full"), options: { shows: "3" } });
+      expect(new Set(state.showsAfter).size).toBe(3);
+      expect(Math.max(...state.showsAfter)).toBeLessThan(state.rounds);
+      expect(new Set([...state.words, ...state.showWords.flat()]).size).toBe(state.words.length + 6);
+    }
+  });
+
+  it("gives everybody a page, a vote for somebody else, and points for votes", () => {
+    const state = showing(4);
+    const before = state.players.map((p) => p.score);
+    const { round } = state;
+    until(state, "paint");
+    const show = state.show as Show;
+    const line = [{ type: "stroke" as const, id: paintId(show), points: [0.1, 0.1, 0.5, 0.5] }];
+    act(state, { 0: line, 1: line, 2: line, 3: line });
+    expect(show.sheets.every((s) => s.strokes.length === 1)).toBe(true);
+    until(state, "judge");
+    const votes = state.players.map((p) => {
+      const value = others(show, p.seat).findIndex((s) => s.seat === (p.seat === 0 ? 1 : 0));
+      const vote: Action[] = [{ type: "choice", id: judgeId(show), value }];
+      return [p.seat, vote] as const;
+    });
+    act(state, Object.fromEntries(votes));
+    expect(state.phase).toBe("prizes");
+    expect(state.players.map((p, i) => p.score - (before[i] as number))).toEqual([6, 2, 0, 0]);
+    until(state, "ready");
+    expect(state.round).toBe(round + 1);
+  });
+
+  it("goes on without those who do not vote, and takes only one vote from each", () => {
+    const state = showing(5);
+    until(state, "judge");
+    const show = state.show as Show;
+    const vote = [{ type: "choice" as const, id: judgeId(show), value: 0 }];
+    act(state, { 2: vote });
+    act(state, { 2: vote });
+    expect(show.sheets.flatMap((s) => s.fans)).toEqual([2]);
+    act(state, { 3: [{ type: "choice", id: judgeId(show), value: 7 }] });
+    until(state, "prizes");
+    expect(show.sheets.flatMap((s) => s.fans)).toEqual([2]);
   });
 });
 

@@ -1,6 +1,8 @@
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
-import { defineConfig, type Plugin } from "vite";
+import type { AnyGame } from "@gamerr/kit";
+import { defineConfig, type Plugin, runnerImport } from "vite";
+import type { ListedGame } from "./src/games/catalogue.d.ts";
 
 const here = import.meta.dirname;
 
@@ -12,6 +14,25 @@ const leanQuestions: Plugin = {
     if (!/content\/questions\/\w+\.json$/.test(id)) return;
     const items = JSON.parse(code) as Record<string, unknown>[];
     return JSON.stringify(items.map(({ source: _, checked: __, ...item }) => item));
+  },
+};
+
+/** The page with all games shows some words of each. The games themselves, with their questions, are three megabytes. */
+const catalogue: Plugin = {
+  name: "catalogue",
+  resolveId: (id) => (id === "virtual:catalogue" ? `\0${id}` : undefined),
+  async load(id) {
+    if (id !== "\0virtual:catalogue") return;
+    const file = resolve(here, "src/tv/games.ts");
+    const { GAMES } = (await runnerImport<{ GAMES: AnyGame[] }>(file, { configFile: false })).module;
+    const games = GAMES.map(({ id, players, minutes, kind, color, texts }): ListedGame => {
+      const words = texts.languages.map((lang) => {
+        const { title, tagline } = texts.in(lang);
+        return [lang, { title, tagline }];
+      });
+      return { id, players, minutes, kind, color, words: Object.fromEntries(words) };
+    });
+    return `export default ${JSON.stringify(games)}`;
   },
 };
 
@@ -39,7 +60,7 @@ const notices: Plugin = {
 
 export default defineConfig({
   root: here,
-  plugins: [leanQuestions, notices],
+  plugins: [leanQuestions, catalogue, notices],
   build: {
     // The oldest TVs we support run Chromium 94.
     target: ["chrome94", "safari16"],
@@ -49,6 +70,7 @@ export default defineConfig({
         tv: resolve(here, "index.html"),
         play: resolve(here, "play.html"),
         app: resolve(here, "app.html"),
+        games: resolve(here, "games.html"),
         host: resolve(here, "host.html"),
       },
     },

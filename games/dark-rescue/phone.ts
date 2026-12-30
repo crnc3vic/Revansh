@@ -1,5 +1,5 @@
 import type { Lang, Layout } from "@gamerr/kit";
-import { depths, type Player, type State } from "./sim/index.ts";
+import { depths, inReach, type Player, type State } from "./sim/index.ts";
 import type { Spot } from "./sim/mine.ts";
 import { texts } from "./text/index.ts";
 
@@ -24,7 +24,8 @@ export function controls(state: Readonly<State>, seat: number, lang: Lang): Layo
     // The lamp and the bell never need a rest.
     aOff: idle || (me.cool > 0 && item?.kind !== "lamp" && item?.kind !== "bell"),
     b: item ? text.drop : text.take,
-    bOff: idle,
+    // Lights up beside a thing, and the line above says what that thing does.
+    bOff: idle || (!item && inReach(state, me) < 0),
     note: note(state, me, lang),
   };
 }
@@ -34,7 +35,11 @@ function note(state: Readonly<State>, me: Readonly<Player>, lang: Lang): string 
   if (state.phase === "brief") return text.ready;
   if (me.down > 0) return text.down;
   const item = state.items[me.item];
-  if (!item) return text.hands.none;
+  if (!item) {
+    const near = state.items[inReach(state, me)];
+    if (near) return text.hands[near.kind];
+    return state.goat.mode === "tied" ? text.find : text.bring;
+  }
   if (item.kind !== "horn" || me.hears === 0) return text.hands[item.kind];
   // How far it is stands only here. The TV shows no more than a glimmer.
   const badger = state.badgers.reduce((a, b) => (apart(b, me) < apart(a, me) ? b : a));

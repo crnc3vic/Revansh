@@ -31,7 +31,10 @@ export const cs: Text = {
   starting: "Tvoji trpaslíci se probouzejí",
   startingText: "Najdi na televizi svou barvu.",
   voteTitle: "Zahrajeme si s tajnými úkoly?",
-  voteOptions: ["Ano, s úkoly", "Ne, otevřený boj"],
+  voteOptions: [
+    { text: "Ne, otevřený boj", detail: "Nejlepší napoprvé. Body jsou za záhony" },
+    { text: "Ano, s úkoly", detail: "Každý má navíc tajný úkol za body" },
+  ],
   benchTitle: "Hrají tři trpaslíci. Kdo zůstane doma?",
   walkTo: (kind) => `${kind} – kam má jít? Klepni na políčko`,
   leapTo: (kind) => `${kind} – kam má skočit? Klepni na políčko`,

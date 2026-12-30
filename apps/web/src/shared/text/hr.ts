@@ -7,6 +7,7 @@ export const hr: Text = {
   roomCode: "Kod sobe",
   codeHint: "KOD",
   codeOnTv: "Kod na TV-u",
+  openFirst: (address) => `Prvo otvori ${address} na TV-u ili računalu. Tamo piše kod.`,
   yourName: "Tvoje ime",
   join: "Uđi",
   joining: "Ulaziš…",
@@ -134,6 +135,27 @@ export const hr: Text = {
   needsPeople: (n) => `Treba ${n} ${players(n)}, bez botova`,
   tooFew: (min) => `Treba ${min} ${players(min)}, ili uključi botove`,
 
+  tour: {
+    title: "Tvoj mobitel je kontroler",
+    steps: ["Skeniraj kod kamerom mobitela.", "Odaberi igru na mobitelu.", "Igraj ovdje, na velikom ekranu."],
+    allGames: "Pogledaj sve igre",
+    beController: "Neka ovaj uređaj bude kontroler",
+  },
+
+  games: {
+    title: "Igre u Revanshu",
+    about: (n) =>
+      `${n} ${plural("hr", n, { one: "igra", few: "igre", other: "igara" })} za društvo na jednom velikom ekranu. Mobiteli su kontroleri. Besplatno, bez računa i bez instalacije.`,
+    steps: (address) => [
+      `Otvori ${address} na TV-u ili računalu.`,
+      "Skeniraj tamošnji kod mobitelom.",
+      "Odaberi igru na mobitelu i igraj na velikom ekranu.",
+    ],
+    film: "Sve igre u jednoj minuti",
+    join: "Imam kod",
+    bigScreen: "Pokreni na ovom ekranu",
+  },
+
   app: {
     update: (address: string) => `Nova verzija ove aplikacije je spremna: ${address}`,
     link: "Preuzmi aplikaciju za Android TV",
@@ -147,6 +169,8 @@ export const hr: Text = {
       "Otvori Downloader i upiši ovu adresu:",
       "Ako TV pita, dopusti Downloaderu instaliranje aplikacija. Zatim odaberi Instaliraj.",
     ],
+    stuck:
+      "Downloader stoji na „Connecting“? Ažuriraj ga u Trgovini Play i provjeri svako slovo adrese. Ili preuzmi datoteku na mobitel i pošalji je na TV besplatnom aplikacijom Send files to TV.",
     again: "Za novu verziju ponovi isto.",
     others: "Drugi televizori, kao Samsung i LG, ne trebaju aplikaciju. Otvori ovu adresu u pregledniku TV-a:",
     phones: "Ni mobiteli ne trebaju aplikaciju. Oni skeniraju kod s TV-a.",
@@ -183,7 +207,6 @@ export const hr: Text = {
   botsFillIn: "botovi uskaču",
   noBots: "bez botova",
   connecting: "Spajanje…",
-  firstPhonePicks: "Prvi mobitel bira igru",
   picks: (name) => `${name} bira igru i pokreće je`,
   audience: (n) => `Publika: ${n}`,
   slowWifi: "spor Wi-Fi",

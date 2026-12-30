@@ -74,7 +74,7 @@ class GalleryView implements View<State> {
       this.ctx.audio.intensity = 0;
       for (const ink of this.inks) ink.reset();
     }
-    for (const event of events) this.react(event);
+    for (const event of events) this.react(event, state);
     const reveal = state.phase === "reveal" || state.phase === "done";
     const [a, b] = state.pages;
     const most = Math.max(a.fans.length, b.fans.length);
@@ -85,7 +85,7 @@ class GalleryView implements View<State> {
       this.scribble(this.inks[side].update(page, dt), side, dt);
     });
     for (const p of state.players) {
-      const draws = state.phase === "draw" && sideOf(state, p.seat) !== null;
+      const draws = state.phase === "paint" || (state.phase === "draw" && sideOf(state, p.seat) !== null);
       this.critics.get(p.seat)?.update(draws ? "drawing" : p.solvedAt !== null ? "done" : "watching", this.time, dt);
     }
     this.tick(state);
@@ -123,20 +123,25 @@ class GalleryView implements View<State> {
     const second = Math.ceil(state.left);
     if (second === this.lastSecond) return;
     this.lastSecond = second;
-    if (state.phase === "draw" && second <= 5 && second > 0)
+    if ((state.phase === "draw" || state.phase === "paint") && second <= 5 && second > 0)
       this.ctx.audio.tone({ freq: second === 1 ? 1180 : 880, time: 0.09, wave: "square", gain: 0.09 });
   }
 
-  private react(event: GameEvent): void {
+  private react(event: GameEvent, state: Readonly<State>): void {
     const { audio } = this.ctx;
     const seat = event.seat ?? 0;
     const critic = this.critics.get(seat);
     switch (event.type) {
       case "draw":
-        this.hud.say(this.text.draw, 0.9);
+        // In a show the words stand there.
+        if (state.phase === "draw") this.hud.say(this.text.draw, 0.9);
         audio.noise({ time: 0.5, from: 900, to: 240, gain: 0.22 });
         for (const [i, freq] of [392, 523, 659].entries())
           audio.tone({ freq, time: 0.25, gain: 0.16, delay: i * 0.07 });
+        return;
+      case "hang":
+        for (const [i, freq] of [330, 392, 494, 587, 659, 784].entries())
+          audio.tone({ freq, time: 0.2, gain: 0.13, delay: i * 0.18 });
         return;
       case "round":
         audio.noise({ time: 0.45, from: 260, to: 900, gain: 0.16 });

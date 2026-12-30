@@ -1,0 +1,946 @@
+[
+  {
+    "id": "card-01",
+    "en": {
+      "questions": ["What is under your bed?", "What would you save from a fire?", "What do you never lend to anyone?"],
+      "ready": ["An old box of cables", "My favourite blanket", "Socks, mostly"]
+    },
+    "hr": {
+      "questions": ["Što se skriva pod tvojim krevetom?", "Što spašavaš iz požara?", "Što nikad nikome ne posuđuješ?"],
+      "ready": ["Stara kutija s kabelima", "Najdraža dekica", "Uglavnom čarape"]
+    },
+    "cs": {
+      "questions": ["Co se skrývá pod tvojí postelí?", "Co zachraňuješ z požáru?", "Co nikdy nikomu nepůjčuješ?"],
+      "ready": ["Stará krabice s kabely", "Oblíbená deka", "Hlavně ponožky"]
+    }
+  },
+  {
+    "id": "card-02",
+    "en": {
+      "questions": [
+        "What do you do when nobody is looking?",
+        "What do you do in a lift?",
+        "What do you do before a big meeting?"
+      ],
+      "ready": ["Dance a little", "Talk to myself", "Check my teeth"]
+    },
+    "hr": {
+      "questions": ["Što radiš kad nitko ne gleda?", "Što radiš u liftu?", "Što radiš prije važnog sastanka?"],
+      "ready": ["Malo zaplešem", "Pričam sa sobom", "Provjeravam zube"]
+    },
+    "cs": {
+      "questions": ["Co děláš, když se nikdo nedívá?", "Co děláš ve výtahu?", "Co děláš před důležitou schůzkou?"],
+      "ready": ["Trochu tancuju", "Mluvím si pro sebe", "Kontroluju si zuby"]
+    }
+  },
+  {
+    "id": "card-03",
+    "en": {
+      "questions": [
+        "What do you say when you break a glass?",
+        "What do you say on a bad first date?",
+        "What do you say when the phone rings at night?"
+      ],
+      "ready": ["Oh no, not again", "I have to go now", "It was not me"]
+    },
+    "hr": {
+      "questions": [
+        "Što kažeš kad razbiješ čašu?",
+        "Što kažeš na lošem prvom spoju?",
+        "Što kažeš kad telefon zazvoni noću?"
+      ],
+      "ready": ["O ne, opet", "Moram ići", "Nisam ja"]
+    },
+    "cs": {
+      "questions": [
+        "Co řekneš, když rozbiješ skleničku?",
+        "Co řekneš na nepovedeném prvním rande?",
+        "Co řekneš, když v noci zazvoní telefon?"
+      ],
+      "ready": ["Ale ne, už zase", "Už musím jít", "Já za to nemůžu"]
+    }
+  },
+  {
+    "id": "card-04",
+    "en": {
+      "questions": [
+        "What smells better than it should?",
+        "What would you like as a perfume?",
+        "What tells you that you are at home?"
+      ],
+      "ready": ["A little petrol", "Old books", "Fresh bread"]
+    },
+    "hr": {
+      "questions": [
+        "Što miriše bolje nego što bi smjelo?",
+        "Što bi se trebalo prodavati kao parfem?",
+        "Što ti govori da si doma?"
+      ],
+      "ready": ["Malo benzina", "Stare knjige", "Svježi kruh"]
+    },
+    "cs": {
+      "questions": ["Co voní líp, než by mělo?", "Co by se mělo prodávat jako parfém?", "Co ti napoví, že jsi doma?"],
+      "ready": ["Trocha benzinu", "Staré knihy", "Čerstvý chleba"]
+    }
+  },
+  {
+    "id": "card-05",
+    "en": {
+      "questions": [
+        "What is always in your fridge?",
+        "What do you eat at three in the morning?",
+        "What do you serve to guests you do not like?"
+      ],
+      "ready": ["Half a lemon", "Cold pizza", "Something without a label"]
+    },
+    "hr": {
+      "questions": ["Što je uvijek u tvom hladnjaku?", "Što jedeš u tri ujutro?", "Što nudiš gostima koje ne voliš?"],
+      "ready": ["Pola limuna", "Hladna pizza", "Nešto bez etikete"]
+    },
+    "cs": {
+      "questions": ["Co máš vždycky v lednici?", "Co jíš ve tři ráno?", "Co nabízíš hostům, které nemáš v lásce?"],
+      "ready": ["Půlka citronu", "Studená pizza", "Něco bez etikety"]
+    }
+  },
+  {
+    "id": "card-06",
+    "en": {
+      "questions": [
+        "What takes you far too long?",
+        "What do you put off until tomorrow?",
+        "What would you pay somebody to do?"
+      ],
+      "ready": ["Getting up", "Answering messages", "Folding the laundry"]
+    },
+    "hr": {
+      "questions": ["Za što ti treba predugo?", "Što odgađaš do sutra?", "Za što bi se isplatilo platiti nekoga?"],
+      "ready": ["Ustajanje", "Odgovaranje na poruke", "Slaganje rublja"]
+    },
+    "cs": {
+      "questions": ["Co ti trvá moc dlouho?", "Co odkládáš na zítřek?", "Na co by se vyplatilo někoho najmout?"],
+      "ready": ["Vstávání", "Odpovídání na zprávy", "Skládání prádla"]
+    }
+  },
+  {
+    "id": "card-07",
+    "en": {
+      "questions": [
+        "What scares you more than it should?",
+        "What do you hear in the cellar?",
+        "What wakes you up at night?"
+      ],
+      "ready": ["A very small spider", "The boiler", "My neighbour's cat"]
+    },
+    "hr": {
+      "questions": ["Što te plaši više nego što bi trebalo?", "Što se čuje u podrumu?", "Što te budi noću?"],
+      "ready": ["Jako mali pauk", "Bojler", "Susjedova mačka"]
+    },
+    "cs": {
+      "questions": ["Co tě děsí víc, než by mělo?", "Co je slyšet ve sklepě?", "Co tě v noci budí?"],
+      "ready": ["Hodně malý pavouk", "Bojler", "Sousedovic kočka"]
+    }
+  },
+  {
+    "id": "card-08",
+    "en": {
+      "questions": [
+        "What would you name a boat?",
+        "What would you name a goldfish?",
+        "What name do you give to a home network?"
+      ],
+      "ready": ["Captain Splash", "Kevin", "Not Yours"]
+    },
+    "hr": {
+      "questions": [
+        "Kako bi se zvao tvoj brod?",
+        "Kako bi se zvala tvoja zlatna ribica?",
+        "Kako se zove tvoja kućna mreža?"
+      ],
+      "ready": ["Kapetan Pljus", "Kevin", "Nije Tvoje"]
+    },
+    "cs": {
+      "questions": [
+        "Jak by se jmenovala tvoje loď?",
+        "Jak by se jmenovala tvoje zlatá rybka?",
+        "Jak se jmenuje tvoje domácí síť?"
+      ],
+      "ready": ["Kapitán Šplouch", "Kevin", "Není Tvoje"]
+    }
+  },
+  {
+    "id": "card-09",
+    "en": {
+      "questions": [
+        "What do you always lose?",
+        "What do you find in an old winter coat?",
+        "What does your washing machine eat?"
+      ],
+      "ready": ["One glove", "A receipt from 2019", "The left sock"]
+    },
+    "hr": {
+      "questions": ["Što stalno gubiš?", "Što nađeš u starom zimskom kaputu?", "Što jede tvoja perilica?"],
+      "ready": ["Jedna rukavica", "Račun od lani", "Lijeva čarapa"]
+    },
+    "cs": {
+      "questions": ["Co pořád ztrácíš?", "Co najdeš ve starém zimním kabátě?", "Co žere tvoje pračka?"],
+      "ready": ["Jedna rukavice", "Účtenka z roku 2019", "Levá ponožka"]
+    }
+  },
+  {
+    "id": "card-10",
+    "en": {
+      "questions": [
+        "What is a bad present for a birthday?",
+        "What do you buy at a petrol station?",
+        "What do you bring when you are late to a party?"
+      ],
+      "ready": ["Sad flowers", "Windscreen washer", "A bag of ice"]
+    },
+    "hr": {
+      "questions": ["Što je loš poklon za rođendan?", "Što kupuješ na benzinskoj?", "Što donosiš na tulum kad kasniš?"],
+      "ready": ["Tužno cvijeće", "Tekućina za stakla", "Vrećica leda"]
+    },
+    "cs": {
+      "questions": [
+        "Co je špatný dárek k narozeninám?",
+        "Co kupuješ na benzince?",
+        "Co přineseš na večírek, když jdeš pozdě?"
+      ],
+      "ready": ["Smutná kytka", "Kapalina do ostřikovačů", "Pytlík ledu"]
+    }
+  },
+  {
+    "id": "card-11",
+    "en": {
+      "questions": [
+        "What do you sound like when you get up?",
+        "How does your car sound?",
+        "How do you sing in the shower?"
+      ],
+      "ready": ["Like an old door", "Loud and out of tune", "Like a tired walrus"]
+    },
+    "hr": {
+      "questions": ["Kako zvučiš kad ustaješ?", "Kako zvuči tvoj auto?", "Kako zvuči tvoje pjevanje pod tušem?"],
+      "ready": ["Kao stara vrata", "Glasno i krivo", "Kao umoran morž"]
+    },
+    "cs": {
+      "questions": ["Jak zníš, když vstáváš?", "Jak zní tvoje auto?", "Jak zní tvůj zpěv ve sprše?"],
+      "ready": ["Jako staré dveře", "Nahlas a falešně", "Jako unavený mrož"]
+    }
+  },
+  {
+    "id": "card-12",
+    "en": {
+      "questions": [
+        "How long do you wait for a late friend?",
+        "How long does your new year's resolution last?",
+        "How long can you be quiet?"
+      ],
+      "ready": ["Eleven minutes", "Two days at most", "Until I get hungry"]
+    },
+    "hr": {
+      "questions": [
+        "Koliko čekaš prijatelja koji kasni?",
+        "Koliko traje tvoja novogodišnja odluka?",
+        "Koliko dugo možeš šutjeti?"
+      ],
+      "ready": ["Jedanaest minuta", "Najviše dva dana", "Dok ne ogladnim"]
+    },
+    "cs": {
+      "questions": [
+        "Jak dlouho čekáš na kamaráda, co jde pozdě?",
+        "Jak dlouho ti vydrží novoroční předsevzetí?",
+        "Jak dlouho vydržíš mlčet?"
+      ],
+      "ready": ["Jedenáct minut", "Nejvýš dva dny", "Než dostanu hlad"]
+    }
+  },
+  {
+    "id": "card-13",
+    "en": {
+      "questions": [
+        "What would your pet complain about?",
+        "What would your neighbours complain about?",
+        "What would your boss complain about?"
+      ],
+      "ready": ["Not enough snacks", "The noise at night", "I am always late"]
+    },
+    "hr": {
+      "questions": ["Što smeta tvom ljubimcu?", "Što smeta tvojim susjedima?", "Što smeta tvom šefu?"],
+      "ready": ["Premalo grickalica", "Buka po noći", "Moje kašnjenje"]
+    },
+    "cs": {
+      "questions": ["Co vadí tvému mazlíčkovi?", "Co vadí tvým sousedům?", "Co vadí tvému šéfovi?"],
+      "ready": ["Málo svačin", "Hluk v noci", "Věčné zpoždění"]
+    }
+  },
+  {
+    "id": "card-14",
+    "en": {
+      "questions": [
+        "What do you take to a desert island?",
+        "What do you take to the bathroom?",
+        "What do you take on a long flight?"
+      ],
+      "ready": ["Snacks for three days", "My phone", "A thick book"]
+    },
+    "hr": {
+      "questions": ["Što nosiš na pusti otok?", "Što nosiš na zahod?", "Što nosiš na dugi let?"],
+      "ready": ["Grickalice za tri dana", "Mobitel", "Debela knjiga"]
+    },
+    "cs": {
+      "questions": ["Co si bereš na pustý ostrov?", "Co si bereš na záchod?", "Co si bereš na dlouhý let?"],
+      "ready": ["Svačina na tři dny", "Mobil", "Tlustá kniha"]
+    }
+  },
+  {
+    "id": "card-15",
+    "en": {
+      "questions": [
+        "What do you do in a traffic jam?",
+        "What do you do in a boring film?",
+        "What do you do at a wedding of strangers?"
+      ],
+      "ready": ["Count the red cars", "Fall asleep", "Eat everything"]
+    },
+    "hr": {
+      "questions": [
+        "Što radiš u gužvi na cesti?",
+        "Što radiš na dosadnom filmu?",
+        "Što radiš na svadbi nepoznatih ljudi?"
+      ],
+      "ready": ["Brojim crvene aute", "Zaspim", "Jedem sve redom"]
+    },
+    "cs": {
+      "questions": ["Co děláš v dopravní zácpě?", "Co děláš u nudného filmu?", "Co děláš na svatbě cizích lidí?"],
+      "ready": ["Počítám červená auta", "Usínám", "Jím všechno"]
+    }
+  },
+  {
+    "id": "card-16",
+    "en": {
+      "questions": [
+        "What should be free for everybody?",
+        "What do you steal from hotels?",
+        "What do you always buy too much of?"
+      ],
+      "ready": ["Toilet paper", "Small shampoos", "Good pens"]
+    },
+    "hr": {
+      "questions": ["Što bi trebalo biti besplatno za sve?", "Što nosiš doma iz hotela?", "Čega uvijek kupiš previše?"],
+      "ready": ["Toaletni papir", "Mali šamponi", "Dobre kemijske"]
+    },
+    "cs": {
+      "questions": ["Co by mělo být pro všechny zdarma?", "Co si nosíš domů z hotelu?", "Čeho vždycky koupíš moc?"],
+      "ready": ["Toaletní papír", "Malé šampony", "Dobré propisky"]
+    }
+  },
+  {
+    "id": "card-17",
+    "en": {
+      "questions": [
+        "What do you tell a police officer?",
+        "What do you tell the dentist?",
+        "What do you tell your grandmother?"
+      ],
+      "ready": ["It was only one", "I will do better", "Everything is fine"]
+    },
+    "hr": {
+      "questions": ["Što kažeš policajcu?", "Što kažeš zubaru?", "Što kažeš baki?"],
+      "ready": ["Samo jedan komad", "Od sutra bolje", "Sve je u redu"]
+    },
+    "cs": {
+      "questions": ["Co říkáš policistovi?", "Co říkáš zubaři?", "Co říkáš babičce?"],
+      "ready": ["Jenom jeden kousek", "Od zítřka líp", "Všechno je v pohodě"]
+    }
+  },
+  {
+    "id": "card-18",
+    "en": {
+      "questions": [
+        "What do you do with leftovers?",
+        "What do you do with old love letters?",
+        "What do you do with ugly presents?"
+      ],
+      "ready": ["Hide them in the freezer", "Burn them", "Give them to my brother"]
+    },
+    "hr": {
+      "questions": [
+        "Što radiš s ostacima ručka?",
+        "Što radiš sa starim ljubavnim pismima?",
+        "Što radiš s ružnim poklonima?"
+      ],
+      "ready": ["Skrivam ih u zamrzivač", "U vatru s njima", "Dobiva ih brat"]
+    },
+    "cs": {
+      "questions": [
+        "Co děláš se zbytky od oběda?",
+        "Co děláš se starými milostnými dopisy?",
+        "Co děláš s ošklivými dárky?"
+      ],
+      "ready": ["Schovám je do mrazáku", "Do ohně s nimi", "Dostane je brácha"]
+    }
+  },
+  {
+    "id": "card-19",
+    "en": {
+      "questions": ["Where do you hide sweets?", "Where do you hide from work?", "Where would you hide a treasure?"],
+      "ready": ["Behind the washing powder", "On the balcony", "In the garage"]
+    },
+    "hr": {
+      "questions": ["Gdje skrivaš slatkiše?", "Gdje se skrivaš od posla?", "Gdje bi bilo dobro skriti blago?"],
+      "ready": ["Iza praška za rublje", "Na balkonu", "U garaži"]
+    },
+    "cs": {
+      "questions": ["Kam schováváš sladkosti?", "Kam se schováváš před prací?", "Kam by se dal schovat poklad?"],
+      "ready": ["Za prací prášek", "Na balkon", "Do garáže"]
+    }
+  },
+  {
+    "id": "card-20",
+    "en": {
+      "questions": [
+        "Where does a good holiday begin?",
+        "Where do you have your best ideas?",
+        "Where would you never sleep?"
+      ],
+      "ready": ["On a bus", "In the bathtub", "In a tent"]
+    },
+    "hr": {
+      "questions": [
+        "Gdje počinje najbolji godišnji?",
+        "Gdje ti dolaze najbolje ideje?",
+        "Gdje se nikako ne može spavati?"
+      ],
+      "ready": ["U autobusu", "U kadi", "U šatoru"]
+    },
+    "cs": {
+      "questions": ["Kde začíná nejlepší dovolená?", "Kde tě napadají nejlepší věci?", "Kde se rozhodně nedá spát?"],
+      "ready": ["V autobuse", "Ve vaně", "Ve stanu"]
+    }
+  },
+  {
+    "id": "card-21",
+    "en": {
+      "questions": ["What makes you cry?", "What makes you laugh every time?", "What do you watch in secret?"],
+      "ready": ["Penguin films", "My own old videos", "Cooking shows"]
+    },
+    "hr": {
+      "questions": ["Što te rasplače?", "Što te svaki put nasmije?", "Što gledaš u tajnosti?"],
+      "ready": ["Filmovi o pingvinima", "Moji stari snimci", "Kulinarske emisije"]
+    },
+    "cs": {
+      "questions": ["Co tě rozbrečí?", "Co tě pokaždé rozesměje?", "Na co se tajně díváš?"],
+      "ready": ["Filmy o tučňácích", "Moje stará videa", "Pořady o vaření"]
+    }
+  },
+  {
+    "id": "card-22",
+    "en": {
+      "questions": [
+        "What do you eat with your hands?",
+        "What do you order when you cannot decide?",
+        "What would you eat every day?"
+      ],
+      "ready": ["Chips", "Whatever you have", "Pancakes"]
+    },
+    "hr": {
+      "questions": [
+        "Što jedeš rukama?",
+        "Što naručuješ kad se ne možeš odlučiti?",
+        "Što bi moglo biti na tanjuru svaki dan?"
+      ],
+      "ready": ["Pomfrit", "Isto što i ti", "Palačinke"]
+    },
+    "cs": {
+      "questions": [
+        "Co jíš rukama?",
+        "Co si objednáváš, když se nemůžeš rozhodnout?",
+        "Co by mohlo být na talíři každý den?"
+      ],
+      "ready": ["Hranolky", "To samé co ty", "Palačinky"]
+    }
+  },
+  {
+    "id": "card-23",
+    "en": {
+      "questions": ["What is your superpower?", "What is your worst habit?", "What is on your job application?"],
+      "ready": ["Sleeping anywhere", "Eating very fast", "Finding excuses"]
+    },
+    "hr": {
+      "questions": ["Koja je tvoja supermoć?", "Koja je tvoja najgora navika?", "Što piše u tvojoj molbi za posao?"],
+      "ready": ["Spavanje bilo gdje", "Prebrzo jedenje", "Smišljanje izgovora"]
+    },
+    "cs": {
+      "questions": ["Jaká je tvoje superschopnost?", "Jaký je tvůj nejhorší zlozvyk?", "Co píšeš do žádosti o práci?"],
+      "ready": ["Spaní kdekoli", "Moc rychlé jedení", "Vymýšlení výmluv"]
+    }
+  },
+  {
+    "id": "card-24",
+    "en": {
+      "questions": [
+        "What would you ban at once?",
+        "What do you hate about summer?",
+        "What do you hear through the wall?"
+      ],
+      "ready": ["Leaf blowers", "Mosquitoes", "Recorder practice"]
+    },
+    "hr": {
+      "questions": ["Što bi trebalo odmah zabraniti?", "Što ti smeta ljeti?", "Što čuješ kroz zid?"],
+      "ready": ["Puhalice za lišće", "Komarci", "Vježbanje blokflaute"]
+    },
+    "cs": {
+      "questions": ["Co by se mělo hned zakázat?", "Co ti vadí na létě?", "Co slyšíš přes zeď?"],
+      "ready": ["Fukary na listí", "Komáři", "Cvičení na flétnu"]
+    }
+  },
+  {
+    "id": "card-25",
+    "en": {
+      "questions": [
+        "What do you do when you win?",
+        "What do you do when you are lost?",
+        "What do you do when your team scores?"
+      ],
+      "ready": ["Run in a circle", "Call my mum", "Scream"]
+    },
+    "hr": {
+      "questions": ["Što radiš kad pobijediš?", "Što radiš kad zalutaš?", "Što radiš kad tvoj klub zabije gol?"],
+      "ready": ["Trčim u krug", "Zovem mamu", "Vrištim"]
+    },
+    "cs": {
+      "questions": ["Co děláš, když vyhraješ?", "Co děláš, když zabloudíš?", "Co děláš, když tvůj tým dá gól?"],
+      "ready": ["Běhám dokola", "Volám mámě", "Křičím"]
+    }
+  },
+  {
+    "id": "card-26",
+    "en": {
+      "questions": [
+        "What is in your bag right now?",
+        "What does a detective find in your car?",
+        "What do you give a crying child?"
+      ],
+      "ready": ["Three lip balms", "An old biscuit", "A used tissue"]
+    },
+    "hr": {
+      "questions": ["Što je sada u tvojoj torbi?", "Što detektiv nađe u tvom autu?", "Što daješ djetetu koje plače?"],
+      "ready": ["Tri balzama za usne", "Stari keks", "Zgužvana maramica"]
+    },
+    "cs": {
+      "questions": ["Co máš právě teď v tašce?", "Co najde detektiv v tvém autě?", "Co dáš brečícímu dítěti?"],
+      "ready": ["Tři balzámy na rty", "Stará sušenka", "Zmuchlaný kapesník"]
+    }
+  },
+  {
+    "id": "card-27",
+    "en": {
+      "questions": [
+        "What do you do on a Sunday?",
+        "What do you do when you are ill?",
+        "What will you do when you are ninety?"
+      ],
+      "ready": ["Nothing at all", "Watch the birds", "Complain"]
+    },
+    "hr": {
+      "questions": ["Što radiš nedjeljom?", "Što radiš kad si na bolovanju?", "Što ćeš raditi s devedeset godina?"],
+      "ready": ["Baš ništa", "Gledam ptice", "Prigovaram"]
+    },
+    "cs": {
+      "questions": ["Co děláš v neděli?", "Co děláš, když marodíš?", "Co budeš dělat v devadesáti?"],
+      "ready": ["Vůbec nic", "Pozoruju ptáky", "Stěžuju si"]
+    }
+  },
+  {
+    "id": "card-28",
+    "en": {
+      "questions": [
+        "What do you say to your plants?",
+        "What do you say to a barking dog?",
+        "What do you say to a slow computer?"
+      ],
+      "ready": ["Please do not die", "I believe in you", "Come on, try harder"]
+    },
+    "hr": {
+      "questions": ["Što govoriš svojim biljkama?", "Što govoriš psu koji laje?", "Što govoriš sporom računalu?"],
+      "ready": ["Samo nemoj umrijeti", "Vjerujem u tebe", "Ma daj, potrudi se"]
+    },
+    "cs": {
+      "questions": ["Co říkáš svým kytkám?", "Co říkáš psovi, který štěká?", "Co říkáš pomalému počítači?"],
+      "ready": ["Hlavně mi neumři", "Věřím v tebe", "No tak, dělej"]
+    }
+  },
+  {
+    "id": "card-29",
+    "en": {
+      "questions": [
+        "What do you wear at home?",
+        "What do you wear to a costume party?",
+        "What would you never wear outside?"
+      ],
+      "ready": ["A bath towel", "My ski suit", "Socks in sandals"]
+    },
+    "hr": {
+      "questions": ["Što nosiš doma?", "Što nosiš na maškare?", "Što nikad ne nosiš vani?"],
+      "ready": ["Ručnik", "Skijaško odijelo", "Čarape u sandalama"]
+    },
+    "cs": {
+      "questions": ["Co nosíš doma?", "Co si bereš na maškarní?", "Co si nikdy nebereš ven?"],
+      "ready": ["Ručník", "Lyžařská kombinéza", "Ponožky v sandálech"]
+    }
+  },
+  {
+    "id": "card-30",
+    "en": {
+      "questions": [
+        "What would you ask a fortune teller?",
+        "What would you ask your cat?",
+        "What do you ask yourself every morning?"
+      ],
+      "ready": ["When will this end?", "What is for lunch?", "Why me?"]
+    },
+    "hr": {
+      "questions": ["Što pitaš gataru?", "Što pitaš mačku?", "Što se pitaš svako jutro?"],
+      "ready": ["Kad će ovo završiti?", "Što je za ručak?", "Zašto baš ja?"]
+    },
+    "cs": {
+      "questions": ["Na co se ptáš kartářky?", "Na co se ptáš kočky?", "Na co se ptáš každé ráno?"],
+      "ready": ["Kdy už to skončí?", "Co bude k obědu?", "Proč zrovna já?"]
+    }
+  },
+  {
+    "id": "card-31",
+    "en": {
+      "questions": ["What do you do for luck?", "What do you do to stay awake?", "What do you do to fall asleep?"],
+      "ready": ["Knock on wood", "Drink cold milk", "Count sheep"]
+    },
+    "hr": {
+      "questions": ["Što radiš za sreću?", "Što radiš protiv sna?", "Što radiš da zaspiš?"],
+      "ready": ["Kucam o drvo", "Pijem hladno mlijeko", "Brojim ovce"]
+    },
+    "cs": {
+      "questions": ["Co děláš pro štěstí?", "Co děláš proti usnutí?", "Co děláš pro lepší spánek?"],
+      "ready": ["Klepu na dřevo", "Piju studené mléko", "Počítám ovečky"]
+    }
+  },
+  {
+    "id": "card-32",
+    "en": {
+      "questions": [
+        "What is too expensive?",
+        "What would you do with a million?",
+        "What do your parents still pay for?"
+      ],
+      "ready": ["Cinema popcorn", "A parking space", "My phone bill"]
+    },
+    "hr": {
+      "questions": ["Što je preskupo?", "Na što odlazi tvoj prvi milijun?", "Što ti još plaćaju roditelji?"],
+      "ready": ["Kokice u kinu", "Parkirno mjesto", "Račun za mobitel"]
+    },
+    "cs": {
+      "questions": ["Co je moc drahé?", "Na co padne tvůj první milion?", "Co ti pořád platí rodiče?"],
+      "ready": ["Popcorn v kině", "Parkovací místo", "Účet za mobil"]
+    }
+  },
+  {
+    "id": "card-33",
+    "en": {
+      "questions": [
+        "What do you do when the power goes out?",
+        "What do you do when the Wi-Fi is down?",
+        "What do you do when guests stay too long?"
+      ],
+      "ready": ["Light a candle", "Go to bed", "Walk around and sigh"]
+    },
+    "hr": {
+      "questions": [
+        "Što radiš kad nestane struje?",
+        "Što radiš kad nema interneta?",
+        "Što radiš kad gosti predugo ostanu?"
+      ],
+      "ready": ["Palim svijeću", "Idem u krevet", "Hodam i uzdišem"]
+    },
+    "cs": {
+      "questions": [
+        "Co děláš, když vypadne proud?",
+        "Co děláš, když nejde internet?",
+        "Co děláš, když se hosté zdrží moc dlouho?"
+      ],
+      "ready": ["Zapaluju svíčku", "Jdu do postele", "Chodím a vzdychám"]
+    }
+  },
+  {
+    "id": "card-34",
+    "en": {
+      "questions": ["What would you find on the moon?", "What is behind the sofa?", "What did the dog bury?"],
+      "ready": ["Crumbs", "The remote control", "Somebody's slipper"]
+    },
+    "hr": {
+      "questions": ["Što se može naći na Mjesecu?", "Što je iza kauča?", "Što zakopava pas?"],
+      "ready": ["Mrvice", "Daljinski", "Nečija papuča"]
+    },
+    "cs": {
+      "questions": ["Co se dá najít na Měsíci?", "Co je za gaučem?", "Co zakopává pes?"],
+      "ready": ["Drobky", "Ovladač", "Něčí pantofle"]
+    }
+  },
+  {
+    "id": "card-35",
+    "en": {
+      "questions": ["How do you eat spaghetti?", "How do you dance?", "How do you park?"],
+      "ready": ["With my eyes closed", "Better alone", "Very slowly"]
+    },
+    "hr": {
+      "questions": ["Kako jedeš špagete?", "Kako plešeš?", "Kako parkiraš?"],
+      "ready": ["Zatvorenih očiju", "Najbolje bez publike", "Jako polako"]
+    },
+    "cs": {
+      "questions": ["Jak jíš špagety?", "Jak tančíš?", "Jak parkuješ?"],
+      "ready": ["Se zavřenýma očima", "Nejlíp bez publika", "Hodně pomalu"]
+    }
+  },
+  {
+    "id": "card-36",
+    "en": {
+      "questions": [
+        "What do you hide from your parents?",
+        "What do you hide from your doctor?",
+        "What do you hide before guests come?"
+      ],
+      "ready": ["My shopping bags", "The empty bottles", "A pile of dishes"]
+    },
+    "hr": {
+      "questions": ["Što skrivaš od roditelja?", "Što skrivaš od liječnika?", "Što skrivaš prije dolaska gostiju?"],
+      "ready": ["Vrećice iz kupnje", "Prazne boce", "Hrpa suđa"]
+    },
+    "cs": {
+      "questions": ["Co tajíš před rodiči?", "Co tajíš před doktorem?", "Co schováváš, než přijdou hosté?"],
+      "ready": ["Tašky z nákupů", "Prázdné lahve", "Hora nádobí"]
+    }
+  },
+  {
+    "id": "card-37",
+    "en": {
+      "questions": [
+        "What do you do at the back of the bus?",
+        "What do you do at the gym?",
+        "What do you do at a museum?"
+      ],
+      "ready": ["Look out of the window", "Look for a seat", "Pretend I understand"]
+    },
+    "hr": {
+      "questions": ["Što radiš na kraju autobusa?", "Što radiš u teretani?", "Što radiš u muzeju?"],
+      "ready": ["Gledam kroz prozor", "Tražim gdje ću sjesti", "Glumim da mi je jasno"]
+    },
+    "cs": {
+      "questions": ["Co děláš vzadu v autobuse?", "Co děláš v posilovně?", "Co děláš v muzeu?"],
+      "ready": ["Koukám z okna", "Hledám, kam si sednout", "Tvářím se, že chápu"]
+    }
+  },
+  {
+    "id": "card-38",
+    "en": {
+      "questions": [
+        "What is your best excuse for being late?",
+        "Why did you leave a party early?",
+        "Why did you not call back?"
+      ],
+      "ready": ["There was a queue", "My battery died", "The cat was asleep on me"]
+    },
+    "hr": {
+      "questions": ["Koja je tvoja isprika za kašnjenje?", "Zašto s tuluma odlaziš ranije?", "Zašto ne zoveš natrag?"],
+      "ready": ["Velika gužva", "Prazna baterija", "Mačka mi spava u krilu"]
+    },
+    "cs": {
+      "questions": ["Jaká je tvoje výmluva na zpoždění?", "Proč odcházíš z večírku dřív?", "Proč nevoláš zpátky?"],
+      "ready": ["Velká fronta", "Vybitá baterka", "Spí na mně kočka"]
+    }
+  },
+  {
+    "id": "card-39",
+    "en": {
+      "questions": ["What do you put on bread?", "What do you put on a sunburn?", "What do you use to fix everything?"],
+      "ready": ["A lot of butter", "Yoghurt", "Tape"]
+    },
+    "hr": {
+      "questions": ["Što stavljaš na kruh?", "Što stavljaš na opekline od sunca?", "Što popravlja baš sve?"],
+      "ready": ["Puno maslaca", "Jogurt", "Ljepljiva traka"]
+    },
+    "cs": {
+      "questions": ["Co si dáváš na chleba?", "Co si dáváš na spálená záda?", "Co podle tebe spraví všechno?"],
+      "ready": ["Hodně másla", "Jogurt", "Lepicí páska"]
+    }
+  },
+  {
+    "id": "card-40",
+    "en": {
+      "questions": ["What do you collect?", "What do you find on the beach?", "What do you have too many of?"],
+      "ready": ["Single earrings", "Shells", "Plastic bags"]
+    },
+    "hr": {
+      "questions": ["Što skupljaš?", "Što nađeš na plaži?", "Čega imaš previše?"],
+      "ready": ["Naušnice bez para", "Školjke", "Plastične vrećice"]
+    },
+    "cs": {
+      "questions": ["Co sbíráš?", "Co najdeš na pláži?", "Čeho máš moc?"],
+      "ready": ["Náušnice bez páru", "Mušle", "Igelitky"]
+    }
+  },
+  {
+    "id": "card-41",
+    "en": {
+      "questions": [
+        "What do you want written on your cake?",
+        "What would you write on a wall?",
+        "What is in your last message?"
+      ],
+      "ready": ["Sorry", "I am still here", "Call me"]
+    },
+    "hr": {
+      "questions": [
+        "Što treba pisati na tvojoj torti?",
+        "Što bi pisalo na tvom zidu?",
+        "Što piše u tvojoj zadnjoj poruci?"
+      ],
+      "ready": ["Oprosti", "Još sam tu", "Nazovi me"]
+    },
+    "cs": {
+      "questions": ["Co má být napsané na tvém dortu?", "Co by stálo na tvojí zdi?", "Co je v tvojí poslední zprávě?"],
+      "ready": ["Promiň", "Pořád jsem tady", "Zavolej mi"]
+    }
+  },
+  {
+    "id": "card-42",
+    "en": {
+      "questions": [
+        "What do you do with chewing gum?",
+        "What do you do with your hands in a photo?",
+        "What do you do with a map?"
+      ],
+      "ready": ["Stick it under a table", "I never know", "Fold it neatly"]
+    },
+    "hr": {
+      "questions": ["Što radiš sa žvakaćom gumom?", "Što radiš s rukama na fotografiji?", "Što radiš s kartom grada?"],
+      "ready": ["Lijepim pod stol", "Nikad ne znam", "Uredno slažem"]
+    },
+    "cs": {
+      "questions": ["Co děláš se žvýkačkou?", "Co děláš s rukama na fotce?", "Co děláš s mapou města?"],
+      "ready": ["Lepím pod stůl", "Nikdy nevím", "Úhledně skládám"]
+    }
+  },
+  {
+    "id": "card-43",
+    "en": {
+      "questions": [
+        "What do you hope your children never do?",
+        "What did you do at school?",
+        "What do you do on New Year's Eve?"
+      ],
+      "ready": ["Jump off a garage roof", "Climb out of the window", "Burn my eyebrows"]
+    },
+    "hr": {
+      "questions": [
+        "Što tvoja djeca nikad ne smiju raditi?",
+        "Što se u tvojoj školi stalno radilo?",
+        "Što radiš za Novu godinu?"
+      ],
+      "ready": ["Skakanje s garaže", "Bijeg kroz prozor", "Paljenje petardi"]
+    },
+    "cs": {
+      "questions": ["Co tvoje děti nikdy nesmí dělat?", "Co se u vás ve škole pořád dělalo?", "Co děláš na Silvestra?"],
+      "ready": ["Skákání z garáže", "Útěk oknem", "Odpalování petard"]
+    }
+  },
+  {
+    "id": "card-44",
+    "en": {
+      "questions": [
+        "What do you order at the bar?",
+        "What do you drink for breakfast?",
+        "What do you give a sick friend?"
+      ],
+      "ready": ["Warm beer", "Hot chocolate", "Soup from a mug"]
+    },
+    "hr": {
+      "questions": ["Što naručuješ za šankom?", "Što piješ za doručak?", "Što daješ bolesnom prijatelju?"],
+      "ready": ["Toplo pivo", "Vruća čokolada", "Juha iz šalice"]
+    },
+    "cs": {
+      "questions": ["Co si objednáváš na baru?", "Co piješ k snídani?", "Co dáš nemocnému kamarádovi?"],
+      "ready": ["Teplé pivo", "Horká čokoláda", "Polévka z hrnku"]
+    }
+  },
+  {
+    "id": "card-45",
+    "en": {
+      "questions": ["What sport are you best at?", "What do you do on stairs?", "What do you do when you see a wasp?"],
+      "ready": ["Running away", "Falling with style", "Waving my arms"]
+    },
+    "hr": {
+      "questions": ["Koji ti sport najbolje ide?", "Što radiš na stepenicama?", "Što radiš kad vidiš osu?"],
+      "ready": ["Bježanje", "Pad sa stilom", "Mahanje rukama"]
+    },
+    "cs": {
+      "questions": ["Který sport ti jde nejlíp?", "Co děláš na schodech?", "Co děláš, když vidíš vosu?"],
+      "ready": ["Utíkání", "Pád se stylem", "Mávání rukama"]
+    }
+  },
+  {
+    "id": "card-46",
+    "en": {
+      "questions": [
+        "What do you think about in the shower?",
+        "What do you think about at work?",
+        "What do you dream about?"
+      ],
+      "ready": ["An old argument", "Lunch", "Being a famous singer"]
+    },
+    "hr": {
+      "questions": ["Što ti je na pameti pod tušem?", "Što ti je na pameti na poslu?", "Što ti dolazi u san?"],
+      "ready": ["Stara svađa", "Ručak", "Život pjevačke zvijezde"]
+    },
+    "cs": {
+      "questions": ["Co se ti honí hlavou ve sprše?", "Co se ti honí hlavou v práci?", "Co se ti zdá v noci?"],
+      "ready": ["Stará hádka", "Oběd", "Život pěvecké hvězdy"]
+    }
+  },
+  {
+    "id": "card-47",
+    "en": {
+      "questions": [
+        "What do you do when you hear your name?",
+        "What do you do when somebody sings to you?",
+        "What do you do on a video call?"
+      ],
+      "ready": ["Hide behind a plant", "Smile and nod", "Turn off the camera"]
+    },
+    "hr": {
+      "questions": ["Što radiš kad čuješ svoje ime?", "Što radiš kad ti netko pjeva?", "Što radiš na videopozivu?"],
+      "ready": ["Skrivam se iza biljke", "Smješkam se i kimam", "Gasim kameru"]
+    },
+    "cs": {
+      "questions": ["Co děláš, když slyšíš svoje jméno?", "Co děláš, když ti někdo zpívá?", "Co děláš na videohovoru?"],
+      "ready": ["Schovávám se za kytku", "Usmívám se a kývu", "Vypínám kameru"]
+    }
+  },
+  {
+    "id": "card-48",
+    "en": {
+      "questions": [
+        "What is the first thing you do in a hotel?",
+        "What do you do in a furniture shop?",
+        "What do you do at your friend's place?"
+      ],
+      "ready": ["Jump on the bed", "Look into every drawer", "Take off my shoes"]
+    },
+    "hr": {
+      "questions": ["Što prvo radiš u hotelu?", "Što radiš u trgovini namještaja?", "Što radiš kod prijatelja doma?"],
+      "ready": ["Skačem po krevetu", "Otvaram sve ladice", "Izuvam cipele"]
+    },
+    "cs": {
+      "questions": ["Co uděláš jako první v hotelu?", "Co děláš v obchodě s nábytkem?", "Co děláš u kamaráda doma?"],
+      "ready": ["Skáču po posteli", "Otvírám všechny šuplíky", "Zouvám si boty"]
+    }
+  }
+]

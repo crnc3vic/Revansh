@@ -322,21 +322,21 @@ describe("secrets", () => {
     return state;
   };
 
-  it("follow the vote of the people, and a tie means yes", () => {
-    expect(secretly([1, 1, 0]).secrets).toBe(false);
-    expect(secretly([1, 0]).secrets).toBe(true);
-    expect(secretly([0]).phase).toBe("bench");
+  it("follow the vote of the people, and a tie means no", () => {
+    expect(secretly([1, 1, 0]).secrets).toBe(true);
+    expect(secretly([1, 0]).secrets).toBe(false);
+    expect(secretly([1]).phase).toBe("bench");
   });
 
   it("make everybody the mark of one other player", () => {
-    const state = secretly([0]);
+    const state = secretly([1]);
     const marks = state.players.map((p) => p.secret?.mark);
     expect(new Set(marks).size).toBe(4);
     for (const p of state.players) expect(p.secret?.mark).not.toBe(p.seat);
   });
 
   it("are shown to their owner only", () => {
-    const state = secretly([0]);
+    const state = secretly([1]);
     for (const p of state.players) p.name = `Name${p.seat}`;
     run(state, RULES.bench + 1);
     expect(state.phase).toBe("plan");
@@ -347,7 +347,7 @@ describe("secrets", () => {
   });
 
   it("pay 4, or 2 when the mark guesses right, who then gets 2", () => {
-    const state = secretly([0]);
+    const state = secretly([1]);
     state.phase = "guess";
     state.clock = 1;
     const [a] = state.players;

@@ -3,6 +3,7 @@
  * `GAME=<id> pnpm test every-game` runs one game. `THOROUGH=1` plays more matches.
  */
 import { type AnyGame, createRng, type Input, type Layout, type Match, NO_INPUT } from "@gamerr/kit";
+import { DOODLES, wordIn } from "@gamerr/kit/doodles";
 import type { Picture } from "@gamerr/kit/picture";
 import { findBadNumber, measureFairness, monkeyInput, playMatch, setup } from "@gamerr/kit/testing";
 import { describe, expect, it } from "vitest";
@@ -172,6 +173,10 @@ export function testShare(share: number, of: number): void {
       const missed = new Set<string>();
       const others = game.texts.languages.filter((lang) => lang !== "en");
       const same = new Set(others.flatMap((lang) => sameTexts(game.texts.in("en"), game.texts.in(lang))));
+      // Such as pizza. A game may join two of these words.
+      for (const doodle of DOODLES)
+        if (others.some((lang) => wordIn(doodle, lang) === doodle.word)) same.add(doodle.word);
+      const repeated = (words: string) => same.has(words) || words.split(" + ").every((word) => same.has(word));
       playMatch(game, {
         setup: setup(max, 9),
         eachStep: (match) => {
@@ -193,7 +198,7 @@ export function testShare(share: number, of: number): void {
               const known = JSON.stringify(match.state);
               const own = (words: string) => known.includes(JSON.stringify(words).slice(1, -1));
               for (const words of sameTexts(layout, translated))
-                if (/\p{L}{3}/u.test(words) && !same.has(words) && !own(words)) missed.add(words);
+                if (/\p{L}{3}/u.test(words) && !repeated(words) && !own(words)) missed.add(words);
             }
           }
         },

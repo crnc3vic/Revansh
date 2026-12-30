@@ -37,6 +37,8 @@ export interface PadLayout {
   bOff?: boolean;
   /** One short line, such as the item the player holds. */
   note?: string;
+  /** Stands above the thumbs, for something that only this player may see, such as a piece of a map. It may change. */
+  picture?: Picture;
 }
 
 export interface ChoicesLayout {

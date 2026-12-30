@@ -30,6 +30,8 @@ export const hr: Text = {
   gained: (n) => `+${n} u ovoj rundi.`,
   gainedNothing: "U ovoj rundi ništa.",
   burst: "Turbo",
+  noShield: "Vozi uz tuđe svjetlo: puniš štit",
+  shield: "Štit: preživiš jedan sudar",
   ghost: "Sad si duh: kradi svjetlo dalje",
 
   round: (n, of) => `Runda ${n} od ${of}`,

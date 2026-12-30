@@ -27,6 +27,7 @@ const steps = h(
   {},
   h("h2", {}, words.onTv),
   h("ol", {}, ...words.steps.map((step, i) => h("li", {}, step, i === 1 && address(`${site}/app.apk`)))),
+  h("p", {}, words.stuck),
   h("p", {}, words.again),
 );
 

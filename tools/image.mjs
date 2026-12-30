@@ -22,7 +22,7 @@ try {
   if (started.status !== 0) throw new Error(started.stderr);
   const at = spawnSync("docker", ["port", id, "5173"], quiet).stdout.trim();
   await healthy(`http://${at}/health`);
-  for (const path of ["/", "/play", "/licenses.txt"]) {
+  for (const path of ["/", "/play", "/games", "/games.mp4", "/licenses.txt"]) {
     const { status } = await fetch(`http://${at}${path}`);
     if (status !== 200) throw new Error(`${path} answered ${status}`);
   }

@@ -177,7 +177,7 @@ class MineView implements View<State> {
       1.3,
       again ? text.secondTry : text.depth(state.depth + 1, state.mines.length),
     );
-    this.hud.hint(text.tips[(PLANS[at.plan]?.depth ?? 1) - 1] as string, RULES.briefSeconds + 1.5);
+    this.hud.hint(text.tips[(PLANS[at.plan]?.depth ?? 1) - 1] as string, RULES.briefSeconds);
     this.placeCamera();
     // All shaders are made while the mine is still shown, not in the middle of a chase.
     this.stage.renderer.compile(this.scene, this.camera);
@@ -267,6 +267,7 @@ class MineView implements View<State> {
     switch (event.type) {
       case "dark":
         this.hud.say(text.dark, 1.2);
+        this.hud.hint(text.goal, 5);
         audio.noise({ time: 0.5, from: 900, to: 120, gain: 0.35 });
         audio.tone({ freq: 240, to: 55, time: 0.9, wave: "sawtooth", gain: 0.13 });
         break;
@@ -331,6 +332,7 @@ class MineView implements View<State> {
         break;
       case "free":
         this.hud.say(text.freed, 1.9);
+        this.hud.hint(text.onlyLight, 5);
         audio.intensity = 0.5;
         this.goat.cry();
         this.bleat(1, pan);

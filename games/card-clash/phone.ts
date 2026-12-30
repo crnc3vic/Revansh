@@ -32,7 +32,7 @@ export function controls(state: Readonly<State>, seat: number, lang: Lang): Layo
       return {
         key: String(card),
         face: hour === 0 ? "★" : String(hour),
-        text: card === me.ready ? text.ready : hour === 0 ? text.cuckoo : "",
+        text: card === me.ready ? (can ? text.upNext : text.waits) : hour === 0 ? text.anyHour : can ? "" : text.later,
         color: hour === 0 ? "#f0a43a" : skyOf(hour).top,
         ...(can ? {} : { off: true }),
       };

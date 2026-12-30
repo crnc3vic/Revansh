@@ -1,5 +1,6 @@
 import {
   addStroke,
+  chosen,
   createRng,
   type Drawing,
   type Emit,
@@ -20,7 +21,8 @@ import {
   shuffle,
 } from "@gamerr/kit";
 import { DOODLES, type Doodle, wordIn } from "@gamerr/kit/doodles";
-import { RULES } from "./rules.ts";
+import { OPTIONS, RULES } from "./rules.ts";
+import { openShow, type Show, showsAfter, stepShow } from "./show.ts";
 import { givesAway, isRight, plain } from "./words.ts";
 
 /** 0 is the left page, 1 the right one. */
@@ -57,7 +59,8 @@ export interface Player {
   fans: number;
 }
 
-export type Phase = "ready" | "draw" | "votes" | "reveal" | "done";
+/** The four in the middle are the parts of a show, in which everybody draws. */
+export type Phase = "ready" | "draw" | "votes" | "reveal" | "call" | "paint" | "judge" | "prizes" | "done";
 
 export interface State {
   rng: Rng;
@@ -74,6 +77,12 @@ export interface State {
   round: number;
   /** Rounds without the tie-break. */
   rounds: number;
+  /** Rounds after which everybody draws at once. */
+  showsAfter: number[];
+  /** The latest show, or null. */
+  show: Show | null;
+  /** Two places in `DOODLES` for each show. */
+  showWords: [number, number][];
   /** True in the extra round between two players who tied for first place. */
   decider: boolean;
   /** Winner of that round. */
@@ -99,6 +108,8 @@ export function create(setup: MatchSetup): State {
   const quick = setup.length === "quick";
   // Two pens a round. These are the shortest matches in which everyone draws equally often.
   const rounds = quick ? (n % 2 === 0 ? n / 2 : n) : n <= RULES.smallGroup ? n * 2 : n;
+  const breaks = showsAfter(rounds, quick ? 0 : Number(chosen(OPTIONS, setup.options).shows));
+  const words = chooseWords(rng, rounds, quick, setup.seen ?? [], breaks.length * 2);
   const share = Math.floor(RULES.quickSeconds / (rounds + 1)) - RULES.readySeconds - RULES.revealSeconds;
   const state: State = {
     rng,
@@ -110,10 +121,13 @@ export function create(setup: MatchSetup): State {
     drawSeconds: quick ? Math.max(RULES.quickDraw.min, Math.min(RULES.quickDraw.max, share)) : RULES.drawSeconds,
     round: 0,
     rounds,
+    showsAfter: breaks,
+    show: null,
+    showWords: breaks.map((_, i) => words.slice(rounds + 1 + i * 2, rounds + 3 + i * 2) as [number, number]),
     decider: false,
     decided: null,
     artists: pairUp(rng, seats, rounds),
-    words: chooseWords(rng, rounds, quick, setup.seen ?? []),
+    words: words.slice(0, rounds + 1),
     letters: [],
     salt: 0,
     hurry: false,
@@ -172,16 +186,32 @@ function pairUp(rng: Rng, seats: readonly number[], rounds: number): [number, nu
   return pairs;
 }
 
-/** From easy to hard. New words first, then the ones that were seen longest ago. */
-function chooseWords(rng: Rng, rounds: number, quick: boolean, seen: readonly string[]): number[] {
+/**
+ * From easy to hard, then one for a tie-break, then easy ones for the shows. New words first, then the ones that were
+ * seen longest ago.
+ */
+function chooseWords(rng: Rng, rounds: number, quick: boolean, seen: readonly string[], extra: number): number[] {
   const age = new Map(seen.map((id, i) => [id, i + 1]));
   const pool = shuffle(
     rng,
     DOODLES.map((_, i) => i),
   ).sort((a, b) => (age.get(word(a).id) ?? 0) - (age.get(word(b).id) ?? 0));
-  return Array.from({ length: rounds + 1 }, (_, r) => {
+  return Array.from({ length: rounds + 1 + extra }, (_, r) => {
     const progress = rounds === 1 ? 0 : r / (rounds - 1);
-    const level = r === rounds ? 2 : quick ? (progress < 0.5 ? 1 : 2) : progress < 0.34 ? 1 : progress < 0.75 ? 2 : 3;
+    const level =
+      r > rounds
+        ? 1
+        : r === rounds
+          ? 2
+          : quick
+            ? progress < 0.5
+              ? 1
+              : 2
+            : progress < 0.34
+              ? 1
+              : progress < 0.75
+                ? 2
+                : 3;
     return pool.splice(
       pool.findIndex((i) => word(i).level === level),
       1,
@@ -252,6 +282,11 @@ export function step(state: State, inputs: readonly Input[], emit: Emit): void {
     case "reveal":
       if (state.left <= 0) next(state, emit);
       return;
+    default:
+      if (!stepShow(state, inputs, emit)) return;
+      state.round++;
+      openRound(state);
+      emit({ type: "round" });
   }
 }
 
@@ -372,6 +407,12 @@ function next(state: State, emit: Emit): void {
     state.phase = "done";
     return;
   }
+  const show = state.showsAfter.indexOf(state.round + 1);
+  if (show >= 0) {
+    openShow(state, state.showWords[show] as [number, number]);
+    emit({ type: "round" });
+    return;
+  }
   if (state.round + 1 < state.rounds) {
     state.round++;
     openRound(state);
@@ -402,7 +443,10 @@ function next(state: State, emit: Emit): void {
 
 /** Ids of the words that people have seen in this match. */
 export const shown = (state: Readonly<State>): string[] =>
-  state.words.slice(0, state.round + (state.phase === "ready" ? 0 : 1)).map((i) => word(i).id);
+  [
+    ...state.words.slice(0, state.round + (state.phase === "ready" ? 0 : 1)),
+    ...state.showWords.slice(0, state.show?.n ?? 0).flat(),
+  ].map((i) => word(i).id);
 
 export function result(state: Readonly<State>): Result | null {
   if (state.phase !== "done") return null;

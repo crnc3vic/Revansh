@@ -31,7 +31,10 @@ export const hr: Text = {
   starting: "Tvoji patuljci se bude",
   startingText: "Pronađi svoju boju na TV-u.",
   voteTitle: "Igramo li s tajnama?",
-  voteOptions: ["Da, tajni zadaci", "Ne, otvoreni rat"],
+  voteOptions: [
+    { text: "Ne, otvoreni rat", detail: "Najbolje za prvi put. Bodove nose cvjetne gredice" },
+    { text: "Da, tajni zadaci", detail: "Svatko dobije i tajni zadatak za dodatne bodove" },
+  ],
   benchTitle: "Igraju tri patuljka. Tko ostaje kod kuće?",
   walkTo: (kind) => `${kind}: dodirni kamo ide`,
   leapTo: (kind) => `${kind}: dodirni kamo skače`,

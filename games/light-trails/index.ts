@@ -32,7 +32,7 @@ export default defineGame<State>({
       stick: "x",
       a: text.burst,
       aOff: !boat.bursting && boat.glow < RULES.burstNeeds,
-      note: boat.afloat ? "" : text.ghost,
+      note: !boat.afloat ? text.ghost : boat.glow < RULES.shieldNeeds ? text.noShield : text.shield,
     };
   },
   loadView: () => import("./view/index.ts"),

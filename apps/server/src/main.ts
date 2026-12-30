@@ -21,7 +21,7 @@ const behindProxy = process.env.TRUST_PROXY === "1";
 const publicServer = process.env.PUBLIC_SERVER ? URL.parse(process.env.PUBLIC_SERVER) : null;
 
 /** Beside the TV page at "/". Each has its .html in apps/web. */
-const PAGES = ["/play", "/app", "/host"];
+const PAGES = ["/play", "/games", "/app", "/host"];
 
 const MAX_CONNECTIONS = 5000;
 /** A full room has 33. Several rooms may share one address. */
@@ -237,7 +237,12 @@ function sendMusic(req: IncomingMessage, res: ServerResponse): void {
   }
   res.setHeader("content-type", "audio/mpeg");
   res.setHeader("cache-control", "public, max-age=86400");
-  // Browsers need parts of a file to repeat it, and Safari plays none without them.
+  sendPart(req, res, file);
+}
+
+/** Browsers need parts of a recording to repeat it or to jump in it, and Safari plays none without them. */
+function sendPart(req: IncomingMessage, res: ServerResponse, whole: Buffer): void {
+  let file = whole;
   res.setHeader("accept-ranges", "bytes");
   const range = readRange(req.headers.range, file.length);
   if (range) {
@@ -292,6 +297,8 @@ function builtPages(folder: string) {
     ".txt": "text/plain; charset=utf-8",
     ".svg": "image/svg+xml",
     ".png": "image/png",
+    ".jpg": "image/jpeg",
+    ".mp4": "video/mp4",
     ".woff2": "font/woff2",
     ".wasm": "application/wasm",
     ".glb": "model/gltf-binary",
@@ -334,6 +341,7 @@ function builtPages(folder: string) {
     res.setHeader("cache-control", name.startsWith("/assets/") ? "public, max-age=31536000, immutable" : "no-cache");
     res.setHeader("vary", "accept-encoding");
     const { plain, packed } = load(file);
+    if (type === "video/mp4") return sendPart(req, res, plain);
     if (packed && String(req.headers["accept-encoding"] ?? "").includes("gzip")) {
       res.setHeader("content-encoding", "gzip");
       return res.end(packed);

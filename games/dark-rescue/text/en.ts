@@ -37,12 +37,14 @@ export const en = {
   use: { none: "Whistle", lamp: "Light", bell: "Throw", rope: "Pull", horn: "Listen" },
   take: "Take",
   drop: "Put down",
+  /** What to do with empty hands: while the goat is tied, and after. */
+  find: "Find the goat and wait beside her",
+  bring: "Whistle: the goat comes to you",
   hands: {
-    none: "Empty hands",
     lamp: "Lamp: light on or off",
     bell: "Bell: noise far away",
     rope: "Rope: pull a friend",
-    horn: "Ear trumpet",
+    horn: "Ear trumpet: hear the goat",
   },
   hears: (goat: string, badger: string) => `Goat ${goat}  Badger ${badger}`,
   down: "Down! Crawl to a friend",
@@ -56,6 +58,8 @@ export const en = {
 
   // TV
   depth: (n: number, of: number) => (of === 1 ? "The mine" : `Mine ${n} of ${of}`),
+  goal: "Find the goat and bring her to the lift",
+  onlyLight: "She walks only where there is light",
   secondTry: "Last try",
   oil: "Oil",
   tips: ["Stand on a plate to open its door", "The mole is blind. Walk softly", "Moths love lamps. Whistle!"],

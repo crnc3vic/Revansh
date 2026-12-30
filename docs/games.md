@@ -14,7 +14,7 @@ Original games in genres that groups already enjoy: the ones you can play, and t
 10. `bowling` **Hook & Spare**: bowling, 1–8 players. Spend earned spin to bend a rival's lane. Phone: flick to roll, buttons to pick a rival.
 11. `penalty-duel` **Twelve Yards**: penalty shoot-out, 2–8 players. Keepers see a private hint that may be a feint. Phone: flick to kick, stick and Dive.
 12. `trivia-show` **Buzzkill**: quiz show, 2–8 players. Stake points on which rival will be wrong. Phone: answer buttons.
-13. `sketch-off` **Bad Sketch**: draw and guess, 3–8 players. Two artists draw the same secret at once, racing for guesses. Phone: drawing canvas.
+13. `sketch-off` **Bad Sketch**: draw and guess, 3–8 players. Two artists draw the same secret at once, racing for guesses. Once a match everybody draws, and the room votes for the best picture. Phone: drawing canvas.
 14. `bluff-club` **Tall Tales**: fake answers, 3–8 players. Everyone completes a true fact with a lie, and every believed lie is unmasked on its own. Phone: text input and vote.
 15. `hidden-traitor` **Night Shift**: social deduction, 4–8 players. Rounds last five minutes and nobody is eliminated. Phone: secret role and tasks.
 16. `beat-battle` **Drop Zone**: rhythm duel, 2–8 players. Clean streaks send extra notes to a rival. Phone: tap lanes.
@@ -42,6 +42,9 @@ Original games in genres that groups already enjoy: the ones you can play, and t
 38. `crowd-meter` **Crowd Meter**: what do people do, 3–8 players. One player sets the needle to a percentage, the others say higher or lower, and a hundred wooden people hold up their cards. Phone: slider and answer buttons.
 39. `three-turns` **Three Turns**: talking and acting for two teams, 4–8 players, and later phones help. Everybody puts words into one hat. The same words come back three times: explained, in one word, and acted. It needs four people, because bots cannot talk. Phone: text and two buttons.
 40. `word-traps` **Loophole**: secret rules about words, 3–8 players. Everybody sets a trap, such as "no letter E", from a list that all can read. Players take turns to type a word, the others bet whether it is clean, and whoever sees the pattern accuses the owner. Phone: text, cards and the rule list.
+41. `torn-map` **Torn Map**: a co-op maze, 2–8 players. The TV shows everybody but no walls. Each phone has a different piece of the map, so people have to shout each other to their keys. Phone: stick and a private map.
+42. `dodge-pins` **Pin Drop**: one bowls, the others are the pins, 2–8 players. Each pin chooses in secret to hop left, hop right or stay, and two pins on one spot knock each other over. Phone: three cards, or a flick for the bowler.
+43. `out-of-context` **Out of Context**: secret questions, 3–8 players. Each phone asks something else, the answers go onto the TV without their questions, and the others find the right one of three. An author earns only when some are fooled, but not all. Phone: text and three cards.
 
 ## What is playable
 

@@ -12,6 +12,7 @@ import wordmark from "../shared/wordmark.svg";
 import { GAMES } from "./games.ts";
 import { askServer, homeInReach, maySwitch, type Server, STAY } from "./home.ts";
 import { isSlow, type Phase, type Session } from "./session.ts";
+import { Tour } from "./tour.ts";
 
 const sleep = (ms: number) => new Promise((done) => setTimeout(done, ms));
 
@@ -25,6 +26,7 @@ export class ScreenLayer {
   /** Outside of `page`, which is made anew with every change. A remote would lose the link that it is on. */
   private readonly spot = h("div", { class: "spot" });
   private readonly place = h("p", { class: "place" });
+  private readonly tour = new Tour();
   private readonly toast = h("div", { class: "toast", hidden: true });
   private shown: Phase | "" = "";
   private seated = new Set<number>();
@@ -49,6 +51,11 @@ export class ScreenLayer {
       if (app) this.update();
     });
     this.update();
+  }
+
+  /** The lobby waits for the first phone. */
+  private get empty(): boolean {
+    return !this.session.people.some(Boolean);
   }
 
   private get text(): Text {
@@ -98,7 +105,7 @@ export class ScreenLayer {
       h("span", { class: "sound-hint" }, this.text.soundHint),
     );
     this.showPlace();
-    const offer = session.phase === "lobby" && !session.people.some(Boolean) ? this.offer() : null;
+    const offer = session.phase === "lobby" && this.empty ? this.offer() : null;
     // The same line stays in place, and with it the focus of a remote.
     if (offer?.outerHTML !== this.spot.firstElementChild?.outerHTML)
       this.spot.replaceChildren(...(offer ? [offer] : []));
@@ -121,6 +128,7 @@ export class ScreenLayer {
       const bar = this.page.querySelector<HTMLElement>(".how-time");
       if (bar) bar.style.transform = `scaleX(${Math.max(0, session.timer / session.howSeconds)})`;
     }
+    if (this.empty && (session.phase === "lobby" || session.phase === "connecting")) this.tour.tick(dt);
     if (this.toastFor > 0) {
       this.toastFor -= dt;
       if (this.toastFor <= 0) this.toast.hidden = true;
@@ -151,16 +159,26 @@ export class ScreenLayer {
     if (this.session.phase === "lobby" && !this.session.people.some(Boolean)) location.assign(`http://${home}/`);
   }
 
-  /** The next step for whoever could play in a better way: the app for this TV, or its newer version. */
+  /** What else a visitor can do before anybody has joined: see the games, use this tablet as a controller, get the app. */
   private offer(): HTMLElement | null {
+    const { text } = this;
     const what = appOffer(navigator.userAgent, this.app);
     const page = `${this.address.replace(/^https?:\/\//, "")}/app`;
     // The app opens no other page.
-    if (what === "update") return h("p", { class: "offer" }, this.text.app.update(page));
-    if (!what || this.unreachable) return null;
-    const href = `${this.address}/app?lang=${this.session.lang}`;
+    if (what === "update") return h("p", { class: "offer" }, text.app.update(page));
+    if (isApp(navigator.userAgent)) return null;
+    const lang = `lang=${this.session.lang}`;
+    const touch = navigator.maxTouchPoints > 0;
     // A new tab, so that the room stays open.
-    return h("p", { class: "offer" }, h("a", { href, target: "_blank", rel: "noopener" }, this.text.app.link), page);
+    const link = (href: string, name: string) => h("a", { href, target: "_blank", rel: "noopener" }, name);
+    return h(
+      "p",
+      { class: touch ? "offer touch" : "offer" },
+      link(`/games?${lang}`, text.tour.allGames),
+      // This device then leaves the lobby. It cannot be both.
+      touch && h("a", { href: `/play?${lang}` }, text.tour.beController),
+      what && !this.unreachable && link(`${this.address}/app?${lang}`, text.app.link),
+    );
   }
 
   /** Says in the lobby which server this is. */
@@ -212,18 +230,15 @@ export class ScreenLayer {
 
   private lobby(): HTMLElement {
     const { session } = this;
-    const { game } = session;
     const { text } = this;
-    const { picker } = session;
     const link = `${this.address}/play?room=${session.code}${session.roomLang ? `&lang=${session.roomLang}` : ""}`;
-    const { min, max } = game.players;
     return h(
       "div",
       { class: "lobby" },
       h(
         "section",
         { class: "ticket" },
-        h("p", { class: "ticket-lead" }, text.scan),
+        h("p", { class: "ticket-lead" }, session.online ? text.scan : text.connecting),
         this.unreachable
           ? h("p", { class: "qr unreachable" }, text.unreachable(location.port))
           : session.code
@@ -232,63 +247,72 @@ export class ScreenLayer {
         h("p", { class: "code" }, session.code || "····"),
         !this.unreachable && h("p", { class: "address" }, text.orOpen(this.address.replace(/^https?:\/\//, ""))),
       ),
+      this.empty ? this.tour.show(session.lang) : this.poster(),
+      this.seats(),
+    );
+  }
+
+  /** The picked game, and who picks. */
+  private poster(): HTMLElement {
+    const { session, text } = this;
+    const { game, picker } = session;
+    const { min, max } = game.players;
+    return h(
+      "section",
+      { class: "poster" },
+      h("img", { class: "brand", src: wordmark, alt: "Revansh" }),
       h(
-        "section",
-        { class: "poster" },
-        h("img", { class: "brand", src: wordmark, alt: "Revansh" }),
-        h(
-          "div",
-          { class: "poster-name" },
-          gameIcon(game.id, game.color),
-          h("h1", { class: "poster-title" }, this.game.title),
-        ),
-        h("p", { class: "poster-line" }, this.game.tagline),
+        "div",
+        { class: "poster-name" },
+        gameIcon(game.id, game.color),
+        h("h1", { class: "poster-title" }, this.game.title),
+      ),
+      h("p", { class: "poster-line" }, this.game.tagline),
+      h(
+        "p",
+        { class: "poster-facts" },
+        text.playerRange(min, max),
+        h("i"),
+        session.length === "quick" ? text.roundCount : text.minutes(game.minutes),
+        h("i"),
+        session.bots && !game.people ? text.botsFillIn : text.noBots,
+      ),
+      h(
+        "div",
+        { class: "poster-foot" },
         h(
           "p",
-          { class: "poster-facts" },
-          text.playerRange(min, max),
-          h("i"),
-          session.length === "quick" ? text.roundCount : text.minutes(game.minutes),
-          h("i"),
-          session.bots && !game.people ? text.botsFillIn : text.noBots,
-        ),
-        h(
-          "div",
-          { class: "poster-foot" },
-          h(
-            "p",
-            { class: "poster-do" },
-            !session.online
-              ? text.connecting
-              : !picker
-                ? text.firstPhonePicks
-                : (session.blocked(session.lang) ?? text.picks(picker.name)),
-          ),
-        ),
-        h(
-          "div",
-          { class: "poster-side" },
-          this.wishes(),
-          session.audience.length > 0 && h("p", { class: "crowd" }, text.audience(session.audience.length)),
+          { class: "poster-do" },
+          !session.online ? text.connecting : picker && (session.blocked(session.lang) ?? text.picks(picker.name)),
         ),
       ),
       h(
-        "ol",
-        { class: "seats" },
-        ...Array.from({ length: MAX_SEATS }, (_, seat) => {
-          const person = session.people[seat];
-          if (!person) return h("li", { class: "seat empty" }, outline(seat));
-          return h(
-            "li",
-            { class: `seat${person.connected ? "" : " away"}`, "--c": seatLook(seat).color },
-            badge(seat) as unknown as Node,
-            h("span", { class: "seat-name" }, person.name),
-            isSlow(person)
-              ? h("span", { class: "seat-points" }, text.slowWifi)
-              : person.points > 0 && h("span", { class: "seat-points" }, text.points(person.points)),
-          );
-        }),
+        "div",
+        { class: "poster-side" },
+        this.wishes(),
+        session.audience.length > 0 && h("p", { class: "crowd" }, text.audience(session.audience.length)),
       ),
+    );
+  }
+
+  private seats(): HTMLElement {
+    const { session, text } = this;
+    return h(
+      "ol",
+      { class: "seats" },
+      ...Array.from({ length: MAX_SEATS }, (_, seat) => {
+        const person = session.people[seat];
+        if (!person) return h("li", { class: "seat empty" }, outline(seat));
+        return h(
+          "li",
+          { class: `seat${person.connected ? "" : " away"}`, "--c": seatLook(seat).color },
+          badge(seat) as unknown as Node,
+          h("span", { class: "seat-name" }, person.name),
+          isSlow(person)
+            ? h("span", { class: "seat-points" }, text.slowWifi)
+            : person.points > 0 && h("span", { class: "seat-points" }, text.points(person.points)),
+        );
+      }),
     );
   }
 

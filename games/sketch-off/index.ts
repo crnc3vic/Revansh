@@ -14,7 +14,8 @@ import {
   step,
   voteId,
 } from "./sim/index.ts";
-import { RULES } from "./sim/rules.ts";
+import { OPTIONS, RULES } from "./sim/rules.ts";
+import { hasVoted, judgeId, others, paintId, type Show, showWords } from "./sim/show.ts";
 import type { Text } from "./text/en.ts";
 import { texts } from "./text/index.ts";
 
@@ -26,6 +27,7 @@ export default defineGame<State>({
   kind: "talk",
   minutes: 6,
   color: "#e58cf0",
+  options: OPTIONS,
   create,
   step,
   result,
@@ -40,6 +42,7 @@ function controls(state: Readonly<State>, seat: number, lang: Lang): Layout {
   const me = state.players.find((p) => p.seat === seat);
   if (!me) return { kind: "wait", title: text.watching };
   const side = sideOf(state, seat);
+  const show = state.show as Show;
   switch (state.phase) {
     case "ready":
       return side === null
@@ -67,6 +70,25 @@ function controls(state: Readonly<State>, seat: number, lang: Lang): Layout {
       if (side !== null) return { kind: "wait", title: text.pensDown };
       if (me.solvedAt === null) return { kind: "wait", title: text.timeIsUp };
       return solved(state, me, text);
+    case "call":
+      return { kind: "wait", title: text.everybodyDraws, text: text.twoThings };
+    case "paint":
+      return { kind: "draw", id: paintId(show), title: text.drawBoth, word: both(show, lang) };
+    case "judge":
+      if (hasVoted(show, seat)) return { kind: "wait", title: text.voted, text: text.keepQuiet };
+      return {
+        kind: "choices",
+        id: judgeId(show),
+        title: text.bestPicture,
+        options: others(show, seat).map((sheet) => text.picture(show.sheets.indexOf(sheet) + 1)),
+        look: "grid",
+      };
+    case "prizes":
+      return {
+        kind: "wait",
+        title: me.gained > 0 ? text.gained(me.gained) : text.misunderstood,
+        text: text.nextRound,
+      };
     default: {
       const itWas = text.itWas(wordIn(secret(state), lang));
       return {
@@ -77,6 +99,12 @@ function controls(state: Readonly<State>, seat: number, lang: Lang): Layout {
     }
   }
 }
+
+/** The two things of a show, in the language of the reader. */
+export const both = (show: Readonly<Show>, lang: Lang) =>
+  showWords(show)
+    .map((w) => wordIn(w, lang))
+    .join(" + ");
 
 function solved(state: Readonly<State>, me: Player, text: Text): Layout {
   if (me.vote === null)

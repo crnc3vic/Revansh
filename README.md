@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/images/logo.svg" alt="Revansh" width="420"></p>
 
 <p align="center"><b>Party games for the TV. Your phones are the controllers.</b><br>
-37 games, 2 to 8 players, free and open source. No app, no account, no ads.</p>
+40 games, 2 to 8 players, free and open source. No app, no account, no ads.</p>
 
 ![The lobby: a code to scan, and everybody who has joined](docs/images/lobby.jpg)
 
@@ -45,7 +45,7 @@ If the TV finds nothing, allow port 5173 in the firewall of the computer. A gues
 
 [docs/hosting.md](docs/hosting.md) has updates, settings and running it without Docker.
 
-TVs from Samsung and LG should work from model year 2023, because of their built-in browser version. This has not been tested on real TVs yet. Put the TV in game mode, which cuts its picture delay.
+Put the TV in game mode, which cuts its picture delay.
 
 ### Android TV and Google TV
 
@@ -53,7 +53,20 @@ TVs from Samsung and LG should work from model year 2023, because of their built
 2. In Downloader, type the address from step 2 with `:5173/app.apk` behind it, for example `192.168.1.20:5173/app.apk`.
 3. If the TV asks, allow Downloader to install apps. Then choose Install.
 
+If Downloader stays on "Connecting", update it in the Play Store and check every letter of the address. Or download the file on your phone and send it to the TV with the free app Send files to TV.
+
 The app finds your server by itself. You can also get the file from [the releases](https://github.com/crnc3vic/Revansh/releases/latest). It has run on one real device, an Nvidia Shield. [apps/tv-android](apps/tv-android/README.md) has its code.
+
+### What you need
+
+| Part                     | What it takes                                                                                                                | Tested on                                                                  |
+| ------------------------ | ---------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
+| **Server**               | Any computer that runs Docker: Mac, Windows or Linux, 64-bit Intel, AMD or ARM. About 400 MB of disk and 100 MB of memory    | Mac and Linux. Not tested on Windows or a Raspberry Pi                     |
+| **Big screen**           | A browser with WebGL 2 from 2021 or later: Chrome or Edge 94, Firefox 93, Safari 16. It draws the games, so it does the work | Chrome and Firefox on a computer. Not tested in Safari                     |
+| **Samsung and LG TV**    | Should work from model year 2023, because of the browser that is built in                                                    | Not tested                                                                 |
+| **Android or Google TV** | Android 8 or newer, with the app                                                                                             | One device, an Nvidia Shield                                               |
+| **Phones and tablets**   | iOS 16, or Chrome 94 on Android. No app. One for each player, up to 8                                                        | Real phones, but no list of models. In Firefox only with a simulated phone |
+| **Network**              | All of them on the same Wi-Fi or cable, and no guest network. The internet is needed only for the setup                      |                                                                            |
 
 ## The games
 
@@ -77,17 +90,18 @@ A match takes about three to eight minutes. [docs/games.md](docs/games.md) says 
 
 ### Draw and talk
 
-| Game             | What happens                                                      | Players |
-| ---------------- | ----------------------------------------------------------------- | ------- |
-| **Bad Sketch**   | Two artists, one secret, and a room full of critics.              | 3–8     |
-| **Cheap Laughs** | Two answers, one prompt. The room pays in chips.                  | 3–8     |
-| **Doodle Relay** | Draw it, guess it, pass it on. Snail mail gets everything wrong.  | 4–8     |
-| **Loophole**     | Type a word. Somebody has a secret rule against it.               | 3–8     |
-| **Mammoth Lie**  | One draws a secret on the cave wall. Everyone else lies about it. | 3–8     |
-| **Mind Dial**    | One of you knows the spot. The others turn the radio.             | 4–8     |
-| **Signal Words** | One word from the signal box, and your train rolls.               | 4–8     |
-| **The Outsider** | Everybody knows the word. One of you is only pretending.          | 4–8     |
-| **Three Turns**  | The same cards three times: many words, one word, no words.       | 4–8     |
+| Game               | What happens                                                      | Players |
+| ------------------ | ----------------------------------------------------------------- | ------- |
+| **Bad Sketch**     | Two artists, one secret, and a room full of critics.              | 3–8     |
+| **Cheap Laughs**   | Two answers, one prompt. The room pays in chips.                  | 3–8     |
+| **Doodle Relay**   | Draw it, guess it, pass it on. Snail mail gets everything wrong.  | 4–8     |
+| **Loophole**       | Type a word. Somebody has a secret rule against it.               | 3–8     |
+| **Mammoth Lie**    | One draws a secret on the cave wall. Everyone else lies about it. | 3–8     |
+| **Mind Dial**      | One of you knows the spot. The others turn the radio.             | 4–8     |
+| **Out of Context** | Your answer is on the TV. Your question is not.                   | 3–8     |
+| **Signal Words**   | One word from the signal box, and your train rolls.               | 4–8     |
+| **The Outsider**   | Everybody knows the word. One of you is only pretending.          | 4–8     |
+| **Three Turns**    | The same cards three times: many words, one word, no words.       | 4–8     |
 
 ### Quiz
 
@@ -104,6 +118,7 @@ A match takes about three to eight minutes. [docs/games.md](docs/games.md) says 
 | Game               | What happens                                                   | Players |
 | ------------------ | -------------------------------------------------------------- | ------- |
 | **Hook & Spare**   | Knock down pins to earn spin. Spend it to bend a rival's lane. | 1–8     |
+| **Pin Drop**       | One of you bowls. The rest of you are the pins.                | 2–8     |
 | **Short Game**     | Eight balls, one cup, and nobody waits for a turn.             | 1–8     |
 | **Split Decision** | Stick your axes. Knock out theirs. Beat the bell.              | 1–8     |
 | **Tin Medal**      | Wind-up athletes, four events, one last chase.                 | 2–8     |
@@ -117,6 +132,7 @@ A match takes about three to eight minutes. [docs/games.md](docs/games.md) says 
 | **Echo Clue**      | A clue that two of you shout is a clue that nobody hears.      | 3–8     |
 | **Ferry's Coming** | Build homes together before the boat with the families docks.  | 2–8     |
 | **Goat Down**      | One dark mine, one stubborn goat, no volunteers.               | 2–8     |
+| **Torn Map**       | Your phone knows the way. Just not yours.                      | 2–8     |
 
 ### Tactics
 

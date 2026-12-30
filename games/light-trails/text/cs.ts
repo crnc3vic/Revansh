@@ -30,6 +30,8 @@ export const cs: Text = {
   gained: (n) => `V tomhle kole +${n}.`,
   gainedNothing: "Tentokrát bez bodu.",
   burst: "Turbo",
+  noShield: "Jeď těsně podél cizího světla: nabiješ štít",
+  shield: "Štít: jeden náraz přežiješ",
   ghost: "Jsi duch! Kradni světlo dál",
 
   round: (n, of) => `Kolo ${n} z ${of}`,

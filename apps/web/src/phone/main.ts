@@ -254,6 +254,8 @@ function joinPage(problem?: Problem): void {
     { class: "app-link", href: `/app?lang=${phoneLang()}`, hidden: Boolean(code) },
     text().app.link,
   );
+  /** For somebody who has not seen a TV with it yet. Whoever scanned a code does not need it. */
+  const fresh = !code && !problem;
   const form = h(
     "form",
     {
@@ -272,9 +274,11 @@ function joinPage(problem?: Problem): void {
     },
     h("img", { class: "join-logo", src: wordmark, alt: "Revansh" }),
     problem && h("p", { class: "problem", role: "alert" }, text().problems[problem]),
+    fresh && h("p", { class: "open-first" }, text().openFirst(location.host)),
     h("label", {}, text().codeOnTv, codeField),
     h("label", {}, text().yourName, nameField),
     h("button", { class: "big", type: "submit" }, text().join),
+    fresh && h("a", { class: "see-games", href: `/games?lang=${phoneLang()}` }, text().tour.allGames),
     barsStay() &&
       h(
         "details",

@@ -27,7 +27,7 @@
 
 Everybody left at 45 seconds shares the round. Bots stronger than today's normal ones never got there in 48 matches.
 
-**Phone:** a stick that steers left and right, and Burst. The boat sails by itself. A ghost keeps the same controls, so no thumb is dropped. Between rounds the phone shows your points. Nothing is secret.
+**Phone:** a stick that steers left and right, and Burst. The boat sails by itself. A ghost keeps the same controls, so no thumb is dropped. Between rounds the phone shows your points. The line at the top says whether you have a shield, and how to get one. Nothing is secret.
 
 **TV:** a fixed camera over the whole lagoon. Each boat has its player's colour and shape. The shape also stands on the light every few metres. The ring around a boat is its glow: thin and orange without a shield, wide and cream with one. Light that is about to go sinks to the water, and flat light is harmless. Scores are at the top left in seat order.
 

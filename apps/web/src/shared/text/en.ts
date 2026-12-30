@@ -3,6 +3,8 @@ export const en = {
   roomCode: "Room code",
   codeHint: "CODE",
   codeOnTv: "Code on the TV",
+  /** Over the field for the code, for somebody who came without one. */
+  openFirst: (address: string) => `First open ${address} on a TV or a computer. It shows the code.`,
   yourName: "Your name",
   join: "Join",
   joining: "Joining…",
@@ -142,6 +144,34 @@ export const en = {
   needsPeople: (n: number) => `Needs ${n} people with a phone`,
   tooFew: (min: number) => `Needs ${min} players, or turn bots on`,
 
+  // How it works, for somebody who has just arrived
+  tour: {
+    title: "Your phone is the controller",
+    steps: [
+      "Scan the code with the camera of your phone.",
+      "Pick a game on the phone.",
+      "Play here, on the big screen.",
+    ],
+    allGames: "See all games",
+    /** On a device with a touch screen, such as a tablet. */
+    beController: "Use this device as a controller",
+  },
+
+  // The page that shows all games
+  games: {
+    title: "The games of Revansh",
+    about: (n: number) =>
+      `${n} party games for one big screen. Your phones are the controllers. Free, no account, nothing to install.`,
+    steps: (address: string) => [
+      `Open ${address} on a TV or a computer.`,
+      "Scan the code there with your phone.",
+      "Pick a game on the phone, and play on the big screen.",
+    ],
+    film: "All games in one minute",
+    join: "I have a code",
+    bigScreen: "Start on this screen",
+  },
+
   // The Android TV app
   app: {
     update: (address: string) => `A new version of this app is ready: ${address}`,
@@ -156,6 +186,8 @@ export const en = {
       "Open Downloader and type this address:",
       "If the TV asks, allow Downloader to install apps. Then choose Install.",
     ],
+    stuck:
+      "Does Downloader stay on “Connecting”? Update it in the Play Store, and check every letter of the address. Or download the file on your phone and send it to the TV with the free app Send files to TV.",
     again: "To update, do the same again.",
     others: "Other TVs, such as Samsung and LG, need no app. Open this address in the browser of the TV:",
     phones: "Phones need no app either. They scan the code on the TV.",
@@ -196,7 +228,6 @@ export const en = {
   botsFillIn: "bots fill in",
   noBots: "no bots",
   connecting: "Connecting…",
-  firstPhonePicks: "The first phone picks the game",
   picks: (name: string) => `${name} picks the game and starts`,
   audience: (n: number) => `Audience: ${n}`,
   slowWifi: "slow Wi-Fi",

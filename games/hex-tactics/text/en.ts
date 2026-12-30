@@ -30,7 +30,10 @@ export const en = {
   starting: "Your gnomes wake up",
   startingText: "Find your colour on the TV.",
   voteTitle: "Play with secrets?",
-  voteOptions: ["Yes, secret missions", "No, open war"],
+  voteOptions: [
+    { text: "No, open war", detail: "Best for the first time. Flower beds pay points" },
+    { text: "Yes, secret missions", detail: "Each player also gets a secret job for extra points" },
+  ],
   benchTitle: "Three gnomes play. Who stays at home?",
   walkTo: (kind: string) => `${kind}: tap where to go`,
   leapTo: (kind: string) => `${kind}: tap where to land`,
