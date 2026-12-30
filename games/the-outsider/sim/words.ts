@@ -1,5 +1,5 @@
-import { LANGS, type Lang, plainText, type Rng, sameText, shuffle, typos } from "@gamerr/kit";
-import { answersIn, DOODLES } from "@gamerr/kit/doodles";
+import { type ByLang, eachLang, LANGS, type Lang, plainText, type Rng, sameText, shuffle, typos } from "@gamerr/kit";
+import { answers, DOODLES } from "@gamerr/kit/doodles";
 import pack from "../content/words.json" with { type: "json" };
 import { GROUPS } from "./categories.ts";
 
@@ -8,32 +8,25 @@ export interface Word {
   /** Place in `CATEGORIES`. */
   category: number;
   /** All that counts as this word, by language. The first one is shown. */
-  names: Record<Lang, string[]>;
+  names: ByLang<string[]>;
   /** How a bot draws it, one line for each turn. */
   doodle?: string;
 }
 
 const doodles = new Map(DOODLES.map((d) => [d.id, d]));
 
-export const CATEGORIES: readonly Record<Lang, string>[] = GROUPS.map(({ en, hr, cs }) => ({ en, hr, cs }));
+export const CATEGORIES: readonly ByLang<string>[] = GROUPS;
+
+const OWN: readonly ({ id: string; category: string } & ByLang<string>)[] = pack;
 
 export const WORDS: readonly Word[] = GROUPS.flatMap((group, category) => [
   ...group.doodles.flatMap((id): Word[] => {
     const d = doodles.get(id);
-    return d
-      ? [
-          {
-            id,
-            category,
-            names: { en: answersIn(d, "en"), hr: answersIn(d, "hr"), cs: answersIn(d, "cs") },
-            doodle: d.doodle,
-          },
-        ]
-      : [];
+    return d ? [{ id, category, names: answers(d), doodle: d.doodle }] : [];
   }),
-  ...pack
-    .filter((w) => w.category === group.id)
-    .map(({ id, en, hr, cs }): Word => ({ id, category, names: { en: [en], hr: [hr], cs: [cs] } })),
+  ...OWN.filter((w) => w.category === group.id).map(
+    (w): Word => ({ id: w.id, category, names: eachLang(w, (name) => [name]) }),
+  ),
 ]);
 
 const byId = new Map(WORDS.map((w) => [w.id, w]));
@@ -66,12 +59,12 @@ export function pickWords(rng: Rng, count: number, seen: readonly string[], draw
 export function isWord(guess: string, id: string): boolean {
   const word = wordOf(id);
   const called = (names: readonly string[], lang: Lang) => names.some((name) => sameText(name, guess, lang));
-  const shown = (w: Word) => LANGS.some((lang) => called(w.names[lang].slice(0, 1), lang));
+  const shown = (w: Word) => LANGS.some((lang) => called((w.names[lang] ?? []).slice(0, 1), lang));
   if (shown(word)) return true;
   if (WORDS.some((w) => w.category === word.category && w !== word && shown(w))) return false;
-  if (LANGS.some((lang) => called(word.names[lang], lang))) return true;
+  if (LANGS.some((lang) => called(word.names[lang] ?? [], lang))) return true;
   const typed = plainText(guess).replace(/^(a|an|the) /, "");
-  return LANGS.flatMap((lang) => word.names[lang]).some(
+  return LANGS.flatMap((lang) => word.names[lang] ?? []).some(
     (name) => name.length >= 5 && typos(plainText(name), typed) <= 1,
   );
 }

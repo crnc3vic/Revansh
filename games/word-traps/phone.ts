@@ -1,4 +1,4 @@
-import { type ChoiceOption, colorName, type HandCard, type Lang, type Layout } from "@gamerr/kit";
+import { type ChoiceOption, colorName, type HandCard, inLang, type Lang, type Layout } from "@gamerr/kit";
 import {
   activeSeat,
   CARDS,
@@ -26,6 +26,7 @@ import {
 } from "./sim/index.ts";
 import { RULES } from "./sim/rules.ts";
 import { breaks, type Rule, type RuleId, rulesFor } from "./sim/traps.ts";
+import type { WordLang } from "./sim/words.ts";
 import { type Text, texts } from "./text/index.ts";
 
 /** Each kind of rule has its own paper, so that a player finds a rule among 24. */
@@ -97,7 +98,7 @@ function choose(state: Readonly<State>, me: Readonly<Player>, lang: Lang): Layou
     kind: "choices",
     id: setupId(state),
     title: state.phase === "again" ? text.pickAgain : text.pickTrap,
-    word: categoryNow(state)[lang],
+    word: inLang(categoryNow(state), lang),
     options: me.offers.map((rule): ChoiceOption => {
       const caught = examples(rule, wordsNow(state), state.lang);
       return { text: text.rules[rule], ...(caught ? { detail: text.catches(caught) } : {}) };
@@ -106,7 +107,7 @@ function choose(state: Readonly<State>, me: Readonly<Player>, lang: Lang): Layou
 }
 
 /** Two words of the category that this trap would catch. */
-function examples(rule: RuleId, words: readonly string[], lang: Lang): string {
+function examples(rule: RuleId, words: readonly string[], lang: WordLang): string {
   const found: string[] = [];
   for (const word of words) if (breaks(rule, word, null, lang) && found.push(word) === 2) break;
   return found.join(", ");

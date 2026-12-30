@@ -1,4 +1,4 @@
-import { LANGS, type Lang, type Rng, shuffle } from "@gamerr/kit";
+import { type ByLang, LANGS, type Lang, type Rng, shuffle } from "@gamerr/kit";
 import pack from "../content/facts.json" with { type: "json" };
 
 export interface Fact {
@@ -22,7 +22,7 @@ export interface Fact {
 type Words = Pick<Fact, "text" | "right" | "also" | "lies">;
 
 /** As written in the content file: the words of each language stand beside each other. */
-export type Entry = Omit<Fact, "lang" | keyof Words> & { en: Words } & { [L in Lang]?: Words };
+export type Entry = Omit<Fact, "lang" | keyof Words> & ByLang<Words>;
 
 const ENTRIES: readonly Entry[] = pack;
 
@@ -31,9 +31,10 @@ const PACKS = Object.fromEntries(
   LANGS.map((lang) => [
     lang,
     new Map(
-      ENTRIES.flatMap(({ en, hr, cs, ...rest }): [string, Fact][] => {
-        const words = { en, hr, cs }[lang];
-        return words ? [[rest.id, { ...rest, ...words, lang }]] : [];
+      ENTRIES.flatMap((entry): [string, Fact][] => {
+        const { id, level, topic, source, checked } = entry;
+        const words = entry[lang];
+        return words ? [[id, { id, level, topic, source, checked, ...words, lang }]] : [];
       }),
     ),
   ]),

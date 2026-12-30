@@ -1,4 +1,13 @@
-import { type HandCard, type Lang, type Layout, packDrawing, seatLook, shapePath } from "@gamerr/kit";
+import {
+  type ByLang,
+  type HandCard,
+  inLang,
+  type Lang,
+  type Layout,
+  packDrawing,
+  seatLook,
+  shapePath,
+} from "@gamerr/kit";
 import {
   drawer,
   guessId,
@@ -25,8 +34,9 @@ export const BOARD = "#1d2a2b";
 const wait = (title: string, text?: string): Layout => ({ kind: "wait", title, ...(text ? { text } : {}) });
 
 export const categoryName = (state: Readonly<State>, lang: Lang): string =>
-  CATEGORIES[wordOf(word(state)).category]?.[lang] ?? "";
-export const wordName = (state: Readonly<State>, lang: Lang): string => wordOf(word(state)).names[lang][0] as string;
+  inLang(CATEGORIES[wordOf(word(state)).category] as ByLang<string>, lang);
+export const wordName = (state: Readonly<State>, lang: Lang): string =>
+  inLang(wordOf(word(state)).names, lang)[0] as string;
 
 export function controls(state: Readonly<State>, seat: number, lang: Lang): Layout {
   const text = texts.in(lang);

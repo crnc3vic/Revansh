@@ -1,4 +1,4 @@
-import { createRng, type GameEvent, type Input, input, NO_INPUT } from "@gamerr/kit";
+import { createRng, type GameEvent, type Input, input, LANGS, NO_INPUT } from "@gamerr/kit";
 import { playMatch, setup } from "@gamerr/kit/testing";
 import { describe, expect, it } from "vitest";
 import game from "./index.ts";
@@ -18,7 +18,7 @@ import {
   voteId,
 } from "./sim/index.ts";
 import { pairsIn } from "./sim/pairs.ts";
-import { PACKS } from "./sim/prompts.ts";
+import { packLang, packOf } from "./sim/prompts.ts";
 import { RULES } from "./sim/rules.ts";
 
 const people = (count: number, seed = 1, length: "quick" | "full" = "full") => {
@@ -417,7 +417,8 @@ describe("the end", () => {
   });
 });
 
-it.each(Object.values(PACKS))("the pack is long enough in every language", ({ prompts, sets }) => {
+it.each(LANGS)("the pack for a TV in %s is long enough", (lang) => {
+  const { prompts, sets } = packOf(packLang(lang));
   expect(prompts.length).toBeGreaterThanOrEqual(100);
   expect(sets.length).toBeGreaterThanOrEqual(20);
 });

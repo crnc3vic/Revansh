@@ -38,11 +38,13 @@ export default {
   id: () => "card-#",
   problems: (e, all) =>
     LANGS.flatMap((lang) => {
-      const { questions, ready } = e[lang];
+      const words = e[lang];
+      if (!words) return [];
+      const { questions, ready } = words;
       return [
         ...questions.filter((q) => !q.endsWith("?")).map((q) => `"${q}" in "${lang}" needs a question mark at the end`),
         ...questions
-          .filter((q) => all.some((o) => o !== e && o[lang].questions.some((p) => plainText(p) === plainText(q))))
+          .filter((q) => all.some((o) => o !== e && o[lang]?.questions.some((p) => plainText(p) === plainText(q))))
           .map((q) => `"${q}" in "${lang}" is already on another card: ask something else`),
         ...ready.flatMap((answer, i) => {
           const shown = tidy(answer, lang);

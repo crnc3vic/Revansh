@@ -1,4 +1,4 @@
-import type { Lang, Layout } from "@gamerr/kit";
+import { inLang, type Lang, type Layout } from "@gamerr/kit";
 import {
   artistOf,
   choicesFor,
@@ -28,7 +28,7 @@ export function controls(state: Readonly<State>, seat: number, lang: Lang): Layo
   const me = playerAt(state, seat);
   if (!me) return wait(text.watching);
   const artist = artistOf(state) === seat;
-  const mySecret = () => secret(state).words[lang].text;
+  const mySecret = () => inLang(secret(state).words, lang).text;
   switch (state.phase) {
     case "pick":
       if (!artist) return wait(text.getReady, text.picking(nameOf(state, artistOf(state))));
@@ -36,7 +36,7 @@ export function controls(state: Readonly<State>, seat: number, lang: Lang): Layo
         kind: "choices",
         id: pickId(state),
         title: text.pick,
-        options: offersNow(state).map((id) => promptOf(id).words[lang].text.toUpperCase()),
+        options: offersNow(state).map((id) => inLang(promptOf(id).words, lang).text.toUpperCase()),
       };
     case "draw":
       if (artist) return { kind: "draw", id: drawId(state), title: text.draw, word: mySecret() };

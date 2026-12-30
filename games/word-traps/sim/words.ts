@@ -1,16 +1,20 @@
-import { type Lang, plainText, type Rng, sameCroatianWord, shuffle } from "@gamerr/kit";
+import { type ByLang, type Lang, plainText, type Rng, sameCroatianWord, shuffle } from "@gamerr/kit";
 import pack from "../content/categories.json" with { type: "json" };
 import en from "../words/en.json" with { type: "json" };
 import hr from "../words/hr.json" with { type: "json" };
 
-export interface Category {
+/** The languages with a word list. In any other one, people play with English words. */
+export const WORD_LANGS = ["en", "hr", "cs"] as const;
+export type WordLang = (typeof WORD_LANGS)[number];
+
+/** The language of the words in a match: the wanted one, or English when it has no word list. */
+export const wordLang = (wanted: Lang | undefined): WordLang => WORD_LANGS.find((lang) => lang === wanted) ?? "en";
+
+export interface Category extends ByLang<string> {
   id: string;
   family: boolean;
-  en: string;
-  hr: string;
-  cs: string;
   /** Words that fit. They decide whether a round can be solved, and the bots play them. Players may type others. */
-  words: Record<Lang, string[]>;
+  words: Record<WordLang, string[]>;
 }
 
 export const CATEGORIES: readonly Category[] = pack;
@@ -21,8 +25,8 @@ export const categoryOf = (id: string): Category => BY_ID.get(id) as Category;
 const CZECH = new Set(CATEGORIES.flatMap((c) => c.words.cs));
 const LISTS: Record<"en" | "hr", Record<string, string>> = { en, hr };
 /** The letters that a word may have, and that a trap can count. */
-const LETTERS: Record<Lang, RegExp> = { en: /^[a-z]+$/, hr: /^[a-zčćđšž]+$/, cs: /^[a-záčďéěíňóřšťúůýž]+$/ };
-export const hasGoodLetters = (word: string, lang: Lang): boolean => LETTERS[lang].test(word);
+const LETTERS: Record<WordLang, RegExp> = { en: /^[a-z]+$/, hr: /^[a-zčćđšž]+$/, cs: /^[a-záčďéěíňóřšťúůýž]+$/ };
+export const hasGoodLetters = (word: string, lang: WordLang): boolean => LETTERS[lang].test(word);
 
 /** The words that begin with these letters, in order. `tools/words.ts` explains how the list is packed. */
 function* wordsFrom(start: string, lang: keyof typeof LISTS): Generator<string> {
@@ -37,7 +41,7 @@ function* wordsFrom(start: string, lang: keyof typeof LISTS): Generator<string> 
 const START = 4;
 
 /** Whether the word is in the word list of the language. */
-export function isWord(word: string, lang: Lang): boolean {
+export function isWord(word: string, lang: WordLang): boolean {
   if (word.length < 3 || word.length > 15 || !hasGoodLetters(word, lang)) return false;
   if (lang === "cs") return CZECH.has(word);
   for (const w of wordsFrom(word.slice(0, START), lang)) if (w === word) return true;
@@ -68,7 +72,7 @@ const MARKED: Record<"cs" | "hr", Record<string, string>> = {
  * Restore missing Czech or Croatian marks, as in "lzice" for "lžíce". Try the category first, because
  * "kuca" is a form of "kucati" but in a city it means "kuća".
  */
-export function meant(typed: string, lang: Lang, category: readonly string[]): string {
+export function meant(typed: string, lang: WordLang, category: readonly string[]): string {
   if (lang === "en") return plainText(typed);
   const word = typed.normalize("NFC").trim().toLowerCase();
   if (!hasGoodLetters(word, lang) || category.includes(word)) return word;
@@ -88,7 +92,7 @@ export function meant(typed: string, lang: Lang, category: readonly string[]): s
 }
 
 /** Whether this is the same word. A Croatian word in another case is no new word. */
-export const sameWord = (a: string, b: string, lang: Lang): boolean =>
+export const sameWord = (a: string, b: string, lang: WordLang): boolean =>
   a === b || (lang === "hr" && sameCroatianWord(plainText(a), plainText(b)));
 
 /** New categories first, then the ones that were shown longest ago. */

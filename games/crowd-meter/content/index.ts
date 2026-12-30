@@ -59,10 +59,10 @@ export default {
     ...(/^20\d\d(-(0[1-9]|1[0-2]))?$/.test(e.surveyDate)
       ? []
       : ['"surveyDate" must be a year or a year and a month: 2025-10']),
-    ...LANGS.filter((lang) => new RegExp(`(?<!\\d)${e.percent}(?!\\d)`).test(e[lang])).map(
+    ...LANGS.filter((lang) => new RegExp(`(?<!\\d)${e.percent}(?!\\d)`).test(e[lang] ?? "")).map(
       (lang) => `"${lang}" gives the number away: "${e[lang]}"`,
     ),
-    ...LANGS.filter((lang) => !e[lang].endsWith("?")).map(
+    ...LANGS.filter((lang) => e[lang]?.endsWith("?") === false).map(
       (lang) => `"${lang}" must end with a question mark: "${e[lang]}"`,
     ),
   ],

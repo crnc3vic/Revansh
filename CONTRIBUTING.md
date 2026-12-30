@@ -48,7 +48,7 @@ Revansh starts in English and also speaks Croatian and Czech. More languages are
 1. **Say so in an issue**, so that nobody does the work twice. The first person to add a language gets help with the code there.
 2. **The menus.** Add a line to `LANGUAGES` and one to `COLORS` in `packages/kit/src/language.ts`. Copy `apps/web/src/shared/text/en.ts` to a file with your two-letter code, translate it, and add it in the `index.ts` beside it. The language then shows up in the settings of every phone.
 3. **The games, one by one.** Copy `games/<id>/text/en.ts`, translate it, and add it in the `index.ts` beside it. A game without your language is shown in English, so you can start with your favourite.
-4. **Questions and words.** Games such as the quiz and the drawing games also have content in each language. `pnpm types` lists the files that need to know about a new one. This part takes some code: ask in the issue.
+4. **Questions and words.** Games such as the quiz and the drawing games also have content in each language. Until yours is there, they play with English words. Bring one complete list at a time. This part takes some code: ask in the issue.
 
 Write what a friend on the sofa would say, not a word-for-word translation, and rewrite jokes. Leave out nothing: a missing text is a type error. [docs/croatian.md](docs/croatian.md) shows the kind of rules that help, such as not guessing whether a player is a man or a woman. Then look at the TV and the phones in your language with `pnpm playtest --game <id> --lang <code>`: longer words must still fit.
 

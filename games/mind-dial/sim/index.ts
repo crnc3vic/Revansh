@@ -18,7 +18,7 @@ import {
   shuffle,
   splitTeams,
 } from "@gamerr/kit";
-import { type Pair, pairs } from "./pairs.ts";
+import { type Pair, pairLang, pairs } from "./pairs.ts";
 import { OPTIONS, RULES, TEAMS } from "./rules.ts";
 
 export type Phase = "intro" | "clue" | "dial" | "bet" | "reveal" | "over";
@@ -121,7 +121,7 @@ export const hunchId = (state: Readonly<State>) => `h${state.turn}${state.phase 
 
 export function create(setup: MatchSetup): State {
   const rng = createRng(setup.seed);
-  const lang = setup.lang ?? "en";
+  const lang = pairLang(setup.lang);
   const slow = chosen(OPTIONS, setup.options).time === "double" ? 2 : 1;
   const age = new Map((setup.seen ?? []).map((id, i) => [id, i]));
   // Pairs that nobody has seen come first, then the ones from the longest time ago.

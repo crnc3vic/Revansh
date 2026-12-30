@@ -18,7 +18,7 @@ import {
   shuffle,
   splitTeams,
 } from "@gamerr/kit";
-import { cards } from "./cards.ts";
+import { cardLang, cards } from "./cards.ts";
 import { ACTS, OPTIONS, RULES, TEAMS } from "./rules.ts";
 
 /** An act is one round over all cards. In each act: the rule, then turns of `ready`, `play` and `bow`. */
@@ -137,7 +137,7 @@ export function create(setup: MatchSetup): State {
     rng,
     seats.map((_, i) => i),
   );
-  const lang = setup.lang ?? "en";
+  const lang = cardLang(setup.lang);
   const age = new Map((setup.seen ?? []).map((id, i) => [id, i]));
   return {
     rng,

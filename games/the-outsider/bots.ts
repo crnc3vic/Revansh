@@ -1,6 +1,7 @@
 import {
   type Drawing,
   type Input,
+  inLang,
   input,
   mix,
   NO_INPUT,
@@ -189,7 +190,7 @@ function guess(state: Readonly<State>, skill: Skill, rng: Rng): string {
   const doodle = likeliest(state, state.page.strokes, SKILL[skill].blur, () => rand(rng));
   const options = WORDS.filter((w) => w.category === category);
   const found = options.find((w) => w.doodle === doodle) ?? options[randInt(rng, options.length)];
-  return found?.names[state.lang][0] ?? "";
+  return found ? (inLang(found.names, state.lang)[0] as string) : "";
 }
 
 const clean = (v: number) => Math.min(1, Math.max(0, v));

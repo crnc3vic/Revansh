@@ -1,6 +1,6 @@
 import pack from "../content/doodles/doodles.json" with { type: "json" };
 import { type Drawing, readDoodle } from "./drawing.ts";
-import type { Lang } from "./language.ts";
+import { type ByLang, eachLang, type Lang } from "./language.ts";
 
 /** A thing that a bot can draw, and recognise in a drawing. */
 export interface Doodle {
@@ -16,7 +16,7 @@ export interface Doodle {
 }
 
 type Words = Pick<Doodle, "word" | "also">;
-type Entry = Omit<Doodle, keyof Words> & { en: Words } & { [L in Lang]?: Words };
+type Entry = Omit<Doodle, keyof Words> & ByLang<Words>;
 
 const ENTRIES: readonly Entry[] = pack;
 
@@ -27,11 +27,12 @@ const BY_ID = new Map(ENTRIES.map((entry) => [entry.id, entry]));
 /** The word in this language, or in English when the translation is missing. */
 export const wordIn = (item: Doodle, lang: Lang): string => BY_ID.get(item.id)?.[lang]?.word ?? item.word;
 
+/** Everything that counts as right, in each language that has the word. */
+export const answers = (item: Doodle): ByLang<string[]> =>
+  eachLang<Words, string[]>({ ...BY_ID.get(item.id), en: item }, ({ word, also }) => [word, ...(also ?? [])]);
+
 /** Everything that counts as right in one language. */
-export function answersIn(item: Doodle, lang: Lang): string[] {
-  const said = lang === "en" ? item : BY_ID.get(item.id)?.[lang];
-  return said ? [said.word, ...(said.also ?? [])] : [];
-}
+export const answersIn = (item: Doodle, lang: Lang): string[] => answers(item)[lang] ?? [];
 
 const GRID = 14;
 

@@ -1,14 +1,4 @@
-import {
-  type Action,
-  createRng,
-  type Input,
-  input,
-  LANGS,
-  type Lang,
-  type MatchSetup,
-  NO_INPUT,
-  shuffle,
-} from "@gamerr/kit";
+import { type Action, createRng, type Input, input, type Lang, type MatchSetup, NO_INPUT, shuffle } from "@gamerr/kit";
 import { playMatch, setup } from "@gamerr/kit/testing";
 import { describe, expect, it } from "vitest";
 import game from "./index.ts";
@@ -33,7 +23,7 @@ import {
 import { RULES } from "./sim/rules.ts";
 import { EASY, easyTraps, isSolvable, keep, offerAgain, table } from "./sim/solve.ts";
 import { breaks, type RuleId, rulesFor } from "./sim/traps.ts";
-import { CATEGORIES, isWord, meant } from "./sim/words.ts";
+import { CATEGORIES, isWord, meant, WORD_LANGS } from "./sim/words.ts";
 
 const [ANA, BEN, CORA] = [0, 1, 2];
 
@@ -387,9 +377,9 @@ describe("the traps", () => {
     expect(caught("A02", "pans")).toEqual(["spoon", "strength", "syrup"]);
   });
 
-  it.each(LANGS)("are 24 for words in %s", (lang) => expect(rulesFor(lang)).toHaveLength(24));
+  it.each(WORD_LANGS)("are 24 for words in %s", (lang) => expect(rulesFor(lang)).toHaveLength(24));
 
-  it.each(LANGS)("always leave ten words in %s for everybody after the setup", (lang) => {
+  it.each(WORD_LANGS)("always leave ten words in %s for everybody after the setup", (lang) => {
     for (let seed = 1; seed <= 200; seed++) {
       const count = 3 + (seed % 6);
       const state = create({ ...setup(count, seed, "full"), lang });
@@ -414,7 +404,7 @@ describe("the traps", () => {
     for (const rule of offers?.get(4) ?? []) expect(isSolvable(words, [...kept, { owner: 4, rule }], seats)).toBe(true);
   });
 
-  it.each(LANGS)("have a way out that works in all categories in %s", (lang) => {
+  it.each(WORD_LANGS)("have a way out that works in all categories in %s", (lang) => {
     const seats = EASY[lang].map((_, i) => i);
     expect(seats).toHaveLength(8);
     for (const c of CATEGORIES)

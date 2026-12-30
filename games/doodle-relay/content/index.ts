@@ -1,14 +1,11 @@
-import { LANGS } from "@gamerr/kit";
+import { type ByLang, LANGS } from "@gamerr/kit";
 import type { Content } from "@gamerr/kit/content";
 import { DOODLES, wordIn } from "@gamerr/kit/doodles";
 import { RULES } from "../sim/rules.ts";
 import { en } from "../text/en.ts";
 
-interface Entry {
+interface Entry extends ByLang<string> {
   id: string;
-  en: string;
-  hr: string;
-  cs: string;
 }
 
 export default {

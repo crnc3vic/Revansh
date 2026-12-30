@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { colorName, decimal, grouped, LANGS, plural, translations } from "./language.ts";
+import { colorName, decimal, eachLang, grouped, inLang, LANGS, plural, translations } from "./language.ts";
 
 describe("languages", () => {
   it("formats Czech scores and numbers", () => {
@@ -40,6 +40,12 @@ describe("languages", () => {
     const texts = translations({ en: { hello: "Hello" } });
     expect(texts.languages).toEqual(["en"]);
     expect(texts.in("hr").hello).toBe("Hello");
+  });
+
+  it("makes the same in every language that is there, and reads the rest in English", () => {
+    const loud = eachLang({ en: "yes", cs: "ano" }, (word) => word.toUpperCase());
+    expect(loud).toEqual({ en: "YES", cs: "ANO" });
+    expect([inLang(loud, "cs"), inLang(loud, "hr")]).toEqual(["ANO", "YES"]);
   });
 
   it("names eight different colours in every language", () => {

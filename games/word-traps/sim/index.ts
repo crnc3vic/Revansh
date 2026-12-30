@@ -6,7 +6,6 @@ import {
   giveAwards,
   type Input,
   isRude,
-  type Lang,
   type MatchSetup,
   type Result,
   type Rng,
@@ -17,7 +16,16 @@ import {
 import { OPTIONS, RULES } from "./rules.ts";
 import { easyTraps, keep, offerAgain, type Pick, table } from "./solve.ts";
 import { bit, breaks, broken, isRule, type RuleId, rulesFor } from "./traps.ts";
-import { categoryOf, hasGoodLetters, isWord, meant, pickCategories, sameWord } from "./words.ts";
+import {
+  categoryOf,
+  hasGoodLetters,
+  isWord,
+  meant,
+  pickCategories,
+  sameWord,
+  type WordLang,
+  wordLang,
+} from "./words.ts";
 
 export type Phase =
   "setup" | "again" | "ready" | "turn" | "bet" | "verdict" | "reveal" | "scores" | "duel" | "duelEnd" | "over";
@@ -107,7 +115,7 @@ export interface State {
   luck: number;
   filter: boolean;
   /** The language of the words: the one of the TV. The phones can show the rest in another one. */
-  lang: Lang;
+  lang: WordLang;
   /** Every time for input counts this often. */
   slow: number;
   sabotageOn: boolean;
@@ -229,7 +237,7 @@ export function create(setup: MatchSetup): State {
     rng,
     luck: setup.seed,
     filter: setup.filter !== false,
-    lang: setup.lang ?? "en",
+    lang: wordLang(setup.lang),
     slow: options.time === "double" ? 2 : 1,
     sabotageOn: options.cards === "on",
     categories: pickCategories(rng, rounds, setup.seen ?? [], setup.filter !== false),

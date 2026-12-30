@@ -11,6 +11,21 @@ export const LANGS = Object.keys(LANGUAGES) as Lang[];
 
 export const isLang = (value: unknown): value is Lang => typeof value === "string" && Object.hasOwn(LANGUAGES, value);
 
+/** Something in English, and in the other languages that have it. */
+export type ByLang<T> = { en: T } & { [L in Lang]?: T };
+
+/** What this language has, or the English one when it has none. */
+export const inLang = <T>(all: ByLang<T>, lang: Lang): T => all[lang] ?? all.en;
+
+/** The same in every language, made anew from what each one has. */
+export const eachLang = <T, U>(all: ByLang<T>, make: (one: T) => U): ByLang<U> =>
+  Object.fromEntries(
+    LANGS.flatMap((lang) => {
+      const one = all[lang];
+      return one === undefined ? [] : [[lang, make(one)]];
+    }),
+  ) as ByLang<U>;
+
 /** The texts of one game, or of the pages, in every language it has. */
 export interface Texts<T> {
   readonly languages: readonly Lang[];
@@ -18,10 +33,10 @@ export interface Texts<T> {
   in(lang: Lang): T;
 }
 
-export function translations<T>(all: { en: T } & { [L in Lang]?: T }): Texts<T> {
+export function translations<T>(all: ByLang<T>): Texts<T> {
   return {
     languages: LANGS.filter((lang) => all[lang] !== undefined),
-    in: (lang) => all[lang] ?? all.en,
+    in: (lang) => inLang(all, lang),
   };
 }
 

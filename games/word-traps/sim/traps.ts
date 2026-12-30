@@ -1,4 +1,4 @@
-import { LANGS, type Lang } from "@gamerr/kit";
+import { WORD_LANGS, type WordLang } from "./words.ts";
 
 /** What a word must not do. Words are in small letters, and Y is a vowel only in Czech. */
 export interface Rule {
@@ -6,15 +6,15 @@ export interface Rule {
   /** For the colour on the phone. */
   group: "letter" | "start" | "end" | "length" | "double" | "vowels";
   /** Only for words of these languages. In the others it would catch nearly everything or nearly nothing. */
-  only?: readonly Lang[];
-  breaks(word: string, before: string | null, lang: Lang): boolean;
+  only?: readonly WordLang[];
+  breaks(word: string, before: string | null, lang: WordLang): boolean;
 }
 
 const has = (letter: string) => (word: string) => word.includes(letter);
 const matches = (pattern: RegExp) => (word: string) => pattern.test(word);
 /** Fold all Czech vowels to the same class for vowel and consonant tests only. */
-const sounds = (word: string, lang: Lang) => (lang === "cs" ? word.replace(/[áéěíóúůyý]/g, "a") : word);
-const vowels = (word: string, lang: Lang) => sounds(word, lang).replace(/[^aeiou]/g, "").length;
+const sounds = (word: string, lang: WordLang) => (lang === "cs" ? word.replace(/[áéěíóúůyý]/g, "a") : word);
+const vowels = (word: string, lang: WordLang) => sounds(word, lang).replace(/[^aeiou]/g, "").length;
 
 /** All rules. Each language has 24 of them, see `rulesFor`. The order is the one on the phone. */
 export const CATALOGUE = [
@@ -49,20 +49,20 @@ export const CATALOGUE = [
 ] as const satisfies readonly Rule[];
 
 export type RuleId = (typeof CATALOGUE)[number]["id"];
-const RULES_OF = new Map<Lang, readonly (Rule & { id: RuleId })[]>(
-  LANGS.map((lang) => [lang, CATALOGUE.filter((r: Rule) => !r.only || r.only.includes(lang))]),
+const RULES_OF = new Map<WordLang, readonly (Rule & { id: RuleId })[]>(
+  WORD_LANGS.map((lang) => [lang, CATALOGUE.filter((r: Rule) => !r.only || r.only.includes(lang))]),
 );
 /** The public list for words of this language. Every phone can show it. */
-export const rulesFor = (lang: Lang) => RULES_OF.get(lang) as readonly (Rule & { id: RuleId })[];
+export const rulesFor = (lang: WordLang) => RULES_OF.get(lang) as readonly (Rule & { id: RuleId })[];
 
 const PLACE = new Map<string, number>(CATALOGUE.map((r, i) => [r.id, i]));
 /** One bit for each rule, because the solvability check and the bots compare many words with many rules. */
 export const bit = (id: RuleId): number => 1 << (PLACE.get(id) as number);
 export const isRule = (id: string): id is RuleId => PLACE.has(id);
 
-export const breaks = (id: RuleId, word: string, before: string | null, lang: Lang = "en"): boolean =>
+export const breaks = (id: RuleId, word: string, before: string | null, lang: WordLang = "en"): boolean =>
   (CATALOGUE[PLACE.get(id) as number] as Rule).breaks(word, before, lang);
 
 /** The bits of all rules that the word breaks. */
-export const broken = (word: string, before: string | null, lang: Lang = "en"): number =>
+export const broken = (word: string, before: string | null, lang: WordLang = "en"): number =>
   CATALOGUE.reduce((bits, rule: Rule, i) => (rule.breaks(word, before, lang) ? bits | (1 << i) : bits), 0);

@@ -1,6 +1,7 @@
-import { type Lang, type Rng, shuffle } from "@gamerr/kit";
+import { type Rng, shuffle } from "@gamerr/kit";
 import { RULES } from "./rules.ts";
 import { bit, broken, type RuleId, rulesFor } from "./traps.ts";
+import type { WordLang } from "./words.ts";
 
 export interface Pick {
   owner: number;
@@ -8,7 +9,7 @@ export interface Pick {
 }
 
 /** The rules that each word breaks as the first word of a round. */
-export const table = (words: readonly string[], lang: Lang = "en"): number[] =>
+export const table = (words: readonly string[], lang: WordLang = "en"): number[] =>
   words.map((word) => broken(word, null, lang));
 
 /** Whether each player has enough words that break no trap of the others. */
@@ -37,7 +38,7 @@ export function keep(words: readonly number[], picks: readonly Pick[], seats: re
  */
 export function offerAgain(
   rng: Rng,
-  lang: Lang,
+  lang: WordLang,
   words: readonly number[],
   kept: readonly Pick[],
   owners: readonly number[],
@@ -60,14 +61,14 @@ export function offerAgain(
 }
 
 /** These go together in every category, for up to eight players. A test proves it. */
-export const EASY: Record<Lang, readonly RuleId[]> = {
+export const EASY: Record<WordLang, readonly RuleId[]> = {
   cs: ["S01", "S02", "S03", "A02", "E04", "N03", "V03", "C01"],
   en: ["S01", "S03", "A02", "E01", "E02", "N03", "D01", "C01"],
   hr: ["S01", "S02", "S03", "A02", "N03", "M01", "V03", "C01"],
 };
 
 /** The way out when nothing fits: a trap for everybody from the easy ones. */
-export const easyTraps = (rng: Rng, lang: Lang, seats: readonly number[]): Pick[] => {
+export const easyTraps = (rng: Rng, lang: WordLang, seats: readonly number[]): Pick[] => {
   const rules = shuffle(rng, EASY[lang]);
   return seats.map((owner, i) => ({ owner, rule: rules[i] as RuleId }));
 };

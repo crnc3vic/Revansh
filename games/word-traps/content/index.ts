@@ -1,8 +1,8 @@
-import { isRude, LANGS } from "@gamerr/kit";
+import { isRude } from "@gamerr/kit";
 import type { Content } from "@gamerr/kit/content";
 import { RULES } from "../sim/rules.ts";
 import { EASY, easyTraps, isSolvable, table } from "../sim/solve.ts";
-import { type Category, hasGoodLetters, isWord } from "../sim/words.ts";
+import { type Category, hasGoodLetters, isWord, WORD_LANGS } from "../sim/words.ts";
 import { en } from "../text/en.ts";
 
 /** The spec of the game asks for so many. */
@@ -34,7 +34,7 @@ export default {
   file: () => "categories",
   id: (e) => e.en,
   problems: (e, all) =>
-    LANGS.flatMap((lang) => {
+    WORD_LANGS.flatMap((lang) => {
       const words = e.words[lang];
       const problems = [
         // Czech category entries extend the dictionary when added.
