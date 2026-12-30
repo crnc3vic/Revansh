@@ -25,7 +25,7 @@
 - `sameText(a, b, lang)` says whether two answers are the same apart from capitals, accents, articles and endings. `plainText` is the key for exact comparisons.
 - `isRelated(a, b, lang)` is for the rules of clues: it also catches a word inside another one and other forms of a Croatian word. It is stricter than `sameText`, so never use it to judge an answer.
 - `nouns(lang)` in `@gamerr/kit/nouns` are 700 everyday things per language, each with five clues and its kinds, so that bots can give and read clues.
-- A `text` layout can show `cards` above the field, for what the player must keep in mind while typing. A `hand` with `look: "words"` is a grid of short words.
+- A `text` layout can show `cards` above the field, for what the player must keep in mind while typing. `choices` with `look: "row"` put up to three short options beside each other. A `hand` with `look: "words"` is a grid of short words.
 - The phone keeps its drawing through a reload, until another layout or a new `id` appears. A stroke of one point is a dot: canvas and WebGL lines without length show nothing unless you draw them as one.
 - `draw` can have a palette (`colors`), a Done button, one line only (`once`) and what others drew before (`under`). A `text` layout can show a private drawing above the field. Make both pictures with `packDrawing`, and draw them on the TV with `paintDrawing` or `Ink`.
 - Bots draw with `drawByHand` from `@gamerr/kit/hand` and recognise drawings with `resemblance` from `@gamerr/kit/doodles`.

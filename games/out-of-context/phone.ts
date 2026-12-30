@@ -1,5 +1,15 @@
 import { colorName, type Lang, type Layout } from "@gamerr/kit";
-import { authorNow, DUEL_ID, duelOpen, guessId, type Player, playerAt, type State, writeId } from "./sim/index.ts";
+import {
+  authorNow,
+  DUEL_ID,
+  duelOpen,
+  fallback,
+  guessId,
+  type Player,
+  playerAt,
+  type State,
+  writeId,
+} from "./sim/index.ts";
 import { RULES } from "./sim/rules.ts";
 import type { Text } from "./text/en.ts";
 import { texts } from "./text/index.ts";
@@ -36,9 +46,17 @@ export function controls(state: Readonly<State>, seat: number, lang: Lang): Layo
       const { card, winner } = state.duel;
       if (!card) return wait(text.thatsAll);
       if (winner === seat) return wait(text.youGotIt);
-      return wait(winner === null ? text.nobodyGotIt : text.gotIt(nameOf(state, winner, lang)));
+      if (winner !== null) return wait(text.gotIt(nameOf(state, winner, lang)));
+      return wait(text.nobodyGotIt, whyWins(state, text, lang));
     }
   }
+}
+
+/** Nobody was right in the decider. Says who wins all the same, and why. */
+export function whyWins(state: Readonly<State>, text: Text, lang: Lang): string {
+  const { seat, why } = fallback(state);
+  const name = nameOf(state, seat, lang);
+  return why === "fooled" ? text.fooledMore(name) : text.drawPicks(name);
 }
 
 function write(state: Readonly<State>, me: Readonly<Player>, text: Text): Layout {

@@ -12,7 +12,7 @@ A working title. It has not been checked for trademarks.
 
 **Players:** 3 to 8, each for themselves. Bots fill up to 4.
 
-**Match:** each round everybody writes one answer, and then all answers are guessed one by one. Three rounds with 3 or 4 players, two with 5 to 8, one in a quick match. The last round pays double. At most 7 minutes with 4 players and 7.5 with 8, even when nobody touches a phone; four quick players need about 4. The most points win. Those who tie for first place guess one more answer that the game wrote: it stands alone for 3 seconds, then the questions appear for 10. The first right tap wins and a wrong one is out. Then more people fooled, then a lot drawn at the start.
+**Match:** each round everybody writes one answer, and then all answers are guessed one by one. Three rounds with 3 or 4 players, two with 5 to 8, one in a quick match. The last round pays double. At most 7 minutes with 4 players and 7.5 with 8, even when nobody touches a phone; four quick players need about 4. The most points win. Those who tie for first place guess one more answer that the game wrote: it stands alone for 3 seconds, then the questions appear for 10. The first right tap wins and a wrong one is out. When nobody is right, whoever fooled more people wins, then a lot drawn at the start, and the TV and the phones say which of the two it was.
 
 **One round**
 

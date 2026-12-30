@@ -49,7 +49,7 @@ A bowler's turn is worth about as much as a turn as a pin. With few players it i
 
 **Phone**
 
-- Pin: `choices` in a row or list: left, stay, right. The detail says who stands there now, such as "Mia stands there" or "Free".
+- Pin: `choices` in a row, the same way round as on the TV: left, stay, right. The detail says who stands there now, such as "Mia stands there" or "Free".
 - Bowler: `flick`, with a hint how to bend. The same flick always rolls the same way. The ball crosses the front row where the finger pointed. A bent one swings out before that and goes on at a slant, so it meets other pins in the back row than a straight one. A faster flick only makes the ball faster.
 - Whoever has chosen sees what they chose and "Look up".
 

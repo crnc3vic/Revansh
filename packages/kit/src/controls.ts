@@ -51,7 +51,8 @@ export interface ChoicesLayout {
   options: (string | ChoiceOption)[];
   /** Locks the buttons and highlights this one. */
   picked?: number;
-  look?: "list" | "grid";
+  /** `row` puts up to three short options beside each other, for a choice between left and right. */
+  look?: "list" | "grid" | "row";
 }
 
 export interface ChoiceOption {

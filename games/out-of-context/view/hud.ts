@@ -1,6 +1,6 @@
 import { type Lang, type Seat, seatIcon, seatLook } from "@gamerr/kit";
 import { el, picture, setText } from "@gamerr/kit/dom";
-import { nameOf } from "../phone.ts";
+import { nameOf, whyWins } from "../phone.ts";
 import { authorNow, duelOpen, guessersOf, isDone, type State } from "../sim/index.ts";
 import { RULES } from "../sim/rules.ts";
 import type { Text } from "../text/en.ts";
@@ -164,23 +164,24 @@ export class Hud {
       case "duelEnd": {
         const { card, winner } = state.duel;
         if (!card) return [];
+        const nobody = state.phase === "duelEnd" && winner === null;
         return this.puzzle(
           card.questions,
           card.asked,
           (i) => (state.phase === "duelEnd" ? guessersOf(state, i) : []),
-          [text.studioAnswers],
+          [nobody ? text.nobodyGotIt : text.studioAnswers],
           card.answer,
-          state.phase === "duel" ? text.firstTapWins : winner === null ? text.nobodyGotIt : this.wins(state, winner),
+          winner !== null
+            ? text.gotIt(nameOf(state, winner, this.lang))
+            : nobody
+              ? whyWins(state, text, this.lang)
+              : text.firstTapWins,
           [],
         );
       }
       default:
         return [];
     }
-  }
-
-  private wins(state: Readonly<State>, seat: number): string {
-    return this.text.gotIt(nameOf(state, seat, this.lang));
   }
 
   /** The answer on top, and below it the three questions with those who chose them. */

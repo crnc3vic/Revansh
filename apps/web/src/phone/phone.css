@@ -1157,6 +1157,11 @@ body {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
+.choices.row {
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+}
+
 .choice {
   display: flex;
   align-items: center;
@@ -1170,9 +1175,14 @@ body {
   font-weight: 760;
 }
 
-.grid .choice {
+:is(.grid, .row) .choice {
   padding: 8px;
   font-size: clamp(18px, 5.2vmin, 28px);
+}
+
+/* An arrow stays beside its word, also on a narrow phone. */
+.row .choice {
+  padding: 8px 4px;
 }
 
 .choice span {
@@ -1315,21 +1325,25 @@ body {
   font-weight: 760;
 }
 
+.chips small {
+  margin-left: 5px;
+  font-size: 11px;
+}
+
 /* A few clues are there to be read at a glance. */
 .chips:not(:has(:nth-child(9))) > span {
   padding: 6px 10px;
   font-size: 21px;
 }
 
+.chips:not(:has(:nth-child(9))) small {
+  font-size: 17px;
+}
+
 /* One word is what everything is about. */
 .chips > span:only-child {
   padding: 8px 16px 10px;
   font-size: 30px;
-}
-
-.chips small {
-  margin-left: 5px;
-  font-size: 11px;
 }
 
 /* Map */

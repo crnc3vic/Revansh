@@ -1,7 +1,7 @@
 import { clamp, damp, type GameEvent, type View, type ViewContext } from "@gamerr/kit";
 import { QUALITY, Stage } from "@gamerr/kit/stage";
 import { Color, HemisphereLight, PCFShadowMap, PerspectiveCamera, PointLight, Scene, SpotLight, Vector3 } from "three";
-import { authorNow, isDone, type Player, type State } from "../sim/index.ts";
+import { authorNow, fallback, isDone, type Player, type State } from "../sim/index.ts";
 import { RULES } from "../sim/rules.ts";
 import { texts } from "../text/index.ts";
 import { Hud } from "./hud.ts";
@@ -87,7 +87,7 @@ class StudioView implements View<State> {
     if (this.hud.update(state)) this.ctx.audio.tone({ freq: 740, to: 700, time: 0.06, wave: "square", gain: 0.08 });
 
     const onAir = state.phase === "guess" || state.phase === "reveal";
-    const star = onAir ? authorNow(state).seat : state.phase === "duelEnd" ? state.duel.winner : null;
+    const star = onAir ? authorNow(state).seat : state.phase === "duelEnd" ? champion(state) : null;
     const starX = star === null ? null : this.xOf(star);
     this.studio.live = onAir;
     this.studio.update(dt, this.ctx.reducedMotion);
@@ -218,6 +218,9 @@ class StudioView implements View<State> {
   }
 }
 
+/** Who has won the decider, also when nobody was right. */
+const champion = (state: Readonly<State>): number => state.duel.winner ?? fallback(state).seat;
+
 function moodOf(state: Readonly<State>, p: Readonly<Player>): Mood {
   switch (state.phase) {
     case "write":
@@ -237,7 +240,7 @@ function moodOf(state: Readonly<State>, p: Readonly<Player>): Mood {
       return state.duel.out.includes(p.seat) ? "caught" : "puzzled";
     case "duelEnd":
       if (!state.duel.tied.includes(p.seat)) return "calm";
-      return state.duel.winner === p.seat ? "glee" : "sad";
+      return champion(state) === p.seat ? "glee" : "sad";
     default:
       return "calm";
   }

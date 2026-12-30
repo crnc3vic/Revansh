@@ -55,6 +55,8 @@ export const cs: Text = {
   youGotIt: "Trefa!",
   nobodyGotIt: "Nikdo to nemá",
   gotIt: (name) => `${name} to má`,
+  fooledMore: (name) => `${name} má víc lidí na falešné stopě a vyhrává!`,
+  drawPicks: (name) => `Rozhoduje los: vyhrává ${name}!`,
   thatsAll: "To byl náš pořad!",
 
   quote: (answer) => `„${answer}“`,

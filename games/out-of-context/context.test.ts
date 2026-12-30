@@ -7,6 +7,7 @@ import {
   authorNow,
   create,
   DUEL_ID,
+  fallback,
   guessId,
   type Player,
   playerAt,
@@ -270,13 +271,17 @@ describe("the decider", () => {
   it("falls to whoever fooled more people when nobody is right, and then to the lot", () => {
     const state = tie();
     at(state, 1).fooled = 2;
+    expect(fallback(state)).toEqual({ seat: 1, why: "fooled" });
     until(state, () => state.phase === "over");
     expect(result(state)?.[0]?.seat).toBe(1);
     const equal = tie();
     for (const p of equal.players) p.fooled = 0;
+    const said = fallback(equal);
+    expect(said.why).toBe("lot");
     until(equal, () => equal.phase === "over");
     const lots = equal.players.slice(0, 3).map((p) => p.lot);
     expect(at(equal, result(equal)?.[0]?.seat as number).lot).toBe(Math.max(...lots));
+    expect(result(equal)?.[0]?.seat, "the TV names the one who wins").toBe(said.seat);
   });
 
   it("decides two right taps in one step by the lot, whatever the seats", () => {

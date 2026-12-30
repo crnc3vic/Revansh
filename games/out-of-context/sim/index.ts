@@ -388,6 +388,14 @@ function duel(state: State, inputs: readonly Input[], emit: Emit): void {
   emit({ type: "duelEnd", ...(duel.winner === null ? {} : { seat: duel.winner, buzz: [duel.winner] }) });
 }
 
+/** Who wins the decider when nobody taps right, and why: more people fooled, or else the lot. */
+export function fallback(state: Readonly<State>): { seat: number; why: "fooled" | "lot" } {
+  const [first, second] = state.duel.tied
+    .map((seat) => playerAt(state, seat) as Player)
+    .sort((a, b) => b.fooled - a.fooled || b.lot - a.lot) as [Player, Player];
+  return { seat: first.seat, why: first.fooled > second.fooled ? "fooled" : "lot" };
+}
+
 /** The cards that people have seen, also when the match ends early. */
 export const shown = ({ deck, players, round, duel }: Readonly<State>): string[] => [
   ...deck.slice(0, (round + 1) * players.length),

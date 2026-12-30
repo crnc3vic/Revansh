@@ -51,6 +51,8 @@ export const en = {
   youGotIt: "You got it!",
   nobodyGotIt: "Nobody got it",
   gotIt: (name: string) => `${name} got it`,
+  fooledMore: (name: string) => `${name} fooled more people and wins!`,
+  drawPicks: (name: string) => `The draw decides: ${name} wins!`,
   thatsAll: "That was the show!",
 
   // TV
@@ -58,7 +60,7 @@ export const en = {
   round: (n: number, of: number) => `Round ${n} of ${of}`,
   lastRound: "Last round",
   doublePoints: "Double points",
-  secretQuestions: "Everybody has another secret question",
+  secretQuestions: "Everybody has a different secret question",
   writeHead: "Answer on your phone",
   writeHint: "Fool some of them, but not everybody!",
   answers: (name: string) => `${name} answers:`,

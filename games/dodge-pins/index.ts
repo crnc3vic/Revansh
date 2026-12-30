@@ -71,6 +71,7 @@ function standing(state: Readonly<State>, me: Player, pin: Pin, text: Text): Lay
         kind: "choices",
         id: stepId(state),
         title: text.whereTo,
+        look: "row",
         options: SIDE_KEYS.map((key, i) => ({ text: text.sides[key], detail: neighbour(state, pin, i - 1, text) })),
       };
     case "roll":
