@@ -216,6 +216,10 @@ describe("languages", () => {
   it.each([
     ["en", "hr"],
     ["hr", "en"],
+    ["cs", "en"],
+    ["cs", "hr"],
+    ["en", "cs"],
+    ["hr", "cs"],
   ] as const)("show the same answers at the same places on a TV in %s and a phone in %s", (tv, phone) => {
     for (let seed = 1; seed <= 30; seed++) {
       const state = answering(2, { seed, lang: tv });
@@ -243,13 +247,13 @@ describe("languages", () => {
     expect(options(state, "hr")).toEqual(state.question?.options);
   });
 
-  it("play a whole match in Croatian", () => {
+  it.each(["hr", "cs"] as const)("play a whole match in %s", (lang) => {
     let shown: string[] = [];
     const { result } = playMatch(game, {
-      setup: { ...setup(4, 5, "full"), lang: "hr" },
+      setup: { ...setup(4, 5, "full"), lang },
       eachStep: ({ state }) => {
         shown = state.shown;
-        if (state.question) expect(state.question.text).toBe(wordsOf(state.question.id, "hr")?.text);
+        if (state.question) expect(state.question.text).toBe(wordsOf(state.question.id, lang)?.text);
       },
     });
     expect(result).not.toBeNull();
@@ -294,6 +298,18 @@ describe("the show", () => {
     });
     expect(result).not.toBeNull();
     expect([...asked]).toEqual([topic]);
+  });
+
+  it.each(TOPIC_IDS)("has a full Czech match for %s", (topic) => {
+    const { result } = playMatch(game, {
+      setup: { ...setup(4, 9, "full"), lang: "cs", options: { topic } },
+      eachStep: ({ state }) => {
+        if (!state.question) return;
+        expect(state.question.topic).toBe(topic);
+        expect(state.question.text).toBe(wordsOf(state.question.id, "cs")?.text);
+      },
+    });
+    expect(result).not.toBeNull();
   });
 
   it("asks nothing twice, also not in the next matches", () => {

@@ -28,6 +28,21 @@ export default {
           "stolen fish hooks",
         ],
       },
+      cs: {
+        text: "Drobný krab boxer se brání tím, že v klepetech drží ____.",
+        right: "sasanky",
+        also: ["mořské sasanky", "sasanka"],
+        lies: [
+          "ostré kamínky",
+          "prázdné mušle",
+          "mořské ježky",
+          "rybí kosti",
+          "žraločí zuby",
+          "malé medúzy",
+          "menší kraby",
+          "rybářské háčky",
+        ],
+      },
       hr: {
         text: "Sićušni rak boksač brani se tako da u kliještima drži ____.",
         right: "morske vlasulje",
@@ -45,6 +60,7 @@ export default {
       },
     },
   ],
+  optional: ["cs"],
   anyLength: ["also"],
   longest: { text: 90, right: RULES.maxLength, lies: RULES.maxLength },
   oneOf: {

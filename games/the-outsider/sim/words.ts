@@ -15,16 +15,25 @@ export interface Word {
 
 const doodles = new Map(DOODLES.map((d) => [d.id, d]));
 
-export const CATEGORIES: readonly Record<Lang, string>[] = GROUPS.map(({ en, hr }) => ({ en, hr }));
+export const CATEGORIES: readonly Record<Lang, string>[] = GROUPS.map(({ en, hr, cs }) => ({ en, hr, cs }));
 
 export const WORDS: readonly Word[] = GROUPS.flatMap((group, category) => [
   ...group.doodles.flatMap((id): Word[] => {
     const d = doodles.get(id);
-    return d ? [{ id, category, names: { en: answersIn(d, "en"), hr: answersIn(d, "hr") }, doodle: d.doodle }] : [];
+    return d
+      ? [
+          {
+            id,
+            category,
+            names: { en: answersIn(d, "en"), hr: answersIn(d, "hr"), cs: answersIn(d, "cs") },
+            doodle: d.doodle,
+          },
+        ]
+      : [];
   }),
   ...pack
     .filter((w) => w.category === group.id)
-    .map(({ id, en, hr }): Word => ({ id, category, names: { en: [en], hr: [hr] } })),
+    .map(({ id, en, hr, cs }): Word => ({ id, category, names: { en: [en], hr: [hr], cs: [cs] } })),
 ]);
 
 const byId = new Map(WORDS.map((w) => [w.id, w]));

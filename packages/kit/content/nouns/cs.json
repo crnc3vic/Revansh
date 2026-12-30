@@ -1,0 +1,4230 @@
+[
+  {
+    "id": "cs-reka",
+    "lang": "cs",
+    "word": "řeka",
+    "clues": ["voda", "proud", "břeh", "most", "Vltava"],
+    "kinds": ["příroda"]
+  },
+  {
+    "id": "cs-jezero",
+    "lang": "cs",
+    "word": "jezero",
+    "clues": ["hladina", "ryby", "voda", "břeh", "člun"],
+    "kinds": ["příroda"]
+  },
+  {
+    "id": "cs-more",
+    "lang": "cs",
+    "word": "moře",
+    "clues": ["sůl", "vlny", "pláž", "loď", "pobřeží"],
+    "kinds": ["příroda"]
+  },
+  {
+    "id": "cs-ocean",
+    "lang": "cs",
+    "word": "oceán",
+    "clues": ["Atlantik", "velryba", "hloubka", "voda", "vlny"],
+    "kinds": ["příroda"]
+  },
+  {
+    "id": "cs-ostrov",
+    "lang": "cs",
+    "word": "ostrov",
+    "clues": ["pevnina", "voda", "palma", "Robinson", "poklad"],
+    "kinds": ["příroda"]
+  },
+  {
+    "id": "cs-hora",
+    "lang": "cs",
+    "word": "hora",
+    "clues": ["vrchol", "výška", "sníh", "Sněžka", "túra"],
+    "kinds": ["příroda"]
+  },
+  {
+    "id": "cs-udoli",
+    "lang": "cs",
+    "word": "údolí",
+    "clues": ["kopce", "potok", "dno", "svah", "mlha"],
+    "kinds": ["příroda"]
+  },
+  {
+    "id": "cs-jeskyne",
+    "lang": "cs",
+    "word": "jeskyně",
+    "clues": ["krápník", "tma", "netopýr", "skála", "podzemí"],
+    "kinds": ["příroda"]
+  },
+  {
+    "id": "cs-sopka",
+    "lang": "cs",
+    "word": "sopka",
+    "clues": ["láva", "výbuch", "kráter", "popel", "Etna"],
+    "kinds": ["příroda"]
+  },
+  {
+    "id": "cs-poust",
+    "lang": "cs",
+    "word": "poušť",
+    "clues": ["písek", "Sahara", "velbloud", "sucho", "oáza"],
+    "kinds": ["příroda"]
+  },
+  {
+    "id": "cs-skala",
+    "lang": "cs",
+    "word": "skála",
+    "clues": ["kámen", "lezení", "útes", "výška", "stěna"],
+    "kinds": ["příroda"]
+  },
+  {
+    "id": "cs-les",
+    "lang": "cs",
+    "word": "les",
+    "clues": ["stromy", "houby", "mech", "jehličí", "houští"],
+    "kinds": ["příroda"]
+  },
+  {
+    "id": "cs-louka",
+    "lang": "cs",
+    "word": "louka",
+    "clues": ["tráva", "květiny", "seno", "motýl", "pastva"],
+    "kinds": ["příroda"]
+  },
+  {
+    "id": "cs-potok",
+    "lang": "cs",
+    "word": "potok",
+    "clues": ["voda", "zurčení", "lávka", "kameny", "pstruh"],
+    "kinds": ["příroda"]
+  },
+  {
+    "id": "cs-rybnik",
+    "lang": "cs",
+    "word": "rybník",
+    "clues": ["kapr", "hráz", "výlov", "voda", "rákosí"],
+    "kinds": ["příroda"]
+  },
+  {
+    "id": "cs-bazina",
+    "lang": "cs",
+    "word": "bažina",
+    "clues": ["bahno", "močál", "žába", "voda", "komár"],
+    "kinds": ["příroda"]
+  },
+  {
+    "id": "cs-vodopad",
+    "lang": "cs",
+    "word": "vodopád",
+    "clues": ["Niagara", "proud", "výška", "řeka", "hukot"],
+    "kinds": ["příroda"]
+  },
+  {
+    "id": "cs-ledovec",
+    "lang": "cs",
+    "word": "ledovec",
+    "clues": ["Titanic", "kra", "tání", "pól", "zima"],
+    "kinds": ["příroda"]
+  },
+  {
+    "id": "cs-plaz",
+    "lang": "cs",
+    "word": "pláž",
+    "clues": ["písek", "slunce", "ručník", "moře", "opalování"],
+    "kinds": ["příroda"]
+  },
+  {
+    "id": "cs-utes",
+    "lang": "cs",
+    "word": "útes",
+    "clues": ["sráz", "moře", "skála", "vlna", "korál"],
+    "kinds": ["příroda"]
+  },
+  {
+    "id": "cs-pramen",
+    "lang": "cs",
+    "word": "pramen",
+    "clues": ["studánka", "voda", "řeka", "zdroj", "lázně"],
+    "kinds": ["příroda"]
+  },
+  {
+    "id": "cs-duna",
+    "lang": "cs",
+    "word": "duna",
+    "clues": ["písek", "vítr", "poušť", "kopec", "Sahara"],
+    "kinds": ["příroda"]
+  },
+  {
+    "id": "cs-pole",
+    "lang": "cs",
+    "word": "pole",
+    "clues": ["obilí", "traktor", "orba", "hlína", "brázda"],
+    "kinds": ["příroda"]
+  },
+  {
+    "id": "cs-kamen",
+    "lang": "cs",
+    "word": "kámen",
+    "clues": ["skála", "tvrdost", "oblázek", "hod", "dlažba"],
+    "kinds": ["příroda"]
+  },
+  {
+    "id": "cs-pisek",
+    "lang": "cs",
+    "word": "písek",
+    "clues": ["pláž", "zrnka", "poušť", "bábovka", "lopatka"],
+    "kinds": ["příroda"]
+  },
+  {
+    "id": "cs-zlato",
+    "lang": "cs",
+    "word": "zlato",
+    "clues": ["šperk", "kov", "poklad", "prsten", "žlutá"],
+    "kinds": ["příroda"]
+  },
+  {
+    "id": "cs-stribro",
+    "lang": "cs",
+    "word": "stříbro",
+    "clues": ["kov", "šperk", "medaile", "druhý", "příbor"],
+    "kinds": ["příroda"]
+  },
+  {
+    "id": "cs-diamant",
+    "lang": "cs",
+    "word": "diamant",
+    "clues": ["briliant", "tvrdost", "drahokam", "prsten", "lesk"],
+    "kinds": ["příroda"]
+  },
+  {
+    "id": "cs-uhli",
+    "lang": "cs",
+    "word": "uhlí",
+    "clues": ["důl", "černá", "topení", "horník", "kámen"],
+    "kinds": ["příroda"]
+  },
+  {
+    "id": "cs-ropa",
+    "lang": "cs",
+    "word": "ropa",
+    "clues": ["benzín", "vrt", "barel", "palivo", "černá"],
+    "kinds": ["příroda"]
+  },
+  {
+    "id": "cs-hlina",
+    "lang": "cs",
+    "word": "hlína",
+    "clues": ["země", "záhon", "keramika", "květináč", "bláto"],
+    "kinds": ["příroda"]
+  },
+  {
+    "id": "cs-bahno",
+    "lang": "cs",
+    "word": "bahno",
+    "clues": ["bláto", "déšť", "kaluž", "špína", "prase"],
+    "kinds": ["příroda"]
+  },
+  {
+    "id": "cs-dest",
+    "lang": "cs",
+    "word": "déšť",
+    "clues": ["kapky", "pláštěnka", "mrak", "voda", "louže"],
+    "kinds": ["počasí"]
+  },
+  {
+    "id": "cs-snih",
+    "lang": "cs",
+    "word": "sníh",
+    "clues": ["vločka", "zima", "lyže", "bílá", "koule"],
+    "kinds": ["počasí"]
+  },
+  {
+    "id": "cs-vitr",
+    "lang": "cs",
+    "word": "vítr",
+    "clues": ["fouká", "vichřice", "drak", "průvan", "plachta"],
+    "kinds": ["počasí"]
+  },
+  {
+    "id": "cs-bourka",
+    "lang": "cs",
+    "word": "bouřka",
+    "clues": ["blesk", "hrom", "déšť", "mrak", "nebe"],
+    "kinds": ["počasí"]
+  },
+  {
+    "id": "cs-blesk",
+    "lang": "cs",
+    "word": "blesk",
+    "clues": ["hrom", "elektřina", "světlo", "nebe", "rychlost"],
+    "kinds": ["počasí"]
+  },
+  {
+    "id": "cs-mlha",
+    "lang": "cs",
+    "word": "mlha",
+    "clues": ["viditelnost", "opar", "ráno", "šero", "vlhko"],
+    "kinds": ["počasí"]
+  },
+  {
+    "id": "cs-duha",
+    "lang": "cs",
+    "word": "duha",
+    "clues": ["barvy", "oblouk", "déšť", "nebe", "slunce"],
+    "kinds": ["počasí"]
+  },
+  {
+    "id": "cs-mrak",
+    "lang": "cs",
+    "word": "mrak",
+    "clues": ["obloha", "déšť", "bílý", "stín", "pára"],
+    "kinds": ["počasí"]
+  },
+  {
+    "id": "cs-kroupy",
+    "lang": "cs",
+    "word": "kroupy",
+    "clues": ["led", "bouřka", "kuličky", "škoda", "střecha"],
+    "kinds": ["počasí"]
+  },
+  {
+    "id": "cs-mraz",
+    "lang": "cs",
+    "word": "mráz",
+    "clues": ["zima", "led", "teploměr", "rampouch", "okno"],
+    "kinds": ["počasí"]
+  },
+  {
+    "id": "cs-rampouch",
+    "lang": "cs",
+    "word": "rampouch",
+    "clues": ["led", "střecha", "zima", "špička", "kapka"],
+    "kinds": ["počasí"]
+  },
+  {
+    "id": "cs-vlocka",
+    "lang": "cs",
+    "word": "vločka",
+    "clues": ["sníh", "hvězdička", "zima", "led", "padá"],
+    "kinds": ["počasí"]
+  },
+  {
+    "id": "cs-tornado",
+    "lang": "cs",
+    "word": "tornádo",
+    "clues": ["vír", "vítr", "trychtýř", "smršť", "bouře"],
+    "kinds": ["počasí"]
+  },
+  {
+    "id": "cs-slunce",
+    "lang": "cs",
+    "word": "slunce",
+    "clues": ["světlo", "teplo", "hvězda", "den", "žlutá"],
+    "kinds": ["vesmír"]
+  },
+  {
+    "id": "cs-mesic",
+    "lang": "cs",
+    "word": "měsíc",
+    "clues": ["úplněk", "noc", "srpek", "Země", "obloha"],
+    "kinds": ["vesmír"]
+  },
+  {
+    "id": "cs-hvezda",
+    "lang": "cs",
+    "word": "hvězda",
+    "clues": ["nebe", "noc", "záře", "přání", "cípek"],
+    "kinds": ["vesmír"]
+  },
+  {
+    "id": "cs-planeta",
+    "lang": "cs",
+    "word": "planeta",
+    "clues": ["oběžnice", "Země", "Mars", "koule", "dráha"],
+    "kinds": ["vesmír"]
+  },
+  {
+    "id": "cs-kometa",
+    "lang": "cs",
+    "word": "kometa",
+    "clues": ["ohon", "obloha", "led", "dráha", "Halley"],
+    "kinds": ["vesmír"]
+  },
+  {
+    "id": "cs-raketa",
+    "lang": "cs",
+    "word": "raketa",
+    "clues": ["start", "kosmonaut", "palivo", "Měsíc", "motor"],
+    "kinds": ["vesmír"]
+  },
+  {
+    "id": "cs-druzice",
+    "lang": "cs",
+    "word": "družice",
+    "clues": ["satelit", "oběžná", "anténa", "signál", "Země"],
+    "kinds": ["vesmír"]
+  },
+  {
+    "id": "cs-dalekohled",
+    "lang": "cs",
+    "word": "dalekohled",
+    "clues": ["zvětšení", "hvězdy", "oko", "čočka", "rozhled"],
+    "kinds": ["vesmír"]
+  },
+  {
+    "id": "cs-auto",
+    "lang": "cs",
+    "word": "auto",
+    "clues": ["volant", "kola", "silnice", "motor", "řidič"],
+    "kinds": ["doprava"]
+  },
+  {
+    "id": "cs-autobus",
+    "lang": "cs",
+    "word": "autobus",
+    "clues": ["zastávka", "cestující", "jízdné", "řidič", "linka"],
+    "kinds": ["doprava"]
+  },
+  {
+    "id": "cs-vlak",
+    "lang": "cs",
+    "word": "vlak",
+    "clues": ["koleje", "nádraží", "vagón", "jízdenka", "průvodčí"],
+    "kinds": ["doprava"]
+  },
+  {
+    "id": "cs-tramvaj",
+    "lang": "cs",
+    "word": "tramvaj",
+    "clues": ["koleje", "město", "zvonek", "zastávka", "elektřina"],
+    "kinds": ["doprava"]
+  },
+  {
+    "id": "cs-metro",
+    "lang": "cs",
+    "word": "metro",
+    "clues": ["podzemí", "tunel", "souprava", "Praha", "eskalátor"],
+    "kinds": ["doprava"]
+  },
+  {
+    "id": "cs-letadlo",
+    "lang": "cs",
+    "word": "letadlo",
+    "clues": ["křídla", "pilot", "vzduch", "letiště", "motor"],
+    "kinds": ["doprava"]
+  },
+  {
+    "id": "cs-vrtulnik",
+    "lang": "cs",
+    "word": "vrtulník",
+    "clues": ["rotor", "vzduch", "pilot", "helikoptéra", "záchrana"],
+    "kinds": ["doprava"]
+  },
+  {
+    "id": "cs-lod",
+    "lang": "cs",
+    "word": "loď",
+    "clues": ["kapitán", "paluba", "moře", "přístav", "plachta"],
+    "kinds": ["doprava"]
+  },
+  {
+    "id": "cs-ponorka",
+    "lang": "cs",
+    "word": "ponorka",
+    "clues": ["hlubina", "periskop", "voda", "torpédo", "kapitán"],
+    "kinds": ["doprava"]
+  },
+  {
+    "id": "cs-clun",
+    "lang": "cs",
+    "word": "člun",
+    "clues": ["vesla", "voda", "řeka", "motor", "pádlo"],
+    "kinds": ["doprava"]
+  },
+  {
+    "id": "cs-kolo",
+    "lang": "cs",
+    "word": "kolo",
+    "clues": ["pedály", "řídítka", "cyklista", "řetěz", "sedlo"],
+    "kinds": ["doprava"]
+  },
+  {
+    "id": "cs-kolobezka",
+    "lang": "cs",
+    "word": "koloběžka",
+    "clues": ["odraz", "řídítka", "stupátko", "chodník", "jízda"],
+    "kinds": ["doprava"]
+  },
+  {
+    "id": "cs-motorka",
+    "lang": "cs",
+    "word": "motorka",
+    "clues": ["helma", "benzín", "řídítka", "rychlost", "jezdec"],
+    "kinds": ["doprava"]
+  },
+  {
+    "id": "cs-traktor",
+    "lang": "cs",
+    "word": "traktor",
+    "clues": ["pole", "orba", "farma", "kola", "zemědělec"],
+    "kinds": ["doprava"]
+  },
+  {
+    "id": "cs-sanitka",
+    "lang": "cs",
+    "word": "sanitka",
+    "clues": ["siréna", "lékař", "nemocnice", "houkačka", "záchrana"],
+    "kinds": ["doprava"]
+  },
+  {
+    "id": "cs-taxik",
+    "lang": "cs",
+    "word": "taxík",
+    "clues": ["odvoz", "řidič", "platba", "město", "zákazník"],
+    "kinds": ["doprava"]
+  },
+  {
+    "id": "cs-lanovka",
+    "lang": "cs",
+    "word": "lanovka",
+    "clues": ["kabinka", "hory", "lyžař", "sedačka", "kopec"],
+    "kinds": ["doprava"]
+  },
+  {
+    "id": "cs-balon",
+    "lang": "cs",
+    "word": "balón",
+    "clues": ["vzduch", "koš", "horký", "let", "plyn"],
+    "kinds": ["doprava"]
+  },
+  {
+    "id": "cs-vzducholod",
+    "lang": "cs",
+    "word": "vzducholoď",
+    "clues": ["Zeppelin", "let", "plyn", "doutník", "nebe"],
+    "kinds": ["doprava"]
+  },
+  {
+    "id": "cs-trolejbus",
+    "lang": "cs",
+    "word": "trolejbus",
+    "clues": ["elektřina", "dráty", "kola", "zastávka", "linka"],
+    "kinds": ["doprava"]
+  },
+  {
+    "id": "cs-vagon",
+    "lang": "cs",
+    "word": "vagón",
+    "clues": ["vlak", "koleje", "kupé", "cestující", "náklad"],
+    "kinds": ["doprava"]
+  },
+  {
+    "id": "cs-lokomotiva",
+    "lang": "cs",
+    "word": "lokomotiva",
+    "clues": ["vlak", "pára", "strojvůdce", "koleje", "komín"],
+    "kinds": ["doprava"]
+  },
+  {
+    "id": "cs-trajekt",
+    "lang": "cs",
+    "word": "trajekt",
+    "clues": ["převoz", "přístav", "auta", "ostrov", "moře"],
+    "kinds": ["doprava"]
+  },
+  {
+    "id": "cs-plachetnice",
+    "lang": "cs",
+    "word": "plachetnice",
+    "clues": ["vítr", "loď", "stěžeň", "lano", "moře"],
+    "kinds": ["doprava"]
+  },
+  {
+    "id": "cs-karavan",
+    "lang": "cs",
+    "word": "karavan",
+    "clues": ["přívěs", "dovolená", "kemp", "bydlení", "auto"],
+    "kinds": ["doprava"]
+  },
+  {
+    "id": "cs-semafor",
+    "lang": "cs",
+    "word": "semafor",
+    "clues": ["červená", "křižovatka", "zelená", "světla", "oranžová"],
+    "kinds": ["doprava"]
+  },
+  {
+    "id": "cs-volant",
+    "lang": "cs",
+    "word": "volant",
+    "clues": ["řízení", "auto", "kruh", "zatáčka", "řidič"],
+    "kinds": ["doprava"]
+  },
+  {
+    "id": "cs-pedal",
+    "lang": "cs",
+    "word": "pedál",
+    "clues": ["šlapání", "kolo", "plyn", "brzda", "noha"],
+    "kinds": ["doprava"]
+  },
+  {
+    "id": "cs-brzda",
+    "lang": "cs",
+    "word": "brzda",
+    "clues": ["zastavení", "rychlost", "auto", "páka", "kotouč"],
+    "kinds": ["doprava"]
+  },
+  {
+    "id": "cs-pneumatika",
+    "lang": "cs",
+    "word": "pneumatika",
+    "clues": ["guma", "kolo", "vzorek", "auto", "defekt"],
+    "kinds": ["doprava"]
+  },
+  {
+    "id": "cs-motor",
+    "lang": "cs",
+    "word": "motor",
+    "clues": ["pohon", "benzín", "kapota", "válce", "výkon"],
+    "kinds": ["doprava"]
+  },
+  {
+    "id": "cs-benzin",
+    "lang": "cs",
+    "word": "benzín",
+    "clues": ["palivo", "pumpa", "auto", "nádrž", "litr"],
+    "kinds": ["doprava"]
+  },
+  {
+    "id": "cs-jizdenka",
+    "lang": "cs",
+    "word": "jízdenka",
+    "clues": ["lístek", "vlak", "průvodčí", "cena", "kontrola"],
+    "kinds": ["doprava"]
+  },
+  {
+    "id": "cs-kotva",
+    "lang": "cs",
+    "word": "kotva",
+    "clues": ["loď", "dno", "řetěz", "přístav", "železo"],
+    "kinds": ["doprava"]
+  },
+  {
+    "id": "cs-veslo",
+    "lang": "cs",
+    "word": "veslo",
+    "clues": ["loď", "pádlování", "voda", "člun", "záběr"],
+    "kinds": ["doprava"]
+  },
+  {
+    "id": "cs-kormidlo",
+    "lang": "cs",
+    "word": "kormidlo",
+    "clues": ["směr", "loď", "kapitán", "řízení", "moře"],
+    "kinds": ["doprava"]
+  },
+  {
+    "id": "cs-most",
+    "lang": "cs",
+    "word": "most",
+    "clues": ["řeka", "oblouk", "Karlův", "břeh", "přechod"],
+    "kinds": ["stavba"]
+  },
+  {
+    "id": "cs-tunel",
+    "lang": "cs",
+    "word": "tunel",
+    "clues": ["průjezd", "tma", "vlak", "hora", "silnice"],
+    "kinds": ["stavba"]
+  },
+  {
+    "id": "cs-silnice",
+    "lang": "cs",
+    "word": "silnice",
+    "clues": ["asfalt", "auta", "provoz", "pruhy", "cesta"],
+    "kinds": ["stavba"]
+  },
+  {
+    "id": "cs-chodnik",
+    "lang": "cs",
+    "word": "chodník",
+    "clues": ["pěší", "obrubník", "ulice", "dlažba", "chodec"],
+    "kinds": ["stavba"]
+  },
+  {
+    "id": "cs-namesti",
+    "lang": "cs",
+    "word": "náměstí",
+    "clues": ["radnice", "kašna", "centrum", "trh", "dlažba"],
+    "kinds": ["stavba"]
+  },
+  {
+    "id": "cs-park",
+    "lang": "cs",
+    "word": "park",
+    "clues": ["lavička", "zeleň", "procházka", "stromy", "trávník"],
+    "kinds": ["stavba"]
+  },
+  {
+    "id": "cs-kasna",
+    "lang": "cs",
+    "word": "kašna",
+    "clues": ["fontána", "voda", "náměstí", "mince", "socha"],
+    "kinds": ["stavba"]
+  },
+  {
+    "id": "cs-socha",
+    "lang": "cs",
+    "word": "socha",
+    "clues": ["kámen", "pomník", "mramor", "bronz", "postava"],
+    "kinds": ["stavba"]
+  },
+  {
+    "id": "cs-vez",
+    "lang": "cs",
+    "word": "věž",
+    "clues": ["výška", "rozhledna", "hodiny", "schody", "hrad"],
+    "kinds": ["stavba"]
+  },
+  {
+    "id": "cs-hrad",
+    "lang": "cs",
+    "word": "hrad",
+    "clues": ["rytíř", "brána", "král", "věž", "příkop"],
+    "kinds": ["stavba"]
+  },
+  {
+    "id": "cs-zamek",
+    "lang": "cs",
+    "word": "zámek",
+    "clues": ["princ", "klíč", "dveře", "král", "park"],
+    "kinds": ["stavba"]
+  },
+  {
+    "id": "cs-kostel",
+    "lang": "cs",
+    "word": "kostel",
+    "clues": ["zvony", "oltář", "kříž", "věž", "mše"],
+    "kinds": ["stavba"]
+  },
+  {
+    "id": "cs-nemocnice",
+    "lang": "cs",
+    "word": "nemocnice",
+    "clues": ["lékař", "pacient", "lůžko", "operace", "sestra"],
+    "kinds": ["stavba"]
+  },
+  {
+    "id": "cs-skola",
+    "lang": "cs",
+    "word": "škola",
+    "clues": ["žák", "učitel", "tabule", "třída", "lavice"],
+    "kinds": ["stavba"]
+  },
+  {
+    "id": "cs-knihovna",
+    "lang": "cs",
+    "word": "knihovna",
+    "clues": ["čtení", "půjčování", "regál", "ticho", "román"],
+    "kinds": ["stavba"]
+  },
+  {
+    "id": "cs-kino",
+    "lang": "cs",
+    "word": "kino",
+    "clues": ["film", "popcorn", "plátno", "vstupenka", "promítání"],
+    "kinds": ["stavba"]
+  },
+  {
+    "id": "cs-divadlo",
+    "lang": "cs",
+    "word": "divadlo",
+    "clues": ["jeviště", "herec", "opona", "představení", "potlesk"],
+    "kinds": ["stavba"]
+  },
+  {
+    "id": "cs-muzeum",
+    "lang": "cs",
+    "word": "muzeum",
+    "clues": ["výstava", "historie", "exponát", "sbírka", "vitrína"],
+    "kinds": ["stavba"]
+  },
+  {
+    "id": "cs-zoo",
+    "lang": "cs",
+    "word": "zoo",
+    "clues": ["zvířata", "výběh", "klec", "žirafa", "slon"],
+    "kinds": ["stavba"]
+  },
+  {
+    "id": "cs-posta",
+    "lang": "cs",
+    "word": "pošta",
+    "clues": ["dopis", "známka", "balík", "obálka", "přepážka"],
+    "kinds": ["stavba"]
+  },
+  {
+    "id": "cs-banka",
+    "lang": "cs",
+    "word": "banka",
+    "clues": ["peníze", "účet", "trezor", "úvěr", "mince"],
+    "kinds": ["stavba"]
+  },
+  {
+    "id": "cs-obchod",
+    "lang": "cs",
+    "word": "obchod",
+    "clues": ["nákup", "pokladna", "zboží", "cena", "vozík"],
+    "kinds": ["stavba"]
+  },
+  {
+    "id": "cs-trznice",
+    "lang": "cs",
+    "word": "tržnice",
+    "clues": ["stánek", "prodej", "zelenina", "nákup", "ovoce"],
+    "kinds": ["stavba"]
+  },
+  {
+    "id": "cs-hotel",
+    "lang": "cs",
+    "word": "hotel",
+    "clues": ["pokoj", "recepce", "noc", "klíč", "host"],
+    "kinds": ["stavba"]
+  },
+  {
+    "id": "cs-restaurace",
+    "lang": "cs",
+    "word": "restaurace",
+    "clues": ["jídelníček", "číšník", "stůl", "oběd", "účet"],
+    "kinds": ["stavba"]
+  },
+  {
+    "id": "cs-pekarna",
+    "lang": "cs",
+    "word": "pekárna",
+    "clues": ["chleba", "vůně", "houska", "pečivo", "mouka"],
+    "kinds": ["stavba"]
+  },
+  {
+    "id": "cs-lekarna",
+    "lang": "cs",
+    "word": "lékárna",
+    "clues": ["recept", "tablety", "zdraví", "kříž", "nemoc"],
+    "kinds": ["stavba"]
+  },
+  {
+    "id": "cs-nadrazi",
+    "lang": "cs",
+    "word": "nádraží",
+    "clues": ["vlak", "nástupiště", "koleje", "odjezd", "kufr"],
+    "kinds": ["stavba"]
+  },
+  {
+    "id": "cs-letiste",
+    "lang": "cs",
+    "word": "letiště",
+    "clues": ["letadlo", "ranvej", "pilot", "kufr", "odlet"],
+    "kinds": ["stavba"]
+  },
+  {
+    "id": "cs-pristav",
+    "lang": "cs",
+    "word": "přístav",
+    "clues": ["lodě", "molo", "voda", "kotva", "námořník"],
+    "kinds": ["stavba"]
+  },
+  {
+    "id": "cs-stadion",
+    "lang": "cs",
+    "word": "stadion",
+    "clues": ["tribuna", "zápas", "diváci", "sport", "hřiště"],
+    "kinds": ["stavba"]
+  },
+  {
+    "id": "cs-bazen",
+    "lang": "cs",
+    "word": "bazén",
+    "clues": ["plavání", "voda", "plavky", "skok", "léto"],
+    "kinds": ["stavba"]
+  },
+  {
+    "id": "cs-zastavka",
+    "lang": "cs",
+    "word": "zastávka",
+    "clues": ["autobus", "čekání", "jízdní", "tramvaj", "cestující"],
+    "kinds": ["stavba"]
+  },
+  {
+    "id": "cs-majak",
+    "lang": "cs",
+    "word": "maják",
+    "clues": ["loď", "světlo", "pobřeží", "věž", "moře"],
+    "kinds": ["stavba"]
+  },
+  {
+    "id": "cs-komin",
+    "lang": "cs",
+    "word": "komín",
+    "clues": ["kouř", "střecha", "saze", "oheň", "cihly"],
+    "kinds": ["stavba"]
+  },
+  {
+    "id": "cs-mlyn",
+    "lang": "cs",
+    "word": "mlýn",
+    "clues": ["mouka", "vítr", "obilí", "lopatky", "kolo"],
+    "kinds": ["stavba"]
+  },
+  {
+    "id": "cs-garaz",
+    "lang": "cs",
+    "word": "garáž",
+    "clues": ["auto", "vrata", "parkování", "dílna", "dům"],
+    "kinds": ["stavba"]
+  },
+  {
+    "id": "cs-tovarna",
+    "lang": "cs",
+    "word": "továrna",
+    "clues": ["výroba", "stroje", "dělník", "hala", "komín"],
+    "kinds": ["stavba"]
+  },
+  {
+    "id": "cs-vezeni",
+    "lang": "cs",
+    "word": "vězení",
+    "clues": ["mříže", "cela", "trest", "dozorce", "zločin"],
+    "kinds": ["stavba"]
+  },
+  {
+    "id": "cs-hrbitov",
+    "lang": "cs",
+    "word": "hřbitov",
+    "clues": ["hrob", "svíčka", "kámen", "kříž", "květiny"],
+    "kinds": ["stavba"]
+  },
+  {
+    "id": "cs-stul",
+    "lang": "cs",
+    "word": "stůl",
+    "clues": ["deska", "nohy", "jídlo", "židle", "nábytek"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-zidle",
+    "lang": "cs",
+    "word": "židle",
+    "clues": ["sezení", "opěradlo", "nohy", "stůl", "nábytek"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-kreslo",
+    "lang": "cs",
+    "word": "křeslo",
+    "clues": ["odpočinek", "opěrky", "sezení", "ušák", "pohodlí"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-pohovka",
+    "lang": "cs",
+    "word": "pohovka",
+    "clues": ["gauč", "polštář", "obývák", "sezení", "televize"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-postel",
+    "lang": "cs",
+    "word": "postel",
+    "clues": ["spánek", "matrace", "polštář", "ložnice", "noc"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-perina",
+    "lang": "cs",
+    "word": "peřina",
+    "clues": ["přikrývka", "spánek", "teplo", "postel", "povlečení"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-polstar",
+    "lang": "cs",
+    "word": "polštář",
+    "clues": ["hlava", "postel", "měkký", "spánek", "peří"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-deka",
+    "lang": "cs",
+    "word": "deka",
+    "clues": ["přikrývka", "teplo", "vlna", "piknik", "gauč"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-skrin",
+    "lang": "cs",
+    "word": "skříň",
+    "clues": ["oblečení", "ramínko", "dveře", "police", "nábytek"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-zasuvka",
+    "lang": "cs",
+    "word": "zásuvka",
+    "clues": ["zástrčka", "proud", "kabel", "elektřina", "zeď"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-koberec",
+    "lang": "cs",
+    "word": "koberec",
+    "clues": ["podlaha", "vysavač", "chlupy", "perský", "vzor"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-zaves",
+    "lang": "cs",
+    "word": "závěs",
+    "clues": ["okno", "látka", "tma", "divadlo", "tyč"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-zaclona",
+    "lang": "cs",
+    "word": "záclona",
+    "clues": ["okno", "bílá", "krajka", "látka", "průhledná"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-okno",
+    "lang": "cs",
+    "word": "okno",
+    "clues": ["sklo", "výhled", "rám", "světlo", "větrání"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-dvere",
+    "lang": "cs",
+    "word": "dveře",
+    "clues": ["klika", "vchod", "klíč", "práh", "zvonek"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-klika",
+    "lang": "cs",
+    "word": "klika",
+    "clues": ["dveře", "ruka", "otevřít", "štěstí", "kov"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-klic",
+    "lang": "cs",
+    "word": "klíč",
+    "clues": ["zámek", "odemykání", "kov", "dveře", "svazek"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-schody",
+    "lang": "cs",
+    "word": "schody",
+    "clues": ["patro", "stupně", "zábradlí", "výtah", "nahoru"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-vytah",
+    "lang": "cs",
+    "word": "výtah",
+    "clues": ["patro", "kabina", "tlačítko", "nahoru", "schody"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-balkon",
+    "lang": "cs",
+    "word": "balkon",
+    "clues": ["zábradlí", "byt", "výhled", "venku", "květiny"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-strecha",
+    "lang": "cs",
+    "word": "střecha",
+    "clues": ["tašky", "dům", "komín", "voda", "krytina"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-sklep",
+    "lang": "cs",
+    "word": "sklep",
+    "clues": ["podzemí", "zásoby", "brambory", "tma", "víno"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-puda",
+    "lang": "cs",
+    "word": "půda",
+    "clues": ["podkroví", "střecha", "prach", "krabice", "žebřík"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-krb",
+    "lang": "cs",
+    "word": "krb",
+    "clues": ["oheň", "dřevo", "teplo", "komín", "plamen"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-lustr",
+    "lang": "cs",
+    "word": "lustr",
+    "clues": ["strop", "světlo", "žárovka", "křišťál", "visí"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-lampa",
+    "lang": "cs",
+    "word": "lampa",
+    "clues": ["světlo", "stínidlo", "žárovka", "čtení", "stůl"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-svicka",
+    "lang": "cs",
+    "word": "svíčka",
+    "clues": ["knot", "vosk", "oheň", "dort", "plamen"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-hodiny",
+    "lang": "cs",
+    "word": "hodiny",
+    "clues": ["čas", "ručičky", "čísla", "tikání", "zeď"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-budik",
+    "lang": "cs",
+    "word": "budík",
+    "clues": ["ráno", "zvonění", "čas", "vstávání", "spánek"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-zrcadlo",
+    "lang": "cs",
+    "word": "zrcadlo",
+    "clues": ["odraz", "tvář", "sklo", "koupelna", "pohled"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-vana",
+    "lang": "cs",
+    "word": "vana",
+    "clues": ["koupel", "pěna", "voda", "špunt", "kohoutek"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-sprcha",
+    "lang": "cs",
+    "word": "sprcha",
+    "clues": ["voda", "koupelna", "trysky", "hadice", "mytí"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-umyvadlo",
+    "lang": "cs",
+    "word": "umyvadlo",
+    "clues": ["kohoutek", "voda", "ruce", "mýdlo", "koupelna"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-mydlo",
+    "lang": "cs",
+    "word": "mýdlo",
+    "clues": ["pěna", "ruce", "čistota", "vůně", "voda"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-sampon",
+    "lang": "cs",
+    "word": "šampon",
+    "clues": ["vlasy", "pěna", "mytí", "sprcha", "láhev"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-rucnik",
+    "lang": "cs",
+    "word": "ručník",
+    "clues": ["osušení", "koupelna", "látka", "voda", "háček"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-pracka",
+    "lang": "cs",
+    "word": "pračka",
+    "clues": ["prádlo", "buben", "prášek", "voda", "ždímání"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-zehlicka",
+    "lang": "cs",
+    "word": "žehlička",
+    "clues": ["prádlo", "pára", "teplo", "prkno", "košile"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-vysavac",
+    "lang": "cs",
+    "word": "vysavač",
+    "clues": ["prach", "koberec", "úklid", "hadice", "hluk"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-koste",
+    "lang": "cs",
+    "word": "koště",
+    "clues": ["zametání", "čarodějnice", "podlaha", "smetí", "násada"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-kbelik",
+    "lang": "cs",
+    "word": "kbelík",
+    "clues": ["vědro", "voda", "ucho", "úklid", "plast"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-houba",
+    "lang": "cs",
+    "word": "houba",
+    "clues": ["mytí", "nádobí", "les", "hřib", "pěna"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-lednice",
+    "lang": "cs",
+    "word": "lednice",
+    "clues": ["chlad", "jídlo", "kuchyně", "dveře", "police"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-trouba",
+    "lang": "cs",
+    "word": "trouba",
+    "clues": ["pečení", "teplo", "plech", "kuchyně", "koláč"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-sporak",
+    "lang": "cs",
+    "word": "sporák",
+    "clues": ["vaření", "plotna", "plyn", "hrnec", "kuchyně"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-konvice",
+    "lang": "cs",
+    "word": "konvice",
+    "clues": ["čaj", "voda", "var", "pára", "ucho"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-hrnec",
+    "lang": "cs",
+    "word": "hrnec",
+    "clues": ["poklice", "vaření", "polévka", "sporák", "ucha"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-panev",
+    "lang": "cs",
+    "word": "pánev",
+    "clues": ["smažení", "řízek", "olej", "rukojeť", "kuchyně"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-talir",
+    "lang": "cs",
+    "word": "talíř",
+    "clues": ["jídlo", "porcelán", "stůl", "oběd", "kruh"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-miska",
+    "lang": "cs",
+    "word": "miska",
+    "clues": ["polévka", "nádoba", "kaše", "cereálie", "pes"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-sklenice",
+    "lang": "cs",
+    "word": "sklenice",
+    "clues": ["pití", "voda", "džus", "průhledná", "nápoj"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-hrnek",
+    "lang": "cs",
+    "word": "hrnek",
+    "clues": ["ucho", "čaj", "káva", "keramika", "pití"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-lahev",
+    "lang": "cs",
+    "word": "láhev",
+    "clues": ["víčko", "pití", "hrdlo", "voda", "plast"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-lzice",
+    "lang": "cs",
+    "word": "lžíce",
+    "clues": ["polévka", "příbor", "ústa", "nabírání", "kov"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-vidlicka",
+    "lang": "cs",
+    "word": "vidlička",
+    "clues": ["příbor", "zuby", "nůž", "napíchnout", "jídlo"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-nuz",
+    "lang": "cs",
+    "word": "nůž",
+    "clues": ["ostří", "krájení", "čepel", "kuchyně", "příbor"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-struhadlo",
+    "lang": "cs",
+    "word": "struhadlo",
+    "clues": ["sýr", "mrkev", "otvory", "kuchyně", "kov"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-cednik",
+    "lang": "cs",
+    "word": "cedník",
+    "clues": ["těstoviny", "díry", "voda", "síto", "kuchyně"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-varecka",
+    "lang": "cs",
+    "word": "vařečka",
+    "clues": ["míchání", "dřevo", "hrnec", "kuchyně", "těsto"],
+    "kinds": ["domácnost"]
+  },
+  {
+    "id": "cs-zastera",
+    "lang": "cs",
+    "word": "zástěra",
+    "clues": ["kuchař", "vaření", "špína", "kapsa", "práce"],
+    "kinds": ["oblečení"]
+  },
+  {
+    "id": "cs-telefon",
+    "lang": "cs",
+    "word": "telefon",
+    "clues": ["hovor", "číslo", "mobil", "displej", "zvonění"],
+    "kinds": ["technika"]
+  },
+  {
+    "id": "cs-pocitac",
+    "lang": "cs",
+    "word": "počítač",
+    "clues": ["monitor", "klávesnice", "myš", "program", "internet"],
+    "kinds": ["technika"]
+  },
+  {
+    "id": "cs-notebook",
+    "lang": "cs",
+    "word": "notebook",
+    "clues": ["přenosný", "počítač", "displej", "klávesnice", "baterie"],
+    "kinds": ["technika"]
+  },
+  {
+    "id": "cs-tablet",
+    "lang": "cs",
+    "word": "tablet",
+    "clues": ["displej", "dotyk", "prst", "aplikace", "obrazovka"],
+    "kinds": ["technika"]
+  },
+  {
+    "id": "cs-televize",
+    "lang": "cs",
+    "word": "televize",
+    "clues": ["obrazovka", "ovladač", "film", "seriál", "vysílání"],
+    "kinds": ["technika"]
+  },
+  {
+    "id": "cs-radio",
+    "lang": "cs",
+    "word": "rádio",
+    "clues": ["vysílání", "hudba", "stanice", "poslech", "anténa"],
+    "kinds": ["technika"]
+  },
+  {
+    "id": "cs-fotoaparat",
+    "lang": "cs",
+    "word": "fotoaparát",
+    "clues": ["snímek", "objektiv", "blesk", "spoušť", "obrázek"],
+    "kinds": ["technika"]
+  },
+  {
+    "id": "cs-kamera",
+    "lang": "cs",
+    "word": "kamera",
+    "clues": ["video", "natáčení", "film", "objektiv", "záznam"],
+    "kinds": ["technika"]
+  },
+  {
+    "id": "cs-sluchatka",
+    "lang": "cs",
+    "word": "sluchátka",
+    "clues": ["uši", "hudba", "zvuk", "kabel", "poslech"],
+    "kinds": ["technika"]
+  },
+  {
+    "id": "cs-reproduktor",
+    "lang": "cs",
+    "word": "reproduktor",
+    "clues": ["zvuk", "hlasitost", "bedna", "basy", "zesilovač"],
+    "kinds": ["hudba"]
+  },
+  {
+    "id": "cs-baterie",
+    "lang": "cs",
+    "word": "baterie",
+    "clues": ["energie", "nabíjení", "proud", "tužková", "plus"],
+    "kinds": ["technika"]
+  },
+  {
+    "id": "cs-kabel",
+    "lang": "cs",
+    "word": "kabel",
+    "clues": ["drát", "připojení", "elektřina", "zástrčka", "proud"],
+    "kinds": ["technika"]
+  },
+  {
+    "id": "cs-zarovka",
+    "lang": "cs",
+    "word": "žárovka",
+    "clues": ["světlo", "závit", "lampa", "vlákno", "elektřina"],
+    "kinds": ["technika"]
+  },
+  {
+    "id": "cs-klavesnice",
+    "lang": "cs",
+    "word": "klávesnice",
+    "clues": ["psaní", "písmena", "počítač", "mezerník", "tlačítka"],
+    "kinds": ["technika"]
+  },
+  {
+    "id": "cs-obrazovka",
+    "lang": "cs",
+    "word": "obrazovka",
+    "clues": ["displej", "monitor", "televize", "pixely", "počítač"],
+    "kinds": ["technika"]
+  },
+  {
+    "id": "cs-tiskarna",
+    "lang": "cs",
+    "word": "tiskárna",
+    "clues": ["papír", "inkoust", "kopie", "barva", "počítač"],
+    "kinds": ["technika"]
+  },
+  {
+    "id": "cs-robot",
+    "lang": "cs",
+    "word": "robot",
+    "clues": ["stroj", "automat", "kov", "program", "práce"],
+    "kinds": ["technika"]
+  },
+  {
+    "id": "cs-dron",
+    "lang": "cs",
+    "word": "dron",
+    "clues": ["vrtule", "kamera", "létání", "ovládání", "vzduch"],
+    "kinds": ["technika"]
+  },
+  {
+    "id": "cs-panenka",
+    "lang": "cs",
+    "word": "panenka",
+    "clues": ["hračka", "kočárek", "holčička", "šaty", "miminko"],
+    "kinds": ["zábava"]
+  },
+  {
+    "id": "cs-medvidek",
+    "lang": "cs",
+    "word": "medvídek",
+    "clues": ["plyš", "hračka", "objetí", "postel", "hebký"],
+    "kinds": ["zábava"]
+  },
+  {
+    "id": "cs-kostka",
+    "lang": "cs",
+    "word": "kostka",
+    "clues": ["šestka", "hra", "puntíky", "hod", "krychle"],
+    "kinds": ["zábava"]
+  },
+  {
+    "id": "cs-puzzle",
+    "lang": "cs",
+    "word": "puzzle",
+    "clues": ["skládačka", "dílky", "obrázek", "okraj", "trpělivost"],
+    "kinds": ["zábava"]
+  },
+  {
+    "id": "cs-karty",
+    "lang": "cs",
+    "word": "karty",
+    "clues": ["balíček", "eso", "král", "hra", "srdce"],
+    "kinds": ["zábava"]
+  },
+  {
+    "id": "cs-sachovnice",
+    "lang": "cs",
+    "word": "šachovnice",
+    "clues": ["políčka", "černá", "bílá", "figurky", "král"],
+    "kinds": ["zábava"]
+  },
+  {
+    "id": "cs-domino",
+    "lang": "cs",
+    "word": "domino",
+    "clues": ["puntíky", "dílky", "řada", "hra", "pád"],
+    "kinds": ["zábava"]
+  },
+  {
+    "id": "cs-kolotoc",
+    "lang": "cs",
+    "word": "kolotoč",
+    "clues": ["pouť", "koníci", "otáčení", "jízda", "hudba"],
+    "kinds": ["zábava"]
+  },
+  {
+    "id": "cs-houpacka",
+    "lang": "cs",
+    "word": "houpačka",
+    "clues": ["hřiště", "lano", "sedátko", "pohyb", "děti"],
+    "kinds": ["zábava"]
+  },
+  {
+    "id": "cs-skluzavka",
+    "lang": "cs",
+    "word": "skluzavka",
+    "clues": ["hřiště", "děti", "dolů", "žebřík", "sjezd"],
+    "kinds": ["zábava"]
+  },
+  {
+    "id": "cs-piskoviste",
+    "lang": "cs",
+    "word": "pískoviště",
+    "clues": ["děti", "bábovka", "lopatka", "hřiště", "kyblík"],
+    "kinds": ["zábava"]
+  },
+  {
+    "id": "cs-stan",
+    "lang": "cs",
+    "word": "stan",
+    "clues": ["tábor", "spacák", "plachta", "kemp", "noc"],
+    "kinds": ["zábava"]
+  },
+  {
+    "id": "cs-spacak",
+    "lang": "cs",
+    "word": "spacák",
+    "clues": ["stan", "noc", "tábor", "teplo", "zip"],
+    "kinds": ["zábava"]
+  },
+  {
+    "id": "cs-baterka",
+    "lang": "cs",
+    "word": "baterka",
+    "clues": ["tma", "světlo", "svítilna", "noc", "ruka"],
+    "kinds": ["zábava"]
+  },
+  {
+    "id": "cs-batoh",
+    "lang": "cs",
+    "word": "batoh",
+    "clues": ["záda", "výlet", "popruhy", "kapsa", "cesta"],
+    "kinds": ["zábava"]
+  },
+  {
+    "id": "cs-kufr",
+    "lang": "cs",
+    "word": "kufr",
+    "clues": ["zavazadlo", "cesta", "letiště", "kolečka", "dovolená"],
+    "kinds": ["zábava"]
+  },
+  {
+    "id": "cs-mapa",
+    "lang": "cs",
+    "word": "mapa",
+    "clues": ["cesta", "papír", "země", "měřítko", "trasa"],
+    "kinds": ["zábava"]
+  },
+  {
+    "id": "cs-kompas",
+    "lang": "cs",
+    "word": "kompas",
+    "clues": ["sever", "střelka", "směr", "magnet", "orientace"],
+    "kinds": ["zábava"]
+  },
+  {
+    "id": "cs-pohlednice",
+    "lang": "cs",
+    "word": "pohlednice",
+    "clues": ["pozdrav", "dovolená", "známka", "pošta", "obrázek"],
+    "kinds": ["zábava"]
+  },
+  {
+    "id": "cs-dopis",
+    "lang": "cs",
+    "word": "dopis",
+    "clues": ["obálka", "známka", "pošta", "zpráva", "papír"],
+    "kinds": ["zábava"]
+  },
+  {
+    "id": "cs-balik",
+    "lang": "cs",
+    "word": "balík",
+    "clues": ["pošta", "krabice", "zásilka", "kurýr", "adresa"],
+    "kinds": ["zábava"]
+  },
+  {
+    "id": "cs-darek",
+    "lang": "cs",
+    "word": "dárek",
+    "clues": ["narozeniny", "mašle", "překvapení", "Vánoce", "balení"],
+    "kinds": ["zábava"]
+  },
+  {
+    "id": "cs-ohnostroj",
+    "lang": "cs",
+    "word": "ohňostroj",
+    "clues": ["silvestr", "výbuch", "světla", "nebe", "barvy"],
+    "kinds": ["zábava"]
+  },
+  {
+    "id": "cs-maska",
+    "lang": "cs",
+    "word": "maska",
+    "clues": ["karneval", "obličej", "převlek", "kostým", "tajemství"],
+    "kinds": ["zábava"]
+  },
+  {
+    "id": "cs-vstupenka",
+    "lang": "cs",
+    "word": "vstupenka",
+    "clues": ["lístek", "koncert", "kino", "sedadlo", "divadlo"],
+    "kinds": ["zábava"]
+  },
+  {
+    "id": "cs-otevirak",
+    "lang": "cs",
+    "word": "otevírák",
+    "clues": ["láhev", "víčko", "konzerva", "pivo", "nástroj"],
+    "kinds": ["zábava"]
+  },
+  {
+    "id": "cs-houpadlo",
+    "lang": "cs",
+    "word": "houpadlo",
+    "clues": ["koník", "dítě", "pohyb", "hračka", "dřevo"],
+    "kinds": ["zábava"]
+  },
+  {
+    "id": "cs-pistalka",
+    "lang": "cs",
+    "word": "píšťalka",
+    "clues": ["rozhodčí", "zvuk", "foukání", "signál", "trenér"],
+    "kinds": ["zábava"]
+  },
+  {
+    "id": "cs-pes",
+    "lang": "cs",
+    "word": "pes",
+    "clues": ["štěká", "vodítko", "kost", "hlídá", "bouda"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-kocka",
+    "lang": "cs",
+    "word": "kočka",
+    "clues": ["mňouká", "přede", "vousky", "drápky", "myš"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-kun",
+    "lang": "cs",
+    "word": "kůň",
+    "clues": ["sedlo", "podkova", "hříva", "cval", "jezdec"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-krava",
+    "lang": "cs",
+    "word": "kráva",
+    "clues": ["mléko", "strakatá", "bučí", "vemeno", "pastvina"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-prase",
+    "lang": "cs",
+    "word": "prase",
+    "clues": ["chlívek", "rypák", "bahno", "růžové", "kvičí"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-ovce",
+    "lang": "cs",
+    "word": "ovce",
+    "clues": ["vlna", "stádo", "bečí", "beran", "pastva"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-koza",
+    "lang": "cs",
+    "word": "koza",
+    "clues": ["rohy", "mečí", "bradka", "sýr", "leze"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-osel",
+    "lang": "cs",
+    "word": "osel",
+    "clues": ["hýká", "tvrdohlavý", "uši", "náklad", "šedý"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-slepice",
+    "lang": "cs",
+    "word": "slepice",
+    "clues": ["vejce", "kurník", "kdáká", "zrní", "peří"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-kohout",
+    "lang": "cs",
+    "word": "kohout",
+    "clues": ["kokrhá", "hřebínek", "ráno", "dvorek", "pařáty"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-husa",
+    "lang": "cs",
+    "word": "husa",
+    "clues": ["kejhá", "peří", "rybník", "krk", "pekáč"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-kachna",
+    "lang": "cs",
+    "word": "kachna",
+    "clues": ["kváká", "zobák", "rybník", "peří", "plave"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-kralik",
+    "lang": "cs",
+    "word": "králík",
+    "clues": ["uši", "mrkev", "bobky", "pelíšek", "hopsá"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-morce",
+    "lang": "cs",
+    "word": "morče",
+    "clues": ["kvíká", "seno", "hlodavec", "klec", "zelenina"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-krecek",
+    "lang": "cs",
+    "word": "křeček",
+    "clues": ["tváře", "kolečko", "zásoby", "klec", "hlodavec"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-mys",
+    "lang": "cs",
+    "word": "myš",
+    "clues": ["sýr", "past", "ocásek", "díra", "hlodavec"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-jezek",
+    "lang": "cs",
+    "word": "ježek",
+    "clues": ["bodliny", "klubíčko", "zahrada", "dupání", "jablko"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-veverka",
+    "lang": "cs",
+    "word": "veverka",
+    "clues": ["oříšky", "rezavá", "ocas", "stromy", "skáče"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-liska",
+    "lang": "cs",
+    "word": "liška",
+    "clues": ["ryšavá", "mazaná", "slepice", "nora", "ocas"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-vlk",
+    "lang": "cs",
+    "word": "vlk",
+    "clues": ["vyje", "smečka", "měsíc", "Karkulka", "les"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-medved",
+    "lang": "cs",
+    "word": "medvěd",
+    "clues": ["bručí", "zima", "brloh", "hnědý", "tlapy"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-jelen",
+    "lang": "cs",
+    "word": "jelen",
+    "clues": ["parohy", "laň", "říje", "les", "troubení"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-srna",
+    "lang": "cs",
+    "word": "srna",
+    "clues": ["Bambi", "plachá", "louka", "kopýtka", "les"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-divocak",
+    "lang": "cs",
+    "word": "divočák",
+    "clues": ["kly", "štětiny", "žaludy", "les", "rypák"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-jezevec",
+    "lang": "cs",
+    "word": "jezevec",
+    "clues": ["pruhy", "nora", "les", "čenich", "podzemí"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-krtek",
+    "lang": "cs",
+    "word": "krtek",
+    "clues": ["hromádka", "tunel", "zahrada", "lopatky", "brýle"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-bobr",
+    "lang": "cs",
+    "word": "bobr",
+    "clues": ["hráz", "zuby", "řeka", "hlodá", "kmen"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-vydra",
+    "lang": "cs",
+    "word": "vydra",
+    "clues": ["řeka", "plave", "ryby", "srst", "hravá"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-rys",
+    "lang": "cs",
+    "word": "rys",
+    "clues": ["štětky", "šelma", "uši", "skvrny", "Šumava"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-netopyr",
+    "lang": "cs",
+    "word": "netopýr",
+    "clues": ["jeskyně", "ultrazvuk", "noc", "křídla", "visí"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-lev",
+    "lang": "cs",
+    "word": "lev",
+    "clues": ["hříva", "řev", "král", "savana", "šelma"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-tygr",
+    "lang": "cs",
+    "word": "tygr",
+    "clues": ["pruhy", "šelma", "oranžový", "džungle", "drápy"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-slon",
+    "lang": "cs",
+    "word": "slon",
+    "clues": ["chobot", "kly", "uši", "Afrika", "obr"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-zirafa",
+    "lang": "cs",
+    "word": "žirafa",
+    "clues": ["krk", "skvrny", "vysoká", "listí", "savana"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-zebra",
+    "lang": "cs",
+    "word": "zebra",
+    "clues": ["pruhy", "kopyta", "savana", "černobílá", "stádo"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-nosorozec",
+    "lang": "cs",
+    "word": "nosorožec",
+    "clues": ["roh", "kůže", "obr", "savana", "těžký"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-hroch",
+    "lang": "cs",
+    "word": "hroch",
+    "clues": ["tlama", "řeka", "Afrika", "bahno", "zuby"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-velbloud",
+    "lang": "cs",
+    "word": "velbloud",
+    "clues": ["hrb", "poušť", "karavana", "písek", "žízeň"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-klokan",
+    "lang": "cs",
+    "word": "klokan",
+    "clues": ["kapsa", "Austrálie", "skok", "mládě", "ocas"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-koala",
+    "lang": "cs",
+    "word": "koala",
+    "clues": ["eukalyptus", "Austrálie", "strom", "spánek", "šedá"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-panda",
+    "lang": "cs",
+    "word": "panda",
+    "clues": ["bambus", "černobílá", "Čína", "medvěd", "skvrny"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-gorila",
+    "lang": "cs",
+    "word": "gorila",
+    "clues": ["opice", "hrudník", "prales", "síla", "banán"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-simpanz",
+    "lang": "cs",
+    "word": "šimpanz",
+    "clues": ["opice", "banán", "prales", "člověk", "větev"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-gepard",
+    "lang": "cs",
+    "word": "gepard",
+    "clues": ["rychlost", "skvrny", "běh", "šelma", "savana"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-lenochod",
+    "lang": "cs",
+    "word": "lenochod",
+    "clues": ["pomalý", "visí", "větev", "prales", "drápy"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-lama",
+    "lang": "cs",
+    "word": "lama",
+    "clues": ["plive", "Andy", "vlna", "krk", "hory"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-tulen",
+    "lang": "cs",
+    "word": "tuleň",
+    "clues": ["ploutve", "vousy", "led", "cirkus", "míč"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-delfin",
+    "lang": "cs",
+    "word": "delfín",
+    "clues": ["skok", "ploutev", "moře", "chytrý", "sonar"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-velryba",
+    "lang": "cs",
+    "word": "velryba",
+    "clues": ["vodotrysk", "oceán", "obr", "savec", "zpěv"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-zralok",
+    "lang": "cs",
+    "word": "žralok",
+    "clues": ["ploutev", "zuby", "moře", "čelisti", "strach"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-kapr",
+    "lang": "cs",
+    "word": "kapr",
+    "clues": ["Vánoce", "šupiny", "vana", "rybník", "vousky"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-stika",
+    "lang": "cs",
+    "word": "štika",
+    "clues": ["dravec", "zuby", "ryba", "řeka", "tlama"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-pstruh",
+    "lang": "cs",
+    "word": "pstruh",
+    "clues": ["potok", "skvrny", "ryba", "proud", "peřej"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-sumec",
+    "lang": "cs",
+    "word": "sumec",
+    "clues": ["vousy", "řeka", "ryba", "obr", "dno"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-chobotnice",
+    "lang": "cs",
+    "word": "chobotnice",
+    "clues": ["chapadla", "osm", "inkoust", "moře", "přísavky"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-krab",
+    "lang": "cs",
+    "word": "krab",
+    "clues": ["klepeta", "bokem", "pláž", "krunýř", "moře"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-meduza",
+    "lang": "cs",
+    "word": "medúza",
+    "clues": ["žahá", "rosol", "moře", "průhledná", "chapadla"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-zelva",
+    "lang": "cs",
+    "word": "želva",
+    "clues": ["krunýř", "pomalá", "plaz", "dlouhověkost", "vejce"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-krokodyl",
+    "lang": "cs",
+    "word": "krokodýl",
+    "clues": ["čelisti", "Nil", "zuby", "plaz", "bažina"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-had",
+    "lang": "cs",
+    "word": "had",
+    "clues": ["syčí", "jed", "plaz", "jazyk", "šupiny"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-jesterka",
+    "lang": "cs",
+    "word": "ještěrka",
+    "clues": ["ocas", "kámen", "slunce", "plaz", "zelená"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-zaba",
+    "lang": "cs",
+    "word": "žába",
+    "clues": ["kváká", "pulec", "rybník", "skáče", "leknín"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-mlok",
+    "lang": "cs",
+    "word": "mlok",
+    "clues": ["skvrny", "černožlutý", "obojživelník", "vlhko", "les"],
+    "kinds": ["zvíře"]
+  },
+  {
+    "id": "cs-sova",
+    "lang": "cs",
+    "word": "sova",
+    "clues": ["houká", "noc", "oči", "moudrost", "les"],
+    "kinds": ["zvíře", "pták"]
+  },
+  {
+    "id": "cs-orel",
+    "lang": "cs",
+    "word": "orel",
+    "clues": ["dravec", "pařáty", "hory", "křídla", "zrak"],
+    "kinds": ["zvíře", "pták"]
+  },
+  {
+    "id": "cs-cap",
+    "lang": "cs",
+    "word": "čáp",
+    "clues": ["komín", "miminko", "zobák", "hnízdo", "žába"],
+    "kinds": ["zvíře", "pták"]
+  },
+  {
+    "id": "cs-labut",
+    "lang": "cs",
+    "word": "labuť",
+    "clues": ["krk", "bílá", "rybník", "půvab", "tanec"],
+    "kinds": ["zvíře", "pták"]
+  },
+  {
+    "id": "cs-vrabec",
+    "lang": "cs",
+    "word": "vrabec",
+    "clues": ["štěbetá", "drobky", "střecha", "šedý", "hejno"],
+    "kinds": ["zvíře", "pták"]
+  },
+  {
+    "id": "cs-holub",
+    "lang": "cs",
+    "word": "holub",
+    "clues": ["náměstí", "pošta", "zobák", "drobky", "mír"],
+    "kinds": ["zvíře", "pták"]
+  },
+  {
+    "id": "cs-datel",
+    "lang": "cs",
+    "word": "datel",
+    "clues": ["ťuká", "kmen", "zobák", "les", "doktor"],
+    "kinds": ["zvíře", "pták"]
+  },
+  {
+    "id": "cs-pav",
+    "lang": "cs",
+    "word": "páv",
+    "clues": ["vějíř", "ocas", "peří", "pyšný", "oka"],
+    "kinds": ["zvíře", "pták"]
+  },
+  {
+    "id": "cs-papousek",
+    "lang": "cs",
+    "word": "papoušek",
+    "clues": ["opakuje", "klec", "pirát", "barevný", "zobák"],
+    "kinds": ["zvíře", "pták"]
+  },
+  {
+    "id": "cs-tucnak",
+    "lang": "cs",
+    "word": "tučňák",
+    "clues": ["frak", "led", "Antarktida", "kolébá", "ryba"],
+    "kinds": ["zvíře", "pták"]
+  },
+  {
+    "id": "cs-pstros",
+    "lang": "cs",
+    "word": "pštros",
+    "clues": ["nelétá", "vejce", "běží", "Afrika", "písek"],
+    "kinds": ["zvíře", "pták"]
+  },
+  {
+    "id": "cs-plamenak",
+    "lang": "cs",
+    "word": "plameňák",
+    "clues": ["růžový", "noha", "hejno", "zobák", "voda"],
+    "kinds": ["zvíře", "pták"]
+  },
+  {
+    "id": "cs-vcela",
+    "lang": "cs",
+    "word": "včela",
+    "clues": ["med", "úl", "žihadlo", "pyl", "květ"],
+    "kinds": ["zvíře", "hmyz"]
+  },
+  {
+    "id": "cs-vosa",
+    "lang": "cs",
+    "word": "vosa",
+    "clues": ["žihadlo", "pruhy", "limonáda", "hnízdo", "žlutá"],
+    "kinds": ["zvíře", "hmyz"]
+  },
+  {
+    "id": "cs-mravenec",
+    "lang": "cs",
+    "word": "mravenec",
+    "clues": ["Ferda", "síla", "jehličí", "kolonie", "drobný"],
+    "kinds": ["zvíře", "hmyz"]
+  },
+  {
+    "id": "cs-motyl",
+    "lang": "cs",
+    "word": "motýl",
+    "clues": ["housenka", "křídla", "kukla", "květ", "louka"],
+    "kinds": ["zvíře", "hmyz"]
+  },
+  {
+    "id": "cs-komar",
+    "lang": "cs",
+    "word": "komár",
+    "clues": ["štípe", "bzučí", "krev", "léto", "svědí"],
+    "kinds": ["zvíře", "hmyz"]
+  },
+  {
+    "id": "cs-moucha",
+    "lang": "cs",
+    "word": "moucha",
+    "clues": ["bzučí", "plácačka", "okno", "křídla", "jídlo"],
+    "kinds": ["zvíře", "hmyz"]
+  },
+  {
+    "id": "cs-beruska",
+    "lang": "cs",
+    "word": "beruška",
+    "clues": ["tečky", "červená", "sedm", "mšice", "brouk"],
+    "kinds": ["zvíře", "hmyz"]
+  },
+  {
+    "id": "cs-kobylka",
+    "lang": "cs",
+    "word": "kobylka",
+    "clues": ["skok", "tráva", "zelená", "louka", "nohy"],
+    "kinds": ["zvíře", "hmyz"]
+  },
+  {
+    "id": "cs-chleb",
+    "lang": "cs",
+    "word": "chléb",
+    "clues": ["krajíc", "kůrka", "kvásek", "bochník", "pec"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-rohlik",
+    "lang": "cs",
+    "word": "rohlík",
+    "clues": ["pečivo", "zahnutý", "snídaně", "máslo", "mouka"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-houska",
+    "lang": "cs",
+    "word": "houska",
+    "clues": ["pletená", "pečivo", "mák", "svačina", "křupavá"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-bageta",
+    "lang": "cs",
+    "word": "bageta",
+    "clues": ["Francie", "dlouhá", "pečivo", "kůrka", "sendvič"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-vanocka",
+    "lang": "cs",
+    "word": "vánočka",
+    "clues": ["rozinky", "pletená", "mandle", "snídaně", "svátky"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-buchta",
+    "lang": "cs",
+    "word": "buchta",
+    "clues": ["Honza", "povidla", "pekáč", "kynutá", "tvaroh"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-kolac",
+    "lang": "cs",
+    "word": "koláč",
+    "clues": ["drobenka", "mák", "kulatý", "tvaroh", "ovoce"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-kobliha",
+    "lang": "cs",
+    "word": "kobliha",
+    "clues": ["marmeláda", "smažená", "cukr", "kulatá", "náplň"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-dort",
+    "lang": "cs",
+    "word": "dort",
+    "clues": ["svíčky", "narozeniny", "krém", "patra", "oslava"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-palacinka",
+    "lang": "cs",
+    "word": "palačinka",
+    "clues": ["pánev", "marmeláda", "tenká", "těsto", "rolka"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-livance",
+    "lang": "cs",
+    "word": "lívance",
+    "clues": ["sirup", "snídaně", "pánev", "kulaté", "borůvky"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-zmrzlina",
+    "lang": "cs",
+    "word": "zmrzlina",
+    "clues": ["kornout", "kopeček", "léto", "mráz", "vanilka"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-cokolada",
+    "lang": "cs",
+    "word": "čokoláda",
+    "clues": ["kakao", "tabulka", "sladká", "mléčná", "hořká"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-bonbon",
+    "lang": "cs",
+    "word": "bonbon",
+    "clues": ["cukr", "obal", "sladkost", "cucat", "karamel"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-lizatko",
+    "lang": "cs",
+    "word": "lízátko",
+    "clues": ["tyčka", "cukr", "jazyk", "sladkost", "spirála"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-pernik",
+    "lang": "cs",
+    "word": "perník",
+    "clues": ["chaloupka", "koření", "med", "Pardubice", "poleva"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-strudl",
+    "lang": "cs",
+    "word": "štrúdl",
+    "clues": ["jablka", "skořice", "závin", "rozinky", "těsto"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-susenka",
+    "lang": "cs",
+    "word": "sušenka",
+    "clues": ["křupe", "drobky", "čaj", "oplatka", "kakao"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-pudink",
+    "lang": "cs",
+    "word": "pudink",
+    "clues": ["vanilka", "miska", "mléko", "piškoty", "dezert"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-syr",
+    "lang": "cs",
+    "word": "sýr",
+    "clues": ["díry", "myš", "mléko", "plátek", "eidam"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-maslo",
+    "lang": "cs",
+    "word": "máslo",
+    "clues": ["mazat", "tuk", "smetana", "chléb", "kostka"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-jogurt",
+    "lang": "cs",
+    "word": "jogurt",
+    "clues": ["kelímek", "lžička", "mléko", "ovocný", "bílý"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-vejce",
+    "lang": "cs",
+    "word": "vejce",
+    "clues": ["skořápka", "žloutek", "slepice", "bílek", "pánev"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-sunka",
+    "lang": "cs",
+    "word": "šunka",
+    "clues": ["plátek", "růžová", "maso", "svačina", "vepřová"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-parek",
+    "lang": "cs",
+    "word": "párek",
+    "clues": ["rohlík", "hořčice", "kečup", "uzenina", "horký"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-klobasa",
+    "lang": "cs",
+    "word": "klobása",
+    "clues": ["gril", "hořčice", "uzenina", "oheň", "paprika"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-rizek",
+    "lang": "cs",
+    "word": "řízek",
+    "clues": ["trojobal", "strouhanka", "smažený", "salát", "neděle"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-knedlik",
+    "lang": "cs",
+    "word": "knedlík",
+    "clues": ["houskový", "omáčka", "plátek", "kynutý", "příloha"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-gulas",
+    "lang": "cs",
+    "word": "guláš",
+    "clues": ["paprika", "kotlík", "Maďarsko", "cibule", "maso"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-svickova",
+    "lang": "cs",
+    "word": "svíčková",
+    "clues": ["brusinky", "smetana", "omáčka", "knedlík", "hovězí"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-polevka",
+    "lang": "cs",
+    "word": "polévka",
+    "clues": ["lžíce", "vývar", "nudle", "talíř", "horká"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-bramborak",
+    "lang": "cs",
+    "word": "bramborák",
+    "clues": ["česnek", "placka", "majoránka", "struhadlo", "pánev"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-hranolky",
+    "lang": "cs",
+    "word": "hranolky",
+    "clues": ["kečup", "brambory", "smažené", "sůl", "příloha"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-pizza",
+    "lang": "cs",
+    "word": "pizza",
+    "clues": ["Itálie", "trojúhelník", "sýr", "rajče", "kulatá"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-spagety",
+    "lang": "cs",
+    "word": "špagety",
+    "clues": ["Itálie", "těstoviny", "vidlička", "dlouhé", "omáčka"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-ryze",
+    "lang": "cs",
+    "word": "rýže",
+    "clues": ["zrnka", "Asie", "příloha", "bílá", "hůlky"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-sushi",
+    "lang": "cs",
+    "word": "sushi",
+    "clues": ["Japonsko", "řasa", "ryba", "rýže", "hůlky"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-hamburger",
+    "lang": "cs",
+    "word": "hamburger",
+    "clues": ["houska", "maso", "kečup", "salát", "sýr"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-popcorn",
+    "lang": "cs",
+    "word": "popcorn",
+    "clues": ["kino", "kukuřice", "máslo", "křupe", "slaný"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-med",
+    "lang": "cs",
+    "word": "med",
+    "clues": ["včely", "sladký", "lepkavý", "úl", "zlatý"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-sul",
+    "lang": "cs",
+    "word": "sůl",
+    "clues": ["koření", "pepř", "moře", "bílá", "krystaly"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-cukr",
+    "lang": "cs",
+    "word": "cukr",
+    "clues": ["sladký", "kostka", "řepa", "krystaly", "káva"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-mouka",
+    "lang": "cs",
+    "word": "mouka",
+    "clues": ["mlýn", "bílá", "obilí", "těsto", "pečení"],
+    "kinds": ["jídlo"]
+  },
+  {
+    "id": "cs-voda",
+    "lang": "cs",
+    "word": "voda",
+    "clues": ["žízeň", "kohoutek", "pramen", "čirá", "sklenice"],
+    "kinds": ["nápoj"]
+  },
+  {
+    "id": "cs-mleko",
+    "lang": "cs",
+    "word": "mléko",
+    "clues": ["kráva", "bílé", "kakao", "vápník", "sklenice"],
+    "kinds": ["nápoj"]
+  },
+  {
+    "id": "cs-caj",
+    "lang": "cs",
+    "word": "čaj",
+    "clues": ["sáček", "konvice", "hrnek", "citron", "louhování"],
+    "kinds": ["nápoj"]
+  },
+  {
+    "id": "cs-kava",
+    "lang": "cs",
+    "word": "káva",
+    "clues": ["kofein", "zrnka", "espresso", "ráno", "voňavá"],
+    "kinds": ["nápoj"]
+  },
+  {
+    "id": "cs-kakao",
+    "lang": "cs",
+    "word": "kakao",
+    "clues": ["čokoláda", "mléko", "hrnek", "prášek", "teplé"],
+    "kinds": ["nápoj"]
+  },
+  {
+    "id": "cs-limonada",
+    "lang": "cs",
+    "word": "limonáda",
+    "clues": ["bublinky", "sladká", "léto", "brčko", "citron"],
+    "kinds": ["nápoj"]
+  },
+  {
+    "id": "cs-dzus",
+    "lang": "cs",
+    "word": "džus",
+    "clues": ["pomeranč", "ovoce", "šťáva", "snídaně", "sklenice"],
+    "kinds": ["nápoj"]
+  },
+  {
+    "id": "cs-mineralka",
+    "lang": "cs",
+    "word": "minerálka",
+    "clues": ["pramen", "bublinky", "lázně", "voda", "láhev"],
+    "kinds": ["nápoj"]
+  },
+  {
+    "id": "cs-koktejl",
+    "lang": "cs",
+    "word": "koktejl",
+    "clues": ["šejkr", "brčko", "mixér", "ovoce", "led"],
+    "kinds": ["nápoj"]
+  },
+  {
+    "id": "cs-sodovka",
+    "lang": "cs",
+    "word": "sodovka",
+    "clues": ["bublinky", "sifon", "voda", "perlivá", "žízeň"],
+    "kinds": ["nápoj"]
+  },
+  {
+    "id": "cs-jablko",
+    "lang": "cs",
+    "word": "jablko",
+    "clues": ["ohryzek", "sad", "červ", "strom", "mošt"],
+    "kinds": ["rostlina", "ovoce"]
+  },
+  {
+    "id": "cs-hruska",
+    "lang": "cs",
+    "word": "hruška",
+    "clues": ["baňatá", "sad", "stopka", "sladká", "strom"],
+    "kinds": ["rostlina", "ovoce"]
+  },
+  {
+    "id": "cs-banan",
+    "lang": "cs",
+    "word": "banán",
+    "clues": ["slupka", "opice", "žlutý", "zahnutý", "trs"],
+    "kinds": ["rostlina", "ovoce"]
+  },
+  {
+    "id": "cs-pomeranc",
+    "lang": "cs",
+    "word": "pomeranč",
+    "clues": ["džus", "oranžový", "citrus", "kůra", "dílky"],
+    "kinds": ["rostlina", "ovoce"]
+  },
+  {
+    "id": "cs-citron",
+    "lang": "cs",
+    "word": "citron",
+    "clues": ["kyselý", "čaj", "žlutý", "citrus", "šťáva"],
+    "kinds": ["rostlina", "ovoce"]
+  },
+  {
+    "id": "cs-ananas",
+    "lang": "cs",
+    "word": "ananas",
+    "clues": ["tropy", "chochol", "sladký", "šupiny", "Havaj"],
+    "kinds": ["rostlina", "ovoce"]
+  },
+  {
+    "id": "cs-jahoda",
+    "lang": "cs",
+    "word": "jahoda",
+    "clues": ["červená", "šlehačka", "les", "semínka", "léto"],
+    "kinds": ["rostlina", "ovoce"]
+  },
+  {
+    "id": "cs-malina",
+    "lang": "cs",
+    "word": "malina",
+    "clues": ["růžová", "keř", "sirup", "les", "pecky"],
+    "kinds": ["rostlina", "ovoce"]
+  },
+  {
+    "id": "cs-boruvka",
+    "lang": "cs",
+    "word": "borůvka",
+    "clues": ["modrá", "les", "knedlíky", "fialová", "keřík"],
+    "kinds": ["rostlina", "ovoce"]
+  },
+  {
+    "id": "cs-tresen",
+    "lang": "cs",
+    "word": "třešeň",
+    "clues": ["pecka", "stopka", "pár", "červená", "strom"],
+    "kinds": ["rostlina", "ovoce"]
+  },
+  {
+    "id": "cs-svestka",
+    "lang": "cs",
+    "word": "švestka",
+    "clues": ["povidla", "modrá", "pecka", "knedlík", "strom"],
+    "kinds": ["rostlina", "ovoce"]
+  },
+  {
+    "id": "cs-broskev",
+    "lang": "cs",
+    "word": "broskev",
+    "clues": ["chlupatá", "pecka", "šťavnatá", "léto", "sladká"],
+    "kinds": ["rostlina", "ovoce"]
+  },
+  {
+    "id": "cs-merunka",
+    "lang": "cs",
+    "word": "meruňka",
+    "clues": ["oranžová", "pecka", "džem", "sad", "léto"],
+    "kinds": ["rostlina", "ovoce"]
+  },
+  {
+    "id": "cs-meloun",
+    "lang": "cs",
+    "word": "meloun",
+    "clues": ["pruhy", "voda", "červený", "semínka", "léto"],
+    "kinds": ["rostlina", "ovoce"]
+  },
+  {
+    "id": "cs-mrkev",
+    "lang": "cs",
+    "word": "mrkev",
+    "clues": ["králík", "oranžová", "kořen", "zrak", "polévka"],
+    "kinds": ["rostlina", "zelenina"]
+  },
+  {
+    "id": "cs-okurka",
+    "lang": "cs",
+    "word": "okurka",
+    "clues": ["nakládaná", "zelená", "salát", "lák", "zavařování"],
+    "kinds": ["rostlina", "zelenina"]
+  },
+  {
+    "id": "cs-rajce",
+    "lang": "cs",
+    "word": "rajče",
+    "clues": ["kečup", "červené", "salát", "omáčka", "kulaté"],
+    "kinds": ["rostlina", "zelenina"]
+  },
+  {
+    "id": "cs-paprika",
+    "lang": "cs",
+    "word": "paprika",
+    "clues": ["lusk", "červená", "pálivá", "semínka", "guláš"],
+    "kinds": ["rostlina", "zelenina"]
+  },
+  {
+    "id": "cs-cibule",
+    "lang": "cs",
+    "word": "cibule",
+    "clues": ["slzy", "vrstvy", "krájení", "guláš", "štípe"],
+    "kinds": ["rostlina", "zelenina"]
+  },
+  {
+    "id": "cs-cesnek",
+    "lang": "cs",
+    "word": "česnek",
+    "clues": ["stroužek", "upír", "vůně", "palice", "lis"],
+    "kinds": ["rostlina", "zelenina"]
+  },
+  {
+    "id": "cs-brambora",
+    "lang": "cs",
+    "word": "brambora",
+    "clues": ["hlíza", "hranolky", "kaše", "slupka", "pole"],
+    "kinds": ["rostlina", "zelenina"]
+  },
+  {
+    "id": "cs-zeli",
+    "lang": "cs",
+    "word": "zelí",
+    "clues": ["hlávka", "kysané", "sud", "knedlík", "bílé"],
+    "kinds": ["rostlina"]
+  },
+  {
+    "id": "cs-kvetak",
+    "lang": "cs",
+    "word": "květák",
+    "clues": ["růžičky", "bílý", "obalovaný", "brokolice", "polévka"],
+    "kinds": ["rostlina", "zelenina"]
+  },
+  {
+    "id": "cs-brokolice",
+    "lang": "cs",
+    "word": "brokolice",
+    "clues": ["zelená", "stromek", "růžičky", "květák", "polévka"],
+    "kinds": ["rostlina", "zelenina"]
+  },
+  {
+    "id": "cs-hrasek",
+    "lang": "cs",
+    "word": "hrášek",
+    "clues": ["lusk", "kuličky", "zelený", "polévka", "zahrada"],
+    "kinds": ["rostlina", "zelenina"]
+  },
+  {
+    "id": "cs-dyne",
+    "lang": "cs",
+    "word": "dýně",
+    "clues": ["Halloween", "oranžová", "lucerna", "semínka", "polévka"],
+    "kinds": ["rostlina", "zelenina"]
+  },
+  {
+    "id": "cs-dub",
+    "lang": "cs",
+    "word": "dub",
+    "clues": ["žalud", "silný", "list", "tvrdý", "les"],
+    "kinds": ["rostlina", "strom"]
+  },
+  {
+    "id": "cs-buk",
+    "lang": "cs",
+    "word": "buk",
+    "clues": ["hladký", "kmen", "les", "listí", "dřevo"],
+    "kinds": ["rostlina", "strom"]
+  },
+  {
+    "id": "cs-briza",
+    "lang": "cs",
+    "word": "bříza",
+    "clues": ["bílá", "kůra", "černá", "větve", "alergie"],
+    "kinds": ["rostlina", "strom"]
+  },
+  {
+    "id": "cs-lipa",
+    "lang": "cs",
+    "word": "lípa",
+    "clues": ["národní", "čaj", "květ", "včely", "srdce"],
+    "kinds": ["rostlina", "strom"]
+  },
+  {
+    "id": "cs-smrk",
+    "lang": "cs",
+    "word": "smrk",
+    "clues": ["jehličí", "šišky", "Vánoce", "les", "pichlavý"],
+    "kinds": ["rostlina", "strom"]
+  },
+  {
+    "id": "cs-borovice",
+    "lang": "cs",
+    "word": "borovice",
+    "clues": ["šiška", "pryskyřice", "jehlice", "písek", "les"],
+    "kinds": ["rostlina", "strom"]
+  },
+  {
+    "id": "cs-vrba",
+    "lang": "cs",
+    "word": "vrba",
+    "clues": ["smutná", "proutí", "potok", "pomlázka", "větve"],
+    "kinds": ["rostlina", "strom"]
+  },
+  {
+    "id": "cs-kastan",
+    "lang": "cs",
+    "word": "kaštan",
+    "clues": ["ostny", "hnědý", "podzim", "park", "zvířátka"],
+    "kinds": ["rostlina", "strom"]
+  },
+  {
+    "id": "cs-palma",
+    "lang": "cs",
+    "word": "palma",
+    "clues": ["kokos", "pláž", "tropy", "dovolená", "moře"],
+    "kinds": ["rostlina", "strom"]
+  },
+  {
+    "id": "cs-ruze",
+    "lang": "cs",
+    "word": "růže",
+    "clues": ["trny", "kytice", "láska", "červená", "vůně"],
+    "kinds": ["rostlina", "květina"]
+  },
+  {
+    "id": "cs-tulipan",
+    "lang": "cs",
+    "word": "tulipán",
+    "clues": ["Holandsko", "jaro", "cibulka", "zahrada", "barevný"],
+    "kinds": ["rostlina", "květina"]
+  },
+  {
+    "id": "cs-slunecnice",
+    "lang": "cs",
+    "word": "slunečnice",
+    "clues": ["semínka", "žlutá", "vysoká", "olej", "pole"],
+    "kinds": ["rostlina", "květina"]
+  },
+  {
+    "id": "cs-pampeliska",
+    "lang": "cs",
+    "word": "pampeliška",
+    "clues": ["chmýří", "žlutá", "louka", "foukat", "věneček"],
+    "kinds": ["rostlina", "květina"]
+  },
+  {
+    "id": "cs-sedmikraska",
+    "lang": "cs",
+    "word": "sedmikráska",
+    "clues": ["bílá", "louka", "drobná", "věneček", "trávník"],
+    "kinds": ["rostlina", "květina"]
+  },
+  {
+    "id": "cs-snezenka",
+    "lang": "cs",
+    "word": "sněženka",
+    "clues": ["jaro", "bílá", "první", "únor", "cibulka"],
+    "kinds": ["rostlina", "květina"]
+  },
+  {
+    "id": "cs-mak",
+    "lang": "cs",
+    "word": "mák",
+    "clues": ["červený", "pole", "léto", "plátek", "obilí"],
+    "kinds": ["rostlina", "květina"]
+  },
+  {
+    "id": "cs-levandule",
+    "lang": "cs",
+    "word": "levandule",
+    "clues": ["fialová", "vůně", "Francie", "mýdlo", "olej"],
+    "kinds": ["rostlina", "květina"]
+  },
+  {
+    "id": "cs-leknin",
+    "lang": "cs",
+    "word": "leknín",
+    "clues": ["rybník", "hladina", "žába", "list", "voda"],
+    "kinds": ["rostlina", "květina"]
+  },
+  {
+    "id": "cs-lekar",
+    "lang": "cs",
+    "word": "lékař",
+    "clues": ["stetoskop", "pacient", "nemocnice", "recept", "vyšetření"],
+    "kinds": ["povolání"]
+  },
+  {
+    "id": "cs-zubar",
+    "lang": "cs",
+    "word": "zubař",
+    "clues": ["kaz", "vrtačka", "plomba", "ústa", "křeslo"],
+    "kinds": ["povolání"]
+  },
+  {
+    "id": "cs-veterinar",
+    "lang": "cs",
+    "word": "veterinář",
+    "clues": ["zvířata", "pes", "ordinace", "kočka", "očkování"],
+    "kinds": ["povolání"]
+  },
+  {
+    "id": "cs-hasic",
+    "lang": "cs",
+    "word": "hasič",
+    "clues": ["požár", "hadice", "žebřík", "siréna", "voda"],
+    "kinds": ["povolání"]
+  },
+  {
+    "id": "cs-policista",
+    "lang": "cs",
+    "word": "policista",
+    "clues": ["pouta", "pokuta", "uniforma", "zloděj", "maják"],
+    "kinds": ["povolání"]
+  },
+  {
+    "id": "cs-ucitel",
+    "lang": "cs",
+    "word": "učitel",
+    "clues": ["škola", "tabule", "žáci", "známky", "křída"],
+    "kinds": ["povolání"]
+  },
+  {
+    "id": "cs-kuchar",
+    "lang": "cs",
+    "word": "kuchař",
+    "clues": ["vaří", "restaurace", "hrnec", "zástěra", "recept"],
+    "kinds": ["povolání"]
+  },
+  {
+    "id": "cs-pekar",
+    "lang": "cs",
+    "word": "pekař",
+    "clues": ["chléb", "rohlík", "mouka", "pec", "těsto"],
+    "kinds": ["povolání"]
+  },
+  {
+    "id": "cs-cukrar",
+    "lang": "cs",
+    "word": "cukrář",
+    "clues": ["dort", "zákusek", "poleva", "krém", "zdobení"],
+    "kinds": ["povolání"]
+  },
+  {
+    "id": "cs-cisnik",
+    "lang": "cs",
+    "word": "číšník",
+    "clues": ["restaurace", "tác", "host", "objednávka", "spropitné"],
+    "kinds": ["povolání"]
+  },
+  {
+    "id": "cs-reznik",
+    "lang": "cs",
+    "word": "řezník",
+    "clues": ["maso", "nůž", "klobása", "špalek", "zástěra"],
+    "kinds": ["povolání"]
+  },
+  {
+    "id": "cs-kadernik",
+    "lang": "cs",
+    "word": "kadeřník",
+    "clues": ["vlasy", "nůžky", "hřeben", "účes", "salon"],
+    "kinds": ["povolání"]
+  },
+  {
+    "id": "cs-krejci",
+    "lang": "cs",
+    "word": "krejčí",
+    "clues": ["oblek", "šije", "jehla", "látka", "metr"],
+    "kinds": ["povolání"]
+  },
+  {
+    "id": "cs-svec",
+    "lang": "cs",
+    "word": "švec",
+    "clues": ["boty", "podrážka", "kůže", "oprava", "kopyto"],
+    "kinds": ["povolání"]
+  },
+  {
+    "id": "cs-kovar",
+    "lang": "cs",
+    "word": "kovář",
+    "clues": ["kovadlina", "kladivo", "podkova", "výheň", "železo"],
+    "kinds": ["povolání"]
+  },
+  {
+    "id": "cs-truhlar",
+    "lang": "cs",
+    "word": "truhlář",
+    "clues": ["dřevo", "nábytek", "piliny", "hoblík", "dílna"],
+    "kinds": ["povolání"]
+  },
+  {
+    "id": "cs-zednik",
+    "lang": "cs",
+    "word": "zedník",
+    "clues": ["cihla", "malta", "stavba", "míchačka", "dům"],
+    "kinds": ["povolání"]
+  },
+  {
+    "id": "cs-instalater",
+    "lang": "cs",
+    "word": "instalatér",
+    "clues": ["trubka", "kohoutek", "voda", "oprava", "odpad"],
+    "kinds": ["povolání"]
+  },
+  {
+    "id": "cs-malir",
+    "lang": "cs",
+    "word": "malíř",
+    "clues": ["štětec", "plátno", "barvy", "obraz", "paleta"],
+    "kinds": ["povolání"]
+  },
+  {
+    "id": "cs-fotograf",
+    "lang": "cs",
+    "word": "fotograf",
+    "clues": ["objektiv", "snímek", "blesk", "portrét", "ateliér"],
+    "kinds": ["povolání"]
+  },
+  {
+    "id": "cs-herec",
+    "lang": "cs",
+    "word": "herec",
+    "clues": ["divadlo", "role", "film", "jeviště", "potlesk"],
+    "kinds": ["povolání"]
+  },
+  {
+    "id": "cs-zpevak",
+    "lang": "cs",
+    "word": "zpěvák",
+    "clues": ["mikrofon", "píseň", "hlas", "koncert", "kapela"],
+    "kinds": ["povolání"]
+  },
+  {
+    "id": "cs-dirigent",
+    "lang": "cs",
+    "word": "dirigent",
+    "clues": ["taktovka", "orchestr", "koncert", "gesto", "noty"],
+    "kinds": ["povolání"]
+  },
+  {
+    "id": "cs-spisovatel",
+    "lang": "cs",
+    "word": "spisovatel",
+    "clues": ["kniha", "román", "příběh", "pero", "stránky"],
+    "kinds": ["povolání"]
+  },
+  {
+    "id": "cs-novinar",
+    "lang": "cs",
+    "word": "novinář",
+    "clues": ["zprávy", "rozhovor", "článek", "reportáž", "redakce"],
+    "kinds": ["povolání"]
+  },
+  {
+    "id": "cs-pilot",
+    "lang": "cs",
+    "word": "pilot",
+    "clues": ["letadlo", "kokpit", "letiště", "křídla", "obloha"],
+    "kinds": ["povolání"]
+  },
+  {
+    "id": "cs-kapitan",
+    "lang": "cs",
+    "word": "kapitán",
+    "clues": ["loď", "kormidlo", "posádka", "moře", "čepice"],
+    "kinds": ["povolání"]
+  },
+  {
+    "id": "cs-kosmonaut",
+    "lang": "cs",
+    "word": "kosmonaut",
+    "clues": ["vesmír", "raketa", "skafandr", "Měsíc", "přilba"],
+    "kinds": ["povolání"]
+  },
+  {
+    "id": "cs-postak",
+    "lang": "cs",
+    "word": "pošťák",
+    "clues": ["dopis", "schránka", "balík", "obálka", "známka"],
+    "kinds": ["povolání"]
+  },
+  {
+    "id": "cs-ridic",
+    "lang": "cs",
+    "word": "řidič",
+    "clues": ["volant", "auto", "provoz", "silnice", "autobus"],
+    "kinds": ["povolání"]
+  },
+  {
+    "id": "cs-strojvedouci",
+    "lang": "cs",
+    "word": "strojvedoucí",
+    "clues": ["vlak", "lokomotiva", "koleje", "nádraží", "tunel"],
+    "kinds": ["povolání"]
+  },
+  {
+    "id": "cs-zahradnik",
+    "lang": "cs",
+    "word": "zahradník",
+    "clues": ["květiny", "záhon", "konev", "hrábě", "sazenice"],
+    "kinds": ["povolání"]
+  },
+  {
+    "id": "cs-farmar",
+    "lang": "cs",
+    "word": "farmář",
+    "clues": ["traktor", "pole", "kráva", "stodola", "sklizeň"],
+    "kinds": ["povolání"]
+  },
+  {
+    "id": "cs-hornik",
+    "lang": "cs",
+    "word": "horník",
+    "clues": ["důl", "uhlí", "krumpáč", "přilba", "štola"],
+    "kinds": ["povolání"]
+  },
+  {
+    "id": "cs-soudce",
+    "lang": "cs",
+    "word": "soudce",
+    "clues": ["rozsudek", "talár", "spravedlnost", "vina", "trest"],
+    "kinds": ["povolání"]
+  },
+  {
+    "id": "cs-klaun",
+    "lang": "cs",
+    "word": "klaun",
+    "clues": ["cirkus", "nos", "smích", "červený", "paruka"],
+    "kinds": ["povolání"]
+  },
+  {
+    "id": "cs-fotbal",
+    "lang": "cs",
+    "word": "fotbal",
+    "clues": ["branka", "kopačky", "míč", "hřiště", "penalta"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "cs-hokej",
+    "lang": "cs",
+    "word": "hokej",
+    "clues": ["puk", "led", "brusle", "branka", "helma"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "cs-tenis",
+    "lang": "cs",
+    "word": "tenis",
+    "clues": ["raketa", "kurt", "míček", "síť", "podání"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "cs-volejbal",
+    "lang": "cs",
+    "word": "volejbal",
+    "clues": ["síť", "smeč", "míč", "podání", "pláž"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "cs-basketbal",
+    "lang": "cs",
+    "word": "basketbal",
+    "clues": ["koš", "driblink", "míč", "palubovka", "výška"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "cs-hazena",
+    "lang": "cs",
+    "word": "házená",
+    "clues": ["branka", "míč", "ruka", "hala", "střela"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "cs-ragby",
+    "lang": "cs",
+    "word": "ragby",
+    "clues": ["šiška", "míč", "Anglie", "tým", "trávník"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "cs-golf",
+    "lang": "cs",
+    "word": "golf",
+    "clues": ["jamka", "hůl", "trávník", "míček", "odpal"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "cs-baseball",
+    "lang": "cs",
+    "word": "baseball",
+    "clues": ["pálka", "meta", "rukavice", "míček", "nadhoz"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "cs-badminton",
+    "lang": "cs",
+    "word": "badminton",
+    "clues": ["košíček", "raketa", "síť", "peří", "hala"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "cs-box",
+    "lang": "cs",
+    "word": "box",
+    "clues": ["rukavice", "ring", "úder", "pěsti", "soupeř"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "cs-judo",
+    "lang": "cs",
+    "word": "judo",
+    "clues": ["kimono", "pás", "chvat", "žíněnka", "Japonsko"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "cs-karate",
+    "lang": "cs",
+    "word": "karate",
+    "clues": ["kop", "pás", "kimono", "úder", "obrana"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "cs-serm",
+    "lang": "cs",
+    "word": "šerm",
+    "clues": ["kord", "maska", "souboj", "čepel", "výpad"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "cs-cyklistika",
+    "lang": "cs",
+    "word": "cyklistika",
+    "clues": ["kolo", "pedály", "přilba", "závod", "řídítka"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "cs-plavani",
+    "lang": "cs",
+    "word": "plavání",
+    "clues": ["bazén", "kraul", "voda", "brýle", "prsa"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "cs-lyzovani",
+    "lang": "cs",
+    "word": "lyžování",
+    "clues": ["sníh", "sjezd", "hory", "vlek", "hůlky"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "cs-brusleni",
+    "lang": "cs",
+    "word": "bruslení",
+    "clues": ["led", "pirueta", "nože", "zima", "stadion"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "cs-biatlon",
+    "lang": "cs",
+    "word": "biatlon",
+    "clues": ["střelba", "lyže", "terč", "sníh", "závod"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "cs-lukostrelba",
+    "lang": "cs",
+    "word": "lukostřelba",
+    "clues": ["šíp", "terč", "tětiva", "míření", "toulec"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "cs-veslovani",
+    "lang": "cs",
+    "word": "veslování",
+    "clues": ["loď", "řeka", "závod", "posádka", "voda"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "cs-gymnastika",
+    "lang": "cs",
+    "word": "gymnastika",
+    "clues": ["přemet", "kladina", "kruhy", "salto", "prostná"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "cs-maraton",
+    "lang": "cs",
+    "word": "maraton",
+    "clues": ["běh", "vytrvalost", "kilometry", "závod", "cíl"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "cs-kuzelky",
+    "lang": "cs",
+    "word": "kuželky",
+    "clues": ["koule", "dráha", "srážet", "devět", "hod"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "cs-sachy",
+    "lang": "cs",
+    "word": "šachy",
+    "clues": ["mat", "král", "figurky", "dáma", "tah"],
+    "kinds": ["sport"]
+  },
+  {
+    "id": "cs-hlava",
+    "lang": "cs",
+    "word": "hlava",
+    "clues": ["mozek", "krk", "klobouk", "vlasy", "myšlenka"],
+    "kinds": ["tělo"]
+  },
+  {
+    "id": "cs-oblicej",
+    "lang": "cs",
+    "word": "obličej",
+    "clues": ["tvář", "nos", "výraz", "úsměv", "zrcadlo"],
+    "kinds": ["tělo"]
+  },
+  {
+    "id": "cs-celo",
+    "lang": "cs",
+    "word": "čelo",
+    "clues": ["vrásky", "teplota", "pot", "rána", "obočí"],
+    "kinds": ["tělo"]
+  },
+  {
+    "id": "cs-oko",
+    "lang": "cs",
+    "word": "oko",
+    "clues": ["zrak", "brýle", "slza", "barva", "mrknutí"],
+    "kinds": ["tělo"]
+  },
+  {
+    "id": "cs-ucho",
+    "lang": "cs",
+    "word": "ucho",
+    "clues": ["slyšet", "zvuk", "náušnice", "boltec", "šepot"],
+    "kinds": ["tělo"]
+  },
+  {
+    "id": "cs-nos",
+    "lang": "cs",
+    "word": "nos",
+    "clues": ["čich", "rýma", "vůně", "kapesník", "kýchání"],
+    "kinds": ["tělo"]
+  },
+  {
+    "id": "cs-usta",
+    "lang": "cs",
+    "word": "ústa",
+    "clues": ["rty", "polibek", "mluvit", "zuby", "úsměv"],
+    "kinds": ["tělo"]
+  },
+  {
+    "id": "cs-jazyk",
+    "lang": "cs",
+    "word": "jazyk",
+    "clues": ["chuť", "ústa", "mluvit", "lízat", "cizí"],
+    "kinds": ["tělo"]
+  },
+  {
+    "id": "cs-zub",
+    "lang": "cs",
+    "word": "zub",
+    "clues": ["kaz", "kartáček", "sklovina", "bílý", "kousat"],
+    "kinds": ["tělo"]
+  },
+  {
+    "id": "cs-brada",
+    "lang": "cs",
+    "word": "brada",
+    "clues": ["vousy", "holení", "obličej", "čelist", "koza"],
+    "kinds": ["tělo"]
+  },
+  {
+    "id": "cs-vlasy",
+    "lang": "cs",
+    "word": "vlasy",
+    "clues": ["hřeben", "šampon", "účes", "kadeřník", "hlava"],
+    "kinds": ["tělo"]
+  },
+  {
+    "id": "cs-oboci",
+    "lang": "cs",
+    "word": "obočí",
+    "clues": ["čelo", "výraz", "chloupky", "pinzeta", "oblouk"],
+    "kinds": ["tělo"]
+  },
+  {
+    "id": "cs-rasy",
+    "lang": "cs",
+    "word": "řasy",
+    "clues": ["oči", "mrkání", "víčko", "dlouhé", "moře"],
+    "kinds": ["tělo"]
+  },
+  {
+    "id": "cs-krk",
+    "lang": "cs",
+    "word": "krk",
+    "clues": ["šála", "hlava", "žirafa", "náhrdelník", "límec"],
+    "kinds": ["tělo"]
+  },
+  {
+    "id": "cs-rameno",
+    "lang": "cs",
+    "word": "rameno",
+    "clues": ["paže", "kloub", "batoh", "řeka", "rukáv"],
+    "kinds": ["tělo"]
+  },
+  {
+    "id": "cs-loket",
+    "lang": "cs",
+    "word": "loket",
+    "clues": ["ohyb", "ruka", "kloub", "opřít", "tenis"],
+    "kinds": ["tělo"]
+  },
+  {
+    "id": "cs-dlan",
+    "lang": "cs",
+    "word": "dlaň",
+    "clues": ["prsty", "ruka", "čáry", "tleskat", "věštění"],
+    "kinds": ["tělo"]
+  },
+  {
+    "id": "cs-prst",
+    "lang": "cs",
+    "word": "prst",
+    "clues": ["článek", "nehet", "ukázat", "ruka", "otisk"],
+    "kinds": ["tělo"]
+  },
+  {
+    "id": "cs-palec",
+    "lang": "cs",
+    "word": "palec",
+    "clues": ["souhlas", "ruka", "stopovat", "nahoru", "držet"],
+    "kinds": ["tělo"]
+  },
+  {
+    "id": "cs-nehet",
+    "lang": "cs",
+    "word": "nehet",
+    "clues": ["lak", "manikúra", "prst", "stříhat", "pilník"],
+    "kinds": ["tělo"]
+  },
+  {
+    "id": "cs-zada",
+    "lang": "cs",
+    "word": "záda",
+    "clues": ["páteř", "batoh", "ležet", "masáž", "bolest"],
+    "kinds": ["tělo"]
+  },
+  {
+    "id": "cs-bricho",
+    "lang": "cs",
+    "word": "břicho",
+    "clues": ["pupík", "hlad", "jídlo", "žaludek", "kulaté"],
+    "kinds": ["tělo"]
+  },
+  {
+    "id": "cs-koleno",
+    "lang": "cs",
+    "word": "koleno",
+    "clues": ["noha", "kloub", "odřenina", "čéška", "klečet"],
+    "kinds": ["tělo"]
+  },
+  {
+    "id": "cs-pata",
+    "lang": "cs",
+    "word": "pata",
+    "clues": ["Achillova", "bota", "chodidlo", "ponožka", "vzadu"],
+    "kinds": ["tělo"]
+  },
+  {
+    "id": "cs-kotnik",
+    "lang": "cs",
+    "word": "kotník",
+    "clues": ["kloub", "noha", "výron", "bota", "podvrtnutí"],
+    "kinds": ["tělo"]
+  },
+  {
+    "id": "cs-srdce",
+    "lang": "cs",
+    "word": "srdce",
+    "clues": ["tep", "láska", "krev", "červené", "hrudník"],
+    "kinds": ["tělo"]
+  },
+  {
+    "id": "cs-plice",
+    "lang": "cs",
+    "word": "plíce",
+    "clues": ["dýchání", "vzduch", "hrudník", "kyslík", "kouř"],
+    "kinds": ["tělo"]
+  },
+  {
+    "id": "cs-mozek",
+    "lang": "cs",
+    "word": "mozek",
+    "clues": ["myšlení", "hlava", "paměť", "nervy", "inteligence"],
+    "kinds": ["tělo"]
+  },
+  {
+    "id": "cs-kost",
+    "lang": "cs",
+    "word": "kost",
+    "clues": ["stehno", "pes", "zlomenina", "bílá", "vápník"],
+    "kinds": ["tělo"]
+  },
+  {
+    "id": "cs-sval",
+    "lang": "cs",
+    "word": "sval",
+    "clues": ["síla", "posilovna", "činky", "paže", "napětí"],
+    "kinds": ["tělo"]
+  },
+  {
+    "id": "cs-tricko",
+    "lang": "cs",
+    "word": "tričko",
+    "clues": ["rukáv", "bavlna", "potisk", "léto", "krátký"],
+    "kinds": ["oblečení"]
+  },
+  {
+    "id": "cs-kosile",
+    "lang": "cs",
+    "word": "košile",
+    "clues": ["límeček", "knoflíky", "kravata", "muž", "oblek"],
+    "kinds": ["oblečení"]
+  },
+  {
+    "id": "cs-kalhoty",
+    "lang": "cs",
+    "word": "kalhoty",
+    "clues": ["nohavice", "pás", "džíny", "kapsy", "dlouhé"],
+    "kinds": ["oblečení"]
+  },
+  {
+    "id": "cs-sukne",
+    "lang": "cs",
+    "word": "sukně",
+    "clues": ["tanečnice", "pas", "krátká", "plisovaná", "žena"],
+    "kinds": ["oblečení"]
+  },
+  {
+    "id": "cs-saty",
+    "lang": "cs",
+    "word": "šaty",
+    "clues": ["ples", "princezna", "svatba", "ramínka", "večerní"],
+    "kinds": ["oblečení"]
+  },
+  {
+    "id": "cs-svetr",
+    "lang": "cs",
+    "word": "svetr",
+    "clues": ["vlna", "pletení", "zima", "teplo", "babička"],
+    "kinds": ["oblečení"]
+  },
+  {
+    "id": "cs-mikina",
+    "lang": "cs",
+    "word": "mikina",
+    "clues": ["kapuce", "sport", "zip", "kapsa", "tepláky"],
+    "kinds": ["oblečení"]
+  },
+  {
+    "id": "cs-bunda",
+    "lang": "cs",
+    "word": "bunda",
+    "clues": ["zip", "podzim", "kapuce", "vítr", "zima"],
+    "kinds": ["oblečení"]
+  },
+  {
+    "id": "cs-kabat",
+    "lang": "cs",
+    "word": "kabát",
+    "clues": ["knoflíky", "dlouhý", "zima", "věšák", "vlna"],
+    "kinds": ["oblečení"]
+  },
+  {
+    "id": "cs-vesta",
+    "lang": "cs",
+    "word": "vesta",
+    "clues": ["rukávy", "lovec", "záchranná", "kapsy", "reflexní"],
+    "kinds": ["oblečení"]
+  },
+  {
+    "id": "cs-cepice",
+    "lang": "cs",
+    "word": "čepice",
+    "clues": ["hlava", "zima", "bambule", "pletená", "kšilt"],
+    "kinds": ["oblečení"]
+  },
+  {
+    "id": "cs-klobouk",
+    "lang": "cs",
+    "word": "klobouk",
+    "clues": ["krempa", "hlava", "kouzelník", "králík", "kovboj"],
+    "kinds": ["oblečení"]
+  },
+  {
+    "id": "cs-sala",
+    "lang": "cs",
+    "word": "šála",
+    "clues": ["krk", "zima", "vlna", "teplo", "fanoušek"],
+    "kinds": ["oblečení"]
+  },
+  {
+    "id": "cs-rukavice",
+    "lang": "cs",
+    "word": "rukavice",
+    "clues": ["prsty", "zima", "box", "pár", "palčáky"],
+    "kinds": ["oblečení"]
+  },
+  {
+    "id": "cs-ponozka",
+    "lang": "cs",
+    "word": "ponožka",
+    "clues": ["chodidlo", "pár", "díra", "pata", "bota"],
+    "kinds": ["oblečení"]
+  },
+  {
+    "id": "cs-bota",
+    "lang": "cs",
+    "word": "bota",
+    "clues": ["tkanička", "podrážka", "noha", "kůže", "chůze"],
+    "kinds": ["oblečení"]
+  },
+  {
+    "id": "cs-backory",
+    "lang": "cs",
+    "word": "bačkory",
+    "clues": ["přezůvky", "doma", "škola", "teplo", "pohodlí"],
+    "kinds": ["oblečení"]
+  },
+  {
+    "id": "cs-plavky",
+    "lang": "cs",
+    "word": "plavky",
+    "clues": ["bazén", "voda", "léto", "bikiny", "moře"],
+    "kinds": ["oblečení"]
+  },
+  {
+    "id": "cs-pyzamo",
+    "lang": "cs",
+    "word": "pyžamo",
+    "clues": ["spaní", "postel", "noc", "pruhy", "peřina"],
+    "kinds": ["oblečení"]
+  },
+  {
+    "id": "cs-kravata",
+    "lang": "cs",
+    "word": "kravata",
+    "clues": ["uzel", "oblek", "košile", "krk", "kancelář"],
+    "kinds": ["oblečení"]
+  },
+  {
+    "id": "cs-opasek",
+    "lang": "cs",
+    "word": "opasek",
+    "clues": ["přezka", "kalhoty", "kůže", "dírky", "utáhnout"],
+    "kinds": ["oblečení"]
+  },
+  {
+    "id": "cs-sako",
+    "lang": "cs",
+    "word": "sako",
+    "clues": ["oblek", "klopa", "knoflíky", "taneční", "kapsa"],
+    "kinds": ["oblečení"]
+  },
+  {
+    "id": "cs-satek",
+    "lang": "cs",
+    "word": "šátek",
+    "clues": ["hlava", "uzel", "krk", "pirát", "hedvábí"],
+    "kinds": ["oblečení"]
+  },
+  {
+    "id": "cs-zupan",
+    "lang": "cs",
+    "word": "župan",
+    "clues": ["koupelna", "ručník", "ráno", "pás", "wellness"],
+    "kinds": ["oblečení"]
+  },
+  {
+    "id": "cs-kytara",
+    "lang": "cs",
+    "word": "kytara",
+    "clues": ["struny", "trsátko", "táborák", "akordy", "rock"],
+    "kinds": ["hudba"]
+  },
+  {
+    "id": "cs-housle",
+    "lang": "cs",
+    "word": "housle",
+    "clues": ["smyčec", "struny", "brada", "orchestr", "koncert"],
+    "kinds": ["hudba"]
+  },
+  {
+    "id": "cs-klavir",
+    "lang": "cs",
+    "word": "klavír",
+    "clues": ["klávesy", "křídlo", "piano", "černé", "pedál"],
+    "kinds": ["hudba"]
+  },
+  {
+    "id": "cs-buben",
+    "lang": "cs",
+    "word": "buben",
+    "clues": ["paličky", "rytmus", "rána", "pochod", "kapela"],
+    "kinds": ["hudba"]
+  },
+  {
+    "id": "cs-trubka",
+    "lang": "cs",
+    "word": "trubka",
+    "clues": ["žesť", "foukat", "dech", "zlato", "fanfára"],
+    "kinds": ["hudba"]
+  },
+  {
+    "id": "cs-fletna",
+    "lang": "cs",
+    "word": "flétna",
+    "clues": ["foukat", "dírky", "zobec", "bambus", "dech"],
+    "kinds": ["hudba"]
+  },
+  {
+    "id": "cs-harmonika",
+    "lang": "cs",
+    "word": "harmonika",
+    "clues": ["měch", "knoflíky", "hospoda", "tahat", "ústa"],
+    "kinds": ["hudba"]
+  },
+  {
+    "id": "cs-harfa",
+    "lang": "cs",
+    "word": "harfa",
+    "clues": ["struny", "anděl", "zlatá", "prsty", "orchestr"],
+    "kinds": ["hudba"]
+  },
+  {
+    "id": "cs-saxofon",
+    "lang": "cs",
+    "word": "saxofon",
+    "clues": ["jazz", "dech", "kov", "náustek", "sólo"],
+    "kinds": ["hudba"]
+  },
+  {
+    "id": "cs-klarinet",
+    "lang": "cs",
+    "word": "klarinet",
+    "clues": ["dech", "dřevo", "plátek", "černý", "orchestr"],
+    "kinds": ["hudba"]
+  },
+  {
+    "id": "cs-cinely",
+    "lang": "cs",
+    "word": "činely",
+    "clues": ["rána", "bicí", "kov", "talíře", "třesk"],
+    "kinds": ["hudba"]
+  },
+  {
+    "id": "cs-kontrabas",
+    "lang": "cs",
+    "word": "kontrabas",
+    "clues": ["struny", "hluboký", "smyčec", "velký", "jazz"],
+    "kinds": ["hudba"]
+  },
+  {
+    "id": "cs-varhany",
+    "lang": "cs",
+    "word": "varhany",
+    "clues": ["kostel", "píšťaly", "chrám", "klávesy", "pedály"],
+    "kinds": ["hudba"]
+  },
+  {
+    "id": "cs-violoncello",
+    "lang": "cs",
+    "word": "violoncello",
+    "clues": ["smyčec", "kolena", "struny", "orchestr", "sedět"],
+    "kinds": ["hudba"]
+  },
+  {
+    "id": "cs-mikrofon",
+    "lang": "cs",
+    "word": "mikrofon",
+    "clues": ["zpěv", "hlas", "pódium", "kabel", "nahrávka"],
+    "kinds": ["hudba"]
+  },
+  {
+    "id": "cs-nota",
+    "lang": "cs",
+    "word": "nota",
+    "clues": ["osnova", "melodie", "zápis", "klíč", "délka"],
+    "kinds": ["hudba"]
+  },
+  {
+    "id": "cs-pisen",
+    "lang": "cs",
+    "word": "píseň",
+    "clues": ["zpěv", "slova", "refrén", "melodie", "sloka"],
+    "kinds": ["hudba"]
+  },
+  {
+    "id": "cs-orchestr",
+    "lang": "cs",
+    "word": "orchestr",
+    "clues": ["dirigent", "nástroje", "koncert", "smyčce", "souhra"],
+    "kinds": ["hudba"]
+  },
+  {
+    "id": "cs-kapela",
+    "lang": "cs",
+    "word": "kapela",
+    "clues": ["skupina", "koncert", "zpěvák", "pódium", "bicí"],
+    "kinds": ["hudba"]
+  },
+  {
+    "id": "cs-princezna",
+    "lang": "cs",
+    "word": "princezna",
+    "clues": ["korunka", "zámek", "drak", "šaty", "střevíček"],
+    "kinds": ["pohádka"]
+  },
+  {
+    "id": "cs-princ",
+    "lang": "cs",
+    "word": "princ",
+    "clues": ["kůň", "zámek", "meč", "koruna", "hrdina"],
+    "kinds": ["pohádka"]
+  },
+  {
+    "id": "cs-kral",
+    "lang": "cs",
+    "word": "král",
+    "clues": ["koruna", "trůn", "žezlo", "panovník", "zámek"],
+    "kinds": ["pohádka"]
+  },
+  {
+    "id": "cs-rytir",
+    "lang": "cs",
+    "word": "rytíř",
+    "clues": ["brnění", "meč", "kůň", "štít", "souboj"],
+    "kinds": ["pohádka"]
+  },
+  {
+    "id": "cs-drak",
+    "lang": "cs",
+    "word": "drak",
+    "clues": ["oheň", "hlavy", "princezna", "křídla", "jeskyně"],
+    "kinds": ["pohádka"]
+  },
+  {
+    "id": "cs-vila",
+    "lang": "cs",
+    "word": "víla",
+    "clues": ["křídla", "tanec", "les", "kouzla", "šaty"],
+    "kinds": ["pohádka"]
+  },
+  {
+    "id": "cs-carodejnice",
+    "lang": "cs",
+    "word": "čarodějnice",
+    "clues": ["koště", "lektvar", "kotlík", "bradavice", "kouzla"],
+    "kinds": ["pohádka"]
+  },
+  {
+    "id": "cs-kouzelnik",
+    "lang": "cs",
+    "word": "kouzelník",
+    "clues": ["hůlka", "klobouk", "trik", "králík", "plášť"],
+    "kinds": ["pohádka"]
+  },
+  {
+    "id": "cs-trpaslik",
+    "lang": "cs",
+    "word": "trpaslík",
+    "clues": ["Sněhurka", "malý", "zahrada", "vousy", "důl"],
+    "kinds": ["pohádka"]
+  },
+  {
+    "id": "cs-obr",
+    "lang": "cs",
+    "word": "obr",
+    "clues": ["velikán", "výška", "síla", "zámek", "fazole"],
+    "kinds": ["pohádka"]
+  },
+  {
+    "id": "cs-vodnik",
+    "lang": "cs",
+    "word": "vodník",
+    "clues": ["rybník", "hrníček", "duše", "zelený", "vrba"],
+    "kinds": ["pohádka"]
+  },
+  {
+    "id": "cs-cert",
+    "lang": "cs",
+    "word": "čert",
+    "clues": ["peklo", "rohy", "ocas", "Mikuláš", "vidle"],
+    "kinds": ["pohádka"]
+  },
+  {
+    "id": "cs-andel",
+    "lang": "cs",
+    "word": "anděl",
+    "clues": ["křídla", "nebe", "svatozář", "bílý", "Mikuláš"],
+    "kinds": ["pohádka"]
+  },
+  {
+    "id": "cs-jednorozec",
+    "lang": "cs",
+    "word": "jednorožec",
+    "clues": ["roh", "kůň", "duha", "hříva", "kouzlo"],
+    "kinds": ["pohádka"]
+  },
+  {
+    "id": "cs-duch",
+    "lang": "cs",
+    "word": "duch",
+    "clues": ["strašidlo", "prostěradlo", "bílý", "hrad", "půlnoc"],
+    "kinds": ["pohádka"]
+  },
+  {
+    "id": "cs-upir",
+    "lang": "cs",
+    "word": "upír",
+    "clues": ["krev", "zuby", "noc", "netopýr", "česnek"],
+    "kinds": ["pohádka"]
+  },
+  {
+    "id": "cs-skritek",
+    "lang": "cs",
+    "word": "skřítek",
+    "clues": ["malý", "les", "čepice", "vousy", "kouzlo"],
+    "kinds": ["pohádka"]
+  },
+  {
+    "id": "cs-poklad",
+    "lang": "cs",
+    "word": "poklad",
+    "clues": ["truhla", "zlato", "mapa", "pirát", "mince"],
+    "kinds": ["pohádka"]
+  },
+  {
+    "id": "cs-mec",
+    "lang": "cs",
+    "word": "meč",
+    "clues": ["rytíř", "čepel", "souboj", "ocel", "pochva"],
+    "kinds": ["pohádka"]
+  },
+  {
+    "id": "cs-koruna",
+    "lang": "cs",
+    "word": "koruna",
+    "clues": ["král", "zlato", "hlava", "drahokam", "peníze"],
+    "kinds": ["pohádka"]
+  },
+  {
+    "id": "cs-kladivo",
+    "lang": "cs",
+    "word": "kladivo",
+    "clues": ["hřebík", "rána", "zatloukat", "kov", "násada"],
+    "kinds": ["nářadí"]
+  },
+  {
+    "id": "cs-pila",
+    "lang": "cs",
+    "word": "pila",
+    "clues": ["řezat", "zuby", "dřevo", "les", "motor"],
+    "kinds": ["nářadí"]
+  },
+  {
+    "id": "cs-sekera",
+    "lang": "cs",
+    "word": "sekera",
+    "clues": ["štípat", "dřevo", "topůrko", "ostří", "les"],
+    "kinds": ["nářadí"]
+  },
+  {
+    "id": "cs-sroubovak",
+    "lang": "cs",
+    "word": "šroubovák",
+    "clues": ["vrut", "utáhnout", "křížový", "nábytek", "rukojeť"],
+    "kinds": ["nářadí"]
+  },
+  {
+    "id": "cs-kleste",
+    "lang": "cs",
+    "word": "kleště",
+    "clues": ["drát", "sevřít", "tahat", "kov", "čelisti"],
+    "kinds": ["nářadí"]
+  },
+  {
+    "id": "cs-vrtacka",
+    "lang": "cs",
+    "word": "vrtačka",
+    "clues": ["díra", "příklep", "zeď", "elektřina", "hluk"],
+    "kinds": ["nářadí"]
+  },
+  {
+    "id": "cs-lopata",
+    "lang": "cs",
+    "word": "lopata",
+    "clues": ["nabírat", "písek", "sníh", "násada", "hlína"],
+    "kinds": ["nářadí"]
+  },
+  {
+    "id": "cs-hrabe",
+    "lang": "cs",
+    "word": "hrábě",
+    "clues": ["listí", "zahrada", "zuby", "tráva", "podzim"],
+    "kinds": ["nářadí"]
+  },
+  {
+    "id": "cs-ryc",
+    "lang": "cs",
+    "word": "rýč",
+    "clues": ["kopat", "zahrada", "záhon", "hlína", "zem"],
+    "kinds": ["nářadí"]
+  },
+  {
+    "id": "cs-motyka",
+    "lang": "cs",
+    "word": "motyka",
+    "clues": ["plevel", "záhon", "zahrada", "hlína", "okopávat"],
+    "kinds": ["nářadí"]
+  },
+  {
+    "id": "cs-sekac",
+    "lang": "cs",
+    "word": "sekáč",
+    "clues": ["dláto", "kámen", "úder", "kladivo", "kov"],
+    "kinds": ["nářadí"]
+  },
+  {
+    "id": "cs-sverak",
+    "lang": "cs",
+    "word": "svěrák",
+    "clues": ["upnout", "dílna", "ponk", "čelisti", "otáčení"],
+    "kinds": ["nářadí"]
+  },
+  {
+    "id": "cs-metr",
+    "lang": "cs",
+    "word": "metr",
+    "clues": ["měřit", "délka", "pásmo", "výška", "pravítko"],
+    "kinds": ["nářadí"]
+  },
+  {
+    "id": "cs-pilnik",
+    "lang": "cs",
+    "word": "pilník",
+    "clues": ["nehty", "obrousit", "kov", "drsný", "manikúra"],
+    "kinds": ["nářadí"]
+  },
+  {
+    "id": "cs-zebrik",
+    "lang": "cs",
+    "word": "žebřík",
+    "clues": ["příčky", "lézt", "výška", "střecha", "opřít"],
+    "kinds": ["nářadí"]
+  },
+  {
+    "id": "cs-tuzka",
+    "lang": "cs",
+    "word": "tužka",
+    "clues": ["psát", "grafit", "ořezávátko", "guma", "kreslit"],
+    "kinds": ["škola"]
+  },
+  {
+    "id": "cs-pero",
+    "lang": "cs",
+    "word": "pero",
+    "clues": ["inkoust", "psát", "plnicí", "hrot", "podpis"],
+    "kinds": ["škola"]
+  },
+  {
+    "id": "cs-sesit",
+    "lang": "cs",
+    "word": "sešit",
+    "clues": ["linky", "stránky", "úkol", "papír", "zápisky"],
+    "kinds": ["škola"]
+  },
+  {
+    "id": "cs-pravitko",
+    "lang": "cs",
+    "word": "pravítko",
+    "clues": ["čára", "měřit", "geometrie", "centimetry", "rovně"],
+    "kinds": ["škola"]
+  },
+  {
+    "id": "cs-kruzitko",
+    "lang": "cs",
+    "word": "kružítko",
+    "clues": ["kruh", "hrot", "geometrie", "poloměr", "tuha"],
+    "kinds": ["škola"]
+  },
+  {
+    "id": "cs-pastelka",
+    "lang": "cs",
+    "word": "pastelka",
+    "clues": ["barva", "kreslení", "ořezávátko", "duha", "dřevo"],
+    "kinds": ["škola"]
+  },
+  {
+    "id": "cs-guma",
+    "lang": "cs",
+    "word": "guma",
+    "clues": ["mazat", "tužka", "chyba", "pryž", "pružnost"],
+    "kinds": ["škola"]
+  },
+  {
+    "id": "cs-penal",
+    "lang": "cs",
+    "word": "penál",
+    "clues": ["pouzdro", "tužky", "zip", "pastelky", "aktovka"],
+    "kinds": ["škola"]
+  },
+  {
+    "id": "cs-aktovka",
+    "lang": "cs",
+    "word": "aktovka",
+    "clues": ["záda", "učebnice", "popruhy", "sešity", "batoh"],
+    "kinds": ["škola"]
+  },
+  {
+    "id": "cs-krida",
+    "lang": "cs",
+    "word": "křída",
+    "clues": ["tabule", "bílá", "prach", "psát", "chodník"],
+    "kinds": ["škola"]
+  },
+  {
+    "id": "cs-tabule",
+    "lang": "cs",
+    "word": "tabule",
+    "clues": ["křída", "učitel", "psát", "houba", "zelená"],
+    "kinds": ["škola"]
+  },
+  {
+    "id": "cs-ucebnice",
+    "lang": "cs",
+    "word": "učebnice",
+    "clues": ["kniha", "látka", "kapitola", "předmět", "čtení"],
+    "kinds": ["škola"]
+  },
+  {
+    "id": "cs-nuzky",
+    "lang": "cs",
+    "word": "nůžky",
+    "clues": ["střihat", "papír", "ostří", "dvě", "vlasy"],
+    "kinds": ["škola"]
+  },
+  {
+    "id": "cs-lepidlo",
+    "lang": "cs",
+    "word": "lepidlo",
+    "clues": ["spojit", "papír", "tuba", "držet", "koláž"],
+    "kinds": ["škola"]
+  },
+  {
+    "id": "cs-kalkulacka",
+    "lang": "cs",
+    "word": "kalkulačka",
+    "clues": ["počítat", "čísla", "displej", "matematika", "tlačítka"],
+    "kinds": ["škola"]
+  },
+  {
+    "id": "cs-globus",
+    "lang": "cs",
+    "word": "glóbus",
+    "clues": ["Země", "mapa", "koule", "otáčení", "svět"],
+    "kinds": ["škola"]
+  },
+  {
+    "id": "cs-orezavatko",
+    "lang": "cs",
+    "word": "ořezávátko",
+    "clues": ["tužka", "špička", "hobliny", "ostří", "penál"],
+    "kinds": ["škola"]
+  },
+  {
+    "id": "cs-fix",
+    "lang": "cs",
+    "word": "fix",
+    "clues": ["víčko", "barva", "popisovač", "tabule", "čára"],
+    "kinds": ["škola"]
+  },
+  {
+    "id": "cs-stetec",
+    "lang": "cs",
+    "word": "štětec",
+    "clues": ["malování", "barvy", "plátno", "štětiny", "voda"],
+    "kinds": ["škola"]
+  },
+  {
+    "id": "cs-uhlomer",
+    "lang": "cs",
+    "word": "úhloměr",
+    "clues": ["stupně", "geometrie", "půlkruh", "měření", "rýsování"],
+    "kinds": ["škola"]
+  }
+]

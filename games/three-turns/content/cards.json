@@ -3198,5 +3198,1605 @@
     "id": "hr-lose-raspolozenje",
     "lang": "hr",
     "text": "loše raspoloženje"
+  },
+  {
+    "id": "cs-krokodyl",
+    "lang": "cs",
+    "text": "krokodýl"
+  },
+  {
+    "id": "cs-zizala",
+    "lang": "cs",
+    "text": "žížala"
+  },
+  {
+    "id": "cs-hlemyzd",
+    "lang": "cs",
+    "text": "hlemýžď"
+  },
+  {
+    "id": "cs-klokan",
+    "lang": "cs",
+    "text": "klokan"
+  },
+  {
+    "id": "cs-tucnak",
+    "lang": "cs",
+    "text": "tučňák"
+  },
+  {
+    "id": "cs-cap-na-komine",
+    "lang": "cs",
+    "text": "čáp na komíně"
+  },
+  {
+    "id": "cs-vrabec-na-strese",
+    "lang": "cs",
+    "text": "vrabec na střeše"
+  },
+  {
+    "id": "cs-zirafa",
+    "lang": "cs",
+    "text": "žirafa"
+  },
+  {
+    "id": "cs-pav",
+    "lang": "cs",
+    "text": "páv"
+  },
+  {
+    "id": "cs-skytajici-koza",
+    "lang": "cs",
+    "text": "škytající koza"
+  },
+  {
+    "id": "cs-rozzlobeny-kohout",
+    "lang": "cs",
+    "text": "rozzlobený kohout"
+  },
+  {
+    "id": "cs-hladova-slepice",
+    "lang": "cs",
+    "text": "hladová slepice"
+  },
+  {
+    "id": "cs-vcela-na-kvetu",
+    "lang": "cs",
+    "text": "včela na květu"
+  },
+  {
+    "id": "cs-ziznivy-velbloud",
+    "lang": "cs",
+    "text": "žíznivý velbloud"
+  },
+  {
+    "id": "cs-netopyr",
+    "lang": "cs",
+    "text": "netopýr"
+  },
+  {
+    "id": "cs-lina-kocka",
+    "lang": "cs",
+    "text": "líná kočka"
+  },
+  {
+    "id": "cs-stene-v-louzi",
+    "lang": "cs",
+    "text": "štěně v louži"
+  },
+  {
+    "id": "cs-vyjici-vlk",
+    "lang": "cs",
+    "text": "vyjící vlk"
+  },
+  {
+    "id": "cs-zavodni-kun",
+    "lang": "cs",
+    "text": "závodní kůň"
+  },
+  {
+    "id": "cs-mlade-v-hnizde",
+    "lang": "cs",
+    "text": "mládě v hnízdě"
+  },
+  {
+    "id": "cs-sova",
+    "lang": "cs",
+    "text": "sova"
+  },
+  {
+    "id": "cs-slon-ve-vane",
+    "lang": "cs",
+    "text": "slon ve vaně"
+  },
+  {
+    "id": "cs-pstros",
+    "lang": "cs",
+    "text": "pštros"
+  },
+  {
+    "id": "cs-krab",
+    "lang": "cs",
+    "text": "krab"
+  },
+  {
+    "id": "cs-zralok",
+    "lang": "cs",
+    "text": "žralok"
+  },
+  {
+    "id": "cs-skakajici-zaba",
+    "lang": "cs",
+    "text": "skákající žába"
+  },
+  {
+    "id": "cs-medved-v-zime",
+    "lang": "cs",
+    "text": "medvěd v zimě"
+  },
+  {
+    "id": "cs-velryba",
+    "lang": "cs",
+    "text": "velryba"
+  },
+  {
+    "id": "cs-orel",
+    "lang": "cs",
+    "text": "orel"
+  },
+  {
+    "id": "cs-jesterka-na-slunci",
+    "lang": "cs",
+    "text": "ještěrka na slunci"
+  },
+  {
+    "id": "cs-hroch",
+    "lang": "cs",
+    "text": "hroch"
+  },
+  {
+    "id": "cs-motyl",
+    "lang": "cs",
+    "text": "motýl"
+  },
+  {
+    "id": "cs-papousek-na-rameni",
+    "lang": "cs",
+    "text": "papoušek na rameni"
+  },
+  {
+    "id": "cs-had-v-kosiku",
+    "lang": "cs",
+    "text": "had v košíku"
+  },
+  {
+    "id": "cs-komar-u-ucha",
+    "lang": "cs",
+    "text": "komár u ucha"
+  },
+  {
+    "id": "cs-opice-na-strome",
+    "lang": "cs",
+    "text": "opice na stromě"
+  },
+  {
+    "id": "cs-psi-bouda",
+    "lang": "cs",
+    "text": "psí bouda"
+  },
+  {
+    "id": "cs-mraveniste",
+    "lang": "cs",
+    "text": "mraveniště"
+  },
+  {
+    "id": "cs-pavucina",
+    "lang": "cs",
+    "text": "pavučina"
+  },
+  {
+    "id": "cs-jezek-v-klubicku",
+    "lang": "cs",
+    "text": "ježek v klubíčku"
+  },
+  {
+    "id": "cs-drak-s-rymou",
+    "lang": "cs",
+    "text": "drak s rýmou"
+  },
+  {
+    "id": "cs-cert",
+    "lang": "cs",
+    "text": "čert"
+  },
+  {
+    "id": "cs-carodejnice-na-kosteti",
+    "lang": "cs",
+    "text": "čarodějnice na koštěti"
+  },
+  {
+    "id": "cs-vodnik",
+    "lang": "cs",
+    "text": "vodník"
+  },
+  {
+    "id": "cs-vila",
+    "lang": "cs",
+    "text": "víla"
+  },
+  {
+    "id": "cs-rytir-v-brneni",
+    "lang": "cs",
+    "text": "rytíř v brnění"
+  },
+  {
+    "id": "cs-pohadkovy-obr",
+    "lang": "cs",
+    "text": "pohádkový obr"
+  },
+  {
+    "id": "cs-princ-na-koni",
+    "lang": "cs",
+    "text": "princ na koni"
+  },
+  {
+    "id": "cs-spici-princezna",
+    "lang": "cs",
+    "text": "spící princezna"
+  },
+  {
+    "id": "cs-trpaslik",
+    "lang": "cs",
+    "text": "trpaslík"
+  },
+  {
+    "id": "cs-duch-na-pude",
+    "lang": "cs",
+    "text": "duch na půdě"
+  },
+  {
+    "id": "cs-morska-panna",
+    "lang": "cs",
+    "text": "mořská panna"
+  },
+  {
+    "id": "cs-letajici-koberec",
+    "lang": "cs",
+    "text": "létající koberec"
+  },
+  {
+    "id": "cs-kouzelna-hulka",
+    "lang": "cs",
+    "text": "kouzelná hůlka"
+  },
+  {
+    "id": "cs-neviditelny-plast",
+    "lang": "cs",
+    "text": "neviditelný plášť"
+  },
+  {
+    "id": "cs-kristalova-koule",
+    "lang": "cs",
+    "text": "křišťálová koule"
+  },
+  {
+    "id": "cs-zlata-rybka",
+    "lang": "cs",
+    "text": "zlatá rybka"
+  },
+  {
+    "id": "cs-pernikova-chaloupka",
+    "lang": "cs",
+    "text": "perníková chaloupka"
+  },
+  {
+    "id": "cs-sedmimilove-boty",
+    "lang": "cs",
+    "text": "sedmimílové boty"
+  },
+  {
+    "id": "cs-certuv-pytel",
+    "lang": "cs",
+    "text": "čertův pytel"
+  },
+  {
+    "id": "cs-kral-bez-koruny",
+    "lang": "cs",
+    "text": "král bez koruny"
+  },
+  {
+    "id": "cs-hledani-pokladu",
+    "lang": "cs",
+    "text": "hledání pokladu"
+  },
+  {
+    "id": "cs-sermirsky-souboj",
+    "lang": "cs",
+    "text": "šermířský souboj"
+  },
+  {
+    "id": "cs-hon-na-draka",
+    "lang": "cs",
+    "text": "hon na draka"
+  },
+  {
+    "id": "cs-kouzelny-prsten",
+    "lang": "cs",
+    "text": "kouzelný prsten"
+  },
+  {
+    "id": "cs-strasidelny-hrad",
+    "lang": "cs",
+    "text": "strašidelný hrad"
+  },
+  {
+    "id": "cs-pirat-s-hakem",
+    "lang": "cs",
+    "text": "pirát s hákem"
+  },
+  {
+    "id": "cs-robot-na-baterky",
+    "lang": "cs",
+    "text": "robot na baterky"
+  },
+  {
+    "id": "cs-mimozemstan",
+    "lang": "cs",
+    "text": "mimozemšťan"
+  },
+  {
+    "id": "cs-snezny-muz",
+    "lang": "cs",
+    "text": "sněžný muž"
+  },
+  {
+    "id": "cs-pruvodci",
+    "lang": "cs",
+    "text": "průvodčí"
+  },
+  {
+    "id": "cs-kouzelnik",
+    "lang": "cs",
+    "text": "kouzelník"
+  },
+  {
+    "id": "cs-klaun",
+    "lang": "cs",
+    "text": "klaun"
+  },
+  {
+    "id": "cs-dirigent",
+    "lang": "cs",
+    "text": "dirigent"
+  },
+  {
+    "id": "cs-bubenik",
+    "lang": "cs",
+    "text": "bubeník"
+  },
+  {
+    "id": "cs-kytarista",
+    "lang": "cs",
+    "text": "kytarista"
+  },
+  {
+    "id": "cs-tanecnice",
+    "lang": "cs",
+    "text": "tanečnice"
+  },
+  {
+    "id": "cs-pianista",
+    "lang": "cs",
+    "text": "pianista"
+  },
+  {
+    "id": "cs-clen-poroty",
+    "lang": "cs",
+    "text": "člen poroty"
+  },
+  {
+    "id": "cs-filmovy-reziser",
+    "lang": "cs",
+    "text": "filmový režisér"
+  },
+  {
+    "id": "cs-popleteny-postak",
+    "lang": "cs",
+    "text": "popletený pošťák"
+  },
+  {
+    "id": "cs-ucitel-u-tabule",
+    "lang": "cs",
+    "text": "učitel u tabule"
+  },
+  {
+    "id": "cs-zubar",
+    "lang": "cs",
+    "text": "zubař"
+  },
+  {
+    "id": "cs-ospaly-ridic",
+    "lang": "cs",
+    "text": "ospalý řidič"
+  },
+  {
+    "id": "cs-hasic-na-zebriku",
+    "lang": "cs",
+    "text": "hasič na žebříku"
+  },
+  {
+    "id": "cs-hlidac-v-muzeu",
+    "lang": "cs",
+    "text": "hlídač v muzeu"
+  },
+  {
+    "id": "cs-prodavac-zmrzliny",
+    "lang": "cs",
+    "text": "prodavač zmrzliny"
+  },
+  {
+    "id": "cs-cisnik-s-tacem",
+    "lang": "cs",
+    "text": "číšník s tácem"
+  },
+  {
+    "id": "cs-rybar",
+    "lang": "cs",
+    "text": "rybář"
+  },
+  {
+    "id": "cs-krotitel-lvu",
+    "lang": "cs",
+    "text": "krotitel lvů"
+  },
+  {
+    "id": "cs-fotograf",
+    "lang": "cs",
+    "text": "fotograf"
+  },
+  {
+    "id": "cs-malir-pokoju",
+    "lang": "cs",
+    "text": "malíř pokojů"
+  },
+  {
+    "id": "cs-pekar",
+    "lang": "cs",
+    "text": "pekař"
+  },
+  {
+    "id": "cs-zahradnik",
+    "lang": "cs",
+    "text": "zahradník"
+  },
+  {
+    "id": "cs-kosmonaut",
+    "lang": "cs",
+    "text": "kosmonaut"
+  },
+  {
+    "id": "cs-pilot-letadla",
+    "lang": "cs",
+    "text": "pilot letadla"
+  },
+  {
+    "id": "cs-opravar-aut",
+    "lang": "cs",
+    "text": "opravář aut"
+  },
+  {
+    "id": "cs-kuchar",
+    "lang": "cs",
+    "text": "kuchař"
+  },
+  {
+    "id": "cs-popelar",
+    "lang": "cs",
+    "text": "popelář"
+  },
+  {
+    "id": "cs-lekar-na-vizite",
+    "lang": "cs",
+    "text": "lékař na vizitě"
+  },
+  {
+    "id": "cs-staveni-snehulaka",
+    "lang": "cs",
+    "text": "stavění sněhuláka"
+  },
+  {
+    "id": "cs-bitva-snehovymi-koulemi",
+    "lang": "cs",
+    "text": "bitva sněhovými koulemi"
+  },
+  {
+    "id": "cs-andel-ve-snehu",
+    "lang": "cs",
+    "text": "anděl ve sněhu"
+  },
+  {
+    "id": "cs-jizda-na-sanich",
+    "lang": "cs",
+    "text": "jízda na saních"
+  },
+  {
+    "id": "cs-lyzarsky-vlek",
+    "lang": "cs",
+    "text": "lyžařský vlek"
+  },
+  {
+    "id": "cs-pad-na-lede",
+    "lang": "cs",
+    "text": "pád na ledě"
+  },
+  {
+    "id": "cs-skok-na-lyzich",
+    "lang": "cs",
+    "text": "skok na lyžích"
+  },
+  {
+    "id": "cs-brusleni-pozpatku",
+    "lang": "cs",
+    "text": "bruslení pozpátku"
+  },
+  {
+    "id": "cs-ledni-hokej",
+    "lang": "cs",
+    "text": "lední hokej"
+  },
+  {
+    "id": "cs-zamrzly-rybnik",
+    "lang": "cs",
+    "text": "zamrzlý rybník"
+  },
+  {
+    "id": "cs-staveni-hradu-z-pisku",
+    "lang": "cs",
+    "text": "stavění hradu z písku"
+  },
+  {
+    "id": "cs-skok-do-bazenu",
+    "lang": "cs",
+    "text": "skok do bazénu"
+  },
+  {
+    "id": "cs-plavani-proti-proudu",
+    "lang": "cs",
+    "text": "plavání proti proudu"
+  },
+  {
+    "id": "cs-slapadlo",
+    "lang": "cs",
+    "text": "šlapadlo"
+  },
+  {
+    "id": "cs-potapeni",
+    "lang": "cs",
+    "text": "potápění"
+  },
+  {
+    "id": "cs-opalovani",
+    "lang": "cs",
+    "text": "opalování"
+  },
+  {
+    "id": "cs-nafukovani-kruhu",
+    "lang": "cs",
+    "text": "nafukování kruhu"
+  },
+  {
+    "id": "cs-zachranny-clun",
+    "lang": "cs",
+    "text": "záchranný člun"
+  },
+  {
+    "id": "cs-lov-motylu",
+    "lang": "cs",
+    "text": "lov motýlů"
+  },
+  {
+    "id": "cs-skakani-pres-svihadlo",
+    "lang": "cs",
+    "text": "skákání přes švihadlo"
+  },
+  {
+    "id": "cs-vitezny-gol",
+    "lang": "cs",
+    "text": "vítězný gól"
+  },
+  {
+    "id": "cs-chycena-penalta",
+    "lang": "cs",
+    "text": "chycená penalta"
+  },
+  {
+    "id": "cs-zluta-karta",
+    "lang": "cs",
+    "text": "žlutá karta"
+  },
+  {
+    "id": "cs-tenisove-podani",
+    "lang": "cs",
+    "text": "tenisové podání"
+  },
+  {
+    "id": "cs-hod-ostepem",
+    "lang": "cs",
+    "text": "hod oštěpem"
+  },
+  {
+    "id": "cs-beh-pres-prekazky",
+    "lang": "cs",
+    "text": "běh přes překážky"
+  },
+  {
+    "id": "cs-lukostrelba",
+    "lang": "cs",
+    "text": "lukostřelba"
+  },
+  {
+    "id": "cs-vzpirani",
+    "lang": "cs",
+    "text": "vzpírání"
+  },
+  {
+    "id": "cs-zapas-v-bahne",
+    "lang": "cs",
+    "text": "zápas v bahně"
+  },
+  {
+    "id": "cs-stolni-tenis",
+    "lang": "cs",
+    "text": "stolní tenis"
+  },
+  {
+    "id": "cs-jizda-na-kole",
+    "lang": "cs",
+    "text": "jízda na kole"
+  },
+  {
+    "id": "cs-kop-do-mice",
+    "lang": "cs",
+    "text": "kop do míče"
+  },
+  {
+    "id": "cs-stojka",
+    "lang": "cs",
+    "text": "stojka"
+  },
+  {
+    "id": "cs-kotoul",
+    "lang": "cs",
+    "text": "kotoul"
+  },
+  {
+    "id": "cs-snorchlovani",
+    "lang": "cs",
+    "text": "šnorchlování"
+  },
+  {
+    "id": "cs-hod-do-kose",
+    "lang": "cs",
+    "text": "hod do koše"
+  },
+  {
+    "id": "cs-praskla-pneumatika",
+    "lang": "cs",
+    "text": "prasklá pneumatika"
+  },
+  {
+    "id": "cs-maraton",
+    "lang": "cs",
+    "text": "maraton"
+  },
+  {
+    "id": "cs-zavody-v-pytlich",
+    "lang": "cs",
+    "text": "závody v pytlích"
+  },
+  {
+    "id": "cs-beh-pozpatku",
+    "lang": "cs",
+    "text": "běh pozpátku"
+  },
+  {
+    "id": "cs-ranni-vstavani",
+    "lang": "cs",
+    "text": "ranní vstávání"
+  },
+  {
+    "id": "cs-zvoneni-budiku",
+    "lang": "cs",
+    "text": "zvonění budíku"
+  },
+  {
+    "id": "cs-cisteni-zubu",
+    "lang": "cs",
+    "text": "čištění zubů"
+  },
+  {
+    "id": "cs-rozcesavani-vlasu",
+    "lang": "cs",
+    "text": "rozčesávání vlasů"
+  },
+  {
+    "id": "cs-myti-obliceje",
+    "lang": "cs",
+    "text": "mytí obličeje"
+  },
+  {
+    "id": "cs-sprchovani",
+    "lang": "cs",
+    "text": "sprchování"
+  },
+  {
+    "id": "cs-oblekani-ponozek",
+    "lang": "cs",
+    "text": "oblékání ponožek"
+  },
+  {
+    "id": "cs-zavazovani-tkanicek",
+    "lang": "cs",
+    "text": "zavazování tkaniček"
+  },
+  {
+    "id": "cs-rozbity-zip",
+    "lang": "cs",
+    "text": "rozbitý zip"
+  },
+  {
+    "id": "cs-velke-boty",
+    "lang": "cs",
+    "text": "velké boty"
+  },
+  {
+    "id": "cs-loupani-bananu",
+    "lang": "cs",
+    "text": "loupání banánu"
+  },
+  {
+    "id": "cs-krajeni-cibule",
+    "lang": "cs",
+    "text": "krájení cibule"
+  },
+  {
+    "id": "cs-soleni-polevky",
+    "lang": "cs",
+    "text": "solení polévky"
+  },
+  {
+    "id": "cs-michani-testa",
+    "lang": "cs",
+    "text": "míchání těsta"
+  },
+  {
+    "id": "cs-valeni-knedliku",
+    "lang": "cs",
+    "text": "válení knedlíků"
+  },
+  {
+    "id": "cs-obraceni-palacinky",
+    "lang": "cs",
+    "text": "obracení palačinky"
+  },
+  {
+    "id": "cs-rozbijeni-vajicka",
+    "lang": "cs",
+    "text": "rozbíjení vajíčka"
+  },
+  {
+    "id": "cs-olizovani-varecky",
+    "lang": "cs",
+    "text": "olizování vařečky"
+  },
+  {
+    "id": "cs-vareni-caje",
+    "lang": "cs",
+    "text": "vaření čaje"
+  },
+  {
+    "id": "cs-kousnuti-do-citronu",
+    "lang": "cs",
+    "text": "kousnutí do citronu"
+  },
+  {
+    "id": "cs-horka-polevka",
+    "lang": "cs",
+    "text": "horká polévka"
+  },
+  {
+    "id": "cs-studena-zmrzlina",
+    "lang": "cs",
+    "text": "studená zmrzlina"
+  },
+  {
+    "id": "cs-dlouhe-spagety",
+    "lang": "cs",
+    "text": "dlouhé špagety"
+  },
+  {
+    "id": "cs-paliva-paprika",
+    "lang": "cs",
+    "text": "pálivá paprika"
+  },
+  {
+    "id": "cs-narozeninovy-dort",
+    "lang": "cs",
+    "text": "narozeninový dort"
+  },
+  {
+    "id": "cs-obri-hamburger",
+    "lang": "cs",
+    "text": "obří hamburger"
+  },
+  {
+    "id": "cs-zvykacka-ve-vlasech",
+    "lang": "cs",
+    "text": "žvýkačka ve vlasech"
+  },
+  {
+    "id": "cs-bublina-ze-zvykacky",
+    "lang": "cs",
+    "text": "bublina ze žvýkačky"
+  },
+  {
+    "id": "cs-pripaleny-toast",
+    "lang": "cs",
+    "text": "připálený toast"
+  },
+  {
+    "id": "cs-krupavy-rohlik",
+    "lang": "cs",
+    "text": "křupavý rohlík"
+  },
+  {
+    "id": "cs-luxovani",
+    "lang": "cs",
+    "text": "luxování"
+  },
+  {
+    "id": "cs-myti-oken",
+    "lang": "cs",
+    "text": "mytí oken"
+  },
+  {
+    "id": "cs-zametani",
+    "lang": "cs",
+    "text": "zametání"
+  },
+  {
+    "id": "cs-vynaseni-odpadku",
+    "lang": "cs",
+    "text": "vynášení odpadků"
+  },
+  {
+    "id": "cs-zehleni-kosile",
+    "lang": "cs",
+    "text": "žehlení košile"
+  },
+  {
+    "id": "cs-veseni-pradla",
+    "lang": "cs",
+    "text": "věšení prádla"
+  },
+  {
+    "id": "cs-stlani-postele",
+    "lang": "cs",
+    "text": "stlaní postele"
+  },
+  {
+    "id": "cs-klepani-koberce",
+    "lang": "cs",
+    "text": "klepání koberce"
+  },
+  {
+    "id": "cs-uklid-hracek",
+    "lang": "cs",
+    "text": "úklid hraček"
+  },
+  {
+    "id": "cs-vymena-zarovky",
+    "lang": "cs",
+    "text": "výměna žárovky"
+  },
+  {
+    "id": "cs-rezani-dreva",
+    "lang": "cs",
+    "text": "řezání dřeva"
+  },
+  {
+    "id": "cs-zatloukani-hrebiku",
+    "lang": "cs",
+    "text": "zatloukání hřebíku"
+  },
+  {
+    "id": "cs-vrtani-do-zdi",
+    "lang": "cs",
+    "text": "vrtání do zdi"
+  },
+  {
+    "id": "cs-stavba-plotu",
+    "lang": "cs",
+    "text": "stavba plotu"
+  },
+  {
+    "id": "cs-kopani-jamy",
+    "lang": "cs",
+    "text": "kopání jámy"
+  },
+  {
+    "id": "cs-sazeni-stromu",
+    "lang": "cs",
+    "text": "sázení stromu"
+  },
+  {
+    "id": "cs-zalevani-kvetin",
+    "lang": "cs",
+    "text": "zalévání květin"
+  },
+  {
+    "id": "cs-sekani-travy",
+    "lang": "cs",
+    "text": "sekání trávy"
+  },
+  {
+    "id": "cs-hrabani-listi",
+    "lang": "cs",
+    "text": "hrabání listí"
+  },
+  {
+    "id": "cs-sbirani-hub",
+    "lang": "cs",
+    "text": "sbírání hub"
+  },
+  {
+    "id": "cs-jizda-v-preplnene-tramvaji",
+    "lang": "cs",
+    "text": "jízda v přeplněné tramvaji"
+  },
+  {
+    "id": "cs-cekani-na-vlak",
+    "lang": "cs",
+    "text": "čekání na vlak"
+  },
+  {
+    "id": "cs-dobihani-autobusu",
+    "lang": "cs",
+    "text": "dobíhání autobusu"
+  },
+  {
+    "id": "cs-rizeni-traktoru",
+    "lang": "cs",
+    "text": "řízení traktoru"
+  },
+  {
+    "id": "cs-tlaceni-auta",
+    "lang": "cs",
+    "text": "tlačení auta"
+  },
+  {
+    "id": "cs-parkovani",
+    "lang": "cs",
+    "text": "parkování"
+  },
+  {
+    "id": "cs-start-rakety",
+    "lang": "cs",
+    "text": "start rakety"
+  },
+  {
+    "id": "cs-pristani-na-mesici",
+    "lang": "cs",
+    "text": "přistání na Měsíci"
+  },
+  {
+    "id": "cs-let-balonem",
+    "lang": "cs",
+    "text": "let balónem"
+  },
+  {
+    "id": "cs-skok-padakem",
+    "lang": "cs",
+    "text": "skok padákem"
+  },
+  {
+    "id": "cs-houpaci-kreslo",
+    "lang": "cs",
+    "text": "houpací křeslo"
+  },
+  {
+    "id": "cs-koleckove-brusle",
+    "lang": "cs",
+    "text": "kolečkové brusle"
+  },
+  {
+    "id": "cs-kolobezka",
+    "lang": "cs",
+    "text": "koloběžka"
+  },
+  {
+    "id": "cs-parni-lokomotiva",
+    "lang": "cs",
+    "text": "parní lokomotiva"
+  },
+  {
+    "id": "cs-porouchany-vytah",
+    "lang": "cs",
+    "text": "porouchaný výtah"
+  },
+  {
+    "id": "cs-eskalator",
+    "lang": "cs",
+    "text": "eskalátor"
+  },
+  {
+    "id": "cs-horkovzdusny-balon",
+    "lang": "cs",
+    "text": "horkovzdušný balón"
+  },
+  {
+    "id": "cs-ponorka",
+    "lang": "cs",
+    "text": "ponorka"
+  },
+  {
+    "id": "cs-motorka",
+    "lang": "cs",
+    "text": "motorka"
+  },
+  {
+    "id": "cs-veslice",
+    "lang": "cs",
+    "text": "veslice"
+  },
+  {
+    "id": "cs-cteni-pod-perinou",
+    "lang": "cs",
+    "text": "čtení pod peřinou"
+  },
+  {
+    "id": "cs-psani-domaciho-ukolu",
+    "lang": "cs",
+    "text": "psaní domácího úkolu"
+  },
+  {
+    "id": "cs-tahak",
+    "lang": "cs",
+    "text": "tahák"
+  },
+  {
+    "id": "cs-propadla-pisemka",
+    "lang": "cs",
+    "text": "propadlá písemka"
+  },
+  {
+    "id": "cs-opisovani",
+    "lang": "cs",
+    "text": "opisování"
+  },
+  {
+    "id": "cs-zkouseni-u-tabule",
+    "lang": "cs",
+    "text": "zkoušení u tabule"
+  },
+  {
+    "id": "cs-skolni-vylet",
+    "lang": "cs",
+    "text": "školní výlet"
+  },
+  {
+    "id": "cs-posledni-zvoneni",
+    "lang": "cs",
+    "text": "poslední zvonění"
+  },
+  {
+    "id": "cs-prestavka",
+    "lang": "cs",
+    "text": "přestávka"
+  },
+  {
+    "id": "cs-jednicka-s-hvezdickou",
+    "lang": "cs",
+    "text": "jednička s hvězdičkou"
+  },
+  {
+    "id": "cs-navsteva-kina",
+    "lang": "cs",
+    "text": "návštěva kina"
+  },
+  {
+    "id": "cs-cekani-ve-fronte",
+    "lang": "cs",
+    "text": "čekání ve frontě"
+  },
+  {
+    "id": "cs-hledani-klicu",
+    "lang": "cs",
+    "text": "hledání klíčů"
+  },
+  {
+    "id": "cs-zamcene-dvere",
+    "lang": "cs",
+    "text": "zamčené dveře"
+  },
+  {
+    "id": "cs-rozbalovani-darku",
+    "lang": "cs",
+    "text": "rozbalování dárku"
+  },
+  {
+    "id": "cs-foukani-svicek",
+    "lang": "cs",
+    "text": "foukání svíček"
+  },
+  {
+    "id": "cs-svatebni-tanec",
+    "lang": "cs",
+    "text": "svatební tanec"
+  },
+  {
+    "id": "cs-rodinna-fotka",
+    "lang": "cs",
+    "text": "rodinná fotka"
+  },
+  {
+    "id": "cs-pousteni-draka",
+    "lang": "cs",
+    "text": "pouštění draka"
+  },
+  {
+    "id": "cs-opekani-burtu",
+    "lang": "cs",
+    "text": "opékání buřtů"
+  },
+  {
+    "id": "cs-bolavy-zub",
+    "lang": "cs",
+    "text": "bolavý zub"
+  },
+  {
+    "id": "cs-zlomena-ruka",
+    "lang": "cs",
+    "text": "zlomená ruka"
+  },
+  {
+    "id": "cs-stipnuti-od-vosy",
+    "lang": "cs",
+    "text": "štípnutí od vosy"
+  },
+  {
+    "id": "cs-ryma",
+    "lang": "cs",
+    "text": "rýma"
+  },
+  {
+    "id": "cs-skytavka",
+    "lang": "cs",
+    "text": "škytavka"
+  },
+  {
+    "id": "cs-kasel",
+    "lang": "cs",
+    "text": "kašel"
+  },
+  {
+    "id": "cs-zivani",
+    "lang": "cs",
+    "text": "zívání"
+  },
+  {
+    "id": "cs-lechtani",
+    "lang": "cs",
+    "text": "lechtání"
+  },
+  {
+    "id": "cs-krec-v-noze",
+    "lang": "cs",
+    "text": "křeč v noze"
+  },
+  {
+    "id": "cs-pisek-v-bote",
+    "lang": "cs",
+    "text": "písek v botě"
+  },
+  {
+    "id": "cs-strach-z-vysek",
+    "lang": "cs",
+    "text": "strach z výšek"
+  },
+  {
+    "id": "cs-prekvapeni",
+    "lang": "cs",
+    "text": "překvapení"
+  },
+  {
+    "id": "cs-trema",
+    "lang": "cs",
+    "text": "tréma"
+  },
+  {
+    "id": "cs-nuda",
+    "lang": "cs",
+    "text": "nuda"
+  },
+  {
+    "id": "cs-zvedavost",
+    "lang": "cs",
+    "text": "zvědavost"
+  },
+  {
+    "id": "cs-radost-z-vyhry",
+    "lang": "cs",
+    "text": "radost z výhry"
+  },
+  {
+    "id": "cs-zachvat-smichu",
+    "lang": "cs",
+    "text": "záchvat smíchu"
+  },
+  {
+    "id": "cs-smutek",
+    "lang": "cs",
+    "text": "smutek"
+  },
+  {
+    "id": "cs-vztek",
+    "lang": "cs",
+    "text": "vztek"
+  },
+  {
+    "id": "cs-unava",
+    "lang": "cs",
+    "text": "únava"
+  },
+  {
+    "id": "cs-prudky-dest",
+    "lang": "cs",
+    "text": "prudký déšť"
+  },
+  {
+    "id": "cs-vitr-ve-vlasech",
+    "lang": "cs",
+    "text": "vítr ve vlasech"
+  },
+  {
+    "id": "cs-bourka",
+    "lang": "cs",
+    "text": "bouřka"
+  },
+  {
+    "id": "cs-snehova-vanice",
+    "lang": "cs",
+    "text": "sněhová vánice"
+  },
+  {
+    "id": "cs-duha",
+    "lang": "cs",
+    "text": "duha"
+  },
+  {
+    "id": "cs-zemetreseni",
+    "lang": "cs",
+    "text": "zemětřesení"
+  },
+  {
+    "id": "cs-sopka",
+    "lang": "cs",
+    "text": "sopka"
+  },
+  {
+    "id": "cs-zapad-slunce",
+    "lang": "cs",
+    "text": "západ slunce"
+  },
+  {
+    "id": "cs-padajici-hvezda",
+    "lang": "cs",
+    "text": "padající hvězda"
+  },
+  {
+    "id": "cs-vlny-na-mori",
+    "lang": "cs",
+    "text": "vlny na moři"
+  },
+  {
+    "id": "cs-destnik-ve-vetru",
+    "lang": "cs",
+    "text": "deštník ve větru"
+  },
+  {
+    "id": "cs-dalekohled",
+    "lang": "cs",
+    "text": "dalekohled"
+  },
+  {
+    "id": "cs-lupa",
+    "lang": "cs",
+    "text": "lupa"
+  },
+  {
+    "id": "cs-nuzky",
+    "lang": "cs",
+    "text": "nůžky"
+  },
+  {
+    "id": "cs-vysavac",
+    "lang": "cs",
+    "text": "vysavač"
+  },
+  {
+    "id": "cs-fen",
+    "lang": "cs",
+    "text": "fén"
+  },
+  {
+    "id": "cs-rozbita-televize",
+    "lang": "cs",
+    "text": "rozbitá televize"
+  },
+  {
+    "id": "cs-budik",
+    "lang": "cs",
+    "text": "budík"
+  },
+  {
+    "id": "cs-baterka",
+    "lang": "cs",
+    "text": "baterka"
+  },
+  {
+    "id": "cs-prazdna-penezenka",
+    "lang": "cs",
+    "text": "prázdná peněženka"
+  },
+  {
+    "id": "cs-ticha-posta",
+    "lang": "cs",
+    "text": "tichá pošta"
+  },
+  {
+    "id": "cs-schovavana",
+    "lang": "cs",
+    "text": "schovávaná"
+  },
+  {
+    "id": "cs-honena",
+    "lang": "cs",
+    "text": "honěná"
+  },
+  {
+    "id": "cs-pretahovani-lanem",
+    "lang": "cs",
+    "text": "přetahování lanem"
+  },
+  {
+    "id": "cs-bitva-polstari",
+    "lang": "cs",
+    "text": "bitva polštáři"
+  },
+  {
+    "id": "cs-loutkove-divadlo",
+    "lang": "cs",
+    "text": "loutkové divadlo"
+  },
+  {
+    "id": "cs-skakaci-hrad",
+    "lang": "cs",
+    "text": "skákací hrad"
+  },
+  {
+    "id": "cs-jizda-na-kolotoci",
+    "lang": "cs",
+    "text": "jízda na kolotoči"
+  },
+  {
+    "id": "cs-horska-draha",
+    "lang": "cs",
+    "text": "horská dráha"
+  },
+  {
+    "id": "cs-zonglovani",
+    "lang": "cs",
+    "text": "žonglování"
+  },
+  {
+    "id": "cs-rozhovor-po-telefonu",
+    "lang": "cs",
+    "text": "rozhovor po telefonu"
+  },
+  {
+    "id": "cs-zpev-ve-sprse",
+    "lang": "cs",
+    "text": "zpěv ve sprše"
+  },
+  {
+    "id": "cs-praskly-balonek",
+    "lang": "cs",
+    "text": "prasklý balónek"
+  },
+  {
+    "id": "cs-padajici-kalhoty",
+    "lang": "cs",
+    "text": "padající kalhoty"
+  },
+  {
+    "id": "cs-ponozka-s-dirou",
+    "lang": "cs",
+    "text": "ponožka s dírou"
+  },
+  {
+    "id": "cs-ztracene-bryle",
+    "lang": "cs",
+    "text": "ztracené brýle"
+  },
+  {
+    "id": "cs-boj-s-mouchou",
+    "lang": "cs",
+    "text": "boj s mouchou"
+  },
+  {
+    "id": "cs-usinani-v-autobuse",
+    "lang": "cs",
+    "text": "usínání v autobuse"
+  },
+  {
+    "id": "cs-studena-sprcha",
+    "lang": "cs",
+    "text": "studená sprcha"
+  },
+  {
+    "id": "cs-slapnuti-na-kostku",
+    "lang": "cs",
+    "text": "šlápnutí na kostku"
+  },
+  {
+    "id": "cs-jidlo-hulkami",
+    "lang": "cs",
+    "text": "jídlo hůlkami"
+  },
+  {
+    "id": "cs-pad-do-kopriv",
+    "lang": "cs",
+    "text": "pád do kopřiv"
+  },
+  {
+    "id": "cs-spani-ve-stanu",
+    "lang": "cs",
+    "text": "spaní ve stanu"
+  },
+  {
+    "id": "cs-chrapani",
+    "lang": "cs",
+    "text": "chrápání"
+  },
+  {
+    "id": "cs-ryba-na-hacku",
+    "lang": "cs",
+    "text": "ryba na háčku"
+  },
+  {
+    "id": "cs-rozmotavani-klubicka",
+    "lang": "cs",
+    "text": "rozmotávání klubíčka"
+  },
+  {
+    "id": "cs-neposedna-zidle",
+    "lang": "cs",
+    "text": "neposedná židle"
+  },
+  {
+    "id": "cs-chuze-po-lane",
+    "lang": "cs",
+    "text": "chůze po laně"
+  },
+  {
+    "id": "cs-lov-na-mamuta",
+    "lang": "cs",
+    "text": "lov na mamuta"
+  },
+  {
+    "id": "cs-pstrosi-vejce",
+    "lang": "cs",
+    "text": "pštrosí vejce"
+  },
+  {
+    "id": "cs-zapalovani-taboraku",
+    "lang": "cs",
+    "text": "zapalování táboráku"
+  },
+  {
+    "id": "cs-padani-listi",
+    "lang": "cs",
+    "text": "padání listí"
+  },
+  {
+    "id": "cs-vitani-jara",
+    "lang": "cs",
+    "text": "vítání jara"
+  },
+  {
+    "id": "cs-mazani-chleba",
+    "lang": "cs",
+    "text": "mazání chleba"
+  },
+  {
+    "id": "cs-foukani-do-pistalky",
+    "lang": "cs",
+    "text": "foukání do píšťalky"
+  },
+  {
+    "id": "cs-zatoulane-kote",
+    "lang": "cs",
+    "text": "zatoulané kotě"
+  },
+  {
+    "id": "cs-staveni-veze",
+    "lang": "cs",
+    "text": "stavění věže"
+  },
+  {
+    "id": "cs-praskla-struna",
+    "lang": "cs",
+    "text": "prasklá struna"
+  },
+  {
+    "id": "cs-zvoneni-u-dveri",
+    "lang": "cs",
+    "text": "zvonění u dveří"
+  },
+  {
+    "id": "cs-chozeni-po-spickach",
+    "lang": "cs",
+    "text": "chození po špičkách"
+  },
+  {
+    "id": "cs-preskakovani-louze",
+    "lang": "cs",
+    "text": "přeskakování louže"
+  },
+  {
+    "id": "cs-odemykani-zamku",
+    "lang": "cs",
+    "text": "odemykání zámku"
+  },
+  {
+    "id": "cs-zablacene-holinky",
+    "lang": "cs",
+    "text": "zablácené holínky"
+  },
+  {
+    "id": "cs-kun-na-houpacce",
+    "lang": "cs",
+    "text": "kůň na houpačce"
+  },
+  {
+    "id": "cs-ryba-na-suchu",
+    "lang": "cs",
+    "text": "ryba na suchu"
+  },
+  {
+    "id": "cs-kolac-v-obliceji",
+    "lang": "cs",
+    "text": "koláč v obličeji"
+  },
+  {
+    "id": "cs-bramborova-kase",
+    "lang": "cs",
+    "text": "bramborová kaše"
+  },
+  {
+    "id": "cs-kopec-pradla",
+    "lang": "cs",
+    "text": "kopec prádla"
+  },
+  {
+    "id": "cs-nafukovani-matrace",
+    "lang": "cs",
+    "text": "nafukování matrace"
+  },
+  {
+    "id": "cs-strasak-v-poli",
+    "lang": "cs",
+    "text": "strašák v poli"
   }
 ]

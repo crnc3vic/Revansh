@@ -15,7 +15,11 @@ export interface Prompt {
   doodle: string;
 }
 
-export const PROMPTS: readonly Prompt[] = pack.map(({ id, doodle, en, hr }) => ({ id, doodle, words: { en, hr } }));
+export const PROMPTS: readonly Prompt[] = pack.map(({ id, doodle, en, hr, cs }) => ({
+  id,
+  doodle,
+  words: { en, hr, cs },
+}));
 
 const byId = new Map(PROMPTS.map((p) => [p.id, p]));
 

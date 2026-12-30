@@ -43,7 +43,7 @@ No code needed. [docs/content.md](docs/content.md) has the steps, and `pnpm cont
 
 ## Add a language
 
-Revansh starts in English and also speaks Croatian. More languages are very welcome, best from people who grew up with them. You can do it in steps, and each step can be its own pull request:
+Revansh starts in English and also speaks Croatian and Czech. More languages are very welcome, best from people who grew up with them. You can do it in steps, and each step can be its own pull request:
 
 1. **Say so in an issue**, so that nobody does the work twice. The first person to add a language gets help with the code there.
 2. **The menus.** Add a line to `LANGUAGES` and one to `COLORS` in `packages/kit/src/language.ts`. Copy `apps/web/src/shared/text/en.ts` to a file with your two-letter code, translate it, and add it in the `index.ts` beside it. The language then shows up in the settings of every phone.

@@ -14,7 +14,7 @@ export default {
   ],
   anyLength: ["kinds"],
   longest: { word: 13 },
-  oneOf: { lang: ["en", "hr"] },
+  oneOf: { lang: ["en", "hr", "cs"] },
   rules: [
     'Each language has its own list, because clues do not survive a translation. "lang" says which one it is.',
     "The word is one single word in small letters. A child can picture it.",

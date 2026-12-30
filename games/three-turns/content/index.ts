@@ -11,7 +11,7 @@ export default {
     { lang: "hr", text: "loše raspoloženje" },
   ],
   longest: { text: RULES.maxCard },
-  oneOf: { lang: ["en", "hr"] },
+  oneOf: { lang: ["en", "hr", "cs"] },
   rules: [
     'Each language has its own cards, because everybody in the room speaks the same one. "lang" says which one it is.',
     "People can act it without a sound, and everybody knows it, children too.",

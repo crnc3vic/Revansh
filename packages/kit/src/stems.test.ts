@@ -45,6 +45,12 @@ it("finds a word that hides in another", () => {
   expect(isRelated("🦊", "fox", "en")).toBe(false);
 });
 
-it.each(["en", "hr"] as const)("has enough nouns in %s", (lang) =>
+it.each(["en", "hr", "cs"] as const)("has enough nouns in %s", (lang) =>
   expect(nouns(lang).length).toBeGreaterThanOrEqual(600),
 );
+
+it("recognises Czech clues across case endings and missing accents", () => {
+  expect(sameWord("kočka", "kočkami", "cs")).toBe(true);
+  expect(sameWord("domek", "domku", "cs")).toBe(true);
+  expect(isRelated("řeka", "reky", "cs")).toBe(true);
+});

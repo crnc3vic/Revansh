@@ -10,6 +10,6 @@ export interface Card {
 
 /** Each language has its own list, because everybody in the room speaks the same one. */
 const listOf = (lang: Lang): readonly Card[] => (list as Card[]).filter((entry) => entry.lang === lang);
-const LISTS: Readonly<Record<Lang, readonly Card[]>> = { en: listOf("en"), hr: listOf("hr") };
+const LISTS: Readonly<Record<Lang, readonly Card[]>> = { en: listOf("en"), hr: listOf("hr"), cs: listOf("cs") };
 
 export const cards = (lang: Lang): readonly Card[] => LISTS[lang];

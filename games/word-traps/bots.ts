@@ -99,7 +99,7 @@ function believe(state: Readonly<State>, me: Readonly<Player>, thoughts: number,
   const owners = suspects(state, me);
   const entries = state.log.flatMap((e, i) => {
     if (e.count === null) return [];
-    const bits = broken(e.word, state.log[i - 1]?.word ?? null);
+    const bits = broken(e.word, state.log[i - 1]?.word ?? null, state.lang);
     const explained = known.filter(
       (t) => t.owner !== e.seat && (!t.cracked || t.cracked.after > i) && bits & bit(t.rule),
     ).length;
@@ -155,7 +155,7 @@ function believe(state: Readonly<State>, me: Readonly<Player>, thoughts: number,
 
 /** How likely the word breaks nothing, as far as this bot can tell. */
 function safety(state: Readonly<State>, belief: Belief, word: string, before: string | null): number {
-  const bits = broken(word, before);
+  const bits = broken(word, before, state.lang);
   return rulesFor(state.lang).reduce(
     (safe, { id }) => (bits & bit(id) ? safe * (1 - Math.min(1, belief.any(id))) : safe),
     1,
@@ -177,7 +177,7 @@ function bet(state: Readonly<State>, me: Readonly<Player>, mind: Mind, rng: Rng)
   const word = state.word as string;
   const before = state.log.at(-1)?.word ?? null;
   const mine = trapOf(state, me.seat);
-  if (mine && !mine.cracked && broken(word, before) & bit(mine.rule)) return "trapped";
+  if (mine && !mine.cracked && broken(word, before, state.lang) & bit(mine.rule)) return "trapped";
   if (rand(rng) < mind.hasty) return rand(rng) < 0.5 ? "clean" : "trapped";
   return safety(state, believe(state, me, mind.thoughts, rng), word, before) >= 0.5 ? "clean" : "trapped";
 }
@@ -220,5 +220,5 @@ function sabotage(state: Readonly<State>, me: Readonly<Player>, mood: number, rn
 
 function lastWord(state: Readonly<State>, rng: Rng): string {
   const { rules } = state.duel;
-  return shuffle(rng, wordsNow(state)).find((w) => rules.every((r) => !(broken(w, null) & bit(r)))) ?? "";
+  return shuffle(rng, wordsNow(state)).find((w) => rules.every((r) => !(broken(w, null, state.lang) & bit(r)))) ?? "";
 }

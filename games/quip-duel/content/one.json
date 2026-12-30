@@ -825,7 +825,13 @@
     "text": "Najgore što možeš reći policajcu na cesti",
     "ready": ["Pogodi što je u gepeku", "Prošli put je bilo jeftinije"]
   },
-  { "id": "hr-p015", "kind": "one", "lang": "hr", "text": "Loše ime za psa čuvara", "ready": ["Izvolite", "Mrvica"] },
+  {
+    "id": "hr-p015",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za psa čuvara",
+    "ready": ["Izvolite", "Mrvica"]
+  },
   {
     "id": "hr-p016",
     "kind": "one",
@@ -2142,7 +2148,13 @@
     "text": "The worst thing to say on live television",
     "ready": ["Is that my mother's jumper?", "I was told there would be soup"]
   },
-  { "id": "en-p204", "kind": "one", "lang": "en", "text": "A terrible name for a car", "ready": ["The Maybe", "Rust"] },
+  {
+    "id": "en-p204",
+    "kind": "one",
+    "lang": "en",
+    "text": "A terrible name for a car",
+    "ready": ["The Maybe", "Rust"]
+  },
   {
     "id": "en-p205",
     "kind": "one",
@@ -3410,7 +3422,13 @@
     "text": "The worst thing to do in a haunted house",
     "ready": ["Tidy up", "Offer the ghost a lower rent"]
   },
-  { "id": "en-p386", "kind": "one", "lang": "en", "text": "A bad name for a soap", "ready": ["Slip", "Mostly Clean"] },
+  {
+    "id": "en-p386",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad name for a soap",
+    "ready": ["Slip", "Mostly Clean"]
+  },
   {
     "id": "en-p387",
     "kind": "one",
@@ -3761,7 +3779,13 @@
     "text": "The worst thing to sing in the shower at work",
     "ready": ["A duet", "The company anthem, slowly"]
   },
-  { "id": "en-p437", "kind": "one", "lang": "en", "text": "A bad name for a glue", "ready": ["Maybe", "Let Go"] },
+  {
+    "id": "en-p437",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad name for a glue",
+    "ready": ["Maybe", "Let Go"]
+  },
   {
     "id": "en-p438",
     "kind": "one",
@@ -4028,7 +4052,13 @@
     "text": "The worst thing to do during an earthquake",
     "ready": ["Build a card house", "Ask everybody to stop dancing"]
   },
-  { "id": "en-p476", "kind": "one", "lang": "en", "text": "A bad name for a wine", "ready": ["Regret, 2019", "Stain"] },
+  {
+    "id": "en-p476",
+    "kind": "one",
+    "lang": "en",
+    "text": "A bad name for a wine",
+    "ready": ["Regret, 2019", "Stain"]
+  },
   {
     "id": "en-p477",
     "kind": "one",
@@ -4267,7 +4297,13 @@
     "text": "Što kišobran misli o suncu",
     "ready": ["Napokon godišnji", "Bez kiše sam samo štap"]
   },
-  { "id": "hr-p115", "kind": "one", "lang": "hr", "text": "Najgore ime za brod", "ready": ["Potonuće 2", "Možda"] },
+  {
+    "id": "hr-p115",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Najgore ime za brod",
+    "ready": ["Potonuće 2", "Možda"]
+  },
   {
     "id": "hr-p116",
     "kind": "one",
@@ -4436,7 +4472,13 @@
     "text": "Novi olimpijski sport za cijelu obitelj",
     "ready": ["Trčanje do kupaonice", "Bacanje papuče u dalj"]
   },
-  { "id": "hr-p140", "kind": "one", "lang": "hr", "text": "Loše ime za školu plivanja", "ready": ["Kamen", "Do dna"] },
+  {
+    "id": "hr-p140",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za školu plivanja",
+    "ready": ["Kamen", "Do dna"]
+  },
   {
     "id": "hr-p141",
     "kind": "one",
@@ -5627,7 +5669,13 @@
     "text": "Najgora stvar koju možeš napisati u grupi stanara",
     "ready": ["Tko viče u mom zidu?", "Čija je ovo noga na stubištu?"]
   },
-  { "id": "hr-p311", "kind": "one", "lang": "hr", "text": "Loše ime za psa u gradu", "ready": ["Dođi Ovamo", "Taksi"] },
+  {
+    "id": "hr-p311",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za psa u gradu",
+    "ready": ["Dođi Ovamo", "Taksi"]
+  },
   {
     "id": "hr-p312",
     "kind": "one",
@@ -5677,7 +5725,13 @@
     "text": "Najgora stvar koju možeš naći pod snijegom u proljeće",
     "ready": ["Auto, još uvijek s računom", "Bicikl i dostojanstvo"]
   },
-  { "id": "hr-p319", "kind": "one", "lang": "hr", "text": "Loše ime za sanjkalište", "ready": ["Zub i pol", "Gips"] },
+  {
+    "id": "hr-p319",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za sanjkalište",
+    "ready": ["Zub i pol", "Gips"]
+  },
   {
     "id": "hr-p320",
     "kind": "one",
@@ -6147,7 +6201,13 @@
     "text": "Najgora stvar koju možeš čuti od mlijekara",
     "ready": ["Krava je bila loše volje", "Datum je samo prijedlog"]
   },
-  { "id": "hr-p387", "kind": "one", "lang": "hr", "text": "Loše ime za sir", "ready": ["Čarapa", "Prolaznik"] },
+  {
+    "id": "hr-p387",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za sir",
+    "ready": ["Čarapa", "Prolaznik"]
+  },
   {
     "id": "hr-p388",
     "kind": "one",
@@ -6162,7 +6222,13 @@
     "text": "Najgora stvar koju možeš reći pastiru",
     "ready": ["Ova je bila ukusna", "Kako se koja zove? Prezimenom?"]
   },
-  { "id": "hr-p390", "kind": "one", "lang": "hr", "text": "Loš naziv za ovčarskog psa", "ready": ["Janje", "Vuk"] },
+  {
+    "id": "hr-p390",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loš naziv za ovčarskog psa",
+    "ready": ["Janje", "Vuk"]
+  },
   {
     "id": "hr-p391",
     "kind": "one",
@@ -6177,7 +6243,13 @@
     "text": "Najgora stvar koju možeš naći u magarčevoj torbi",
     "ready": ["Drugog magarca", "Kartu grada"]
   },
-  { "id": "hr-p393", "kind": "one", "lang": "hr", "text": "Loše ime za magarca", "ready": ["Turbo", "Porez"] },
+  {
+    "id": "hr-p393",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za magarca",
+    "ready": ["Turbo", "Porez"]
+  },
   {
     "id": "hr-p394",
     "kind": "one",
@@ -6255,7 +6327,13 @@
     "text": "Najgora stvar koju možeš reći uz rakiju",
     "ready": ["Zar to nije za prozore?", "Ja bih s ledom i slamkom"]
   },
-  { "id": "hr-p405", "kind": "one", "lang": "hr", "text": "Loše ime za rakiju", "ready": ["Zaborav", "Bez Vida"] },
+  {
+    "id": "hr-p405",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za rakiju",
+    "ready": ["Zaborav", "Bez Vida"]
+  },
   {
     "id": "hr-p406",
     "kind": "one",
@@ -6452,7 +6530,13 @@
     "text": "Najgora stvar koju možeš reći na ispitu iz vožnje",
     "ready": ["Koja papučica je prava?", "Držite se, idemo prečacem"]
   },
-  { "id": "hr-p434", "kind": "one", "lang": "hr", "text": "Loše ime za tortu", "ready": ["Tri Kile Kasnije", "Žbuka"] },
+  {
+    "id": "hr-p434",
+    "kind": "one",
+    "lang": "hr",
+    "text": "Loše ime za tortu",
+    "ready": ["Tri Kile Kasnije", "Žbuka"]
+  },
   {
     "id": "hr-p435",
     "kind": "one",
@@ -6914,5 +6998,705 @@
     "lang": "hr",
     "text": "{name} leti na Mjesec. Što ostaje zaboravljeno na Zemlji?",
     "ready": ["Gorivo za natrag", "Kaciga"]
+  },
+  {
+    "id": "cs-p001",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Co se v knihovně nekřičí?",
+    "ready": ["Už vím, kdo je vrah!", "Rozjedeme mexickou vlnu?"]
+  },
+  {
+    "id": "cs-p002",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Nejhorší nápis na padáku",
+    "ready": ["Ilustrační foto", "Druhá jakost"]
+  },
+  {
+    "id": "cs-p003",
+    "kind": "one",
+    "lang": "cs",
+    "text": "První slova robota z české domácnosti",
+    "ready": ["Kde máte přezůvky?", "Kdo zase nechal svítit?"]
+  },
+  {
+    "id": "cs-p004",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Jak by se jmenovala kapela složená z účetních?",
+    "ready": ["Má dáti basu", "Ztráty a nářezy"]
+  },
+  {
+    "id": "cs-p005",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Co by řekl kapr, kdyby o Vánocích zazvonil u dveří?",
+    "ready": ["Letos smažím já.", "Máte volnou vanu?"]
+  },
+  {
+    "id": "cs-p006",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Zpráva, kterou nechceš najít v sušence štěstí",
+    "ready": ["Tuhle už někdo otevřel.", "Příště si dej řízek."]
+  },
+  {
+    "id": "cs-p007",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Skutečný důvod, proč se opozdil vlak",
+    "ready": ["Strojvedoucí čekal na přípoj.", "Koleje vedly jinam než včera."]
+  },
+  {
+    "id": "cs-p008",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Co dělá sněhulák v červenci?",
+    "ready": ["Teče na dovolenou.", "Hlídá hrášek v mrazáku."]
+  },
+  {
+    "id": "cs-p009",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Jak se pozná upír začátečník?",
+    "ready": ["Koupí si česnekovou bagetu.", "Fotí se v zrcadle."]
+  },
+  {
+    "id": "cs-p010",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Nejhorší dárek pro mořskou pannu",
+    "ready": ["Poukaz na pedikúru", "Jedna ponožka"]
+  },
+  {
+    "id": "cs-p011",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Co ti zubař nemá říkat během vrtání?",
+    "ready": ["Který zub to byl?", "Držte mi palce."]
+  },
+  {
+    "id": "cs-p012",
+    "kind": "one",
+    "lang": "cs",
+    "text": "První věta v příručce pro začínající duchy",
+    "ready": ["Začněte s tenkou zdí.", "Prostěradlo předem vyžehlete."]
+  },
+  {
+    "id": "cs-p013",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Nejhorší název pro cestovní kancelář",
+    "ready": ["Tam a snad i zpátky", "Na vlastní pěst"]
+  },
+  {
+    "id": "cs-p014",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Co najdeš v kabelce čarodějnice?",
+    "ready": ["Technický průkaz od koštěte", "Žábu s visačkou Ex"]
+  },
+  {
+    "id": "cs-p015",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Proč má rytíř pod brněním pyžamo?",
+    "ready": ["Čeká ho noční výprava.", "Drak už spí."]
+  },
+  {
+    "id": "cs-p016",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Nápis na dveřích velmi líného detektiva",
+    "ready": ["Vraťte se s řešením.", "Vím, že jste tam."]
+  },
+  {
+    "id": "cs-p017",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Co nechceš slyšet od pilota před odletem?",
+    "ready": ["Má někdo mapy offline?", "Dneska si zkusíme couvání."]
+  },
+  {
+    "id": "cs-p018",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Nová disciplína na vesnické olympiádě",
+    "ready": ["Hod holínkou přes potok", "Synchronní zavařování"]
+  },
+  {
+    "id": "cs-p019",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Jak se omluví budík, který zaspal?",
+    "ready": ["Měl jsem tichý režim.", "Ještě pět minut a vysvětlím to."]
+  },
+  {
+    "id": "cs-p020",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Na co by si stěžoval vysavač?",
+    "ready": ["Všechno tu musím táhnout já.", "Pořád mi někdo šlape na hadici."]
+  },
+  {
+    "id": "cs-p021",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Co znamená, když na tebe mrkne bankomat?",
+    "ready": ["Dneska to platím já.", "Už zase ty?"]
+  },
+  {
+    "id": "cs-p022",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Podezřelá příchuť zmrzliny",
+    "ready": ["Svíčková se šesti", "Včerejší překvapení"]
+  },
+  {
+    "id": "cs-p023",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Jak se jmenuje seznamka pro brambory?",
+    "ready": ["Najdi svou kaši", "Spolu do salátu"]
+  },
+  {
+    "id": "cs-p024",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Co řekne kuchař, když mu uteče těsto?",
+    "ready": ["Chyťte ho, než vykyne!", "Zase zdrhlo do houslí."]
+  },
+  {
+    "id": "cs-p025",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Nejhorší heslo pro tajný spolek",
+    "ready": ["Tady žádný spolek není", "Heslo s velkým H"]
+  },
+  {
+    "id": "cs-p026",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Co se skrývá na konci duhy místo zlata?",
+    "ready": ["Kbelík s barvou", "Účet za vodu"]
+  },
+  {
+    "id": "cs-p027",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Co si píšou ponožky v pračce?",
+    "ready": ["Kdyby něco, hledej mě za bubnem.", "Tentokrát se nepustíme!"]
+  },
+  {
+    "id": "cs-p028",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Jaká věta zkazí každou romantickou večeři?",
+    "ready": ["Máma už parkuje.", "Máš s sebou stravenky?"]
+  },
+  {
+    "id": "cs-p029",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Co se děje v lednici, když zhasne světlo?",
+    "ready": ["Sýr vytáhne karty.", "Máslo se konečně uvolní."]
+  },
+  {
+    "id": "cs-p030",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Jak vypadá tajný pozdrav zahrádkářů?",
+    "ready": ["Dvakrát hráběmi o zem", "Mrknutí přes plot"]
+  },
+  {
+    "id": "cs-p031",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Co se nevešlo do školního řádu?",
+    "ready": ["Učitel nesmí napovídat.", "Kdo zazvoní, učí."]
+  },
+  {
+    "id": "cs-p032",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Nový předmět na základní škole",
+    "ready": ["Hledání druhé ponožky", "Praktické přemlouvání rodičů"]
+  },
+  {
+    "id": "cs-p033",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Jméno piráta, kterého nikdo nebere vážně",
+    "ready": ["Kapitán Župánek", "Postrach brouzdaliště"]
+  },
+  {
+    "id": "cs-p034",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Co by si dal k snídani drak s pálením žáhy?",
+    "ready": ["Hasičský dort", "Tři kbelíky mléka"]
+  },
+  {
+    "id": "cs-p035",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Název hororu z prostředí školní jídelny",
+    "ready": ["Návrat koprovky", "Poslední tác"]
+  },
+  {
+    "id": "cs-p036",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Co ve skutečnosti hlídá pes za plotem?",
+    "ready": ["Sousedovu svačinu", "Díru, kterou včera vyhrabal"]
+  },
+  {
+    "id": "cs-p037",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Nečekaný požadavek ve smlouvě s džinem",
+    "ready": ["Láhev vracejte vymytou.", "Třetí přání si nechávám."]
+  },
+  {
+    "id": "cs-p038",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Jaké povolání by slušelo vlkodlakovi?",
+    "ready": ["Noční hlídač kalendáře", "Model pro šampon"]
+  },
+  {
+    "id": "cs-p039",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Slogan výrobce děravých deštníků",
+    "ready": ["Ani kapka nazmar", "Déšť z první ruky"]
+  },
+  {
+    "id": "cs-p040",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Co uslyšíš v nejlevnějším hotelu na světě?",
+    "ready": ["Ručník je letos v ceně.", "Postel se střídá po hodině."]
+  },
+  {
+    "id": "cs-p041",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Proč se kostlivec vyhýbá diskotékám?",
+    "ready": ["Vždycky se tam rozloží.", "Nemá na sobě co ukázat."]
+  },
+  {
+    "id": "cs-p042",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Co je napsáno na dně hrnku věštce?",
+    "ready": ["Vidíš, už došla.", "Další předpověď po dolití."]
+  },
+  {
+    "id": "cs-p043",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Jak se zdraví dvě sopky?",
+    "ready": ["Co v tobě bublá?", "Už jsi zase vyhasla?"]
+  },
+  {
+    "id": "cs-p044",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Nejhorší jméno pro hasičský sbor",
+    "ready": ["Jiskra", "Suchá hadice"]
+  },
+  {
+    "id": "cs-p045",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Jak se jmenuje podcast pro šneky?",
+    "ready": ["Pomalu k věci", "Dva metry od domova"]
+  },
+  {
+    "id": "cs-p046",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Proč si mimozemšťané vybrali zrovna naši ulici?",
+    "ready": ["Parkování zdarma", "Voněly tu bramboráky."]
+  },
+  {
+    "id": "cs-p047",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Co řekneš po přistání na Marsu jako první?",
+    "ready": ["Kdo vzal nabíječku?", "Tady taky není signál."]
+  },
+  {
+    "id": "cs-p048",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Nápis na dveřích stroje času",
+    "ready": ["Včera zavřeno", "Vrátím se před chvílí"]
+  },
+  {
+    "id": "cs-p049",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Na co se zeptá sněhulák při pracovním pohovoru?",
+    "ready": ["Máte klimatizaci?", "Počítá se praxe na kopci?"]
+  },
+  {
+    "id": "cs-p050",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Jak by se jmenoval film o ztraceném ovladači?",
+    "ready": ["Mezi polštáři", "Kanál, který nešel přepnout"]
+  },
+  {
+    "id": "cs-p051",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Co nechceš slyšet od kadeřníka?",
+    "ready": ["To na fotce jste vy předtím?", "Čepice vám sluší, že?"]
+  },
+  {
+    "id": "cs-p052",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Kam chodí ponožky do důchodu?",
+    "ready": ["Do loutkového divadla", "Na leštění auta"]
+  },
+  {
+    "id": "cs-p053",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Nejhorší možný název pro horskou dráhu",
+    "ready": ["Matice navíc", "Jednosměrka"]
+  },
+  {
+    "id": "cs-p054",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Co učí kočky v autoškole?",
+    "ready": ["Jak přistát na všech čtyřech", "Jak zastavit provoz pohledem"]
+  },
+  {
+    "id": "cs-p055",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Proč se princezna vrátila do věže?",
+    "ready": ["Dole nebyla Wi-Fi.", "Nahoře měla klid na čtení."]
+  },
+  {
+    "id": "cs-p056",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Kterou větu by měl rozhodčí říkat častěji?",
+    "ready": ["Kdo mi půjčí brýle?", "Dáme si to ještě jednou?"]
+  },
+  {
+    "id": "cs-p057",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Tajná přísada vítězného guláše",
+    "ready": ["Slzy soupeřů", "Druhý guláš"]
+  },
+  {
+    "id": "cs-p058",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Co řekne šachová figurka před výměnou?",
+    "ready": ["Já na to nemám koně.", "Pozdravujte dámu."]
+  },
+  {
+    "id": "cs-p059",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Jak poznáš, že tě sleduje tajný agent?",
+    "ready": ["Pořád mi radí, kudy jít.", "Má stejné noviny už osm let."]
+  },
+  {
+    "id": "cs-p060",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Zbytečná superschopnost na pustém ostrově",
+    "ready": ["Vždycky vyberu nejkratší frontu.", "Rozumím semaforům."]
+  },
+  {
+    "id": "cs-p061",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Jaký zvuk by měla vydávat mikrovlnka místo pípnutí?",
+    "ready": ["Fanfráry na počest párku", "Potlesk vestoje"]
+  },
+  {
+    "id": "cs-p062",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Název luxusní restaurace pro holuby",
+    "ready": ["U Zlatého drobku", "Na římse"]
+  },
+  {
+    "id": "cs-p063",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Co se píše na vizitce profesionálního lenocha?",
+    "ready": ["Ozvěte se někdy jindy.", "Zbytek doplním později."]
+  },
+  {
+    "id": "cs-p064",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Proč jde ježek do železářství?",
+    "ready": ["Pro náhradní bodliny", "Vybrat si kartáč na záda"]
+  },
+  {
+    "id": "cs-p065",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Co by řekl semafor netrpělivému řidiči?",
+    "ready": ["Červenám se za tebe.", "Já tu stojím celý den."]
+  },
+  {
+    "id": "cs-p066",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Nejhorší výmluva pro pozdní příchod do práce",
+    "ready": ["Výtah měl víkend.", "To pondělí přišlo nějak brzo."]
+  },
+  {
+    "id": "cs-p067",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Co je první známkou toho, že straší na chalupě?",
+    "ready": ["Dřevo se samo naštípe.", "Někdo v noci ladí harmoniku."]
+  },
+  {
+    "id": "cs-p068",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Nová funkce chytrých bot",
+    "ready": ["Samy se vyzují na návštěvě.", "Obejdou každou kaluž."]
+  },
+  {
+    "id": "cs-p069",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Proč nechtějí tučňáci hrát na schovávanou?",
+    "ready": ["Ve fraku jsou moc nápadní.", "Za každou krou už někdo je."]
+  },
+  {
+    "id": "cs-p070",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Co v truhle s pokladem čekáš ze všeho nejmíň?",
+    "ready": ["Návod k truhle", "Další mapu"]
+  },
+  {
+    "id": "cs-p071",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Nejdivnější věc, kterou lze sbírat na dovolené",
+    "ready": ["Účtenky za toalety", "Zvuky hotelových výtahů"]
+  },
+  {
+    "id": "cs-p072",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Co se stane, když se dva kouzelníci pohádají?",
+    "ready": ["Oba zmizí po anglicku.", "Někdo to odnese v klobouku."]
+  },
+  {
+    "id": "cs-p073",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Na co myslí figurína ve výloze?",
+    "ready": ["Už zase výprodej.", "Svědí mě nos."]
+  },
+  {
+    "id": "cs-p074",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Jak by zněla reklama na ticho?",
+    "ready": ["Zesilte si to.", "Teď poslouchejte."]
+  },
+  {
+    "id": "cs-p075",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Co se nedočteš v návodu na stavbu skříně?",
+    "ready": ["Začněte usmířením.", "Ta dlouhá deska patří dolů."]
+  },
+  {
+    "id": "cs-p076",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Jak začíná pohádka pro dospělé?",
+    "ready": ["Bylo nebylo, hypotéka byla splacená.", "Jednou v pátek zrušili poradu."]
+  },
+  {
+    "id": "cs-p077",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Co dělá bubeník, když nemůže usnout?",
+    "ready": ["Počítá do čtyř.", "Čeká na sólo."]
+  },
+  {
+    "id": "cs-p078",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Kde má drak schovanou hasicí deku?",
+    "ready": ["Pod jazykem", "U nejbližší princezny"]
+  },
+  {
+    "id": "cs-p079",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Co nosí pošťák v pohádkové říši?",
+    "ready": ["Doporučené kletby", "Sedmimílové boty"]
+  },
+  {
+    "id": "cs-p080",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Nejhorší název pro taneční školu",
+    "ready": ["Dvě levé", "Modrý palec"]
+  },
+  {
+    "id": "cs-p081",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Jak se jmenuje soutěž pro líné kuchaře?",
+    "ready": ["Kdo dřív objedná", "Ohřej a vyhraj"]
+  },
+  {
+    "id": "cs-p082",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Co by napsal kaktus na seznamku?",
+    "ready": ["Hledám někoho s tlustou kůží.", "Objímám jen na požádání."]
+  },
+  {
+    "id": "cs-p083",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Co se sluší přinést na oslavu narozenin robota?",
+    "ready": ["Dort s čipem", "Prodlužovačku"]
+  },
+  {
+    "id": "cs-p084",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Co nechceš slyšet na začátku prohlídky jeskyně?",
+    "ready": ["Všichni si pamatujete cestu?", "Kdo má poslední sirku?"]
+  },
+  {
+    "id": "cs-p085",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Nová příchuť zubní pasty pro odvážné",
+    "ready": ["Česnek se škvarky", "Ranní espresso"]
+  },
+  {
+    "id": "cs-p086",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Jaké zvíře by nezvládlo práci knihovníka a proč?",
+    "ready": ["Datel by dělal díry do regálů.", "Papoušek by prozradil konec."]
+  },
+  {
+    "id": "cs-p087",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Co zakázali v čekárně u veterináře?",
+    "ready": ["Hrát si na kočku a myš", "Přinášet vlastní blechy"]
+  },
+  {
+    "id": "cs-p088",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Hlášení, které nechceš slyšet na koupališti",
+    "ready": ["Vypouštíme krokodýly.", "Bazén letos jen na fotku."]
+  },
+  {
+    "id": "cs-p089",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Jaká věta ukončí každou poradu do minuty?",
+    "ready": ["Poslední uklízí.", "V kuchyňce je dort."]
+  },
+  {
+    "id": "cs-p090",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Jak se říká směně v továrně na polštáře?",
+    "ready": ["Osm hodin na uchu", "Měkká šichta"]
+  },
+  {
+    "id": "cs-p091",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Proč si ryba pořídila jízdní kolo?",
+    "ready": ["Už ji nebavilo plavat proti proudu.", "Dostala cyklomapu rybníka."]
+  },
+  {
+    "id": "cs-p092",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Co se navigaci nikdy neříká?",
+    "ready": ["Já znám zkratku.", "Přepočítávej si, jak chceš."]
+  },
+  {
+    "id": "cs-p093",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Zvláštní vedlejší účinek sirupu proti kašli",
+    "ready": ["Zpíváte basem.", "Rozumíte delfínům."]
+  },
+  {
+    "id": "cs-p094",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Proč se bagr přihlásil na balet?",
+    "ready": ["Chce se naučit otočku.", "Má už žluté piškoty."]
+  },
+  {
+    "id": "cs-p095",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Jaký dárek rozpláče cibuli?",
+    "ready": ["Vlastní struhadlo", "Rodinná fotka z guláše"]
+  },
+  {
+    "id": "cs-p096",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Jaká výstraha chybí na krabici s pizzou?",
+    "ready": ["Pozor, přitahuje spolubydlící.", "Rohy krabice nejsou jedlé."]
+  },
+  {
+    "id": "cs-p097",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Co by řekl měsíc, kdyby měl volno?",
+    "ready": ["Dneska si posviťte sami.", "Jdu se projít po Zemi."]
+  },
+  {
+    "id": "cs-p098",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Nejhorší místo na ukrytí náhradního klíče",
+    "ready": ["Ze druhé strany dveří", "V zamčené schránce"]
+  },
+  {
+    "id": "cs-p099",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Proč se lední medvěd stěhuje do paneláku?",
+    "ready": ["Má sklep na zimu.", "Soused slíbil mrazák."]
+  },
+  {
+    "id": "cs-p100",
+    "kind": "one",
+    "lang": "cs",
+    "text": "Co se prodává v obchodě pro cestovatele časem?",
+    "ready": ["Včerejší noviny z příštího týdne", "Zpáteční lístky do dětství"]
   }
 ]

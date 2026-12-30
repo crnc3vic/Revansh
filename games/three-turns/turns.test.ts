@@ -53,7 +53,7 @@ const others = (state: State) => membersOf(state, state.side === 0 ? 1 : 0);
 const text = (state: State, card: number | null | undefined) => state.papers[card as number]?.text as string;
 
 it("has more than 300 cards in each language", () => {
-  for (const lang of ["en", "hr"] as const) {
+  for (const lang of ["en", "hr", "cs"] as const) {
     expect(cards(lang).length).toBeGreaterThanOrEqual(300);
   }
 });

@@ -201,6 +201,16 @@ it("gives a phone that joins the language of the room, until its player picks on
   expect([session.lang, heard(0), heard(1)]).toEqual(["hr", "hr", "en"]);
 });
 
+it("keeps Czech on the TV while a guest uses another language", () => {
+  tap(0, { do: "lang", lang: "cs", from: "now" });
+  tap(1, { do: "lang", lang: "hr", from: "now" });
+  expect([session.lang, heard(0), heard(1)]).toEqual(["cs", "cs", "hr"]);
+  const lobby = phone(0);
+  expect(lobby?.on === "lobby" && lobby.games.some((g) => g.title === "Kdo tápe?" && !g.lang)).toBe(true);
+  play();
+  expect(session.match?.setup.lang).toBe("cs");
+});
+
 it("starts in English, whatever the browsers speak", () => {
   vi.stubGlobal("navigator", { ...navigator, languages: ["hr-HR"] });
   session = new Session();

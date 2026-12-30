@@ -3,7 +3,7 @@
  * line here, then the texts of the pages in `apps/web/src/shared/text`. Games follow one by one: a game without
  * a language is shown in English.
  */
-export const LANGUAGES = { en: "English", hr: "Hrvatski" } as const;
+export const LANGUAGES = { en: "English", hr: "Hrvatski", cs: "Čeština" } as const;
 
 export type Lang = keyof typeof LANGUAGES;
 
@@ -79,10 +79,11 @@ export const decimal = (lang: Lang, n: number, digits = 1): string =>
 
 /** A whole number with the language's own mark between the thousands: 12,500 or 12.500. Not for years. */
 export const grouped = (lang: Lang, n: number): string =>
-  String(Math.round(n)).replace(/\B(?=(\d{3})+$)/g, lang === "en" ? "," : ".");
+  String(Math.round(n)).replace(/\B(?=(\d{3})+$)/g, lang === "en" ? "," : lang === "cs" ? "\u00a0" : ".");
 
 const COLORS: Record<Lang, readonly string[]> = {
   en: ["Red", "Blue", "Yellow", "Green", "Pink", "Cyan", "Violet", "White"],
+  cs: ["Červená", "Modrá", "Žlutá", "Zelená", "Růžová", "Tyrkysová", "Fialová", "Bílá"],
   hr: ["Crvena", "Plava", "Žuta", "Zelena", "Roza", "Tirkizna", "Ljubičasta", "Bijela"],
 };
 

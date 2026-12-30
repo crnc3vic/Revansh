@@ -8,13 +8,14 @@ interface Entry {
   id: string;
   en: string;
   hr: string;
+  cs: string;
 }
 
 export default {
   title: en.title,
   about: "Words and short phrases that a player draws and the next one guesses.",
-  examples: [{ en: "rooster", hr: "pijetao" }],
-  longest: { en: RULES.maxLength, hr: RULES.maxLength },
+  examples: [{ en: "rooster", hr: "pijetao", cs: "kohout" }],
+  longest: { en: RULES.maxLength, hr: RULES.maxLength, cs: RULES.maxLength },
   rules: [
     "People can draw it in a minute without letters or numbers.",
     "Small letters, unless it is a name.",

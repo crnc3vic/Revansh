@@ -61,7 +61,7 @@ function finish(state: State, needle: number, bet?: number): void {
 }
 
 it("has at least 300 pairs in each language", () => {
-  for (const lang of ["en", "hr"] as const) expect(pairs(lang).length).toBeGreaterThanOrEqual(300);
+  for (const lang of ["en", "hr", "cs"] as const) expect(pairs(lang).length).toBeGreaterThanOrEqual(300);
 });
 
 it("gives the target to nobody but the clue giver before the reveal", () => {

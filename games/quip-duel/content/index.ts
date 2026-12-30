@@ -30,7 +30,7 @@ export default {
   ],
   anyLength: ["ready"],
   longest: { text: 80 },
-  oneOf: { kind: ["one", "three"], lang: ["en", "hr"] },
+  oneOf: { kind: ["one", "three"], lang: ["en", "hr", "cs"] },
   rules: [
     'Each language has its own prompts, because a joke does not survive a translation. "lang" says which one it is.',
     '"one" asks for one answer and needs two ready answers. "three" asks for three short things and needs two or three ready sets of three, with at least five different lines.',

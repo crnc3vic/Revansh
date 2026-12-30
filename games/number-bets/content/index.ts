@@ -16,6 +16,7 @@ export default {
       family: true,
       en: "How many metres long was the Titanic?",
       hr: "Koliko je metara bio dug Titanic?",
+      cs: "Kolik metrů měřil Titanic na délku?",
     },
     {
       topic: "history",
@@ -25,10 +26,11 @@ export default {
       family: true,
       en: "In which year did the Titanic sink?",
       hr: "Koje je godine potonuo Titanic?",
+      cs: "Ve kterém roce se potopil Titanic?",
     },
   ],
   optional: ["unit", "year"],
-  longest: { en: 96, hr: 96 },
+  longest: { en: 96, hr: 96, cs: 96 },
   oneOf: {
     topic: [
       "animals",

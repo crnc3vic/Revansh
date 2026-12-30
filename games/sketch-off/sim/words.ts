@@ -30,6 +30,11 @@ const joined = (text: string) => text.replaceAll(" ", "");
 const single = (text: string) => (text.length > 3 && !/(ss|ananas)$/.test(text) ? text.replace(/s$/, "") : text);
 const key = (text: string) => single(joined(plain(text)));
 
+// An exact spelling takes priority over an accent-free match in another language
+// (Czech kočka means cat, Croatian kocka means die).
+const spelling = (text: string) => text.trim().toLowerCase().normalize("NFC");
+const SPELLINGS = new Set(DOODLES.flatMap(answersTo).map(spelling));
+
 const KNOWN = new Set([...DOODLES.flatMap(answersTo).map(key), ...LOOKALIKES]);
 
 /** A Croatian noun without its ending, so that "kuće" and "kuću" are as good as "kuća". */
@@ -71,6 +76,8 @@ export function isRight(guess: string, secret: Doodle): boolean {
   const mine = key(guess);
   if (!mine) return false;
   const answers = answersTo(secret);
+  const typed = spelling(guess);
+  if (SPELLINGS.has(typed)) return answers.some((a) => spelling(a) === typed);
   if (answers.some((a) => key(a) === mine)) return true;
   // "Vlak smrti" is a roller coaster and not a "vlak", which is a train.
   if (KNOWN.has(mine)) return false;

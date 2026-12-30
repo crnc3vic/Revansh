@@ -1,7 +1,14 @@
 import { describe, expect, it } from "vitest";
-import { colorName, decimal, LANGS, plural, translations } from "./language.ts";
+import { colorName, decimal, grouped, LANGS, plural, translations } from "./language.ts";
 
 describe("languages", () => {
+  it("formats Czech scores and numbers", () => {
+    const forms = { one: "bod", few: "body", other: "bodů" };
+    expect([1, 2, 4, 5, 21].map((n) => plural("cs", n, forms))).toEqual(["bod", "body", "body", "bodů", "bodů"]);
+    expect(decimal("cs", 1.5)).toBe("1,5");
+    expect(grouped("cs", 12000)).toBe("12\u00a0000");
+  });
+
   it("counts in Croatian", () => {
     const points = (n: number) => `${n} ${plural("hr", n, { one: "bod", few: "boda", other: "bodova" })}`;
     expect([0, 1, 2, 4, 5, 11, 12, 21, 22, 25, 101, -1].map(points)).toEqual([

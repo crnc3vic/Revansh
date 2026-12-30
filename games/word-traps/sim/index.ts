@@ -198,7 +198,7 @@ export function letters(state: Readonly<State>, clean = false): string[] {
   const before = wordBefore(state);
   const count = new Map<string, number>();
   for (const word of wordsNow(state)) {
-    if (isUsed(state, word) || (clean && broken(word, before) & others)) continue;
+    if (isUsed(state, word) || (clean && broken(word, before, state.lang) & others)) continue;
     count.set(word[0] as string, (count.get(word[0] as string) ?? 0) + 1);
   }
   return [...count]
@@ -444,7 +444,7 @@ function setTraps(state: State, emit: Emit): void {
     const { offers } = playerAt(state, seat) as Player;
     choose(state, seat, shuffle(state.rng, offers)[0] as RuleId);
   }
-  const words = table(wordsNow(state));
+  const words = table(wordsNow(state), state.lang);
   const seats = state.players.map((p) => p.seat);
   const kept = keep(words, state.traps, seats);
   const owners = seats.filter((seat) => kept.every((k) => k.owner !== seat));
@@ -497,7 +497,8 @@ function refusal(state: Readonly<State>, word: string): Refusal | null {
     return "letters";
   if (state.filter && isRude(word)) return "rude";
   if (!isWord(word, state.lang)) return "unknown";
-  if (state.phase === "duel") return state.duel.rules.some((rule) => breaks(rule, word, null)) ? "breaks" : null;
+  if (state.phase === "duel")
+    return state.duel.rules.some((rule) => breaks(rule, word, null, state.lang)) ? "breaks" : null;
   if (isUsed(state, word)) return "used";
   if (state.sabotage?.letter && word[0] !== state.sabotage.letter) return "jinx";
   return null;
@@ -543,7 +544,9 @@ function judge(state: State, emit: Emit): void {
   } else {
     const before = wordBefore(state);
     // A trap that was cracked during the bets no longer counts.
-    const hit = state.traps.filter((t) => t.owner !== active.seat && !t.cracked && breaks(t.rule, word, before));
+    const hit = state.traps.filter(
+      (t) => t.owner !== active.seat && !t.cracked && breaks(t.rule, word, before, state.lang),
+    );
     for (const trap of hit) {
       trap.caught.push(word);
       trap.points += worth(state, RULES.caught);

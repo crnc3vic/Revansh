@@ -10,7 +10,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans say that chili is a stew?",
-    "hr": "Koliko posto Amerikanaca kaže da je chili varivo?"
+    "hr": "Koliko posto Amerikanaca kaže da je chili varivo?",
+    "cs": "Kolik procent Američanů považuje chilli za dušené maso?"
   },
   {
     "id": "food-40",
@@ -23,7 +24,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans say that a hot dog is a sandwich?",
-    "hr": "Koliko posto Amerikanaca kaže da je hot dog sendvič?"
+    "hr": "Koliko posto Amerikanaca kaže da je hot dog sendvič?",
+    "cs": "Kolik procent Američanů považuje hot dog za sendvič?"
   },
   {
     "id": "food-73",
@@ -36,7 +38,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans say that a hamburger is a sandwich?",
-    "hr": "Koliko posto Amerikanaca kaže da je hamburger sendvič?"
+    "hr": "Koliko posto Amerikanaca kaže da je hamburger sendvič?",
+    "cs": "Kolik procent Američanů považuje hamburger za sendvič?"
   },
   {
     "id": "food-49",
@@ -49,7 +52,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans like their sandwich cut diagonally?",
-    "hr": "Koliko posto Amerikanaca najviše voli sendvič prerezan dijagonalno?"
+    "hr": "Koliko posto Amerikanaca najviše voli sendvič prerezan dijagonalno?",
+    "cs": "Kolik procent Američanů má rádo sendvič rozkrojený šikmo?"
   },
   {
     "id": "food-32",
@@ -62,7 +66,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans like ketchup on eggs?",
-    "hr": "Koliko posto Amerikanaca voli kečap na jajima?"
+    "hr": "Koliko posto Amerikanaca voli kečap na jajima?",
+    "cs": "Kolik procent Američanů má rádo vajíčka s kečupem?"
   },
   {
     "id": "food-48",
@@ -75,7 +80,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans like pineapple on pizza?",
-    "hr": "Koliko posto Amerikanaca voli ananas na pizzi?"
+    "hr": "Koliko posto Amerikanaca voli ananas na pizzi?",
+    "cs": "Kolik procent Američanů má rádo ananas na pizze?"
   },
   {
     "id": "food-28",
@@ -88,7 +94,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans like leftover pizza best when it is cold?",
-    "hr": "Koliko posto Amerikanaca pizzu od jučer najradije jede hladnu?"
+    "hr": "Koliko posto Amerikanaca pizzu od jučer najradije jede hladnu?",
+    "cs": "Kolik procent Američanů má zbylou pizzu nejradši studenou?"
   },
   {
     "id": "food-45",
@@ -101,7 +108,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans prefer a brownie from the edge of the pan?",
-    "hr": "Koliko posto Amerikanaca najradije uzme brownie s ruba posude?"
+    "hr": "Koliko posto Amerikanaca najradije uzme brownie s ruba posude?",
+    "cs": "Kolik procent Američanů dává přednost kousku brownies od kraje plechu?"
   },
   {
     "id": "food-4",
@@ -114,7 +122,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans pour the milk before the cereal?",
-    "hr": "Koliko posto Amerikanaca prvo ulije mlijeko, pa tek onda pahuljice?"
+    "hr": "Koliko posto Amerikanaca prvo ulije mlijeko, pa tek onda pahuljice?",
+    "cs": "Kolik procent Američanů nalévá do misky mléko dřív, než nasype cereálie?"
   },
   {
     "id": "food-53",
@@ -127,7 +136,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans say that you should rinse rice?",
-    "hr": "Koliko posto Amerikanaca kaže da rižu treba isprati?"
+    "hr": "Koliko posto Amerikanaca kaže da rižu treba isprati?",
+    "cs": "Kolik procent Američanů si myslí, že rýže se má propláchnout?"
   },
   {
     "id": "food-67",
@@ -140,7 +150,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans say that coleslaw is a salad?",
-    "hr": "Koliko posto Amerikanaca kaže da je coleslaw od kupusa salata?"
+    "hr": "Koliko posto Amerikanaca kaže da je coleslaw od kupusa salata?",
+    "cs": "Kolik procent Američanů považuje coleslaw za salát?"
   },
   {
     "id": "toilet-57",
@@ -153,7 +164,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans hang the toilet paper so that it rolls over the top?",
-    "hr": "Koliko posto Amerikanaca okreće WC papir tako da visi preko gornje strane?"
+    "hr": "Koliko posto Amerikanaca okreće WC papir tako da visi preko gornje strane?",
+    "cs": "Kolik procent Američanů věší toaletní papír volným koncem dopředu?"
   },
   {
     "id": "toilet-14",
@@ -166,7 +178,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans hang the toilet paper so that it rolls from below?",
-    "hr": "Koliko posto Amerikanaca okreće WC papir tako da visi s donje strane?"
+    "hr": "Koliko posto Amerikanaca okreće WC papir tako da visi s donje strane?",
+    "cs": "Kolik procent Američanů věší toaletní papír volným koncem ke zdi?"
   },
   {
     "id": "toilet-44",
@@ -179,7 +192,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans fold their toilet paper before they use it?",
-    "hr": "Koliko posto Amerikanaca presavije WC papir prije upotrebe?"
+    "hr": "Koliko posto Amerikanaca presavije WC papir prije upotrebe?",
+    "cs": "Kolik procent Američanů toaletní papír před použitím skládá?"
   },
   {
     "id": "toilet-22",
@@ -192,7 +206,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans crumple their toilet paper into a ball?",
-    "hr": "Koliko posto Amerikanaca zgužva WC papir u loptu?"
+    "hr": "Koliko posto Amerikanaca zgužva WC papir u loptu?",
+    "cs": "Kolik procent Američanů muchlá toaletní papír do kuličky?"
   },
   {
     "id": "toilet-70",
@@ -205,7 +220,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans have ever peed in the shower?",
-    "hr": "Koliko posto Amerikanaca priznaje da se barem jednom popiškilo pod tušem?"
+    "hr": "Koliko posto Amerikanaca priznaje da se barem jednom popiškilo pod tušem?",
+    "cs": "Kolik procent Američanů už někdy čůralo ve sprše?"
   },
   {
     "id": "toilet-73",
@@ -218,7 +234,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans have ever peed outdoors?",
-    "hr": "Koliko posto Amerikanaca se barem jednom popiškilo vani, u prirodi?"
+    "hr": "Koliko posto Amerikanaca se barem jednom popiškilo vani, u prirodi?",
+    "cs": "Kolik procent Američanů už někdy čůralo venku?"
   },
   {
     "id": "toilet-18",
@@ -231,7 +248,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans have dropped a phone into the toilet?",
-    "hr": "Koliko posto Amerikanaca je mobitel ispustilo u zahod?"
+    "hr": "Koliko posto Amerikanaca je mobitel ispustilo u zahod?",
+    "cs": "Kolik procent Američanů už někdy upustilo telefon do záchodu?"
   },
   {
     "id": "toilet-56",
@@ -244,7 +262,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans have talked on the phone while on the toilet?",
-    "hr": "Koliko posto Amerikanaca je telefoniralo na zahodu?"
+    "hr": "Koliko posto Amerikanaca je telefoniralo na zahodu?",
+    "cs": "Kolik procent Američanů už někdy telefonovalo na záchodě?"
   },
   {
     "id": "toilet-29",
@@ -257,7 +276,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans have clogged somebody else's toilet?",
-    "hr": "Koliko posto Amerikanaca je začepilo tuđi zahod?"
+    "hr": "Koliko posto Amerikanaca je začepilo tuđi zahod?",
+    "cs": "Kolik procent Američanů už někdy ucpalo záchod u někoho jiného?"
   },
   {
     "id": "toilet-63",
@@ -270,7 +290,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans have clogged their own toilet?",
-    "hr": "Koliko posto Amerikanaca je začepilo vlastiti zahod?"
+    "hr": "Koliko posto Amerikanaca je začepilo vlastiti zahod?",
+    "cs": "Kolik procent Američanů už někdy ucpalo vlastní záchod?"
   },
   {
     "id": "toilet-27",
@@ -283,7 +304,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans have clogged a public toilet?",
-    "hr": "Koliko posto Amerikanaca je začepilo javni zahod?"
+    "hr": "Koliko posto Amerikanaca je začepilo javni zahod?",
+    "cs": "Kolik procent Američanů už někdy ucpalo veřejný záchod?"
   },
   {
     "id": "toilet-78",
@@ -296,7 +318,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans say they flush every single time?",
-    "hr": "Koliko posto Amerikanaca kaže da baš svaki put povuče vodu?"
+    "hr": "Koliko posto Amerikanaca kaže da baš svaki put povuče vodu?",
+    "cs": "Kolik procent Američanů podle svých slov pokaždé spláchne?"
   },
   {
     "id": "toilet-82",
@@ -309,7 +332,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans say they always wash their hands after a number two?",
-    "hr": "Koliko posto Amerikanaca kaže da nakon velike nužde uvijek opere ruke?"
+    "hr": "Koliko posto Amerikanaca kaže da nakon velike nužde uvijek opere ruke?",
+    "cs": "Kolik procent Američanů si prý po velké vždycky myje ruce?"
   },
   {
     "id": "toilet-6",
@@ -322,7 +346,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans have a bidet at home?",
-    "hr": "Koliko posto Amerikanaca kod kuće ima bide?"
+    "hr": "Koliko posto Amerikanaca kod kuće ima bide?",
+    "cs": "Kolik procent Američanů má doma bidet?"
   },
   {
     "id": "toilet-9",
@@ -335,7 +360,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans never use public toilets?",
-    "hr": "Koliko posto Amerikanaca nikad ne ide u javni zahod?"
+    "hr": "Koliko posto Amerikanaca nikad ne ide u javni zahod?",
+    "cs": "Kolik procent Američanů nikdy nechodí na veřejné záchody?"
   },
   {
     "id": "toilet-44-2",
@@ -348,7 +374,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans have bought something mainly to use the shop's toilet?",
-    "hr": "Koliko posto Amerikanaca je nešto kupilo uglavnom zato da smije na zahod?"
+    "hr": "Koliko posto Amerikanaca je nešto kupilo uglavnom zato da smije na zahod?",
+    "cs": "Kolik procent Američanů si někdy něco koupilo hlavně proto, aby mohlo v obchodě na záchod?"
   },
   {
     "id": "toilet-71",
@@ -361,7 +388,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans say women's public toilets have the longer lines?",
-    "hr": "Koliko posto Amerikanaca kaže da je red duži pred ženskim zahodom?"
+    "hr": "Koliko posto Amerikanaca kaže da je red duži pred ženskim zahodom?",
+    "cs": "Kolik procent Američanů říká, že delší fronty bývají na dámských záchodech?"
   },
   {
     "id": "toilet-27-2",
@@ -374,7 +402,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans put the toilet lid down when they flush?",
-    "hr": "Koliko posto Amerikanaca spusti poklopac kad povuče vodu?"
+    "hr": "Koliko posto Amerikanaca spusti poklopac kad povuče vodu?",
+    "cs": "Kolik procent Američanů při splachování sklápí víko záchodu?"
   },
   {
     "id": "pets-58",
@@ -387,7 +416,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans have a pet?",
-    "hr": "Koliko posto Amerikanaca ima kućnog ljubimca?"
+    "hr": "Koliko posto Amerikanaca ima kućnog ljubimca?",
+    "cs": "Kolik procent Američanů má domácího mazlíčka?"
   },
   {
     "id": "pets-40",
@@ -400,7 +430,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans have a dog?",
-    "hr": "Koliko posto Amerikanaca ima psa?"
+    "hr": "Koliko posto Amerikanaca ima psa?",
+    "cs": "Kolik procent Američanů má psa?"
   },
   {
     "id": "pets-32",
@@ -413,7 +444,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans have a cat?",
-    "hr": "Koliko posto Amerikanaca ima mačku?"
+    "hr": "Koliko posto Amerikanaca ima mačku?",
+    "cs": "Kolik procent Američanů má kočku?"
   },
   {
     "id": "pets-20",
@@ -426,7 +458,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans call themselves a “cat person”?",
-    "hr": "Koliko posto Amerikanaca više voli mačke nego pse?"
+    "hr": "Koliko posto Amerikanaca više voli mačke nego pse?",
+    "cs": "Kolik procent Američanů se označuje za kočkomily?"
   },
   {
     "id": "pets-31",
@@ -439,7 +472,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans like cats and dogs equally?",
-    "hr": "Koliko posto Amerikanaca jednako voli mačke i pse?"
+    "hr": "Koliko posto Amerikanaca jednako voli mačke i pse?",
+    "cs": "Kolik procent Američanů má kočky a psy stejně rádo?"
   },
   {
     "id": "pets-10",
@@ -452,7 +486,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of American pet owners say the pet is in charge at home?",
-    "hr": "Koliko posto Amerikanaca s ljubimcem kaže da je u kući glavni ljubimac?"
+    "hr": "Koliko posto Amerikanaca s ljubimcem kaže da je u kući glavni ljubimac?",
+    "cs": "Kolik procent amerických chovatelů říká, že doma velí zvíře?"
   },
   {
     "id": "pets-57",
@@ -465,7 +500,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of American pet owners buy holiday gifts for their pet?",
-    "hr": "Koliko posto Amerikanaca s ljubimcem ljubimcu kupuje darove za blagdane?"
+    "hr": "Koliko posto Amerikanaca s ljubimcem ljubimcu kupuje darove za blagdane?",
+    "cs": "Kolik procent amerických chovatelů kupuje zvířeti dárky na svátky?"
   },
   {
     "id": "pets-40-2",
@@ -478,7 +514,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of American pet owners celebrate their pet's birthday?",
-    "hr": "Koliko posto Amerikanaca s ljubimcem slavi rođendan ljubimca?"
+    "hr": "Koliko posto Amerikanaca s ljubimcem slavi rođendan ljubimca?",
+    "cs": "Kolik procent amerických chovatelů slaví narozeniny svého mazlíčka?"
   },
   {
     "id": "pets-25",
@@ -491,7 +528,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of American pet owners dress their pet up for special events?",
-    "hr": "Koliko posto Amerikanaca s ljubimcem ljubimca odjene za posebne prilike?"
+    "hr": "Koliko posto Amerikanaca s ljubimcem ljubimca odjene za posebne prilike?",
+    "cs": "Kolik procent amerických chovatelů svého mazlíčka při zvláštních příležitostech obléká?"
   },
   {
     "id": "pets-51",
@@ -504,7 +542,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of American pet owners trust people less if they dislike animals?",
-    "hr": "Koliko posto Amerikanaca s ljubimcem manje vjeruje ljudima koji ne vole životinje?"
+    "hr": "Koliko posto Amerikanaca s ljubimcem manje vjeruje ljudima koji ne vole životinje?",
+    "cs": "Kolik procent amerických chovatelů méně důvěřuje lidem, kteří nemají rádi zvířata?"
   },
   {
     "id": "owners-77",
@@ -517,7 +556,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of American dog owners say their dog knows them very well?",
-    "hr": "Koliko posto Amerikanaca s psom kaže da ih pas jako dobro poznaje?"
+    "hr": "Koliko posto Amerikanaca s psom kaže da ih pas jako dobro poznaje?",
+    "cs": "Kolik procent amerických pejskařů říká, že je jejich pes velmi dobře zná?"
   },
   {
     "id": "owners-61",
@@ -530,7 +570,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of American cat owners say their cat knows them very well?",
-    "hr": "Koliko posto Amerikanaca s mačkom kaže da ih mačka jako dobro poznaje?"
+    "hr": "Koliko posto Amerikanaca s mačkom kaže da ih mačka jako dobro poznaje?",
+    "cs": "Kolik procent amerických majitelů koček říká, že je jejich kočka velmi dobře zná?"
   },
   {
     "id": "owners-22",
@@ -543,7 +584,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of American dog owners say the dog knows them better than friends and family do?",
-    "hr": "Koliko posto Amerikanaca s psom kaže da ih pas poznaje bolje nego obitelj i prijatelji?"
+    "hr": "Koliko posto Amerikanaca s psom kaže da ih pas poznaje bolje nego obitelj i prijatelji?",
+    "cs": "Kolik procent amerických pejskařů říká, že je pes zná líp než přátelé a rodina?"
   },
   {
     "id": "owners-10",
@@ -556,7 +598,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of American dog owners have thrown a party for their dog?",
-    "hr": "Koliko posto Amerikanaca s psom je svom psu priredilo zabavu?"
+    "hr": "Koliko posto Amerikanaca s psom je svom psu priredilo zabavu?",
+    "cs": "Kolik procent amerických pejskařů už někdy uspořádalo oslavu pro psa?"
   },
   {
     "id": "owners-8",
@@ -569,7 +612,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of American cat owners have thrown a party for their cat?",
-    "hr": "Koliko posto Amerikanaca s mačkom je svojoj mački priredilo zabavu?"
+    "hr": "Koliko posto Amerikanaca s mačkom je svojoj mački priredilo zabavu?",
+    "cs": "Kolik procent amerických majitelů koček už někdy uspořádalo oslavu pro kočku?"
   },
   {
     "id": "owners-23",
@@ -582,7 +626,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of American dog owners want an app that translates their dog's sounds?",
-    "hr": "Koliko posto Amerikanaca s psom želi aplikaciju koja prevodi glasanje njihova psa?"
+    "hr": "Koliko posto Amerikanaca s psom želi aplikaciju koja prevodi glasanje njihova psa?",
+    "cs": "Kolik procent amerických pejskařů chce aplikaci na překládání psích zvuků?"
   },
   {
     "id": "owners-37",
@@ -595,7 +640,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of American cat owners call themselves the cat's parent?",
-    "hr": "Koliko posto Amerikanaca s mačkom za sebe kaže da su mački roditelj?"
+    "hr": "Koliko posto Amerikanaca s mačkom za sebe kaže da su mački roditelj?",
+    "cs": "Kolik procent amerických majitelů koček se označuje za kočičí rodiče?"
   },
   {
     "id": "owners-44",
@@ -608,7 +654,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of American dog owners have had their dog microchipped?",
-    "hr": "Koliko posto Amerikanaca s psom je svog psa čipiralo?"
+    "hr": "Koliko posto Amerikanaca s psom je svog psa čipiralo?",
+    "cs": "Kolik procent amerických pejskařů nechalo svému psovi zavést čip?"
   },
   {
     "id": "pizza-14",
@@ -621,7 +668,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of American pizza eaters have pizza a few times a week?",
-    "hr": "Koliko posto Amerikanaca koji jedu pizzu jede je nekoliko puta tjedno?"
+    "hr": "Koliko posto Amerikanaca koji jedu pizzu jede je nekoliko puta tjedno?",
+    "cs": "Kolik procent Američanů, kteří jedí pizzu, ji jí několikrát týdně?"
   },
   {
     "id": "pizza-79",
@@ -634,7 +682,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of American pizza eaters also eat the crust?",
-    "hr": "Koliko posto Amerikanaca pojede i rub pizze?"
+    "hr": "Koliko posto Amerikanaca pojede i rub pizze?",
+    "cs": "Kolik procent Američanů, kteří jedí pizzu, sní i okraj?"
   },
   {
     "id": "pizza-11",
@@ -647,7 +696,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of American pizza eaters use a knife and fork?",
-    "hr": "Koliko posto Amerikanaca pizzu jede nožem i vilicom?"
+    "hr": "Koliko posto Amerikanaca pizzu jede nožem i vilicom?",
+    "cs": "Kolik procent Američanů, kteří jedí pizzu, používá příbor?"
   },
   {
     "id": "pizza-39",
@@ -660,7 +710,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of American pizza eaters like a thin crust best?",
-    "hr": "Koliko posto Amerikanaca najviše voli tanko tijesto za pizzu?"
+    "hr": "Koliko posto Amerikanaca najviše voli tanko tijesto za pizzu?",
+    "cs": "Kolik procent Američanů, kteří jedí pizzu, má nejraději tenké těsto?"
   },
   {
     "id": "pizza-10",
@@ -673,7 +724,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of American pizza eaters put ketchup on it or dip it in ketchup?",
-    "hr": "Koliko posto Amerikanaca pizzu jede s kečapom?"
+    "hr": "Koliko posto Amerikanaca pizzu jede s kečapom?",
+    "cs": "Kolik procent Američanů, kteří jedí pizzu, si ji polévá kečupem nebo ji do něj namáčí?"
   },
   {
     "id": "pizza-42",
@@ -686,7 +738,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of American pizza eaters hate anchovies on pizza?",
-    "hr": "Koliko posto Amerikanaca mrzi inćune na pizzi?"
+    "hr": "Koliko posto Amerikanaca mrzi inćune na pizzi?",
+    "cs": "Kolik procent Američanů, kteří jedí pizzu, na ní nesnáší ančovičky?"
   },
   {
     "id": "pizza-24",
@@ -699,7 +752,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of American pizza eaters name pepperoni as their favourite topping?",
-    "hr": "Koliko posto Amerikanaca za najdraži dodatak na pizzi bira pepperoni?"
+    "hr": "Koliko posto Amerikanaca za najdraži dodatak na pizzi bira pepperoni?",
+    "cs": "Kolik procent Američanů, kteří jedí pizzu, má na ní nejraději salám pepperoni?"
   },
   {
     "id": "pizza-41",
@@ -712,7 +766,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of American pizza eaters love mushrooms on pizza?",
-    "hr": "Koliko posto Amerikanaca obožava gljive na pizzi?"
+    "hr": "Koliko posto Amerikanaca obožava gljive na pizzi?",
+    "cs": "Kolik procent Američanů, kteří jedí pizzu, na ní miluje houby?"
   },
   {
     "id": "pizza-16",
@@ -725,7 +780,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of American pizza eaters like a stuffed crust best?",
-    "hr": "Koliko posto Amerikanaca najviše voli pizzu s punjenim rubom?"
+    "hr": "Koliko posto Amerikanaca najviše voli pizzu s punjenim rubom?",
+    "cs": "Kolik procent Američanů, kteří jedí pizzu, dává přednost plněným okrajům?"
   },
   {
     "id": "pizza-7",
@@ -738,7 +794,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of American pizza eaters have it with mayonnaise?",
-    "hr": "Koliko posto Amerikanaca pizzu jede s majonezom?"
+    "hr": "Koliko posto Amerikanaca pizzu jede s majonezom?",
+    "cs": "Kolik procent Američanů, kteří jedí pizzu, si ji dává s majonézou?"
   },
   {
     "id": "pizza-29",
@@ -751,7 +808,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of American pizza eaters call anchovies the worst topping of all?",
-    "hr": "Koliko posto Amerikanaca kaže da su inćuni najgori dodatak na pizzi?"
+    "hr": "Koliko posto Amerikanaca kaže da su inćuni najgori dodatak na pizzi?",
+    "cs": "Kolik procent Američanů, kteří jedí pizzu, na ní ze všeho nejmíň snáší ančovičky?"
   },
   {
     "id": "happy-74",
@@ -764,7 +822,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In 29 countries, what percent of adults say they are happy?",
-    "hr": "Koliko posto odraslih u 29 zemalja kaže da je sretno?"
+    "hr": "Koliko posto odraslih u 29 zemalja kaže da je sretno?",
+    "cs": "Kolik procent dospělých ve 29 zemích se cítí šťastně?"
   },
   {
     "id": "happy-18",
@@ -777,7 +836,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In 29 countries, what percent of adults say they are very happy?",
-    "hr": "Koliko posto odraslih u 29 zemalja kaže da je jako sretno?"
+    "hr": "Koliko posto odraslih u 29 zemalja kaže da je jako sretno?",
+    "cs": "Kolik procent dospělých ve 29 zemích se cítí velmi šťastně?"
   },
   {
     "id": "happy-84",
@@ -790,7 +850,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Mexicans say they are happy?",
-    "hr": "Koliko posto Meksikanaca kaže da je sretno?"
+    "hr": "Koliko posto Meksikanaca kaže da je sretno?",
+    "cs": "Kolik procent Mexičanů se cítí šťastně?"
   },
   {
     "id": "happy-54",
@@ -803,7 +864,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Hungarians say they are happy?",
-    "hr": "Koliko posto Mađara kaže da je sretno?"
+    "hr": "Koliko posto Mađara kaže da je sretno?",
+    "cs": "Kolik procent Maďarů se cítí šťastně?"
   },
   {
     "id": "happy-57",
@@ -816,7 +878,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of South Koreans say they are happy?",
-    "hr": "Koliko posto Južnokorejaca kaže da je sretno?"
+    "hr": "Koliko posto Južnokorejaca kaže da je sretno?",
+    "cs": "Kolik procent Jihokorejců se cítí šťastně?"
   },
   {
     "id": "happy-77",
@@ -829,7 +892,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Spaniards say they are happy?",
-    "hr": "Koliko posto Španjolaca kaže da je sretno?"
+    "hr": "Koliko posto Španjolaca kaže da je sretno?",
+    "cs": "Kolik procent Španělů se cítí šťastně?"
   },
   {
     "id": "happy-5",
@@ -842,7 +906,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "In 29 countries, what percent of adults say they are not happy at all?",
-    "hr": "Koliko posto odraslih u 29 zemalja kaže da uopće nije sretno?"
+    "hr": "Koliko posto odraslih u 29 zemalja kaže da uopće nije sretno?",
+    "cs": "Kolik procent dospělých ve 29 zemích se vůbec necítí šťastně?"
   },
   {
     "id": "ghosts-38",
@@ -855,7 +920,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans believe in ghosts?",
-    "hr": "Koliko posto Amerikanaca vjeruje u duhove?"
+    "hr": "Koliko posto Amerikanaca vjeruje u duhove?",
+    "cs": "Kolik procent Američanů věří na duchy?"
   },
   {
     "id": "ghosts-43",
@@ -868,7 +934,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans believe in demons?",
-    "hr": "Koliko posto Amerikanaca vjeruje u demone?"
+    "hr": "Koliko posto Amerikanaca vjeruje u demone?",
+    "cs": "Kolik procent Američanů věří na démony?"
   },
   {
     "id": "ghosts-6",
@@ -881,7 +948,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans believe in vampires?",
-    "hr": "Koliko posto Amerikanaca vjeruje u vampire?"
+    "hr": "Koliko posto Amerikanaca vjeruje u vampire?",
+    "cs": "Kolik procent Američanů věří na upíry?"
   },
   {
     "id": "ghosts-60",
@@ -894,7 +962,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans say they have had a paranormal experience?",
-    "hr": "Koliko posto Amerikanaca kaže da je doživjelo nešto paranormalno?"
+    "hr": "Koliko posto Amerikanaca kaže da je doživjelo nešto paranormalno?",
+    "cs": "Kolik procent Američanů prý zažilo něco nadpřirozeného?"
   },
   {
     "id": "ghosts-18",
@@ -907,7 +976,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans say they have lived in a haunted house?",
-    "hr": "Koliko posto Amerikanaca kaže da je živjelo u ukletoj kući?"
+    "hr": "Koliko posto Amerikanaca kaže da je živjelo u ukletoj kući?",
+    "cs": "Kolik procent Američanů prý někdy bydlelo v domě, kde straší?"
   },
   {
     "id": "ghosts-10",
@@ -920,7 +990,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans say they have seen an angel?",
-    "hr": "Koliko posto Amerikanaca kaže da je vidjelo anđela?"
+    "hr": "Koliko posto Amerikanaca kaže da je vidjelo anđela?",
+    "cs": "Kolik procent Američanů tvrdí, že vidělo anděla?"
   },
   {
     "id": "ghosts-29",
@@ -933,7 +1004,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans say they have a paranormal ability?",
-    "hr": "Koliko posto Amerikanaca kaže da ima paranormalne sposobnosti?"
+    "hr": "Koliko posto Amerikanaca kaže da ima paranormalne sposobnosti?",
+    "cs": "Kolik procent Američanů tvrdí, že má nadpřirozené schopnosti?"
   },
   {
     "id": "ghosts-26",
@@ -946,7 +1018,8 @@
     "checked": "2026-12-23",
     "family": false,
     "en": "What percent of Americans would buy a house in which people were murdered?",
-    "hr": "Koliko posto Amerikanaca bi kupilo kuću u kojoj se dogodilo ubojstvo?"
+    "hr": "Koliko posto Amerikanaca bi kupilo kuću u kojoj se dogodilo ubojstvo?",
+    "cs": "Kolik procent Američanů by koupilo dům, kde došlo k vraždám?"
   },
   {
     "id": "ghosts-51",
@@ -959,7 +1032,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans want sellers to be forced to say that a house may be haunted?",
-    "hr": "Koliko posto Amerikanaca želi da prodavač mora reći da je kuća možda ukleta?"
+    "hr": "Koliko posto Amerikanaca želi da prodavač mora reći da je kuća možda ukleta?",
+    "cs": "Kolik procent Američanů chce, aby prodejci museli upozornit na možné strašení v domě?"
   },
   {
     "id": "ghosts-32",
@@ -972,7 +1046,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans say they have smelled something that nobody could explain?",
-    "hr": "Koliko posto Amerikanaca kaže da je osjetilo miris koji se ne da objasniti?"
+    "hr": "Koliko posto Amerikanaca kaže da je osjetilo miris koji se ne da objasniti?",
+    "cs": "Kolik procent Američanů prý někdy cítilo pach, který nikdo nedokázal vysvětlit?"
   },
   {
     "id": "luck-26",
@@ -985,7 +1060,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans say they are superstitious?",
-    "hr": "Koliko posto Amerikanaca za sebe kaže da je praznovjerno?"
+    "hr": "Koliko posto Amerikanaca za sebe kaže da je praznovjerno?",
+    "cs": "Kolik procent Američanů se považuje za pověrčivé?"
   },
   {
     "id": "luck-15",
@@ -998,7 +1074,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans believe that black cats can bring bad luck?",
-    "hr": "Koliko posto Amerikanaca vjeruje da crna mačka može donijeti nesreću?"
+    "hr": "Koliko posto Amerikanaca vjeruje da crna mačka može donijeti nesreću?",
+    "cs": "Kolik procent Američanů věří, že černá kočka může nosit smůlu?"
   },
   {
     "id": "luck-24",
@@ -1011,7 +1088,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans believe that a four-leaf clover brings good luck?",
-    "hr": "Koliko posto Amerikanaca vjeruje da djetelina s četiri lista donosi sreću?"
+    "hr": "Koliko posto Amerikanaca vjeruje da djetelina s četiri lista donosi sreću?",
+    "cs": "Kolik procent Američanů věří, že čtyřlístek nosí štěstí?"
   },
   {
     "id": "luck-19",
@@ -1024,7 +1102,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans believe that Friday the 13th can bring bad luck?",
-    "hr": "Koliko posto Amerikanaca vjeruje da petak trinaesti može donijeti nesreću?"
+    "hr": "Koliko posto Amerikanaca vjeruje da petak trinaesti može donijeti nesreću?",
+    "cs": "Kolik procent Američanů věří, že pátek třináctého může přinést smůlu?"
   },
   {
     "id": "luck-12",
@@ -1037,7 +1116,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans believe that horseshoes bring good luck?",
-    "hr": "Koliko posto Amerikanaca vjeruje da potkova donosi sreću?"
+    "hr": "Koliko posto Amerikanaca vjeruje da potkova donosi sreću?",
+    "cs": "Kolik procent Američanů věří, že podkova nosí štěstí?"
   },
   {
     "id": "luck-21",
@@ -1050,7 +1130,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans believe that a broken mirror brings bad luck?",
-    "hr": "Koliko posto Amerikanaca vjeruje da razbijeno ogledalo donosi nesreću?"
+    "hr": "Koliko posto Amerikanaca vjeruje da razbijeno ogledalo donosi nesreću?",
+    "cs": "Kolik procent Američanů věří, že rozbité zrcadlo nosí smůlu?"
   },
   {
     "id": "luck-28",
@@ -1063,7 +1144,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans believe that a birthday candle wish can bring good luck?",
-    "hr": "Koliko posto Amerikanaca vjeruje da želja uz rođendanske svjećice donosi sreću?"
+    "hr": "Koliko posto Amerikanaca vjeruje da želja uz rođendanske svjećice donosi sreću?",
+    "cs": "Kolik procent Američanů věří, že přání při sfoukávání svíček na dortu může přinést štěstí?"
   },
   {
     "id": "luck-64",
@@ -1076,7 +1158,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans never carry a lucky charm?",
-    "hr": "Koliko posto Amerikanaca nikad ne nosi amajliju?"
+    "hr": "Koliko posto Amerikanaca nikad ne nosi amajliju?",
+    "cs": "Kolik procent Američanů u sebe nikdy nenosí talisman?"
   },
   {
     "id": "luck-6",
@@ -1089,7 +1172,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans always carry or wear a lucky charm?",
-    "hr": "Koliko posto Amerikanaca uvijek nosi amajliju?"
+    "hr": "Koliko posto Amerikanaca uvijek nosi amajliju?",
+    "cs": "Kolik procent Američanů u sebe vždy nosí talisman?"
   },
   {
     "id": "luck-10",
@@ -1102,7 +1186,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans believe that owls can bring bad luck?",
-    "hr": "Koliko posto Amerikanaca vjeruje da sova može donijeti nesreću?"
+    "hr": "Koliko posto Amerikanaca vjeruje da sova može donijeti nesreću?",
+    "cs": "Kolik procent Američanů věří, že sovy mohou nosit smůlu?"
   },
   {
     "id": "luck-17",
@@ -1115,7 +1200,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans believe that ladybirds bring good luck?",
-    "hr": "Koliko posto Amerikanaca vjeruje da bubamara donosi sreću?"
+    "hr": "Koliko posto Amerikanaca vjeruje da bubamara donosi sreću?",
+    "cs": "Kolik procent Američanů věří, že berušky nosí štěstí?"
   },
   {
     "id": "luck-20",
@@ -1128,7 +1214,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans believe that crossed fingers bring good luck?",
-    "hr": "Koliko posto Amerikanaca vjeruje da prekriženi prsti donose sreću?"
+    "hr": "Koliko posto Amerikanaca vjeruje da prekriženi prsti donose sreću?",
+    "cs": "Kolik procent Američanů věří, že zkřížené prsty přinášejí štěstí?"
   },
   {
     "id": "luck-9",
@@ -1141,7 +1228,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans believe that prime numbers bring good luck?",
-    "hr": "Koliko posto Amerikanaca vjeruje da prosti brojevi donose sreću?"
+    "hr": "Koliko posto Amerikanaca vjeruje da prosti brojevi donose sreću?",
+    "cs": "Kolik procent Američanů věří, že prvočísla nosí štěstí?"
   },
   {
     "id": "dreams-67",
@@ -1154,7 +1242,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans have dreamed that somebody was chasing them?",
-    "hr": "Koliko posto Amerikanaca je sanjalo da ih netko lovi?"
+    "hr": "Koliko posto Amerikanaca je sanjalo da ih netko lovi?",
+    "cs": "Kolik procent Američanů už někdy snilo o tom, že je někdo honí?"
   },
   {
     "id": "dreams-27",
@@ -1167,7 +1256,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans have dreamed that their teeth fell out?",
-    "hr": "Koliko posto Amerikanaca je sanjalo da im ispadaju zubi?"
+    "hr": "Koliko posto Amerikanaca je sanjalo da im ispadaju zubi?",
+    "cs": "Kolik procent Američanů už někdy snilo o tom, že jim vypadaly zuby?"
   },
   {
     "id": "dreams-23",
@@ -1180,7 +1270,8 @@
     "checked": "2026-12-23",
     "family": false,
     "en": "What percent of Americans have dreamed that they were naked in public?",
-    "hr": "Koliko posto Amerikanaca je sanjalo da su goli pred ljudima?"
+    "hr": "Koliko posto Amerikanaca je sanjalo da su goli pred ljudima?",
+    "cs": "Kolik procent Američanů už někdy snilo o vlastní nahotě na veřejnosti?"
   },
   {
     "id": "dreams-62",
@@ -1193,7 +1284,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans have dreamed about somebody they used to be with?",
-    "hr": "Koliko posto Amerikanaca je sanjalo o bivšoj vezi?"
+    "hr": "Koliko posto Amerikanaca je sanjalo o bivšoj vezi?",
+    "cs": "Kolik procent Američanů už někdy snilo o někom, s kým dřív chodili?"
   },
   {
     "id": "dreams-38",
@@ -1206,7 +1298,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans say that one of their dreams came true later?",
-    "hr": "Koliko posto Amerikanaca kaže da im se neki san kasnije ostvario?"
+    "hr": "Koliko posto Amerikanaca kaže da im se neki san kasnije ostvario?",
+    "cs": "Kolik procent Američanů říká, že se jim některý sen později splnil?"
   },
   {
     "id": "dreams-22",
@@ -1219,7 +1312,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans have died in a dream?",
-    "hr": "Koliko posto Amerikanaca je u snu umrlo?"
+    "hr": "Koliko posto Amerikanaca je u snu umrlo?",
+    "cs": "Kolik procent Američanů už někdy ve snu zemřelo?"
   },
   {
     "id": "dreams-26",
@@ -1232,7 +1326,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans have written down their dreams?",
-    "hr": "Koliko posto Amerikanaca je zapisivalo svoje snove?"
+    "hr": "Koliko posto Amerikanaca je zapisivalo svoje snove?",
+    "cs": "Kolik procent Američanů si někdy zapisovalo sny?"
   },
   {
     "id": "dreams-23-2",
@@ -1245,7 +1340,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans have made a big decision because of a dream?",
-    "hr": "Koliko posto Amerikanaca je zbog sna donijelo važnu životnu odluku?"
+    "hr": "Koliko posto Amerikanaca je zbog sna donijelo važnu životnu odluku?",
+    "cs": "Kolik procent Američanů se na základě snu v něčem důležitém rozhodlo?"
   },
   {
     "id": "dreams-25",
@@ -1258,7 +1354,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans usually or always remember their dreams?",
-    "hr": "Koliko posto Amerikanaca obično ili uvijek pamti snove?"
+    "hr": "Koliko posto Amerikanaca obično ili uvijek pamti snove?",
+    "cs": "Kolik procent Američanů si většinou nebo vždy pamatuje své sny?"
   },
   {
     "id": "sleep-44",
@@ -1271,7 +1368,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Britons say they are a night owl?",
-    "hr": "Koliko posto Britanaca za sebe kaže da je noćna ptica?"
+    "hr": "Koliko posto Britanaca za sebe kaže da je noćna ptica?",
+    "cs": "Kolik procent Britů se považuje za noční sovy?"
   },
   {
     "id": "sleep-33",
@@ -1284,7 +1382,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Britons say they are an early riser?",
-    "hr": "Koliko posto Britanaca za sebe kaže da je ranoranilac?"
+    "hr": "Koliko posto Britanaca za sebe kaže da je ranoranilac?",
+    "cs": "Kolik procent Britů se považuje za ranní ptáčata?"
   },
   {
     "id": "sleep-24",
@@ -1297,7 +1396,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Britons would give up the need for sleep if they could?",
-    "hr": "Koliko posto Britanaca bi ukinulo potrebu za snom kad bi moglo?"
+    "hr": "Koliko posto Britanaca bi ukinulo potrebu za snom kad bi moglo?",
+    "cs": "Kolik procent Britů by se zbavilo potřeby spát, kdyby to šlo?"
   },
   {
     "id": "sleep-19",
@@ -1310,7 +1410,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Britons say they snore often?",
-    "hr": "Koliko posto Britanaca kaže da često hrče?"
+    "hr": "Koliko posto Britanaca kaže da često hrče?",
+    "cs": "Kolik procent Britů podle svých slov často chrápe?"
   },
   {
     "id": "sleep-20",
@@ -1323,7 +1424,8 @@
     "checked": "2026-12-23",
     "family": false,
     "en": "What percent of Britons sleep with nothing on?",
-    "hr": "Koliko posto Britanaca spava bez ičega na sebi?"
+    "hr": "Koliko posto Britanaca spava bez ičega na sebi?",
+    "cs": "Kolik procent Britů spí úplně bez oblečení?"
   },
   {
     "id": "sleep-39",
@@ -1336,7 +1438,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Britons sleep with just one pillow?",
-    "hr": "Koliko posto Britanaca spava s jednim jastukom?"
+    "hr": "Koliko posto Britanaca spava s jednim jastukom?",
+    "cs": "Kolik procent Britů spí s jediným polštářem?"
   },
   {
     "id": "sleep-50",
@@ -1349,7 +1452,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Britons sleep with two pillows?",
-    "hr": "Koliko posto Britanaca spava s dva jastuka?"
+    "hr": "Koliko posto Britanaca spava s dva jastuka?",
+    "cs": "Kolik procent Britů spí se dvěma polštáři?"
   },
   {
     "id": "sleep-7",
@@ -1362,7 +1466,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Britons usually sleep on their back?",
-    "hr": "Koliko posto Britanaca obično spava na leđima?"
+    "hr": "Koliko posto Britanaca obično spava na leđima?",
+    "cs": "Kolik procent Britů obvykle spí na zádech?"
   },
   {
     "id": "sleep-8",
@@ -1375,7 +1480,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Britons usually sleep on their stomach?",
-    "hr": "Koliko posto Britanaca obično spava na trbuhu?"
+    "hr": "Koliko posto Britanaca obično spava na trbuhu?",
+    "cs": "Kolik procent Britů obvykle spí na břiše?"
   },
   {
     "id": "sleep-37",
@@ -1388,7 +1494,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Britons sleep better when they are alone in bed?",
-    "hr": "Koliko posto Britanaca bolje spava bez ikoga pokraj sebe?"
+    "hr": "Koliko posto Britanaca bolje spava bez ikoga pokraj sebe?",
+    "cs": "Kolik procent Britů se lépe vyspí, když mají postel pro sebe?"
   },
   {
     "id": "sleep-40",
@@ -1401,7 +1508,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Britons have often woken up because they seemed to fall?",
-    "hr": "Koliko posto Britanaca se mnogo puta trgnulo iz sna uz osjećaj da pada?"
+    "hr": "Koliko posto Britanaca se mnogo puta trgnulo iz sna uz osjećaj da pada?",
+    "cs": "Kolik procent Britů se často budilo s pocitem, že padají?"
   },
   {
     "id": "sleep-61",
@@ -1414,7 +1522,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Britons usually use a phone or tablet in the hour before bed?",
-    "hr": "Koliko posto Britanaca u zadnjem satu prije spavanja obično gleda u mobitel ili tablet?"
+    "hr": "Koliko posto Britanaca u zadnjem satu prije spavanja obično gleda u mobitel ili tablet?",
+    "cs": "Kolik procent Britů v poslední hodině před spaním běžně používá mobil či tablet?"
   },
   {
     "id": "sleep-74",
@@ -1427,7 +1536,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Britons have their phone in the bedroom at night?",
-    "hr": "Koliko posto Britanaca noću drži mobitel u spavaćoj sobi?"
+    "hr": "Koliko posto Britanaca noću drži mobitel u spavaćoj sobi?",
+    "cs": "Kolik procent Britů má v noci telefon v ložnici?"
   },
   {
     "id": "sleep-89",
@@ -1440,7 +1550,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Britons sleep with all the lights off?",
-    "hr": "Koliko posto Britanaca spava u potpunom mraku, sa svim svjetlima ugašenim?"
+    "hr": "Koliko posto Britanaca spava u potpunom mraku, sa svim svjetlima ugašenim?",
+    "cs": "Kolik procent Britů spí se všemi světly zhasnutými?"
   },
   {
     "id": "sleep-60",
@@ -1453,7 +1564,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Britons say they dream in colour?",
-    "hr": "Koliko posto Britanaca kaže da sanja u boji?"
+    "hr": "Koliko posto Britanaca kaže da sanja u boji?",
+    "cs": "Kolik procent Britů prý mívá barevné sny?"
   },
   {
     "id": "sleep-4",
@@ -1466,7 +1578,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Britons say they dream in black and white?",
-    "hr": "Koliko posto Britanaca kaže da sanja crno-bijelo?"
+    "hr": "Koliko posto Britanaca kaže da sanja crno-bijelo?",
+    "cs": "Kolik procent Britů prý mívá černobílé sny?"
   },
   {
     "id": "sleep-36",
@@ -1479,7 +1592,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Britons never press the snooze button?",
-    "hr": "Koliko posto Britanaca nikad ne odgodi budilicu?"
+    "hr": "Koliko posto Britanaca nikad ne odgodi budilicu?",
+    "cs": "Kolik procent Britů nikdy nepoužívá odložené buzení?"
   },
   {
     "id": "sleep-28",
@@ -1492,7 +1606,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Britons get up as soon as they are awake?",
-    "hr": "Koliko posto Britanaca ustane čim se probudi?"
+    "hr": "Koliko posto Britanaca ustane čim se probudi?",
+    "cs": "Kolik procent Britů vstává hned po probuzení?"
   },
   {
     "id": "sleep-41",
@@ -1505,7 +1620,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Britons say they get enough sleep?",
-    "hr": "Koliko posto Britanaca kaže da dovoljno spava?"
+    "hr": "Koliko posto Britanaca kaže da dovoljno spava?",
+    "cs": "Kolik procent Britů si myslí, že spí dost?"
   },
   {
     "id": "sleep-35",
@@ -1518,7 +1634,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Britons never nap during the day?",
-    "hr": "Koliko posto Britanaca nikad ne spava popodne?"
+    "hr": "Koliko posto Britanaca nikad ne spava popodne?",
+    "cs": "Kolik procent Britů si přes den nikdy nezdřímne?"
   },
   {
     "id": "sleep-52",
@@ -1531,7 +1648,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Britons never listen to anything while they fall asleep?",
-    "hr": "Koliko posto Britanaca nikad ništa ne sluša dok spava?"
+    "hr": "Koliko posto Britanaca nikad ništa ne sluša dok spava?",
+    "cs": "Kolik procent Britů při usínání nikdy nic neposlouchá?"
   },
   {
     "id": "sleep-12",
@@ -1544,7 +1662,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Britons say it is very easy to get out of bed?",
-    "hr": "Koliko posto Britanaca kaže da im je jako lako ustati iz kreveta?"
+    "hr": "Koliko posto Britanaca kaže da im je jako lako ustati iz kreveta?",
+    "cs": "Kolik procent Britů říká, že ráno vstává z postele velmi snadno?"
   },
   {
     "id": "fight-67",
@@ -1557,7 +1676,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Britons think they could beat a rat in a fight without weapons?",
-    "hr": "Koliko posto Britanaca misli da bi golim rukama pobijedilo štakora?"
+    "hr": "Koliko posto Britanaca misli da bi golim rukama pobijedilo štakora?",
+    "cs": "Kolik procent Britů si myslí, že by v souboji přemohli krysu beze zbraně?"
   },
   {
     "id": "fight-66",
@@ -1570,7 +1690,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Britons think they could beat a house cat in a fight?",
-    "hr": "Koliko posto Britanaca misli da bi u borbi pobijedilo domaću mačku?"
+    "hr": "Koliko posto Britanaca misli da bi u borbi pobijedilo domaću mačku?",
+    "cs": "Kolik procent Britů si myslí, že by v souboji přemohli kočku domácí?"
   },
   {
     "id": "fight-45",
@@ -1583,7 +1704,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Britons think they could beat a goose in a fight?",
-    "hr": "Koliko posto Britanaca misli da bi u borbi pobijedilo gusku?"
+    "hr": "Koliko posto Britanaca misli da bi u borbi pobijedilo gusku?",
+    "cs": "Kolik procent Britů si myslí, že by v souboji přemohli husu?"
   },
   {
     "id": "fight-13",
@@ -1596,7 +1718,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Britons think they could beat a large dog without weapons?",
-    "hr": "Koliko posto Britanaca misli da bi golim rukama pobijedilo velikog psa?"
+    "hr": "Koliko posto Britanaca misli da bi golim rukama pobijedilo velikog psa?",
+    "cs": "Kolik procent Britů si myslí, že by v souboji přemohli velkého psa beze zbraně?"
   },
   {
     "id": "fight-18",
@@ -1609,7 +1732,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Britons think they could beat an eagle in a fight?",
-    "hr": "Koliko posto Britanaca misli da bi u borbi pobijedilo orla?"
+    "hr": "Koliko posto Britanaca misli da bi u borbi pobijedilo orla?",
+    "cs": "Kolik procent Britů si myslí, že by v souboji přemohli orla?"
   },
   {
     "id": "fight-10",
@@ -1622,7 +1746,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Britons think they could beat a chimpanzee in a fight?",
-    "hr": "Koliko posto Britanaca misli da bi u borbi pobijedilo čimpanzu?"
+    "hr": "Koliko posto Britanaca misli da bi u borbi pobijedilo čimpanzu?",
+    "cs": "Kolik procent Britů si myslí, že by v souboji přemohli šimpanze?"
   },
   {
     "id": "fight-2",
@@ -1635,7 +1760,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Britons think they could beat a lion without weapons?",
-    "hr": "Koliko posto Britanaca misli da bi golim rukama pobijedilo lava?"
+    "hr": "Koliko posto Britanaca misli da bi golim rukama pobijedilo lava?",
+    "cs": "Kolik procent Britů si myslí, že by v souboji přemohli lva beze zbraně?"
   },
   {
     "id": "fight-5",
@@ -1648,7 +1774,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Britons think they could beat a kangaroo in a fight?",
-    "hr": "Koliko posto Britanaca misli da bi u borbi pobijedilo klokana?"
+    "hr": "Koliko posto Britanaca misli da bi u borbi pobijedilo klokana?",
+    "cs": "Kolik procent Britů si myslí, že by v souboji přemohli klokana?"
   },
   {
     "id": "fight-7",
@@ -1661,7 +1788,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Britons think they could beat a king cobra in a fight?",
-    "hr": "Koliko posto Britanaca misli da bi u borbi pobijedilo kraljevsku kobru?"
+    "hr": "Koliko posto Britanaca misli da bi u borbi pobijedilo kraljevsku kobru?",
+    "cs": "Kolik procent Britů si myslí, že by v souboji přemohli kobru královskou?"
   },
   {
     "id": "fight-38",
@@ -1674,7 +1802,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Britons think they could beat a medium-sized dog without weapons?",
-    "hr": "Koliko posto Britanaca misli da bi golim rukama pobijedilo srednje velikog psa?"
+    "hr": "Koliko posto Britanaca misli da bi golim rukama pobijedilo srednje velikog psa?",
+    "cs": "Kolik procent Britů si myslí, že by v souboji přemohli středně velkého psa beze zbraně?"
   },
   {
     "id": "fight-3",
@@ -1687,7 +1816,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Britons think they could beat a crocodile in a fight?",
-    "hr": "Koliko posto Britanaca misli da bi u borbi pobijedilo krokodila?"
+    "hr": "Koliko posto Britanaca misli da bi u borbi pobijedilo krokodila?",
+    "cs": "Kolik procent Britů si myslí, že by v souboji přemohli krokodýla?"
   },
   {
     "id": "skills-70",
@@ -1700,7 +1830,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans think they would pass their country's citizenship test?",
-    "hr": "Koliko posto Amerikanaca misli da bi prošlo test za američko državljanstvo?"
+    "hr": "Koliko posto Amerikanaca misli da bi prošlo test za američko državljanstvo?",
+    "cs": "Kolik procent Američanů si věří na test k získání amerického občanství?"
   },
   {
     "id": "skills-33",
@@ -1713,7 +1844,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans think they could survive a week alone in the wild?",
-    "hr": "Koliko posto Amerikanaca misli da bi preživjelo tjedan dana bez ikoga u divljini?"
+    "hr": "Koliko posto Amerikanaca misli da bi preživjelo tjedan dana bez ikoga u divljini?",
+    "cs": "Kolik procent Američanů věří, že by sami přežili týden v divočině?"
   },
   {
     "id": "skills-31",
@@ -1726,7 +1858,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans think they could deliver a baby in an emergency?",
-    "hr": "Koliko posto Amerikanaca misli da bi u nuždi moglo pomoći pri porodu?"
+    "hr": "Koliko posto Amerikanaca misli da bi u nuždi moglo pomoći pri porodu?",
+    "cs": "Kolik procent Američanů věří, že by v nouzi zvládli odrodit dítě?"
   },
   {
     "id": "skills-29",
@@ -1739,7 +1872,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans think they could escape from a sinking car?",
-    "hr": "Koliko posto Amerikanaca misli da bi se izvuklo iz auta koji tone?"
+    "hr": "Koliko posto Amerikanaca misli da bi se izvuklo iz auta koji tone?",
+    "cs": "Kolik procent Američanů věří, že by dokázali uniknout z potápějícího se auta?"
   },
   {
     "id": "skills-38",
@@ -1752,7 +1886,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans think they could do a random stranger's job for a day?",
-    "hr": "Koliko posto Amerikanaca misli da bi jedan dan moglo raditi posao bilo kojeg stranca?"
+    "hr": "Koliko posto Amerikanaca misli da bi jedan dan moglo raditi posao bilo kojeg stranca?",
+    "cs": "Kolik procent Američanů věří, že by den zvládli práci náhodného kolemjdoucího?"
   },
   {
     "id": "skills-53",
@@ -1765,7 +1900,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans say it is hard to accept a compliment?",
-    "hr": "Koliko posto Amerikanaca kaže da im je teško primiti kompliment?"
+    "hr": "Koliko posto Amerikanaca kaže da im je teško primiti kompliment?",
+    "cs": "Kolik procent Američanů těžko přijímá pochvaly?"
   },
   {
     "id": "habits-32",
@@ -1778,7 +1914,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans have had the bad habit of biting their nails?",
-    "hr": "Koliko posto Amerikanaca priznaje da je imalo lošu naviku griženja noktiju?"
+    "hr": "Koliko posto Amerikanaca priznaje da je imalo lošu naviku griženja noktiju?",
+    "cs": "Kolik procent Američanů mělo ve zvyku kousat si nehty?"
   },
   {
     "id": "habits-56",
@@ -1791,7 +1928,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans have had the bad habit of putting things off?",
-    "hr": "Koliko posto Amerikanaca priznaje lošu naviku da sve odgađa?"
+    "hr": "Koliko posto Amerikanaca priznaje lošu naviku da sve odgađa?",
+    "cs": "Kolik procent Američanů mělo ve zvyku odkládat povinnosti?"
   },
   {
     "id": "habits-26",
@@ -1804,7 +1942,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans have had the bad habit of picking their nose?",
-    "hr": "Koliko posto Amerikanaca priznaje da je imalo lošu naviku kopanja nosa?"
+    "hr": "Koliko posto Amerikanaca priznaje da je imalo lošu naviku kopanja nosa?",
+    "cs": "Kolik procent Američanů mělo ve zvyku šťourat se v nose?"
   },
   {
     "id": "habits-24",
@@ -1817,7 +1956,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans have had the bad habit of cracking their knuckles?",
-    "hr": "Koliko posto Amerikanaca priznaje lošu naviku pucketanja prstima?"
+    "hr": "Koliko posto Amerikanaca priznaje lošu naviku pucketanja prstima?",
+    "cs": "Kolik procent Američanů mělo ve zvyku prokřupávat si klouby?"
   },
   {
     "id": "habits-65",
@@ -1830,7 +1970,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans say that not exercising enough has been a bad habit of theirs?",
-    "hr": "Koliko posto Amerikanaca kaže da im je loša navika bila premalo vježbanja?"
+    "hr": "Koliko posto Amerikanaca kaže da im je loša navika bila premalo vježbanja?",
+    "cs": "Kolik procent Američanů přiznává, že zanedbávali pohyb?"
   },
   {
     "id": "habits-61",
@@ -1843,7 +1984,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans say that not saving enough money has been a bad habit of theirs?",
-    "hr": "Koliko posto Amerikanaca kaže da im je loša navika bila premalo štednje?"
+    "hr": "Koliko posto Amerikanaca kaže da im je loša navika bila premalo štednje?",
+    "cs": "Kolik procent Američanů přiznává, že si málo spořili?"
   },
   {
     "id": "habits-22",
@@ -1856,7 +1998,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans say that lying has been a bad habit of theirs?",
-    "hr": "Koliko posto Amerikanaca kaže da im je laganje bilo loša navika?"
+    "hr": "Koliko posto Amerikanaca kaže da im je laganje bilo loša navika?",
+    "cs": "Kolik procent Američanů mělo ve zvyku lhát?"
   },
   {
     "id": "habits-34",
@@ -1869,7 +2012,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans say that swearing has been a bad habit of theirs?",
-    "hr": "Koliko posto Amerikanaca kaže da im je psovanje bilo loša navika?"
+    "hr": "Koliko posto Amerikanaca kaže da im je psovanje bilo loša navika?",
+    "cs": "Kolik procent Američanů mělo ve zvyku mluvit sprostě?"
   },
   {
     "id": "habits-7",
@@ -1882,7 +2026,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans have had a problem with walking in their sleep?",
-    "hr": "Koliko posto Amerikanaca je imalo problem s mjesečarenjem?"
+    "hr": "Koliko posto Amerikanaca je imalo problem s mjesečarenjem?",
+    "cs": "Kolik procent Američanů mělo potíže s náměsíčností?"
   },
   {
     "id": "habits-13",
@@ -1895,7 +2040,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans have had a problem with talking in their sleep?",
-    "hr": "Koliko posto Amerikanaca je imalo problem s pričanjem u snu?"
+    "hr": "Koliko posto Amerikanaca je imalo problem s pričanjem u snu?",
+    "cs": "Kolik procent Američanů mělo potíže s mluvením ze spaní?"
   },
   {
     "id": "habits-17",
@@ -1908,7 +2054,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans have had the bad habit of talking with their mouth full?",
-    "hr": "Koliko posto Amerikanaca priznaje lošu naviku da priča punih usta?"
+    "hr": "Koliko posto Amerikanaca priznaje lošu naviku da priča punih usta?",
+    "cs": "Kolik procent Američanů mělo ve zvyku mluvit s plnou pusou?"
   },
   {
     "id": "habits-12",
@@ -1921,7 +2068,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans have had the bad habit of leaving the toilet seat up?",
-    "hr": "Koliko posto Amerikanaca priznaje lošu naviku da ne spusti dasku na zahodu?"
+    "hr": "Koliko posto Amerikanaca priznaje lošu naviku da ne spusti dasku na zahodu?",
+    "cs": "Kolik procent Američanů mělo ve zvyku nechávat zvednuté prkénko na záchodě?"
   },
   {
     "id": "habits-49",
@@ -1934,7 +2082,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans have had the bad habit of staying up late?",
-    "hr": "Koliko posto Amerikanaca priznaje lošu naviku da predugo ostaje budno?"
+    "hr": "Koliko posto Amerikanaca priznaje lošu naviku da predugo ostaje budno?",
+    "cs": "Kolik procent Američanů mělo ve zvyku ponocovat?"
   },
   {
     "id": "habits-43",
@@ -1947,7 +2096,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans say that being lazy has been a bad habit of theirs?",
-    "hr": "Koliko posto Amerikanaca kaže da im je lijenost bila loša navika?"
+    "hr": "Koliko posto Amerikanaca kaže da im je lijenost bila loša navika?",
+    "cs": "Kolik procent Američanů přiznává, že měli ve zvyku lenošit?"
   },
   {
     "id": "habits-36",
@@ -1960,7 +2110,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans say that being messy has been a bad habit of theirs?",
-    "hr": "Koliko posto Amerikanaca kaže da im je neurednost bila loša navika?"
+    "hr": "Koliko posto Amerikanaca kaže da im je neurednost bila loša navika?",
+    "cs": "Kolik procent Američanů přiznává, že kolem sebe dělali nepořádek?"
   },
   {
     "id": "habits-21",
@@ -1973,7 +2124,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans say that playing too many video games was a bad habit of theirs?",
-    "hr": "Koliko posto Amerikanaca kaže da im je loša navika bila previše videoigara?"
+    "hr": "Koliko posto Amerikanaca kaže da im je loša navika bila previše videoigara?",
+    "cs": "Kolik procent Američanů přiznává, že to přeháněli s videohrami?"
   },
   {
     "id": "habits-14",
@@ -1986,7 +2138,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans say that not taking out the rubbish was a bad habit of theirs?",
-    "hr": "Koliko posto Amerikanaca kaže da im je loša navika bila ne iznositi smeće?"
+    "hr": "Koliko posto Amerikanaca kaže da im je loša navika bila ne iznositi smeće?",
+    "cs": "Kolik procent Američanů přiznává, že nevynášeli odpadky?"
   },
   {
     "id": "habits-10",
@@ -1999,7 +2152,8 @@
     "checked": "2026-12-23",
     "family": false,
     "en": "What percent of Americans say that stealing has been a bad habit of theirs?",
-    "hr": "Koliko posto Amerikanaca kaže da im je krađa bila loša navika?"
+    "hr": "Koliko posto Amerikanaca kaže da im je krađa bila loša navika?",
+    "cs": "Kolik procent Američanů přiznává, že měli ve zvyku krást?"
   },
   {
     "id": "habits-46",
@@ -2012,7 +2166,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans say that spending too much has been a bad habit of theirs?",
-    "hr": "Koliko posto Amerikanaca kaže da im je loša navika bila previše trošiti?"
+    "hr": "Koliko posto Amerikanaca kaže da im je loša navika bila previše trošiti?",
+    "cs": "Kolik procent Američanů přiznává, že příliš utráceli?"
   },
   {
     "id": "phone-97",
@@ -2025,7 +2180,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans have a smartphone?",
-    "hr": "Koliko posto Amerikanaca ima pametni telefon?"
+    "hr": "Koliko posto Amerikanaca ima pametni telefon?",
+    "cs": "Kolik procent Američanů má chytrý telefon?"
   },
   {
     "id": "phone-57",
@@ -2038,7 +2194,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans look at screens for at least five hours a day?",
-    "hr": "Koliko posto Amerikanaca barem pet sati na dan gleda u ekrane?"
+    "hr": "Koliko posto Amerikanaca barem pet sati na dan gleda u ekrane?",
+    "cs": "Kolik procent Američanů se denně dívá do obrazovek aspoň pět hodin?"
   },
   {
     "id": "phone-20",
@@ -2051,7 +2208,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans sleep with their phone on the bed?",
-    "hr": "Koliko posto Amerikanaca spava s mobitelom na krevetu?"
+    "hr": "Koliko posto Amerikanaca spava s mobitelom na krevetu?",
+    "cs": "Kolik procent Američanů spí s telefonem na posteli?"
   },
   {
     "id": "phone-44",
@@ -2064,7 +2222,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans use their phone within ten minutes of waking up?",
-    "hr": "Koliko posto Amerikanaca uzme mobitel u prvih deset minuta nakon buđenja?"
+    "hr": "Koliko posto Amerikanaca uzme mobitel u prvih deset minuta nakon buđenja?",
+    "cs": "Kolik procent Američanů vezme do deseti minut po probuzení do ruky telefon?"
   },
   {
     "id": "phone-46",
@@ -2077,7 +2236,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans say they waste too much time on their phone?",
-    "hr": "Koliko posto Amerikanaca kaže da na mobitelu gubi previše vremena?"
+    "hr": "Koliko posto Amerikanaca kaže da na mobitelu gubi previše vremena?",
+    "cs": "Kolik procent Američanů si myslí, že na telefonu ztrácí příliš času?"
   },
   {
     "id": "phone-42",
@@ -2090,7 +2250,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans get nervous when they do not have their phone?",
-    "hr": "Koliko posto Amerikanaca je nervozno kad nema mobitel pri ruci?"
+    "hr": "Koliko posto Amerikanaca je nervozno kad nema mobitel pri ruci?",
+    "cs": "Kolik procent Američanů znervózní, když u sebe nemá telefon?"
   },
   {
     "id": "phone-28",
@@ -2103,7 +2264,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans look at their phone during a date?",
-    "hr": "Koliko posto Amerikanaca gleda u mobitel na spoju?"
+    "hr": "Koliko posto Amerikanaca gleda u mobitel na spoju?",
+    "cs": "Kolik procent Američanů kontroluje telefon i na rande?"
   },
   {
     "id": "phone-79",
@@ -2116,7 +2278,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans say it is not okay to check your phone on a date?",
-    "hr": "Koliko posto Amerikanaca kaže da nije u redu gledati u mobitel na spoju?"
+    "hr": "Koliko posto Amerikanaca kaže da nije u redu gledati u mobitel na spoju?",
+    "cs": "Kolik procent Američanů považuje kontrolování telefonu na rande za nevhodné?"
   },
   {
     "id": "phone-65",
@@ -2129,7 +2292,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans say a break from their phone would be easy?",
-    "hr": "Koliko posto Amerikanaca kaže da bi im odmor od mobitela lako pao?"
+    "hr": "Koliko posto Amerikanaca kaže da bi im odmor od mobitela lako pao?",
+    "cs": "Kolik procent Američanů by podle svých slov snadno zvládlo pauzu od telefonu?"
   },
   {
     "id": "phone-12",
@@ -2142,7 +2306,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans say they could live without their phone for more than a year?",
-    "hr": "Koliko posto Amerikanaca kaže da bi bez mobitela izdržalo više od godinu dana?"
+    "hr": "Koliko posto Amerikanaca kaže da bi bez mobitela izdržalo više od godinu dana?",
+    "cs": "Kolik procent Američanů by prý bez telefonu vydrželo přes rok?"
   },
   {
     "id": "phone-8",
@@ -2155,7 +2320,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans could last an hour or less without their phone?",
-    "hr": "Koliko posto Amerikanaca kaže da bi bez mobitela izdržalo najviše jedan sat?"
+    "hr": "Koliko posto Amerikanaca kaže da bi bez mobitela izdržalo najviše jedan sat?",
+    "cs": "Kolik procent Američanů by bez telefonu vydrželo nanejvýš hodinu?"
   },
   {
     "id": "classic-55",
@@ -2168,7 +2334,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans still send letters by post?",
-    "hr": "Koliko posto Amerikanaca još šalje pisma poštom?"
+    "hr": "Koliko posto Amerikanaca još šalje pisma poštom?",
+    "cs": "Kolik procent Američanů pořád posílá dopisy poštou?"
   },
   {
     "id": "classic-29",
@@ -2181,7 +2348,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans still have a landline phone?",
-    "hr": "Koliko posto Amerikanaca još ima fiksni telefon?"
+    "hr": "Koliko posto Amerikanaca još ima fiksni telefon?",
+    "cs": "Kolik procent Američanů má ještě pevnou linku?"
   },
   {
     "id": "classic-23",
@@ -2194,7 +2362,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans still use paper maps?",
-    "hr": "Koliko posto Amerikanaca još koristi papirnate karte?"
+    "hr": "Koliko posto Amerikanaca još koristi papirnate karte?",
+    "cs": "Kolik procent Američanů stále používá papírové mapy?"
   },
   {
     "id": "classic-41",
@@ -2207,7 +2376,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans still watch DVDs?",
-    "hr": "Koliko posto Amerikanaca još gleda DVD-e?"
+    "hr": "Koliko posto Amerikanaca još gleda DVD-e?",
+    "cs": "Kolik procent Američanů se ještě dívá na DVD?"
   },
   {
     "id": "classic-13",
@@ -2220,7 +2390,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans still watch VHS tapes?",
-    "hr": "Koliko posto Amerikanaca još gleda videokasete?"
+    "hr": "Koliko posto Amerikanaca još gleda videokasete?",
+    "cs": "Kolik procent Američanů se ještě dívá na videokazety VHS?"
   },
   {
     "id": "classic-10",
@@ -2233,7 +2404,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans still listen to music cassettes?",
-    "hr": "Koliko posto Amerikanaca još sluša glazbu na kasetama?"
+    "hr": "Koliko posto Amerikanaca još sluša glazbu na kasetama?",
+    "cs": "Kolik procent Američanů ještě poslouchá hudbu z kazet?"
   },
   {
     "id": "classic-18",
@@ -2246,7 +2418,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans listen to vinyl records?",
-    "hr": "Koliko posto Amerikanaca sluša gramofonske ploče?"
+    "hr": "Koliko posto Amerikanaca sluša gramofonske ploče?",
+    "cs": "Kolik procent Američanů poslouchá gramofonové desky?"
   },
   {
     "id": "classic-48",
@@ -2259,7 +2432,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans own a dictionary?",
-    "hr": "Koliko posto Amerikanaca ima rječnik?"
+    "hr": "Koliko posto Amerikanaca ima rječnik?",
+    "cs": "Kolik procent Američanů vlastní slovník?"
   },
   {
     "id": "classic-20",
@@ -2272,7 +2446,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans still send faxes?",
-    "hr": "Koliko posto Amerikanaca još šalje faksove?"
+    "hr": "Koliko posto Amerikanaca još šalje faksove?",
+    "cs": "Kolik procent Američanů ještě posílá faxy?"
   },
   {
     "id": "classic-4",
@@ -2285,7 +2460,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans still use public pay phones?",
-    "hr": "Koliko posto Amerikanaca još koristi telefonske govornice?"
+    "hr": "Koliko posto Amerikanaca još koristi telefonske govornice?",
+    "cs": "Kolik procent Američanů ještě používá telefonní automaty?"
   },
   {
     "id": "classic-23-2",
@@ -2298,7 +2474,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans still read printed newspapers?",
-    "hr": "Koliko posto Amerikanaca još čita tiskane novine?"
+    "hr": "Koliko posto Amerikanaca još čita tiskane novine?",
+    "cs": "Kolik procent Američanů pořád čte tištěné noviny?"
   },
   {
     "id": "classic-49",
@@ -2311,7 +2488,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans cook from cookbooks?",
-    "hr": "Koliko posto Amerikanaca kuha po receptima iz kuharice?"
+    "hr": "Koliko posto Amerikanaca kuha po receptima iz kuharice?",
+    "cs": "Kolik procent Američanů vaří podle kuchařek?"
   },
   {
     "id": "classic-12",
@@ -2324,7 +2502,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans write to a pen pal?",
-    "hr": "Koliko posto Amerikanaca se dopisuje pismima s prijateljem iz daljine?"
+    "hr": "Koliko posto Amerikanaca se dopisuje pismima s prijateljem iz daljine?",
+    "cs": "Kolik procent Američanů si s někým dopisuje?"
   },
   {
     "id": "classic-45",
@@ -2337,7 +2516,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans own a pocket calculator?",
-    "hr": "Koliko posto Amerikanaca ima džepni kalkulator?"
+    "hr": "Koliko posto Amerikanaca ima džepni kalkulator?",
+    "cs": "Kolik procent Američanů má kapesní kalkulačku?"
   },
   {
     "id": "classic-57",
@@ -2350,7 +2530,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans own a printer?",
-    "hr": "Koliko posto Amerikanaca ima pisač?"
+    "hr": "Koliko posto Amerikanaca ima pisač?",
+    "cs": "Kolik procent Američanů má tiskárnu?"
   },
   {
     "id": "coffee-75",
@@ -2363,7 +2544,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans drink coffee?",
-    "hr": "Koliko posto Amerikanaca pije kavu?"
+    "hr": "Koliko posto Amerikanaca pije kavu?",
+    "cs": "Kolik procent Američanů pije kávu?"
   },
   {
     "id": "coffee-4",
@@ -2376,7 +2558,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans drink more than five cups of coffee a day?",
-    "hr": "Koliko posto Amerikanaca pije više od pet šalica kave na dan?"
+    "hr": "Koliko posto Amerikanaca pije više od pet šalica kave na dan?",
+    "cs": "Kolik procent Američanů vypije přes pět šálků kávy denně?"
   },
   {
     "id": "coffee-30",
@@ -2389,7 +2572,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of American coffee drinkers take it without anything sweet?",
-    "hr": "Koliko posto Amerikanaca kavu pije bez ičega slatkog?"
+    "hr": "Koliko posto Amerikanaca kavu pije bez ičega slatkog?",
+    "cs": "Kolik procent Američanů pijících kávu si ji nijak nesladí?"
   },
   {
     "id": "coffee-31",
@@ -2402,7 +2586,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans who drink caffeine feel bad when they stop?",
-    "hr": "Koliko posto Amerikanaca koji piju kavu s kofeinom loše se osjeća bez nje?"
+    "hr": "Koliko posto Amerikanaca koji piju kavu s kofeinom loše se osjeća bez nje?",
+    "cs": "Kolik procent Američanů užívajících kofein se necítí dobře, když ho vysadí?"
   },
   {
     "id": "coffee-36",
@@ -2415,7 +2600,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans think that a little coffee is good for your health?",
-    "hr": "Koliko posto Amerikanaca misli da je umjereno pijenje kave zdravo?"
+    "hr": "Koliko posto Amerikanaca misli da je umjereno pijenje kave zdravo?",
+    "cs": "Kolik procent Američanů si myslí, že trocha kávy prospívá zdraví?"
   },
   {
     "id": "coffee-17",
@@ -2428,7 +2614,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of American coffee drinkers make instant coffee at home?",
-    "hr": "Koliko posto Amerikanaca koji piju kavu kod kuće pripremi i instant kavu?"
+    "hr": "Koliko posto Amerikanaca koji piju kavu kod kuće pripremi i instant kavu?",
+    "cs": "Kolik procent Američanů pijících kávu si doma dělá instantní kávu?"
   },
   {
     "id": "tattoo-32",
@@ -2441,7 +2628,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans have a tattoo?",
-    "hr": "Koliko posto Amerikanaca ima tetovažu?"
+    "hr": "Koliko posto Amerikanaca ima tetovažu?",
+    "cs": "Kolik procent Američanů má tetování?"
   },
   {
     "id": "tattoo-22",
@@ -2454,7 +2642,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans have more than one tattoo?",
-    "hr": "Koliko posto Amerikanaca ima više od jedne tetovaže?"
+    "hr": "Koliko posto Amerikanaca ima više od jedne tetovaže?",
+    "cs": "Kolik procent Američanů má víc než jedno tetování?"
   },
   {
     "id": "tattoo-24",
@@ -2467,7 +2656,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans with a tattoo regret one of them?",
-    "hr": "Koliko posto Amerikanaca s tetovažom neku od njih požali?"
+    "hr": "Koliko posto Amerikanaca s tetovažom neku od njih požali?",
+    "cs": "Kolik procent Američanů s tetováním některého ze svých tetování lituje?"
   },
   {
     "id": "tattoo-69",
@@ -2480,7 +2670,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans with a tattoo got one in memory or honour of someone or something?",
-    "hr": "Koliko posto Amerikanaca s tetovažom ima neku u čast ili spomen na nekoga ili nešto?"
+    "hr": "Koliko posto Amerikanaca s tetovažom ima neku u čast ili spomen na nekoga ili nešto?",
+    "cs": "Kolik procent Američanů s tetováním má nějaké na památku či na něčí počest?"
   },
   {
     "id": "tattoo-13",
@@ -2493,7 +2684,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans over 65 have a tattoo?",
-    "hr": "Koliko posto Amerikanaca starijih od 65 ima tetovažu?"
+    "hr": "Koliko posto Amerikanaca starijih od 65 ima tetovažu?",
+    "cs": "Kolik procent Američanů starších 65 let má tetování?"
   },
   {
     "id": "tattoo-46",
@@ -2506,7 +2698,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans between 30 and 49 have a tattoo?",
-    "hr": "Koliko posto Amerikanaca između 30 i 49 godina ima tetovažu?"
+    "hr": "Koliko posto Amerikanaca između 30 i 49 godina ima tetovažu?",
+    "cs": "Kolik procent Američanů ve věku 30 až 49 let má tetování?"
   },
   {
     "id": "stars-27",
@@ -2519,7 +2712,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans believe in astrology?",
-    "hr": "Koliko posto Amerikanaca vjeruje u astrologiju?"
+    "hr": "Koliko posto Amerikanaca vjeruje u astrologiju?",
+    "cs": "Kolik procent Američanů věří na astrologii?"
   },
   {
     "id": "stars-28",
@@ -2532,7 +2726,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans check their horoscope at least once a year?",
-    "hr": "Koliko posto Amerikanaca barem jednom godišnje pogleda horoskop?"
+    "hr": "Koliko posto Amerikanaca barem jednom godišnje pogleda horoskop?",
+    "cs": "Kolik procent Američanů si aspoň jednou za rok přečte horoskop?"
   },
   {
     "id": "stars-11",
@@ -2545,7 +2740,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans use tarot cards?",
-    "hr": "Koliko posto Amerikanaca koristi tarot karte?"
+    "hr": "Koliko posto Amerikanaca koristi tarot karte?",
+    "cs": "Kolik procent Američanů používá tarotové karty?"
   },
   {
     "id": "stars-6",
@@ -2558,7 +2754,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans go to a fortune teller at least once a year?",
-    "hr": "Koliko posto Amerikanaca barem jednom godišnje ide kod gatare?"
+    "hr": "Koliko posto Amerikanaca barem jednom godišnje ide kod gatare?",
+    "cs": "Kolik procent Američanů zajde aspoň jednou ročně k věštci či věštkyni?"
   },
   {
     "id": "social-83",
@@ -2571,7 +2768,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans use YouTube?",
-    "hr": "Koliko posto Amerikanaca koristi YouTube?"
+    "hr": "Koliko posto Amerikanaca koristi YouTube?",
+    "cs": "Kolik procent Američanů používá YouTube?"
   },
   {
     "id": "social-68",
@@ -2584,7 +2782,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans use Facebook?",
-    "hr": "Koliko posto Amerikanaca koristi Facebook?"
+    "hr": "Koliko posto Amerikanaca koristi Facebook?",
+    "cs": "Kolik procent Američanů používá Facebook?"
   },
   {
     "id": "social-47",
@@ -2597,7 +2796,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans use Instagram?",
-    "hr": "Koliko posto Amerikanaca koristi Instagram?"
+    "hr": "Koliko posto Amerikanaca koristi Instagram?",
+    "cs": "Kolik procent Američanů používá Instagram?"
   },
   {
     "id": "social-33",
@@ -2610,7 +2810,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans use TikTok?",
-    "hr": "Koliko posto Amerikanaca koristi TikTok?"
+    "hr": "Koliko posto Amerikanaca koristi TikTok?",
+    "cs": "Kolik procent Američanů používá TikTok?"
   },
   {
     "id": "social-3",
@@ -2623,7 +2824,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans use the app BeReal?",
-    "hr": "Koliko posto Amerikanaca koristi aplikaciju BeReal?"
+    "hr": "Koliko posto Amerikanaca koristi aplikaciju BeReal?",
+    "cs": "Kolik procent Američanů používá aplikaci BeReal?"
   },
   {
     "id": "meals-50",
@@ -2636,7 +2838,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans say that dinner is their favourite meal?",
-    "hr": "Koliko posto Amerikanaca kaže da im je večera najdraži obrok?"
+    "hr": "Koliko posto Amerikanaca kaže da im je večera najdraži obrok?",
+    "cs": "Kolik procent Američanů má ze všech jídel dne nejraději večeři?"
   },
   {
     "id": "meals-63",
@@ -2649,7 +2852,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans watch TV while they have dinner?",
-    "hr": "Koliko posto Amerikanaca uz večeru gleda televiziju?"
+    "hr": "Koliko posto Amerikanaca uz večeru gleda televiziju?",
+    "cs": "Kolik procent Američanů při večeři sleduje televizi?"
   },
   {
     "id": "meals-41",
@@ -2662,7 +2866,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans talk to each other during dinner?",
-    "hr": "Koliko posto Amerikanaca uz večeru razgovara s drugima?"
+    "hr": "Koliko posto Amerikanaca uz večeru razgovara s drugima?",
+    "cs": "Kolik procent Američanů si při večeři povídá?"
   },
   {
     "id": "meals-31",
@@ -2675,7 +2880,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans always eat breakfast?",
-    "hr": "Koliko posto Amerikanaca uvijek doručkuje?"
+    "hr": "Koliko posto Amerikanaca uvijek doručkuje?",
+    "cs": "Kolik procent Američanů vždycky snídá?"
   },
   {
     "id": "meals-33",
@@ -2688,7 +2894,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans eat dinner alone?",
-    "hr": "Koliko posto Amerikanaca večera bez društva?"
+    "hr": "Koliko posto Amerikanaca večera bez društva?",
+    "cs": "Kolik procent Američanů večeří o samotě?"
   },
   {
     "id": "meals-51",
@@ -2701,7 +2908,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans eat dinner at a table?",
-    "hr": "Koliko posto Amerikanaca večera za stolom?"
+    "hr": "Koliko posto Amerikanaca večera za stolom?",
+    "cs": "Kolik procent Američanů večeří u stolu?"
   },
   {
     "id": "meals-25",
@@ -2714,7 +2922,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans eat dinner on the sofa?",
-    "hr": "Koliko posto Amerikanaca večera na kauču?"
+    "hr": "Koliko posto Amerikanaca večera na kauču?",
+    "cs": "Kolik procent Američanů večeří na gauči?"
   },
   {
     "id": "meals-21",
@@ -2727,7 +2936,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans hate cleaning up after a meal?",
-    "hr": "Koliko posto Amerikanaca mrzi pospremanje nakon jela?"
+    "hr": "Koliko posto Amerikanaca mrzi pospremanje nakon jela?",
+    "cs": "Kolik procent Američanů nesnáší uklízení po jídle?"
   },
   {
     "id": "meals-10",
@@ -2740,7 +2950,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans finish breakfast in under five minutes?",
-    "hr": "Koliko posto Amerikanaca doručak pojede za manje od pet minuta?"
+    "hr": "Koliko posto Amerikanaca doručak pojede za manje od pet minuta?",
+    "cs": "Kolik procent Američanů zvládne snídani za méně než pět minut?"
   },
   {
     "id": "gifts-52",
@@ -2753,7 +2964,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Britons would be happy with a second-hand Christmas gift?",
-    "hr": "Koliko posto Britanaca bi se obradovalo rabljenom božićnom daru?"
+    "hr": "Koliko posto Britanaca bi se obradovalo rabljenom božićnom daru?",
+    "cs": "Kolik procent Britů by potěšil vánoční dárek z druhé ruky?"
   },
   {
     "id": "gifts-19",
@@ -2766,7 +2978,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Britons plan to give somebody a second-hand gift this Christmas?",
-    "hr": "Koliko posto Britanaca će za ovaj Božić vjerojatno kupiti rabljen dar?"
+    "hr": "Koliko posto Britanaca će za ovaj Božić vjerojatno kupiti rabljen dar?",
+    "cs": "Kolik procent Britů letos plánuje dát někomu k Vánocům dárek z druhé ruky?"
   },
   {
     "id": "gifts-69",
@@ -2779,7 +2992,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Britons would like to get second-hand records or other music items?",
-    "hr": "Koliko posto Britanaca bi se obradovalo rabljenim pločama i sličnim glazbenim stvarima?"
+    "hr": "Koliko posto Britanaca bi se obradovalo rabljenim pločama i sličnim glazbenim stvarima?",
+    "cs": "Kolik procent Britů by uvítalo desky či jiné hudební dárky z druhé ruky?"
   },
   {
     "id": "gifts-37",
@@ -2792,7 +3006,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Britons would be happy to get second-hand clothes or shoes?",
-    "hr": "Koliko posto Britanaca bi se obradovalo rabljenoj odjeći ili cipelama?"
+    "hr": "Koliko posto Britanaca bi se obradovalo rabljenoj odjeći ili cipelama?",
+    "cs": "Kolik procent Britů by potěšilo oblečení nebo boty z druhé ruky?"
   },
   {
     "id": "gifts-47",
@@ -2805,7 +3020,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Britons would be happy to get second-hand toys or games?",
-    "hr": "Koliko posto Britanaca bi se obradovalo rabljenim igračkama ili igrama?"
+    "hr": "Koliko posto Britanaca bi se obradovalo rabljenim igračkama ili igrama?",
+    "cs": "Kolik procent Britů by potěšily hračky či hry z druhé ruky?"
   },
   {
     "id": "aliens-57",
@@ -2818,7 +3034,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans think that aliens exist?",
-    "hr": "Koliko posto Amerikanaca misli da izvanzemaljci postoje?"
+    "hr": "Koliko posto Amerikanaca misli da izvanzemaljci postoje?",
+    "cs": "Kolik procent Američanů věří, že existují mimozemšťané?"
   },
   {
     "id": "aliens-24",
@@ -2831,7 +3048,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans say they have seen a UFO?",
-    "hr": "Koliko posto Amerikanaca kaže da je vidjelo NLO?"
+    "hr": "Koliko posto Amerikanaca kaže da je vidjelo NLO?",
+    "cs": "Kolik procent Američanů tvrdí, že vidělo UFO?"
   },
   {
     "id": "aliens-26",
@@ -2844,7 +3062,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans think that the Loch Ness monster exists?",
-    "hr": "Koliko posto Amerikanaca misli da čudovište iz Loch Nessa postoji?"
+    "hr": "Koliko posto Amerikanaca misli da čudovište iz Loch Nessa postoji?",
+    "cs": "Kolik procent Američanů věří na lochnesskou příšeru?"
   },
   {
     "id": "aliens-31",
@@ -2857,7 +3076,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans think that Bigfoot exists?",
-    "hr": "Koliko posto Amerikanaca misli da Bigfoot postoji?"
+    "hr": "Koliko posto Amerikanaca misli da Bigfoot postoji?",
+    "cs": "Kolik procent Američanů věří, že existuje bigfoot?"
   },
   {
     "id": "aliens-19",
@@ -2870,7 +3090,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans expect contact with aliens within ten years?",
-    "hr": "Koliko posto Amerikanaca očekuje susret s izvanzemaljcima u idućih deset godina?"
+    "hr": "Koliko posto Amerikanaca očekuje susret s izvanzemaljcima u idućih deset godina?",
+    "cs": "Kolik procent Američanů očekává kontakt s mimozemšťany do deseti let?"
   },
   {
     "id": "aliens-35",
@@ -2883,7 +3104,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans think that aliens would be hostile?",
-    "hr": "Koliko posto Amerikanaca misli da bi izvanzemaljci bili neprijateljski raspoloženi?"
+    "hr": "Koliko posto Amerikanaca misli da bi izvanzemaljci bili neprijateljski raspoloženi?",
+    "cs": "Kolik procent Američanů si myslí, že by mimozemšťané byli nepřátelští?"
   },
   {
     "id": "aliens-17",
@@ -2896,7 +3118,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans think that aliens look as they do in films?",
-    "hr": "Koliko posto Amerikanaca misli da izvanzemaljci izgledaju kao u filmovima?"
+    "hr": "Koliko posto Amerikanaca misli da izvanzemaljci izgledaju kao u filmovima?",
+    "cs": "Kolik procent Američanů si myslí, že mimozemšťané vypadají jako ve filmech?"
   },
   {
     "id": "mars-45",
@@ -2909,7 +3132,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans expect to see humans land on Mars in their lifetime?",
-    "hr": "Koliko posto Amerikanaca očekuje da će doživjeti slijetanje ljudi na Mars?"
+    "hr": "Koliko posto Amerikanaca očekuje da će doživjeti slijetanje ljudi na Mars?",
+    "cs": "Kolik procent Američanů očekává, že se dožijí přistání lidí na Marsu?"
   },
   {
     "id": "mars-62",
@@ -2922,7 +3146,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans do not want to live on Mars for the rest of their lives?",
-    "hr": "Koliko posto Amerikanaca ne bi htjelo do kraja života živjeti na Marsu?"
+    "hr": "Koliko posto Amerikanaca ne bi htjelo do kraja života živjeti na Marsu?",
+    "cs": "Kolik procent Američanů nechce strávit zbytek života na Marsu?"
   },
   {
     "id": "clone-18",
@@ -2935,7 +3160,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Americans would clone themselves if they could?",
-    "hr": "Koliko posto Amerikanaca bi se kloniralo kad bi moglo?"
+    "hr": "Koliko posto Amerikanaca bi se kloniralo kad bi moglo?",
+    "cs": "Kolik procent Američanů by se nechalo naklonovat, kdyby to šlo?"
   },
   {
     "id": "sporteu-39",
@@ -2948,7 +3174,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of people in the EU never do sport?",
-    "hr": "Koliko posto ljudi u EU-u nikad se ne bavi sportom?"
+    "hr": "Koliko posto ljudi u EU-u nikad se ne bavi sportom?",
+    "cs": "Kolik procent obyvatel EU nikdy nesportuje?"
   },
   {
     "id": "sporteu-9",
@@ -2961,7 +3188,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of people in the EU exercise almost every day?",
-    "hr": "Koliko posto ljudi u EU-u vježba gotovo svaki dan?"
+    "hr": "Koliko posto ljudi u EU-u vježba gotovo svaki dan?",
+    "cs": "Kolik procent obyvatel EU cvičí skoro denně?"
   },
   {
     "id": "sporteu-72",
@@ -2974,7 +3202,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of people in the EU walk for at least ten minutes on four or more days a week?",
-    "hr": "Koliko posto ljudi u EU-u barem četiri dana u tjednu hoda barem deset minuta?"
+    "hr": "Koliko posto ljudi u EU-u barem četiri dana u tjednu hoda barem deset minuta?",
+    "cs": "Kolik procent obyvatel EU chodí aspoň deset minut pěšky nejméně čtyřikrát týdně?"
   },
   {
     "id": "sporteu-12",
@@ -2987,7 +3216,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of people in the EU sit for more than eight and a half hours a day?",
-    "hr": "Koliko posto ljudi u EU-u sjedi više od osam i pol sati na dan?"
+    "hr": "Koliko posto ljudi u EU-u sjedi više od osam i pol sati na dan?",
+    "cs": "Kolik procent obyvatel EU denně prosedí víc než osm a půl hodiny?"
   },
   {
     "id": "sporteu-93",
@@ -3000,7 +3230,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of people in the EU say that exercise is good for mental health?",
-    "hr": "Koliko posto ljudi u EU-u kaže da je vježbanje dobro za psihu?"
+    "hr": "Koliko posto ljudi u EU-u kaže da je vježbanje dobro za psihu?",
+    "cs": "Kolik procent obyvatel EU si myslí, že pohyb prospívá duševnímu zdraví?"
   },
   {
     "id": "sporthr-43",
@@ -3013,7 +3244,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of people in Croatia never do sport?",
-    "hr": "Koliko posto ljudi u Hrvatskoj nikad se ne bavi sportom?"
+    "hr": "Koliko posto ljudi u Hrvatskoj nikad se ne bavi sportom?",
+    "cs": "Kolik procent obyvatel Chorvatska nikdy nesportuje?"
   },
   {
     "id": "sporthr-8",
@@ -3026,7 +3258,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of people in Croatia exercise almost every day?",
-    "hr": "Koliko posto ljudi u Hrvatskoj vježba gotovo svaki dan?"
+    "hr": "Koliko posto ljudi u Hrvatskoj vježba gotovo svaki dan?",
+    "cs": "Kolik procent obyvatel Chorvatska cvičí skoro denně?"
   },
   {
     "id": "sporthr-70",
@@ -3039,7 +3272,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of people in Croatia walk for ten minutes on four or more days a week?",
-    "hr": "Koliko posto ljudi u Hrvatskoj barem četiri dana u tjednu hoda barem deset minuta?"
+    "hr": "Koliko posto ljudi u Hrvatskoj barem četiri dana u tjednu hoda barem deset minuta?",
+    "cs": "Kolik procent obyvatel Chorvatska chodí deset minut pěšky aspoň čtyři dny v týdnu?"
   },
   {
     "id": "sporthr-95",
@@ -3052,7 +3286,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of people in Croatia say that exercise is good for mental health?",
-    "hr": "Koliko posto ljudi u Hrvatskoj kaže da je vježbanje dobro za psihu?"
+    "hr": "Koliko posto ljudi u Hrvatskoj kaže da je vježbanje dobro za psihu?",
+    "cs": "Kolik procent obyvatel Chorvatska si myslí, že pohyb prospívá duševnímu zdraví?"
   },
   {
     "id": "books-44",
@@ -3065,7 +3300,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of people in Croatia read at least one book in the past year?",
-    "hr": "Koliko posto ljudi u Hrvatskoj je u zadnjih godinu dana pročitalo barem jednu knjigu?"
+    "hr": "Koliko posto ljudi u Hrvatskoj je u zadnjih godinu dana pročitalo barem jednu knjigu?",
+    "cs": "Kolik procent obyvatel Chorvatska přečetlo za poslední rok aspoň jednu knihu?"
   },
   {
     "id": "books-25",
@@ -3078,7 +3314,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of people in Croatia bought a book in the past three months?",
-    "hr": "Koliko posto ljudi u Hrvatskoj je u zadnja tri mjeseca kupilo knjigu?"
+    "hr": "Koliko posto ljudi u Hrvatskoj je u zadnja tri mjeseca kupilo knjigu?",
+    "cs": "Kolik procent obyvatel Chorvatska si za poslední tři měsíce koupilo knihu?"
   },
   {
     "id": "books-23",
@@ -3091,7 +3328,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of people in Croatia are members of a library?",
-    "hr": "Koliko posto ljudi u Hrvatskoj je član knjižnice?"
+    "hr": "Koliko posto ljudi u Hrvatskoj je član knjižnice?",
+    "cs": "Kolik procent obyvatel Chorvatska má průkazku do knihovny?"
   },
   {
     "id": "books-9",
@@ -3104,7 +3342,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of people in Croatia read e-books?",
-    "hr": "Koliko posto ljudi u Hrvatskoj čita e-knjige?"
+    "hr": "Koliko posto ljudi u Hrvatskoj čita e-knjige?",
+    "cs": "Kolik procent obyvatel Chorvatska čte e-knihy?"
   },
   {
     "id": "books-55",
@@ -3117,7 +3356,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of people in Croatia read daily news online?",
-    "hr": "Koliko posto ljudi u Hrvatskoj na internetu čita dnevne novine?"
+    "hr": "Koliko posto ljudi u Hrvatskoj na internetu čita dnevne novine?",
+    "cs": "Kolik procent obyvatel Chorvatska čte denní zprávy na internetu?"
   },
   {
     "id": "books-17",
@@ -3130,7 +3370,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of people in Croatia go to a book launch at least once a year?",
-    "hr": "Koliko posto ljudi u Hrvatskoj barem jednom godišnje ode na promociju knjige?"
+    "hr": "Koliko posto ljudi u Hrvatskoj barem jednom godišnje ode na promociju knjige?",
+    "cs": "Kolik procent obyvatel Chorvatska aspoň jednou ročně zajde na křest knihy?"
   },
   {
     "id": "net-51",
@@ -3143,7 +3384,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Croatian internet users shop online?",
-    "hr": "Koliko posto korisnika interneta u Hrvatskoj kupuje na internetu?"
+    "hr": "Koliko posto korisnika interneta u Hrvatskoj kupuje na internetu?",
+    "cs": "Kolik procent chorvatských uživatelů internetu nakupuje online?"
   },
   {
     "id": "net-32",
@@ -3156,7 +3398,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Croatian internet users have used AI tools such as ChatGPT?",
-    "hr": "Koliko posto korisnika interneta u Hrvatskoj koristi alate umjetne inteligencije poput ChatGPT-a?"
+    "hr": "Koliko posto korisnika interneta u Hrvatskoj koristi alate umjetne inteligencije poput ChatGPT-a?",
+    "cs": "Kolik procent chorvatských uživatelů internetu už použilo nástroje AI jako ChatGPT?"
   },
   {
     "id": "net-86",
@@ -3169,7 +3412,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Croatian internet users use e-mail?",
-    "hr": "Koliko posto korisnika interneta u Hrvatskoj koristi e-poštu?"
+    "hr": "Koliko posto korisnika interneta u Hrvatskoj koristi e-poštu?",
+    "cs": "Kolik procent chorvatských uživatelů internetu používá e-mail?"
   },
   {
     "id": "net-77",
@@ -3182,7 +3426,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Croatian internet users do their banking online?",
-    "hr": "Koliko posto korisnika interneta u Hrvatskoj koristi internetsko bankarstvo?"
+    "hr": "Koliko posto korisnika interneta u Hrvatskoj koristi internetsko bankarstvo?",
+    "cs": "Kolik procent chorvatských uživatelů internetu využívá internetové bankovnictví?"
   },
   {
     "id": "net-30",
@@ -3195,7 +3440,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Croatian online shoppers got a parcel late?",
-    "hr": "Koliko posto internetskih kupaca u Hrvatskoj je paket dobilo sa zakašnjenjem?"
+    "hr": "Koliko posto internetskih kupaca u Hrvatskoj je paket dobilo sa zakašnjenjem?",
+    "cs": "Kolik procent Chorvatů nakupujících online dostalo balíček pozdě?"
   },
   {
     "id": "cafes-17",
@@ -3208,7 +3454,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of people in Croatia sat in a café every day in 2008?",
-    "hr": "Koliko posto ljudi u Hrvatskoj je 2008. svaki dan sjedilo u kafiću?"
+    "hr": "Koliko posto ljudi u Hrvatskoj je 2008. svaki dan sjedilo u kafiću?",
+    "cs": "Kolik procent obyvatel Chorvatska v roce 2008 denně vysedávalo v kavárně?"
   },
   {
     "id": "cafes-5",
@@ -3221,7 +3468,8 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of people in Croatia went to a restaurant every week in 2008?",
-    "hr": "Koliko posto ljudi u Hrvatskoj je 2008. svaki tjedan išlo u restoran?"
+    "hr": "Koliko posto ljudi u Hrvatskoj je 2008. svaki tjedan išlo u restoran?",
+    "cs": "Kolik procent obyvatel Chorvatska chodilo v roce 2008 každý týden do restaurace?"
   },
   {
     "id": "cafes-61",
@@ -3234,6 +3482,7 @@
     "checked": "2026-12-23",
     "family": true,
     "en": "What percent of Croatian men went to a café every week in 2008?",
-    "hr": "Koliko posto muškaraca u Hrvatskoj je 2008. svaki tjedan išlo u kafić?"
+    "hr": "Koliko posto muškaraca u Hrvatskoj je 2008. svaki tjedan išlo u kafić?",
+    "cs": "Kolik procent mužů v Chorvatsku chodilo v roce 2008 každý týden do kavárny?"
   }
 ]

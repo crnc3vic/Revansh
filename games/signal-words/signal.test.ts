@@ -62,7 +62,7 @@ const agree = (state: State, tile: number) => {
 };
 
 it("deals 25 different words: 9, 8, 7 and one boiler", () => {
-  for (const lang of ["en", "hr"] as const) {
+  for (const lang of ["en", "hr", "cs"] as const) {
     const state = create(people(4, 3, lang));
     expect(state.tiles).toHaveLength(25);
     expect(new Set(state.tiles.map((t) => t.word)).size).toBe(25);
@@ -74,7 +74,7 @@ it("deals 25 different words: 9, 8, 7 and one boiler", () => {
 it("never tells a guesser, a helper or the wrong moment what a closed word is worth", () => {
   const colors = new RegExp(MARK_COLORS.join("|"), "i");
   const seen = { givers: 0, others: 0 };
-  for (const lang of ["en", "hr"] as const)
+  for (const lang of ["en", "hr", "cs"] as const)
     playMatch(game, {
       setup: { ...setup(8, 4, "full"), lang },
       audience: [9],

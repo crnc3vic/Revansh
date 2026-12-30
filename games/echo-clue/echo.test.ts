@@ -55,7 +55,7 @@ function asked(clues = ["ship", "night", "coast"], word?: string): State {
 
 it("never shows the word to the guesser before the answer", () => {
   let moments = 0;
-  for (const lang of ["en", "hr"] as const)
+  for (const lang of ["en", "hr", "cs"] as const)
     playMatch(game, {
       setup: { ...setup(5, 3, "full"), lang },
       eachStep: ({ state, steps }) => {
