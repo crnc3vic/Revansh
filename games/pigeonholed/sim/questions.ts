@@ -1,11 +1,8 @@
-import { type Rng, shuffle } from "@gamerr/kit";
+import { type ByLang, type Rng, shuffle } from "@gamerr/kit";
 import list from "../content/questions.json" with { type: "json" };
 
-export interface Question {
+export interface Question extends ByLang<string> {
   id: string;
-  en: string;
-  hr: string;
-  cs: string;
 }
 
 export const QUESTIONS: readonly Question[] = list;

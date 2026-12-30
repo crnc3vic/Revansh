@@ -25,7 +25,11 @@ export default {
   id: () => "q#",
   problems: (e) => [
     ...(/^Who\b.*\?$/.test(e.en) ? [] : ['"en" must begin with "Who" and end with a question mark']),
-    ...(/^Tko .*\?$/.test(e.hr) ? [] : ['"hr" must begin with "Tko" and end with a question mark']),
-    ...(/^Kdo .*\?$/.test(e.cs) ? [] : ['"cs" must begin with "Kdo" and end with a question mark']),
+    ...(e.hr === undefined || /^Tko .*\?$/.test(e.hr)
+      ? []
+      : ['"hr" must begin with "Tko" and end with a question mark']),
+    ...(e.cs === undefined || /^Kdo .*\?$/.test(e.cs)
+      ? []
+      : ['"cs" must begin with "Kdo" and end with a question mark']),
   ],
 } satisfies Content<Question>;

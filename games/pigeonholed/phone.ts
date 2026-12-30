@@ -1,4 +1,4 @@
-import { colorName, type Lang, type Layout } from "@gamerr/kit";
+import { colorName, inLang, type Lang, type Layout } from "@gamerr/kit";
 import {
   GUESSES,
   othersOf,
@@ -84,7 +84,7 @@ function asking(state: Readonly<State>, me: Readonly<Player>, task: Task, text: 
 export function questionFor(state: Readonly<State>, lang: Lang): string {
   const { question } = state;
   if (!question) return "";
-  return "id" in question ? questionAt(question.id)[lang] : question.text;
+  return "id" in question ? inLang(questionAt(question.id), lang) : question.text;
 }
 
 /** Two players can have the same name. */
