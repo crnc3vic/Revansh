@@ -1,24 +1,26 @@
-import { type Lang, type Rng, shuffle } from "@gamerr/kit";
-import { answersIn, DOODLES, type Doodle } from "@gamerr/kit/doodles";
+import { type ByLang, eachLang, type Lang, type Rng, shuffle } from "@gamerr/kit";
+import { answers, DOODLES, type Doodle } from "@gamerr/kit/doodles";
 import pack from "../content/words.json" with { type: "json" };
 
 export interface Word {
   id: string;
   /** All that counts as this word, by language. The first one is shown. */
-  names: Record<Lang, string[]>;
+  names: ByLang<string[]>;
   /** Only for words that a bot can draw. */
   doodle?: Doodle;
 }
 
+const OWN: readonly ({ id: string } & ByLang<string>)[] = pack;
+
 /** Things that bots can draw, then the words and phrases of this game. */
 export const WORDS: readonly Word[] = [
-  ...DOODLES.map((doodle) => ({
-    id: doodle.id,
-    names: { en: answersIn(doodle, "en"), hr: answersIn(doodle, "hr"), cs: answersIn(doodle, "cs") },
-    doodle,
-  })),
-  ...pack.map(({ id, en, hr, cs }) => ({ id, names: { en: [en], hr: [hr], cs: [cs] } })),
+  ...DOODLES.map((doodle) => ({ id: doodle.id, names: answers(doodle), doodle })),
+  ...OWN.map((word) => ({ id: word.id, names: eachLang(word, (name) => [name]) })),
 ];
+
+/** The language of a match: the wanted one, or English when words are missing in it. */
+export const wordLang = (wanted: Lang | undefined): Lang =>
+  wanted && WORDS.every((w) => w.names[wanted]) ? wanted : "en";
 
 const byId = new Map(WORDS.map((w) => [w.id, w]));
 

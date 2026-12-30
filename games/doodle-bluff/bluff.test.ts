@@ -3,6 +3,7 @@ import {
   createRng,
   type GameEvent,
   type Input,
+  inLang,
   input,
   MAX_SEATS,
   type MatchSetup,
@@ -97,7 +98,7 @@ describe("drawing and writing", () => {
     expect(state.phase).toBe("draw");
     expect(secret(state).id).toBe(second);
     for (const lang of ["en", "hr"] as const) {
-      const words = secret(state).words[lang].text;
+      const words = inLang(secret(state).words, lang).text;
       for (const p of state.players) {
         const screen = JSON.stringify(game.controls(state, p.seat, lang));
         expect(screen.toLowerCase().includes(words.toLowerCase())).toBe(p.seat === artist);
@@ -124,7 +125,7 @@ describe("drawing and writing", () => {
     const [a, b] = writers(state) as [Player, Player];
     act(state, say(state, a.seat, `The ${secret(state).words.en.text}!`));
     expect(a).toMatchObject({ refused: "true", title: null, sends: 1 });
-    act(state, say(state, a.seat, secret(state).words.hr.text));
+    act(state, say(state, a.seat, inLang(secret(state).words, "hr").text));
     expect(a.refused).toBe("true");
     act(state, say(state, a.seat, "shit happens"));
     expect(a.refused).toBe("rude");
@@ -161,7 +162,7 @@ describe("drawing and writing", () => {
     const state = people(3, { lang: "hr" });
     until(state, "vote");
     const { words } = secret(state);
-    expect(state.cards.find((c) => c.truth)?.text).toBe(tidy(words.hr.text, "hr"));
+    expect(state.cards.find((c) => c.truth)?.text).toBe(tidy(inLang(words, "hr").text, "hr"));
     expect(game.controls(state, artistOf(state) as number, "en")).toMatchObject({
       word: words.en.text,
     });

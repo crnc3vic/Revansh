@@ -1,4 +1,4 @@
-import { type Action, type Input, input, MAX_MESSAGE_BYTES, STEP } from "@gamerr/kit";
+import { type Action, type Input, inLang, input, MAX_MESSAGE_BYTES, STEP } from "@gamerr/kit";
 import { setup } from "@gamerr/kit/testing";
 import { describe, expect, it } from "vitest";
 import game from "./index.ts";
@@ -73,7 +73,7 @@ describe("the secret", () => {
     for (let seed = 0; seed < 12; seed++) {
       const state = start(5, seed, "quick");
       // The word may be part of the category or of a text, so look for it as a whole answer.
-      const name = wordOf(word(state)).names[lang][0] as string;
+      const name = inLang(wordOf(word(state)).names, lang)[0] as string;
       const leaks = (seat: number) => JSON.stringify(game.controls(state, seat, lang)).includes(name);
       const hidden = outsider(state);
       catchOutWatching(state, () => expect(leaks(hidden), `${name} in ${state.phase}`).toBe(false));
@@ -226,7 +226,7 @@ describe("votes and points", () => {
       const hidden = outsider(state);
       catchOut(state);
       until(state, "guess");
-      const value = (wordOf(word(state)).names.hr[0] as string).toUpperCase();
+      const value = (inLang(wordOf(word(state)).names, "hr")[0] as string).toUpperCase();
       act(state, { [hidden]: [{ type: "text", id: "g0", value, ...(draft ? { draft: true as const } : {}) }] });
       until(state, "reveal");
       expect(points(state)).toEqual([RULES.outsider, [0, 0, 0, 0]]);
@@ -281,7 +281,7 @@ describe("words", () => {
     expect(new Set(WORDS.map((w) => w.id)).size).toBe(WORDS.length);
     for (const lang of ["en", "hr"] as const)
       for (const category of CATEGORIES.keys()) {
-        const names = WORDS.filter((w) => w.category === category).map((w) => w.names[lang][0] as string);
+        const names = WORDS.filter((w) => w.category === category).map((w) => inLang(w.names, lang)[0] as string);
         expect(names.length).toBeGreaterThanOrEqual(12);
         expect(new Set(names).size).toBe(names.length);
         for (const name of names) expect(name.length, name).toBeLessThanOrEqual(24);

@@ -14,7 +14,7 @@ import {
   STEP,
   shuffle,
 } from "@gamerr/kit";
-import { cardOf, pickCards } from "./cards.ts";
+import { cardLang, cardOf, pickCards } from "./cards.ts";
 import { RULES } from "./rules.ts";
 import { copies, tidy } from "./text.ts";
 
@@ -120,7 +120,7 @@ export function create(setup: MatchSetup): State {
   );
   const state: State = {
     rng,
-    lang: setup.lang ?? "en",
+    lang: cardLang(setup.lang),
     filter: setup.filter !== false,
     deck: pickCards(rng, rounds * count + 1, setup.seen ?? []),
     rounds,

@@ -1,4 +1,4 @@
-import { LANGS } from "@gamerr/kit";
+import { type ByLang, eachLang, LANGS } from "@gamerr/kit";
 import type { Content } from "@gamerr/kit/content";
 import { drawingOf, PARTS } from "../sim/parts.ts";
 import type { Words } from "../sim/prompts.ts";
@@ -6,12 +6,9 @@ import { RULES } from "../sim/rules.ts";
 import { saysTruth, tidy } from "../sim/titles.ts";
 import { en } from "../text/en.ts";
 
-interface Entry {
+interface Entry extends ByLang<Words> {
   id: string;
   doodle: string;
-  en: Words;
-  hr: Words;
-  cs: Words;
 }
 
 /** What is wrong with a drawing. */
@@ -86,13 +83,15 @@ export default {
   id: (e) => e.en.text,
   problems: (e) => [
     ...LANGS.flatMap((lang) => {
-      const { text, lies } = e[lang];
+      const words = e[lang];
+      if (!words) return [];
+      const { text, lies } = words;
       return [
         ...[text, ...lies]
           .filter((title) => tidy(title, lang) !== title.toUpperCase())
           .map((title) => `"${title}" in "${lang}" must have no quotes, no article in front and no mark at the end`),
         ...lies
-          .filter((lie) => saysTruth(tidy(lie, lang), { ...e, words: { en: e.en, hr: e.hr, cs: e.cs } }))
+          .filter((lie) => saysTruth(tidy(lie, lang), { ...e, words: eachLang(e, (w) => w) }))
           .map((lie) => `the lie "${lie}" in "${lang}" says the same as the secret: write another lie`),
       ];
     }),

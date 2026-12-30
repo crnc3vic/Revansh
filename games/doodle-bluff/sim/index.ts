@@ -8,6 +8,7 @@ import {
   emptyDrawing,
   giveAwards,
   type Input,
+  inLang,
   isRude,
   type Lang,
   type MatchSetup,
@@ -19,7 +20,7 @@ import {
   shuffle,
 } from "@gamerr/kit";
 import { drawingOf } from "./parts.ts";
-import { type Prompt, pickPrompts, promptOf } from "./prompts.ts";
+import { type Prompt, pickPrompts, promptOf, titleLang } from "./prompts.ts";
 import { RULES } from "./rules.ts";
 import { keyOf, saysTruth, tidy } from "./titles.ts";
 
@@ -166,7 +167,7 @@ export function create(setup: MatchSetup): State {
   const state: State = {
     rng,
     filter: setup.filter !== false,
-    lang: setup.lang ?? "en",
+    lang: titleLang(setup.lang),
     artists,
     offers: pickPrompts(rng, artists.length * 2 + RULES.duels, setup.seen ?? []),
     taken: [],
@@ -316,7 +317,7 @@ function eachAction(state: State, inputs: readonly Input[], act: (p: Player, act
 
 function startDrawing(state: State, emit: Emit): void {
   state.taken[state.round] ??= offersNow(state)[0];
-  state.lies = shuffle(state.rng, secret(state).words[state.lang].lies).map((lie) => tidy(lie, state.lang));
+  state.lies = shuffle(state.rng, inLang(secret(state).words, state.lang).lies).map((lie) => tidy(lie, state.lang));
   enter(state, "draw", state.drawSeconds);
   emit({ type: "draw", buzz: state.players.map((p) => p.seat) });
 }
@@ -365,7 +366,9 @@ function check(state: Readonly<State>, raw: string): { text: string; refused: Re
 
 /** Collects all titles, fills up with titles of the game, and shuffles. */
 function hang(state: State, emit: Emit): void {
-  const cards: Card[] = [{ text: tidy(secret(state).words[state.lang].text, state.lang), truth: true, authors: [] }];
+  const cards: Card[] = [
+    { text: tidy(inLang(secret(state).words, state.lang).text, state.lang), truth: true, authors: [] },
+  ];
   const find = (text: string) => cards.find((c) => keyOf(c.text) === keyOf(text));
   for (const p of writers(state)) {
     if (p.title === null) {
@@ -451,7 +454,7 @@ function startDuel(state: State, emit: Emit): void {
   state.duel.count++;
   state.duel.out = [];
   newPage(state);
-  const { text, lies } = secret(state).words[state.lang];
+  const { text, lies } = inLang(secret(state).words, state.lang);
   state.cards = shuffle(state.rng, [text, ...shuffle(state.rng, lies).slice(0, 3)]).map((t) => ({
     text: tidy(t, state.lang),
     truth: t === text,

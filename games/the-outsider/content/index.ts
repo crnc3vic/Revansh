@@ -1,15 +1,12 @@
-import { LANGS, plainText, sameText, typos } from "@gamerr/kit";
+import { type ByLang, LANGS, plainText, sameText, typos } from "@gamerr/kit";
 import type { Content } from "@gamerr/kit/content";
 import { answersIn, DOODLES } from "@gamerr/kit/doodles";
 import { GROUPS } from "../sim/categories.ts";
 import { en } from "../text/en.ts";
 
-interface Entry {
+interface Entry extends ByLang<string> {
   id: string;
   category: string;
-  en: string;
-  hr: string;
-  cs: string;
 }
 
 export default {
@@ -31,18 +28,18 @@ export default {
     const group = GROUPS.find((g) => g.id === e.category);
     const shared = DOODLES.filter((d) => (group?.doodles as readonly string[] | undefined)?.includes(d.id));
     return LANGS.flatMap((lang) => {
+      const word = e[lang];
+      if (word === undefined) return [];
       const others = [
-        ...all.filter((o) => o !== e && o.category === e.category).map((o) => o[lang]),
+        ...all.filter((o) => o !== e && o.category === e.category).flatMap((o) => o[lang] ?? []),
         ...shared.flatMap((d) => answersIn(d, lang)),
       ];
       const near = (other: string) =>
-        sameText(other, e[lang], lang) ||
-        (other.length >= 5 && e[lang].length >= 5 && typos(plainText(other), plainText(e[lang])) <= 1);
+        sameText(other, word, lang) ||
+        (other.length >= 5 && word.length >= 5 && typos(plainText(other), plainText(word)) <= 1);
       return others
         .filter(near)
-        .map(
-          (other) => `"${e[lang]}" is too close to "${other}" in the category "${e.category}": leave this entry out`,
-        );
+        .map((other) => `"${word}" is too close to "${other}" in the category "${e.category}": leave this entry out`);
     });
   },
 } satisfies Content<Entry>;

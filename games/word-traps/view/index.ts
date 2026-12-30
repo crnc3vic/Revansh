@@ -1,4 +1,4 @@
-import { type GameEvent, seatIcon, seatLook, type View, type ViewContext } from "@gamerr/kit";
+import { type GameEvent, inLang, seatIcon, seatLook, type View, type ViewContext } from "@gamerr/kit";
 import { backdrop, el, setText } from "@gamerr/kit/dom";
 import { nameOf } from "../phone.ts";
 import {
@@ -108,7 +108,7 @@ class Office implements View<State> {
     const { text } = this;
     const racing = state.phase === "duel" || state.phase === "duelEnd" || state.phase === "over";
     setText(this.head, isDouble(state) ? text.double : text.round(state.round + 1, state.rounds));
-    setText(this.category, racing && state.duel.winner !== null ? "" : categoryNow(state)[this.ctx.lang]);
+    setText(this.category, racing && state.duel.winner !== null ? "" : inLang(categoryNow(state), this.ctx.lang));
     if (racing) setText(this.category, state.duel.tied.length > 1 ? text.duel : text.scores);
     if (state.phase === "scores") setText(this.category, text.scores);
     this.category.classList.toggle("long", (this.category.textContent ?? "").length > 22);

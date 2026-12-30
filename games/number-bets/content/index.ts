@@ -67,11 +67,15 @@ export default {
     ...(e.year === false || (e.year && e.unit)
       ? ['"year" is only there for a year, as true, and then without "unit"']
       : []),
-    ...LANGS.flatMap((lang) => [
-      ...(/[?.]$/.test(e[lang]) ? [] : [`"${lang}" must end with a question mark: "${e[lang]}"`]),
-      ...(new RegExp(`(?<!\\d)${e.answer}(?!\\d)`).test(e[lang].replace(/[.,\s]/g, ""))
-        ? [`"${lang}" gives the number away: "${e[lang]}"`]
-        : []),
-    ]),
+    ...LANGS.flatMap((lang) => {
+      const text = e[lang];
+      if (text === undefined) return [];
+      return [
+        ...(/[?.]$/.test(text) ? [] : [`"${lang}" must end with a question mark: "${text}"`]),
+        ...(new RegExp(`(?<!\\d)${e.answer}(?!\\d)`).test(text.replace(/[.,\s]/g, ""))
+          ? [`"${lang}" gives the number away: "${text}"`]
+          : []),
+      ];
+    }),
   ],
 } satisfies Content<Question>;

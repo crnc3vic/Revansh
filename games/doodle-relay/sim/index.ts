@@ -9,6 +9,7 @@ import {
   emptyDrawing,
   giveAwards,
   type Input,
+  inLang,
   isRude,
   type Lang,
   type MatchSetup,
@@ -21,7 +22,7 @@ import {
   shuffle,
 } from "@gamerr/kit";
 import { LONG, OPTIONS, PENS, RULES } from "./rules.ts";
-import { pickWords, wordOf } from "./words.ts";
+import { pickWords, wordLang, wordOf } from "./words.ts";
 
 export type Phase = "draw" | "guess" | "post" | "show" | "voteDrawing" | "voteMistake" | "results" | "over";
 
@@ -163,7 +164,7 @@ export function create(setup: MatchSetup): State {
   const seats = shuffle(rng, setup.seats);
   const n = seats.length;
   const quick = setup.length === "quick";
-  const lang = setup.lang ?? "en";
+  const lang = wordLang(setup.lang);
   const words = pickWords(
     rng,
     seats.map((s) => s.bot),
@@ -204,7 +205,7 @@ export function create(setup: MatchSetup): State {
     })),
     letters: words.map((word) => ({
       word,
-      text: wordOf(word).names[lang][0] as string,
+      text: inLang(wordOf(word).names, lang)[0] as string,
       entries: [],
       delivered: false,
     })),
@@ -348,7 +349,7 @@ function endStep(state: State, emit: Emit): void {
 }
 
 const isWord = (state: Readonly<State>, letter: Readonly<Letter>, text: string): boolean =>
-  wordOf(letter.word).names[state.lang].some((name) => sameText(name, text, state.lang));
+  inLang(wordOf(letter.word).names, state.lang).some((name) => sameText(name, text, state.lang));
 
 function startShow(state: State, emit: Emit): void {
   for (const letter of state.letters) {

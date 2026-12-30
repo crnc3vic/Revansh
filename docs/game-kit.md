@@ -52,6 +52,7 @@ Each phone shows the language its player picked, or else that of the room, which
 - `plural`, `decimal` and `colorName` in the kit know each language's rules. Never add an "s" to a word.
 - Text drawn into a canvas goes through the same files. Leave a third more room than English needs.
 - To add a language: a line in `LANGUAGES` in the kit, a colour list beside it, the pages' texts in `apps/web/src/shared/text`, then `text/<code>.ts` in each game that has it.
+- Content in a language that is not there yet falls back to English: keep it as `ByLang` and read it with `inLang`. When players write, the whole match falls back, as `wordLang` in `games/doodle-relay` does. `tests/new-language.test.ts` plays every game in a language that only has its menus.
 
 ## Fair by construction
 

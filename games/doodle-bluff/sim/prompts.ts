@@ -1,4 +1,4 @@
-import { type Lang, type Rng, shuffle } from "@gamerr/kit";
+import { type ByLang, type Lang, type Rng, shuffle } from "@gamerr/kit";
 import pack from "../content/secrets.json" with { type: "json" };
 
 export interface Words {
@@ -10,16 +10,16 @@ export interface Words {
 
 export interface Prompt {
   id: string;
-  words: Record<Lang, Words>;
+  words: ByLang<Words>;
   /** Names of parts with their middle and size: `snail 36,58,62; clock 80,24,34`. See `drawingOf` in `parts.ts`. */
   doodle: string;
 }
 
-export const PROMPTS: readonly Prompt[] = pack.map(({ id, doodle, en, hr, cs }) => ({
-  id,
-  doodle,
-  words: { en, hr, cs },
-}));
+export const PROMPTS: readonly Prompt[] = pack.map(({ id, doodle, ...words }) => ({ id, doodle, words }));
+
+/** The language of a match: the wanted one, or English when titles are missing in it. */
+export const titleLang = (wanted: Lang | undefined): Lang =>
+  wanted && PROMPTS.every((p) => p.words[wanted]) ? wanted : "en";
 
 const byId = new Map(PROMPTS.map((p) => [p.id, p]));
 
