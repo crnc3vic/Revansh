@@ -296,10 +296,13 @@ describe("passing messages", () => {
   it("closes only the sender of a message that is nested too deeply to pass on", () => {
     const ana = join("Ana");
     const ivo = join("Ivo");
-    const write = (message: FromServer) => void JSON.stringify(message);
+    // Newer versions of Node can write such a message, so the error is made here.
+    const deep = "[[[[" as never;
+    const write = (message: FromServer) => {
+      if ("d" in message && message.d === deep) throw new RangeError("Maximum call stack size exceeded");
+    };
     tv.send = write;
     ivo.send = write;
-    const deep = JSON.parse("[".repeat(100_000) + "]".repeat(100_000));
     rooms.receive(ana, { t: "up", d: deep });
     expect([ana.closed, ivo.closed, tv.closed]).toEqual([true, false, false]);
     rooms.receive(tv, { t: "to", seat: 1, d: deep });
