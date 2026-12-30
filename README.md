@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/images/logo.svg" alt="Revansh" width="420"></p>
 
 <p align="center"><b>Party games for the TV. Your phones are the controllers.</b><br>
-40 games, 2 to 8 players, free and open source. No app, no account, no ads.</p>
+41 games, 2 to 8 players, free and open source. No app, no account, no ads.</p>
 
 ![The lobby: a code to scan, and everybody who has joined](docs/images/lobby.jpg)
 

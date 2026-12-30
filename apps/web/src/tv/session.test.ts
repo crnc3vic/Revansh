@@ -269,6 +269,10 @@ it("has estimates only for games that exist, and a lobby screen that fits into o
   expect(new TextEncoder().encode(JSON.stringify(phone(0))).length).toBeLessThan(MAX_MESSAGE_BYTES * 0.8);
 });
 
+it("has an estimate for every game", () => {
+  expect(GAMES.map((g) => g.id).filter((id) => !ESTIMATES[id])).toEqual([]);
+});
+
 it("loads the new page after an update of the server, but never during a match", () => {
   const connect = (version: string) => {
     FakeSocket.last.onopen();
